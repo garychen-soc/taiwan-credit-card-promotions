@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://garychen-soc.github.io/taiwan-credit-card-promotions/assets/og.png">
   <title>刷卡活動登錄雷達</title>
-  <link rel="stylesheet" href="./assets/app.css?v=20260816-calendar-feed">
+  <link rel="stylesheet" href="./assets/app.css?v=937e8e6386b1">
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳至主要內容</a>
@@ -34,47 +34,46 @@
 
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">CREDIT CARD PROMOTION RADAR</p>
-          <h1>別錯過<br><em>登錄的那一刻</em></h1>
-          <p class="hero-intro">跨銀行整理網購優惠、登錄時點與回饋門檻。重要活動先提醒，消費期間與登錄時間都能一鍵加入行事曆。</p>
+          <h1>信用卡優惠<br><em>與登錄查詢</em></h1>
+          <p class="hero-intro">依銀行、通路或活動名稱查找優惠，查看方案條件與官方原文。</p>
           <div class="hero-actions">
-            <button class="primary-button" type="button" data-jump-filter="today">查看今日登錄</button>
-            <button class="ghost-button" type="button" data-jump-filter="tomorrow">查看明日登錄</button>
+            <button class="primary-button" type="button" data-jump-filter="all">查詢全部優惠</button>
+            <button class="ghost-button" type="button" data-verified-only hidden data-jump-filter="today">查看今日登錄</button>
+            <button class="ghost-button" type="button" data-verified-only hidden data-jump-filter="tomorrow">查看明日登錄</button>
           </div>
         </div>
 
         <section class="hero-stats" aria-label="活動摘要">
-          <div class="hero-stat hero-stat-accent">
+          <div class="hero-stat hero-stat-accent" data-verified-only hidden>
             <span class="stat-label">需登錄活動</span>
             <strong id="stat-registration">—</strong>
             <span>筆</span>
           </div>
-          <div class="hero-stat">
+          <div class="hero-stat" data-verified-only hidden>
             <span class="stat-label">高回饋</span>
             <strong id="stat-high-return">—</strong>
             <span>筆</span>
           </div>
           <div class="hero-stat">
-            <span class="stat-label">官方活動</span>
+            <span class="stat-label">目錄收錄</span>
             <strong id="stat-total">—</strong>
             <span>筆</span>
           </div>
-          <p id="threshold-note" class="threshold-note">高回饋門檻載入中</p>
+          <p id="threshold-note" class="threshold-note">資料版本載入中</p>
         </section>
       </div>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <section class="agenda-section" aria-labelledby="agenda-title">
+    <section class="agenda-section" data-verified-only hidden aria-labelledby="agenda-title">
       <div class="section-shell">
         <div class="section-heading agenda-heading">
           <div>
-            <p class="section-kicker">DON'T MISS THE WINDOW</p>
             <h2 id="agenda-title">近期登錄</h2>
           </div>
           <div class="agenda-subscription">
-            <p>所有時間均為台北時間，登錄事件固定 15 分鐘並於 10 分鐘前提醒。</p>
+            <p>台北時間。固定訂閱收錄有確切時刻的登錄提醒，每筆長 15 分鐘，於 10 分鐘前提醒。</p>
             <div class="subscription-actions">
               <a href="webcal://garychen-soc.github.io/taiwan-credit-card-promotions/calendars/registration.ics">訂閱登錄提醒</a>
               <a href="./calendars/registration.ics" download>下載固定 ICS</a>
@@ -122,17 +121,20 @@
       <div class="section-shell">
         <div class="section-heading catalog-heading">
           <div>
-            <p class="section-kicker">EXPLORE ALL PROMOTIONS</p>
             <h2 id="catalog-title">活動總覽</h2>
           </div>
           <p id="result-count" class="result-count" aria-live="polite">載入中</p>
         </div>
 
+        <p id="catalog-notice" class="catalog-notice" hidden></p>
         <div class="filter-panel">
           <div id="quick-filters" class="quick-filters" role="group" aria-label="快速分類">
             <button type="button" data-filter="priority" aria-pressed="false">重點</button>
             <button type="button" data-filter="today" aria-pressed="false">今日登錄</button>
             <button type="button" data-filter="tomorrow" aria-pressed="false">明日登錄</button>
+            <button type="button" data-filter="open-now" aria-pressed="false">此刻在登錄期間內</button>
+            <button type="button" data-filter="deadline" aria-pressed="false">今日截止</button>
+            <button type="button" data-filter="post-spend" aria-pressed="false">消費已結束待登錄</button>
             <button type="button" data-filter="review" aria-pressed="false">需人工確認</button>
             <button type="button" data-filter="registration" aria-pressed="true">需登錄</button>
             <button type="button" data-filter="high-return" aria-pressed="false">高回饋</button>
@@ -145,7 +147,7 @@
             <label class="search-field">
               <span class="sr-only">搜尋活動</span>
               <span class="search-icon" aria-hidden="true"></span>
-              <input id="search-input" type="search" placeholder="搜尋通路、活動或回饋" autocomplete="off">
+              <input id="search-input" type="search" placeholder="搜尋通路或活動名稱" autocomplete="off">
             </label>
             <label>
               <span class="sr-only">銀行</span>
@@ -165,7 +167,8 @@
                 <option value="recommended">重點優先</option>
                 <option value="registration">登錄時間</option>
                 <option value="ending">結束時間</option>
-                <option value="reward">回饋高低</option>
+                <option value="reward-percent">回饋率（依各方案條件）</option>
+                <option value="reward-amount">新台幣等值回饋金額</option>
               </select>
             </label>
           </div>
@@ -200,10 +203,9 @@
     <section class="transparency-section" aria-labelledby="transparency-title">
       <div class="section-shell transparency-grid">
         <div>
-          <p class="section-kicker">OFFICIAL SOURCE FIRST</p>
-          <h2 id="transparency-title">資料透明，才值得提醒</h2>
-          <p>只採銀行官方活動頁與公開結構化資料。若原網址失效，系統會先在相同官方網域尋找替代入口，再將異常與候選新網址送至 Slack。</p>
-          <p>銀行資料由本機 Codex 於每週一與每月 1 日 00:00（台北）更新；GitHub Actions 只負責驗證與部署，不在雲端排程抓取。頁首時間代表目前實際發布的資料版本。</p>
+          <h2 id="transparency-title">銀行資料來源</h2>
+          <p>可從各銀行的優惠入口查看最新活動、名額與條款。</p>
+          <p>清單檢查時間表示最近一次讀取銀行清單的時間。活動條款的讀取日期另列在各方案。</p>
         </div>
         <div>
           <ul id="source-health-list" class="source-health-list"></ul>
@@ -250,7 +252,7 @@
         <p class="summary"></p>
         <ul class="meta-list">
           <li><span>活動期間</span><strong class="activity-period"></strong></li>
-          <li class="reward-row"><span>最高回饋</span><strong class="reward-value"></strong></li>
+          <li class="reward-row"><span>方案回饋（須符合條件）</span><strong class="reward-value"></strong></li>
         </ul>
         <section class="registration-box">
           <div class="registration-heading">
@@ -271,10 +273,10 @@
   </template>
 
   <noscript><p class="noscript">請啟用 JavaScript 以顯示活動資料與行事曆功能。</p></noscript>
-  <script src="./assets/time-state.js?v=20260912-scheduled-review"></script>
-  <script src="./assets/catalog-state.js?v=20260816-layered-data"></script>
-  <script src="./assets/calendar-state.js?v=20260816-rfc5545"></script>
-  <script src="./assets/source-health-state.js?v=20260924-source-times"></script>
-  <script src="./assets/app.js?v=20260924-source-times" defer></script>
+  <script src="./assets/time-state.js?v=39417364b471"></script>
+  <script src="./assets/catalog-state.js?v=056ab1c3aeba"></script>
+  <script src="./assets/calendar-state.js?v=c33b570d7a36"></script>
+  <script src="./assets/source-health-state.js?v=aef411ab79d8"></script>
+  <script src="./assets/app.js?v=a9a9dd17e2ac" defer></script>
 </body>
 </html>

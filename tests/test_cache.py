@@ -20,7 +20,7 @@ TAIPEI = ZoneInfo("Asia/Taipei")
 def cached_activity(
     *,
     fingerprint: str,
-    checked_at: str = "2026-07-20T10:00:00+08:00",
+    checked_at: str = "2026-07-25T10:00:00+08:00",
     start_date: str = "2026-06-01",
     end_date: str = "2026-12-31",
 ) -> dict:

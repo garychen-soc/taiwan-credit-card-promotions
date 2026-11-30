@@ -1,13 +1,86 @@
 {
-  "schema_version": 9,
-  "generated_at": "2026-10-12T06:59:48+08:00",
+  "schema_version": 10,
+  "generated_at": "2026-12-01T00:27:34+08:00",
   "activity_id": "ctbc-c281731e9140",
   "bank_id": "ctbc",
   "title": "寵物生活",
   "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html",
   "registration_text": "",
+  "registration_windows": [],
   "terms_raw": "LINE Pay支付 寵物生活享週週領80元優惠券 2026/10/1~2026/12/31 限綁定卡片並使用LINE Pay 支付 活動詳情",
   "terms_sections": {
     "overview": "LINE Pay支付 寵物生活享週週領80元優惠券 2026/10/1~2026/12/31 限綁定卡片並使用LINE Pay 支付 活動詳情"
-  }
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ctbc-c281731e9140",
+    "campaign_id": "ctbc-c281731e9140",
+    "bank_id": "ctbc",
+    "title": "寵物生活",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html",
+      "text_hash": "6838bcd66c1f93c44ae1e64a61263ffa6ca9f7823cead602957557b12e340cfd",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html",
+        "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "9801f1eaa1a1777e34513785cc6f4cd315efef41d8c5580195d5ac0986312721",
+        "fetched_at": "2026-11-30T16:19:56.368008+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [],
+    "evidence": [],
+    "issues": [
+      "incomplete_terms_text",
+      "offer_conditions_unconfirmed"
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "中國信託LINE Pay卡：脆萌寵，寵物購物平台類",
+    "魚中魚活動・注意事項",
+    "好狗命活動・注意事項",
+    "好狗運活動・注意事項",
+    "撥撥活動・注意事項",
+    "寵物公園活動・注意事項",
+    "毛孩時代活動・注意事項",
+    "超凝小姐活動・注意事項",
+    "汪喵星球活動・注意事項",
+    "怪獸部落活動・注意事項",
+    "HeroMama活動・注意事項",
+    "SHOPBACK活動・注意事項"
+  ],
+  "source_document": {
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html",
+    "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "9801f1eaa1a1777e34513785cc6f4cd315efef41d8c5580195d5ac0986312721",
+    "fetched_at": "2026-11-30T16:19:56.368008+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
 }

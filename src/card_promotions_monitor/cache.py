@@ -8,8 +8,8 @@ from typing import Any
 from .models import Promotion
 
 
-CACHE_SCHEMA_VERSION = 4
-CACHE_MAX_AGE_DAYS = 30
+CACHE_SCHEMA_VERSION = 5
+CACHE_MAX_AGE_DAYS = 7
 CACHE_BOUNDARY_REFRESH_DAYS = 3
 
 
@@ -106,6 +106,11 @@ def _near_activity_boundary(item: dict[str, Any], today: date) -> bool:
         value = _date_value(item.get(key))
         if value is not None and abs(value - today) <= margin:
             return True
+    for window in item.get("registration_windows", []):
+        for key in ("start", "end"):
+            value = _date_value(window.get(key))
+            if value is not None and abs(value - today) <= margin:
+                return True
     return False
 
 

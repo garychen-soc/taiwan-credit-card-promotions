@@ -5,14 +5,14 @@
 }(typeof globalThis === "object" ? globalThis : this, () => {
   "use strict";
   const PAGE_SIZE = 50;
-  const FILTERS = new Set(["priority", "today", "tomorrow", "review", "registration", "high-return", "upcoming", "ending", "all"]);
-  const UNPAGINATED = new Set(["today", "tomorrow", "review"]);
+  const FILTERS = new Set(["priority", "today", "tomorrow", "review", "registration", "open-now", "deadline", "post-spend", "high-return", "upcoming", "ending", "all"]);
+  const UNPAGINATED = new Set(["today", "tomorrow"]);
 
   function read(search) {
     const params = new URLSearchParams(search || "");
-    const filter = params.get("filter") || "registration";
+    const filter = params.get("filter") || "all";
     return {
-      filter: FILTERS.has(filter) ? filter : "registration",
+      filter: FILTERS.has(filter) ? filter : "all",
       bank: params.get("bank") || "",
       category: params.get("category") || "",
       query: params.get("q") || "",
@@ -23,7 +23,7 @@
 
   function search(state) {
     const params = new URLSearchParams();
-    params.set("filter", state.filter || "registration");
+    params.set("filter", state.filter || "all");
     if (state.bank) params.set("bank", state.bank);
     if (state.category) params.set("category", state.category);
     if (state.query) params.set("q", state.query);

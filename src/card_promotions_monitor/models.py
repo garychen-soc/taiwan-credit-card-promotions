@@ -12,6 +12,11 @@ class RegistrationWindow:
     source_text: str
     reminder_minutes: int = 10
     precision: str = "datetime"
+    kind: str = "open"
+    verification: str = "unverified"
+    evidence_id: str = ""
+    action_id: str = ""
+    calendar_uid: str = ""
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -29,8 +34,8 @@ class Promotion:
     end_date: str | None
     summary: str
     source_url: str
-    source_entry_url: str
-    observed_at: str
+    source_entry_url: str = ""
+    observed_at: str = ""
     registration_required: bool = False
     registration_text: str = ""
     terms_sections: dict[str, str] = field(default_factory=dict)
@@ -44,6 +49,7 @@ class Promotion:
     registration_timing_contracts: list[str] = field(default_factory=list)
     max_reward_percent: float | None = None
     max_reward_amount_twd: int | None = None
+    reward_label: str = ""
     high_return: bool = False
     featured: bool = False
     lifecycle: str = "unknown"
@@ -54,6 +60,14 @@ class Promotion:
     review_message: str = ""
     source_fingerprint: str = ""
     last_detail_checked_at: str = ""
+    source_document: dict[str, Any] = field(default_factory=dict)
+    source_listing: dict[str, Any] = field(default_factory=dict)
+    source_extraction: dict[str, Any] = field(default_factory=dict)
+    source_links: list[dict[str, Any]] = field(default_factory=list)
+    source_headings: list[str] = field(default_factory=list)
+    source_aliases: list[dict[str, str]] = field(default_factory=list)
+    verification: dict[str, Any] = field(default_factory=dict)
+    offer_v2: dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> dict[str, Any]:
         payload = asdict(self)

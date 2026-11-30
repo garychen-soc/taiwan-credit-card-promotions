@@ -1,6 +1,13 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { deriveSourceHealth } = require("../docs/assets/source-health-state.js");
+const { deriveSourceHealth, registrationCoverageText } = require("../docs/assets/source-health-state.js");
+
+test("missing registration evidence must never be described as an exemption", () => {
+  const text = registrationCoverageText({registration_required_count: 0});
+  assert.ok(text.includes("未確認"));
+  assert.ok(!text.includes("無需登錄"));
+  assert.equal(registrationCoverageText({registration_required_count: 2, registration_time_confirmed_count: 1, registration_time_coverage_percent: 50}), "登錄時點 1/2（50%）");
+});
 
 test("reports the website timestamp and every incomplete source timestamp", () => {
   const result = deriveSourceHealth({

@@ -1,14 +1,107 @@
 {
-  "schema_version": 9,
-  "generated_at": "2026-08-16T21:48:45+08:00",
+  "schema_version": 10,
+  "generated_at": "2026-12-01T00:27:34+08:00",
   "activity_id": "first-f1dad5576a11",
   "bank_id": "first",
   "title": "武藏野森珈琲Dine",
   "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
   "registration_text": "",
+  "registration_windows": [],
   "terms_raw": "武藏野森珈琲Dine\n活動期間：2026.7.1～2026.12.31\n滿額現折100元\n於武藏野森珈琲Dine單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
   "terms_sections": {
     "period": "活動期間：2026.7.1～2026.12.31\n滿額現折100元\n於武藏野森珈琲Dine單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
     "overview": "武藏野森珈琲Dine"
-  }
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-f1dad5576a11",
+    "campaign_id": "first-f1dad5576a11",
+    "bank_id": "first",
+    "title": "武藏野森珈琲Dine",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
+      "text_hash": "fb12ca2e4f721866b5ad1616f939f806838bffdfb02983b5bc1b83b9e890db27",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "12e96710131a470b594f1fb3"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "f3d1fa0a4436c04828f00ca0"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。",
+        "evidence_id": "7fa3658d0fcdcfbc0d4993bd"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "12e96710131a470b594f1fb3",
+        "field": "spend_period",
+        "document_hash": "fb12ca2e4f721866b5ad1616f939f806838bffdfb02983b5bc1b83b9e890db27",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
+        "start": 11,
+        "end": 35,
+        "quote": "活動期間：2026.7.1～2026.12.31"
+      },
+      {
+        "id": "f3d1fa0a4436c04828f00ca0",
+        "field": "eligibility",
+        "document_hash": "fb12ca2e4f721866b5ad1616f939f806838bffdfb02983b5bc1b83b9e890db27",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
+        "start": 174,
+        "end": 199,
+        "quote": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "7fa3658d0fcdcfbc0d4993bd",
+        "field": "eligibility",
+        "document_hash": "fb12ca2e4f721866b5ad1616f939f806838bffdfb02983b5bc1b83b9e890db27",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
+        "start": 200,
+        "end": 249,
+        "quote": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。"
+      },
+      {
+        "id": "e9bba1786fe34ad191d9f312",
+        "field": "reward_condition",
+        "document_hash": "fb12ca2e4f721866b5ad1616f939f806838bffdfb02983b5bc1b83b9e890db27",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
+        "start": 45,
+        "end": 76,
+        "quote": "於武藏野森珈琲Dine單筆消費滿1,300元，享現折100元！"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
 }

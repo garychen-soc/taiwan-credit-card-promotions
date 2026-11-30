@@ -1,13 +1,83 @@
 {
-  "schema_version": 9,
-  "generated_at": "2026-08-16T21:48:45+08:00",
+  "schema_version": 10,
+  "generated_at": "2026-12-01T00:27:34+08:00",
   "activity_id": "obank-083ed6e41ef9",
   "bank_id": "obank",
   "title": "王道愛減碳 一卡通卡友完成任務享100元iPASS MONEY 儲值金",
   "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20250213",
   "registration_text": "",
+  "registration_windows": [],
   "terms_raw": "活動期間 : 2026/07/01 ~2026/12/31 活動對象：王道銀行一卡通票證功能之簽帳金融卡持卡人 活動內容 : 開通禮 : 活動期間首次開啟O-Bank APP 交通減碳明細功能且完成一卡通iPASS MONEY帳戶會員註冊並於活動期間內新增任一筆自動加值，即可享新台幣100元iPASS MONEY儲值金回饋，每人於活動期間限回饋乙次，每人回饋上限新台幣100元。活動期間限額3,000名，額滿將於官網進行公告。(回饋名單依完成任務的優先順序排序) 活動詳情>>",
   "terms_sections": {
     "period": "活動期間 : 2026/07/01 ~2026/12/31 活動對象：王道銀行一卡通票證功能之簽帳金融卡持卡人 活動內容 : 開通禮 : 活動期間首次開啟O-Bank APP 交通減碳明細功能且完成一卡通iPASS MONEY帳戶會員註冊並於活動期間內新增任一筆自動加值，即可享新台幣100元iPASS MONEY儲值金回饋，每人於活動期間限回饋乙次，每人回饋上限新台幣100元。活動期間限額3,000名，額滿將於官網進行公告。(回饋名單依完成任務的優先順序排序) 活動詳情>>"
-  }
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-083ed6e41ef9",
+    "campaign_id": "obank-083ed6e41ef9",
+    "bank_id": "obank",
+    "title": "王道愛減碳 一卡通卡友完成任務享100元iPASS MONEY 儲值金",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20250213",
+      "text_hash": "f61a4345f0412abbd2a23c9f7fd0a2361cc1eae04a27a0cfc2f0678fc9bdb9b6",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "9ce8f8e17741121b0a1541b8"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動期間 : 2026/07/01 ~2026/12/31 活動對象：王道銀行一卡通票證功能之簽帳金融卡持卡人 活動內容 : 開通禮 : 活動期間首次開啟O-Bank APP 交通減碳明細功能且完成一卡通iPASS MONEY帳戶會員註冊並於活動期間內新增任一筆自動加值，即可享新台幣100元iPASS MONEY儲值金回饋，每人於活動期間限回饋乙次，每人回饋上限新台幣100元。活動期間限額3,000名，額滿將於官網進行公告。(回饋名單依完成任務的優先順序排序) 活動詳情>>",
+        "evidence_id": "c5abf25daa1e78852c7f547d"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "9ce8f8e17741121b0a1541b8",
+        "field": "spend_period",
+        "document_hash": "f61a4345f0412abbd2a23c9f7fd0a2361cc1eae04a27a0cfc2f0678fc9bdb9b6",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20250213",
+        "start": 0,
+        "end": 29,
+        "quote": "活動期間 : 2026/07/01 ~2026/12/31"
+      },
+      {
+        "id": "c5abf25daa1e78852c7f547d",
+        "field": "eligibility",
+        "document_hash": "f61a4345f0412abbd2a23c9f7fd0a2361cc1eae04a27a0cfc2f0678fc9bdb9b6",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20250213",
+        "start": 0,
+        "end": 239,
+        "quote": "活動期間 : 2026/07/01 ~2026/12/31 活動對象：王道銀行一卡通票證功能之簽帳金融卡持卡人 活動內容 : 開通禮 : 活動期間首次開啟O-Bank APP 交通減碳明細功能且完成一卡通iPASS MONEY帳戶會員註冊並於活動期間內新增任一筆自動加值，即可享新台幣100元iPASS MONEY儲值金回饋，每人於活動期間限回饋乙次，每人回饋上限新台幣100元。活動期間限額3,000名，額滿將於官網進行公告。(回饋名單依完成任務的優先順序排序) 活動詳情>>"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
 }

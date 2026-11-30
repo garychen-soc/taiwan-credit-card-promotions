@@ -1,14 +1,69 @@
 {
-  "schema_version": 9,
-  "generated_at": "2026-08-16T21:48:45+08:00",
+  "schema_version": 10,
+  "generated_at": "2026-12-01T00:27:34+08:00",
   "activity_id": "obank-1512b4d8344a",
   "bank_id": "obank",
   "title": "全支付綁定王道銀行簽帳金融卡，享最高5%全點限量回饋！",
   "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
   "registration_text": "",
+  "registration_windows": [],
   "terms_raw": "活動期間：2026/07/01～2027/01/03每週一至週日 活動內容： 【指定場域消費回饋】：凡於活動期間內於指定場域使用全支付綁定之王道銀行簽帳金融卡付款，消費不限金額，筆筆消費最高享5%全點回饋（每一全支付帳號每週最高享30全點回饋，回饋之全點以四捨五入計算至個位，以消費優先順序計算，贈完為止）。 本活動每週回饋限量5,000全點，活動期間總回饋上限13.5萬全點，按成功綁定後之消費優先順序計算，贈完為止。 活動詳情>>",
   "terms_sections": {
     "period": "活動期間：2026/07/01～2027/01/03每週一至週日",
     "offer": "活動內容： 【指定場域消費回饋】：凡於活動期間內於指定場域使用全支付綁定之王道銀行簽帳金融卡付款，消費不限金額，筆筆消費最高享5%全點回饋（每一全支付帳號每週最高享30全點回饋，回饋之全點以四捨五入計算至個位，以消費優先順序計算，贈完為止）。 本活動每週回饋限量5,000全點，活動期間總回饋上限13.5萬全點，按成功綁定後之消費優先順序計算，贈完為止。 活動詳情>>"
-  }
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-1512b4d8344a",
+    "campaign_id": "obank-1512b4d8344a",
+    "bank_id": "obank",
+    "title": "全支付綁定王道銀行簽帳金融卡，享最高5%全點限量回饋！",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+      "text_hash": "00b394546dacd85b4608c72a8787edba6ae25ca3e2277d8d2f90fa6c4945072d",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2027-01-03",
+      "verification": "supported",
+      "evidence_id": "e24fbc9a0aab5fb5c999ce3b"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2027-01-03",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "e24fbc9a0aab5fb5c999ce3b",
+        "field": "spend_period",
+        "document_hash": "00b394546dacd85b4608c72a8787edba6ae25ca3e2277d8d2f90fa6c4945072d",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+        "start": 0,
+        "end": 26,
+        "quote": "活動期間：2026/07/01～2027/01/03"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
 }

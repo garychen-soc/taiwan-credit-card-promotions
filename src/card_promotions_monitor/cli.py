@@ -16,7 +16,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .cache import activity_cache, bookkeeping_payload, new_cache_stats
-from .calendar_feed import build_registration_feed
+from .calendar_feed import build_registration_feed, prepare_calendar_migration
 from .extractors import (
     REGISTRATION_URL_DEFAULTS,
     _promotion_invariants,
@@ -41,10 +41,11 @@ from .extractors import (
     normalize_registration_url,
 )
 from .models import Promotion
+from .v2 import compile_public_catalog, bank_validation, registration_relevant, action_is_supported, restore_pending_offers, refresh_pending_documents
 
 
 ROOT = Path(__file__).resolve().parents[2]
-SCHEMA_VERSION = 9
+SCHEMA_VERSION = 10
 PUBLISH_GUARD_EXIT_CODE = 4
 UPDATE_ALREADY_RUNNING_EXIT_CODE = 3
 DNS_FAILURE_MARKERS = (
@@ -59,6 +60,20 @@ DNS_FAILURE_MARKERS = (
 def load_json(path: Path):
     with path.open(encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def implementation_manifest() -> dict:
+    """Bind a candidate to the actual local runtime, adapters and UI sources."""
+    paths = set()
+    for pattern in ("src/card_promotions_monitor/*.py", "docs/assets/*.js", "docs/assets/*.css",
+                    "docs/index.html", "config/*.json", "scripts/update_data.py",
+                    "scripts/validate_public_artifacts.py", "scripts/verify_candidate.py", "scripts/version_frontend_assets.py",
+                    "scripts/recognize_source_images.swift", "scripts/collect_sunny_images.py"):
+        paths.update(ROOT.glob(pattern))
+    files = {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+             for path in sorted(paths) if path.is_file()}
+    encoded = json.dumps(files, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return {"sha256": hashlib.sha256(encoded).hexdigest(), "files": files}
 
 
 @contextmanager
@@ -77,6 +92,12 @@ def update_lock(path: Path):
 
 
 def _is_current_activity(item: dict, today: date) -> bool:
+    if item.get("official_status") in {"ended_by_official", "cancelled"}:
+        return False
+    if registration_relevant(item, today):
+        return True
+    if item.get("verification", {}).get("spend_period") == "unknown":
+        return True
     end_text = str(item.get("end_date") or "")
     if end_text:
         try:
@@ -90,6 +111,8 @@ def _is_current_activity(item: dict, today: date) -> bool:
 def _lifecycle_for(item: dict, today: date) -> str:
     if item.get("official_status") in {"ended_by_official", "cancelled"}:
         return "ended"
+    if item.get("verification", {}).get("spend_period") == "unknown":
+        return "unknown"
     start_text = str(item.get("start_date") or "")
     end_text = str(item.get("end_date") or "")
     try:
@@ -249,9 +272,9 @@ def assess_publish_guard(payload: dict, previous_payload: dict | None) -> dict:
     }
 
 
-def write_json_atomic(path: Path, payload: dict) -> None:
+def write_json_atomic(path: Path, payload: dict, *, compact: bool = False) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    encoded = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    encoded = json.dumps(payload, ensure_ascii=False, **({"separators": (",", ":")} if compact else {"indent": 2})) + "\n"
     temporary_path: Path | None = None
     try:
         with tempfile.NamedTemporaryFile(
@@ -297,7 +320,7 @@ INTERNAL_ACTIVITY_FIELDS = {
     "last_detail_checked_at",
 }
 DERIVED_ACTIVITY_FIELDS = {"lifecycle", "high_return"}
-DETAIL_ACTIVITY_FIELDS = {"registration_text", "terms_raw", "terms_sections"}
+DETAIL_ACTIVITY_FIELDS = {"registration_text", "terms_raw", "terms_sections", "offer_v2", "source_links", "source_headings", "source_document", "source_aliases", "source_listing", "source_extraction", "source_alternate_evidence"}
 DEDUPLICATION_IGNORED_FIELDS = {
     "id",
     "source_url",
@@ -420,18 +443,27 @@ def _artifact_filename(activity_id: str) -> str:
 
 def _lightweight_activity(activity: dict, detail_ref: str = "") -> dict:
     value = deepcopy(activity)
+    if len(value.get('summary', '')) > 220:
+        value['summary'] = value['summary'][:220] + '…（完整條件請展開條款）'
     for field_name in (
         INTERNAL_ACTIVITY_FIELDS
         | DERIVED_ACTIVITY_FIELDS
         | DETAIL_ACTIVITY_FIELDS
+        | {"external_detail_url", "external_detail_label"}
     ):
         value.pop(field_name, None)
     if detail_ref:
         value["detail_ref"] = detail_ref
+    if activity.get("verification", {}).get("version") == 2:
+        value["registration_windows"] = [
+            {key: field for key, field in window.items()
+             if key in {"start", "end", "label", "precision", "kind", "verification"}}
+            for window in value.get("registration_windows", [])
+        ]
     return value
 
 
-def _write_public_artifacts(payload: dict, output_path: Path) -> dict:
+def _write_public_artifacts(payload: dict, output_path: Path, *, versioned: bool = True) -> dict:
     """Write a small registration index plus lazy bank and detail shards."""
     data_root = output_path.parent
     bank_root = data_root / "banks"
@@ -472,8 +504,17 @@ def _write_public_artifacts(payload: dict, output_path: Path) -> dict:
             "title": activity.get("title", ""),
             "source_url": activity.get("source_url", ""),
             "registration_text": activity.get("registration_text", ""),
+            "registration_windows": activity.get("registration_windows", []),
             "terms_raw": activity.get("terms_raw", ""),
             "terms_sections": activity.get("terms_sections", {}),
+            "offer_v2": activity.get("offer_v2", {}),
+            "source_links": activity.get("source_links", []),
+            "source_headings": activity.get("source_headings", []),
+            "source_document": activity.get("source_document", {}),
+            "source_listing": activity.get("source_listing", {}),
+            "source_extraction": activity.get("source_extraction", {}),
+            "source_aliases": activity.get("source_aliases", []),
+            "source_alternate_evidence": activity.get("source_alternate_evidence", []),
         }
         if detail_path.exists():
             try:
@@ -512,12 +553,13 @@ def _write_public_artifacts(payload: dict, output_path: Path) -> dict:
         })
 
     public_payload = deepcopy(payload)
+    public_payload.pop("calendar_cancellations", None)
     public_payload["activities"] = [
         activity for activity in lightweight
         if activity.get("registration_required")
     ]
     public_payload["catalog"] = {
-        "default_filter": "registration",
+        "default_filter": "all",
         "activity_count": len(lightweight),
         "registration_index_count": len(public_payload["activities"]),
         "bank_files": bank_files,
@@ -528,7 +570,32 @@ def _write_public_artifacts(payload: dict, output_path: Path) -> dict:
             if isinstance(category, str) and category
         }),
     }
-    write_json_atomic(output_path, public_payload)
+    # The initial registration index retains every field; omit only JSON
+    # formatting whitespace to keep transport size within the existing gate.
+    write_json_atomic(output_path, public_payload, compact=True)
+
+    if versioned and payload.get("data_model") == "evidence_bound_offers_v2":
+        # All lazy-loaded files are bound to one immutable release. Switch the
+        # pointer only after the content and its manifest have been written.
+        identity = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        release_id = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:20]
+        release_root = data_root / "releases" / release_id
+        _write_public_artifacts(payload, release_root / "promotions.json", versioned=False)
+        write_text_atomic(release_root / "registration.ics", build_registration_feed(payload))
+        manifest_files = {
+            path.relative_to(release_root).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+            for path in sorted(release_root.rglob("*")) if path.is_file() and path.name != "manifest.json"
+        }
+        write_json_atomic(release_root / "manifest.json", {
+            "schema_version": 2, "release_id": release_id,
+            "generated_at": generated_at, "files": manifest_files,
+        })
+        write_json_atomic(data_root / "release.json", {
+            "schema_version": 2, "release_id": release_id,
+            "generated_at": generated_at,
+            "index": f"releases/{release_id}/promotions.json",
+            "manifest": f"releases/{release_id}/manifest.json",
+        })
 
     for directory, expected in ((bank_root, bank_names), (detail_root, detail_names)):
         if not directory.exists():
@@ -573,6 +640,8 @@ def load_previous_public_payload(output_path: Path) -> dict | None:
                 for field_name in DETAIL_ACTIVITY_FIELDS:
                     if field_name in detail:
                         activity[field_name] = detail[field_name]
+                if "registration_windows" in detail:
+                    activity["registration_windows"] = detail["registration_windows"]
             activities.append(activity)
     if activities:
         payload["activities"] = activities
@@ -587,6 +656,8 @@ def classify_registration_urls(activities: list[dict]) -> None:
     )
     for activity in activities:
         url = activity.get("registration_url", "")
+        if activity.get("registration_url_kind") in {"merchant", "official_instructions"}:
+            continue
         if not activity.get("registration_required") or not url:
             activity["registration_url_kind"] = "unknown"
         elif url in REGISTRATION_URL_DEFAULTS.values() or counts[(activity.get("bank_id", ""), url)] > 1:
@@ -615,7 +686,9 @@ def annotate_source_registration_coverage(
                 return datetime.fromisoformat(str(window.get("start"))).utcoffset() is not None
             except (ValueError, TypeError):
                 return False
-        confirmed = [item for item in required if any(precise(w) for w in item.get("registration_windows", []))]
+        confirmed = [item for item in required if any(precise(w) and (
+            item.get("verification", {}).get("version") != 2 or w.get("verification") == "supported"
+        ) for w in item.get("registration_windows", []))]
         source["registration_required_count"] = len(required)
         source["registration_time_confirmed_count"] = len(confirmed)
         source["registration_time_coverage_percent"] = (
@@ -680,7 +753,14 @@ def persist_payload(
     output_path: Path,
     report_path: Path,
     cache_path: Path | None = None,
+    *,
+    previous_feed_path: Path | None = None,
 ) -> int:
+    feed_path = previous_feed_path or _registration_feed_path(output_path)
+    if previous_feed_path is not None and not previous_feed_path.is_file():
+        raise ValueError("explicit calendar migration baseline does not exist")
+    if payload.get("data_model") == "evidence_bound_offers_v2" and feed_path.exists():
+        prepare_calendar_migration(payload, feed_path.read_bytes().decode("utf-8"))
     guard = assess_publish_guard(payload, previous_payload)
     payload["publish_guard"] = guard
     write_json_atomic(report_path, payload)
@@ -706,6 +786,8 @@ def build_payload(
     now: datetime,
     previous_payload: dict | None = None,
     cache_ledger: dict | None = None,
+    checkpoint_dir: Path | None = None,
+    from_checkpoints: bool = False,
 ) -> dict:
     thresholds = config["high_return"]
     previous_schema = (
@@ -727,6 +809,20 @@ def build_payload(
     health = []
     alerts = []
     for source in config["sources"]:
+        if from_checkpoints:
+            if checkpoint_dir is None:
+                raise ValueError("checkpoint directory required")
+            checkpoint = load_json(checkpoint_dir / f"{source['id']}.json")
+            checked = datetime.fromisoformat(checkpoint["generated_at"])
+            if not timedelta(0) <= now - checked <= timedelta(days=1):
+                raise ValueError(f"checkpoint expired: {source['id']}")
+            if checkpoint["source_health"]["id"] != source["id"]:
+                raise ValueError("checkpoint bank mismatch")
+            activities.extend(checkpoint["activities"])
+            health.append(checkpoint["source_health"])
+            alerts.extend(checkpoint["alerts"])
+            continue
+        print(f"Reading {source['id']} ({source['bank_name']})", file=sys.stderr, flush=True)
         adapter = source["adapter"]
         kwargs = {
             "now": now,
@@ -774,9 +870,29 @@ def build_payload(
         else:
             raise ValueError(f"Unknown adapter: {adapter}")
         activities.extend(item.to_dict() for item in found)
+        if checkpoint_dir is not None:
+            from .documents import receipt_for, read_captured
+            from .html_tools import parse_page
+            records = []
+            for item in found:
+                record = item.to_dict()
+                receipt = receipt_for(item.source_url)
+                if receipt:
+                    page = parse_page(read_captured(receipt), item.source_url)
+                    record.update(source_document={**record.get("source_document", {}), **receipt}, source_links=page.links, source_headings=page.heading_records)
+                records.append(record)
+            write_json_atomic(checkpoint_dir / f"{source['id']}.json", {
+                "generated_at": now.isoformat(), "activities": records,
+                "source_health": source_health.to_dict(),
+                "alerts": [item.to_dict() for item in source_alerts],
+            })
+        print(f"Read {source['id']}: {source_health.status}, {len(found)} activities", file=sys.stderr, flush=True)
         health.append(source_health.to_dict())
         alerts.extend(item.to_dict() for item in source_alerts)
 
+    if not from_checkpoints:
+        refresh_pending_documents(activities, previous_payload, config["sources"], now)
+    restore_pending_offers(activities, previous_payload, now)
     retain_failed_source_activities(
         activities,
         health,
@@ -796,7 +912,10 @@ def build_payload(
         else:
             activity["registration_url"] = ""
 
+    activities = compile_public_catalog(activities, health)
     activities = deduplicate_exact_promotions(activities)
+    for activity in activities:
+        activity["lifecycle"] = _lifecycle_for(activity, now.date())
     apply_published_source_counts(activities, health)
 
     classify_registration_urls(activities)
@@ -812,15 +931,19 @@ def build_payload(
             item["title"],
         )
     )
-    active = [item for item in activities if item["lifecycle"] in {"active", "upcoming"}]
+    active = [item for item in activities if _is_current_activity(item, now.date())]
     today = now.date()
     tomorrow = today + timedelta(days=1)
 
     def agenda_for(day: date) -> list[dict]:
         prefix = day.isoformat()
         values: list[dict] = []
-        for item in active:
+        for item in activities:
+            if item.get("official_status") in {"ended_by_official", "cancelled"}:
+                continue
             for window in item["registration_windows"]:
+                if not action_is_supported(window):
+                    continue
                 if not window["start"].startswith(prefix):
                     continue
                 values.append({
@@ -839,13 +962,16 @@ def build_payload(
 
     active_registration = [item for item in active if item["registration_required"]]
     active_registration_confirmed = [
-        item for item in active_registration if item["registration_windows"]
+        item for item in active_registration if any(action_is_supported(w) and w.get("precision") == "datetime" for w in item["registration_windows"])
     ]
 
     return {
         "schema_version": SCHEMA_VERSION,
         "generated_at": now.replace(microsecond=0).isoformat(),
         "timezone": config["timezone"],
+        "data_model": "evidence_bound_offers_v2",
+        "implementation_sha256": implementation_manifest()["sha256"],
+        "bank_validation": bank_validation(activities, health),
         "thresholds": thresholds,
         "sources": [
             {
@@ -892,12 +1018,16 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--report", type=Path, default=ROOT / "reports" / "latest.json")
     parser.add_argument("--cache", type=Path, default=ROOT / "data" / "activity_cache.json")
     parser.add_argument("--lock", type=Path, default=ROOT / "reports" / "update.lock")
+    parser.add_argument("--checkpoint-dir", type=Path, default=ROOT / "reports" / "v2-staging")
+    parser.add_argument("--from-checkpoints", action="store_true", help="Reparse a complete set of less-than-one-day-old bank captures without network access")
+    parser.add_argument("--previous-data", type=Path, help="Published baseline to compare and preserve pending registration offers while staging a candidate")
+    parser.add_argument("--previous-feed", type=Path, help="Explicit published ICS migration baseline; never use intermediate candidate feeds")
     args = parser.parse_args(argv)
 
     try:
         with update_lock(args.lock):
             config = load_json(args.config)
-            previous_payload = load_previous_public_payload(args.output)
+            previous_payload = load_previous_public_payload(args.previous_data or args.output)
             cache_ledger = None
             if args.cache.exists():
                 try:
@@ -905,9 +1035,14 @@ def main(argv: list[str] | None = None) -> int:
                 except (json.JSONDecodeError, OSError):
                     cache_ledger = None
             now = datetime.now(ZoneInfo(config.get("timezone", "Asia/Taipei")))
-            payload = build_payload(config, now, previous_payload, cache_ledger)
+            from .documents import configure_capture, load_receipts
+            configure_capture(ROOT / "data" / "source_documents")
+            if args.from_checkpoints:
+                load_receipts()
+            payload = build_payload(config, now, previous_payload, cache_ledger, args.checkpoint_dir, args.from_checkpoints)
             return persist_payload(
                 payload, previous_payload, args.output, args.report, args.cache,
+                previous_feed_path=args.previous_feed,
             )
     except RuntimeError as exc:
         if str(exc) != "promotion refresh already in progress":

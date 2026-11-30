@@ -4,12 +4,17 @@
 from __future__ import annotations
 
 import gzip
+import hashlib
 import json
 import re
+import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts.version_frontend_assets import versioned_html
 DATA_ROOT = ROOT / "docs" / "data"
 INDEX_PATH = DATA_ROOT / "promotions.json"
 REGISTRATION_FEED_PATH = ROOT / "docs" / "calendars" / "registration.ics"
@@ -24,8 +29,12 @@ def load_json(path: Path) -> dict:
     return value
 
 
-def validate() -> dict[str, int]:
-    index = load_json(INDEX_PATH)
+def validate(data_root: Path = DATA_ROOT) -> dict[str, int]:
+    if (ROOT / "docs/index.html").read_text(encoding="utf-8") != versioned_html(ROOT / "docs"):
+        raise ValueError("frontend asset cache versions do not match their content")
+    sys.path.insert(0, str(ROOT / "src"))
+    index_path = data_root / "promotions.json"
+    index = load_json(index_path)
     schema_version = index.get("schema_version")
     if not isinstance(schema_version, int):
         raise ValueError("promotions.json must contain an integer schema_version")
@@ -56,9 +65,9 @@ def validate() -> dict[str, int]:
     for bank_id, reference in bank_files.items():
         if not isinstance(reference, str) or not reference.startswith("banks/"):
             raise ValueError(f"invalid bank shard reference for {bank_id}: {reference!r}")
-        if not (DATA_ROOT / reference).resolve().is_relative_to(DATA_ROOT.resolve()):
+        if not (data_root / reference).resolve().is_relative_to(data_root.resolve()):
             raise ValueError("bank reference escapes data root")
-        bank = load_json(DATA_ROOT / reference)
+        bank = load_json(data_root / reference)
         if not index.get("generated_at") or bank.get("generated_at") != index["generated_at"]:
             raise ValueError(f"generation mismatch in {reference}")
         if bank.get("schema_version") != schema_version:
@@ -101,32 +110,48 @@ def validate() -> dict[str, int]:
             f"{expected_activity_count}"
         )
 
+    expected_reminders = {}
     for reference in detail_refs:
         if not reference.startswith("activities/"):
             raise ValueError(f"invalid detail reference: {reference!r}")
-        if not (DATA_ROOT / reference).resolve().is_relative_to(DATA_ROOT.resolve()):
+        if not (data_root / reference).resolve().is_relative_to(data_root.resolve()):
             raise ValueError("detail reference escapes data root")
-        detail = load_json(DATA_ROOT / reference)
+        detail = load_json(data_root / reference)
         if detail.get("schema_version") != schema_version:
             raise ValueError(f"schema_version mismatch in {reference}")
         expected_id = Path(reference).stem
         if detail.get("activity_id") != expected_id:
             raise ValueError(f"activity id mismatch in {reference}")
+        if index.get("data_model") == "evidence_bound_offers_v2":
+            from card_promotions_monitor.v2 import validate_offer
+            item = {**by_id[expected_id], **detail, "id": expected_id}
+            validate_offer(item)
+            if item["registration_required"] and item["official_status"] not in {"ended_by_official", "cancelled", "registration_closed"}:
+                for window in detail["registration_windows"]:
+                    if window["verification"] != "supported" or window["precision"] != "datetime":
+                        continue
+                    start = datetime.fromisoformat(window["start"])
+                    if start < datetime.fromisoformat(index["generated_at"]):
+                        continue
+                    uid = window.get("calendar_uid") or window["action_id"] + "@card-promotion-radar"
+                    if uid in expected_reminders:
+                        raise ValueError(f"duplicate reminder identity: {uid}")
+                    expected_reminders[uid] = start.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
-    compressed_size = len(gzip.compress(INDEX_PATH.read_bytes()))
+    compressed_size = len(gzip.compress(index_path.read_bytes()))
     if compressed_size >= MAX_INDEX_GZIP_BYTES:
         raise ValueError(
             f"first-load index is too large: {compressed_size} gzip bytes "
             f"(limit {MAX_INDEX_GZIP_BYTES - 1})"
         )
 
-    feed = REGISTRATION_FEED_PATH.read_text(encoding="utf-8")
+    feed = (data_root.parent / "calendars/registration.ics").read_text(encoding="utf-8")
     if not feed.startswith("BEGIN:VCALENDAR\n") and not feed.startswith("BEGIN:VCALENDAR\r\n"):
         raise ValueError("registration feed must start with BEGIN:VCALENDAR")
     if "X-WR-CALNAME:信用卡活動登錄提醒" not in feed:
         raise ValueError("registration feed is missing its calendar name")
     event_count = feed.count("BEGIN:VEVENT")
-    if feed.count("BEGIN:VALARM") != event_count:
+    if feed.count("BEGIN:VALARM") != event_count - feed.count("STATUS:CANCELLED"):
         raise ValueError("each registration feed event must have a reminder")
     uids = re.findall(r"^UID:(.+)$", feed, flags=re.MULTILINE)
     normalized_uids = [value.rstrip("\r") for value in uids]
@@ -136,6 +161,39 @@ def validate() -> dict[str, int]:
         raise ValueError("registration feed must end with END:VCALENDAR")
     if any(len(line.encode("utf-8")) > 75 for line in feed.splitlines()):
         raise ValueError("registration feed contains a line longer than 75 octets")
+
+    if index.get("data_model") == "evidence_bound_offers_v2":
+        from card_promotions_monitor.cli import implementation_manifest
+        if index.get("implementation_sha256") != implementation_manifest()["sha256"]:
+            raise ValueError("candidate was built with different runtime sources")
+        from card_promotions_monitor.calendar_feed import parse_feed_events
+        actual_reminders = {event["UID"]: event["DTSTART"] for event in parse_feed_events(feed)
+                            if event.get("STATUS") != "CANCELLED"}
+        if actual_reminders != expected_reminders:
+            raise ValueError("calendar differs from confirmed future registration times")
+        pointer = load_json(data_root / "release.json")
+        if not re.fullmatch(r"[a-f0-9]{20}", pointer.get("release_id", "")):
+            raise ValueError("invalid release identity")
+        release_root = data_root / "releases" / pointer["release_id"]
+        manifest = load_json(release_root / "manifest.json")
+        if manifest.get("release_id") != pointer["release_id"] or manifest.get("generated_at") != index.get("generated_at"):
+            raise ValueError("release identity/generation mismatch")
+        required_files = {"promotions.json", "registration.ics", *bank_files.values(), *detail_refs}
+        if set(manifest["files"]) != required_files:
+            raise ValueError("release manifest does not cover every published shard")
+        for reference, expected_hash in manifest["files"].items():
+            path = (release_root / reference).resolve()
+            if reference.startswith(("banks/", "activities/")) and path.read_bytes() != (data_root / reference).read_bytes():
+                raise ValueError(f"compatibility and release shard differ: {reference}")
+            if not path.is_relative_to(release_root.resolve()) or hashlib.sha256(path.read_bytes()).hexdigest() != expected_hash:
+                raise ValueError(f"release integrity mismatch: {reference}")
+        if (release_root / "promotions.json").read_bytes() != index_path.read_bytes():
+            raise ValueError("release and compatibility index differ")
+        if (release_root / "registration.ics").read_text() != feed:
+            raise ValueError("release and subscription feed differ")
+        validations = index.get("bank_validation", [])
+        if {row["bank_id"] for row in validations} != {row["id"] for row in index["sources"]}:
+            raise ValueError("bank validation coverage does not match published banks")
 
     return {
         "index_activities": len(index_activities),
@@ -148,7 +206,10 @@ def validate() -> dict[str, int]:
 
 
 if __name__ == "__main__":
-    result = validate()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--data-root", type=Path, default=DATA_ROOT)
+    result = validate(parser.parse_args().data_root)
     print(
         "Public artifacts valid: "
         f"index={result['index_activities']}, "

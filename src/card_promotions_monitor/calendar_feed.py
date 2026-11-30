@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import re
 from datetime import datetime, timedelta, timezone
 
 
@@ -99,6 +100,8 @@ def _event_lines(
     *,
     recurrence_count: int | None = None,
     label: str = "登錄",
+    action_id: str = "",
+    calendar_uid: str = "",
 ) -> list[str]:
     title = f"[{label}] {activity.get('bank_name', '')}｜{activity.get('title', '')}"
     official_url = str(activity.get("source_url") or "")
@@ -116,8 +119,10 @@ def _event_lines(
     end = start + timedelta(minutes=CALENDAR_EVENT_MINUTES)
     lines = [
         "BEGIN:VEVENT",
-        f"UID:{_stable_uid(str(activity.get('id') or ''), start, 'monthly' if recurrence_count else 'single')}",
+        f"UID:{calendar_uid or (action_id + '@card-promotion-radar' if action_id else _stable_uid(str(activity.get('id') or ''), start, 'monthly' if recurrence_count else 'single'))}",
         f"DTSTAMP:{_utc_ics(generated_at)}",
+        f"LAST-MODIFIED:{_utc_ics(generated_at)}",
+        f"SEQUENCE:{int(generated_at.timestamp())}",
         f"DTSTART:{_utc_ics(start)}",
         f"DTEND:{_utc_ics(end)}",
         f"SUMMARY:{_escape_ics(title)}",
@@ -152,11 +157,13 @@ def build_registration_feed(payload: dict) -> str:
         "X-PUBLISHED-TTL:PT6H",
     ]
     for activity in payload.get("activities", []):
-        if not isinstance(activity, dict) or not activity.get("registration_required") or activity.get("official_status") in {"ended_by_official", "cancelled"}:
+        if not isinstance(activity, dict) or not activity.get("registration_required") or activity.get("official_status") in {"ended_by_official", "cancelled", "registration_closed"}:
             continue
         windows: list[tuple[dict, datetime, datetime | None]] = []
         for window in activity.get("registration_windows", []):
             if not isinstance(window, dict):
+                continue
+            if activity.get("verification", {}).get("version") == 2 and (window.get("verification") != "supported" or window.get("precision") != "datetime"):
                 continue
             start = _parse_datetime(window.get("start"))
             end = _parse_datetime(window.get("end"))
@@ -165,6 +172,8 @@ def build_registration_feed(payload: dict) -> str:
         windows.sort(key=lambda item: item[1])
         starts = [item[1] for item in windows]
         is_monthly = (
+            activity.get("verification", {}).get("version") != 2
+            and
             "per_period_reregister"
             in activity.get("registration_timing_contracts", [])
             and _consecutive_monthly(starts)
@@ -183,6 +192,97 @@ def build_registration_feed(payload: dict) -> str:
         for window, start, _ in windows:
             if start < generated_at:
                 continue
-            lines.extend(_event_lines(activity, start, generated_at, label=str(window.get("label") or "登錄")))
+            lines.extend(_event_lines(activity, start, generated_at, label=str(window.get("label") or "登錄"), action_id=str(window.get("action_id") or ""), calendar_uid=str(window.get("calendar_uid") or "")))
+    for cancelled in payload.get("calendar_cancellations", []):
+        lines.extend([
+            "BEGIN:VEVENT", f"UID:{cancelled['uid']}",
+            f"DTSTAMP:{_utc_ics(generated_at)}", f"LAST-MODIFIED:{_utc_ics(generated_at)}",
+            f"SEQUENCE:{int(generated_at.timestamp())}", "STATUS:CANCELLED",
+            f"DTSTART:{cancelled['start']}",
+            f"SUMMARY:{_escape_ics(cancelled.get('summary', '已取消的登錄提醒'))}",
+        ])
+        if cancelled.get("rrule"):
+            lines.append(f"RRULE:{cancelled['rrule']}")
+        if cancelled.get("end"):
+            lines.append(f"DTEND:{cancelled['end']}")
+        lines.append("END:VEVENT")
     lines.extend(["END:VCALENDAR", ""])
     return "\r\n".join(_fold_ics_line(line) for line in lines)
+
+
+def cancellation_records(previous_feed: str, current_feed: str) -> list[dict]:
+    """Retain tombstones so subscribers remove corrected or quarantined events."""
+    current_uids = {event["UID"] for event in parse_feed_events(current_feed)}
+    records = []
+    for fields in parse_feed_events(previous_feed):
+        if fields["UID"] not in current_uids:
+            records.append({"uid": fields["UID"], "start": fields["DTSTART"],
+                            "end": fields.get("DTEND"), "rrule": fields.get("RRULE"),
+                            "summary": "已取消或更正的登錄提醒"})
+    return list({record["uid"]: record for record in records}.values())
+
+
+def parse_feed_events(feed: str) -> list[dict[str, str]]:
+    """Read VEVENT properties without confusing nested VALARM descriptions."""
+    unfolded = re.sub(r"\r?\n[ \t]", "", feed).replace("\r\n", "\n")
+    events, stack, current = [], [], None
+    for line in unfolded.splitlines():
+        if line.startswith("BEGIN:"):
+            stack.append(line[6:])
+            if line == "BEGIN:VEVENT":
+                current = {}
+        elif line.startswith("END:"):
+            if not stack or stack[-1] != line[4:]:
+                raise ValueError("unbalanced calendar component")
+            if line == "END:VEVENT":
+                if current is None or not current.get("UID") or not current.get("DTSTART"):
+                    raise ValueError("calendar event missing UID/DTSTART")
+                events.append(current)
+                current = None
+            stack.pop()
+        elif stack and stack[-1] == "VEVENT" and current is not None and ":" in line:
+            key, value = line.split(":", 1)
+            key = key.split(";", 1)[0]
+            if key in {"UID", "DTSTART", "DTEND", "RRULE", "STATUS", "SEQUENCE", "DTSTAMP", "SUMMARY", "URL"}:
+                if key in current:
+                    raise ValueError(f"duplicate calendar property: {key}")
+                current[key] = value
+    if stack:
+        raise ValueError("unterminated calendar component")
+    if len({event["UID"] for event in events}) != len(events):
+        raise ValueError("duplicate calendar UID")
+    return events
+
+
+def prepare_calendar_migration(payload: dict, previous_feed: str) -> None:
+    """Bind unchanged legacy single events and cancel only the chosen baseline.
+
+    Recurring masters that are replaced by individual validated actions retain
+    their original RRULE in the cancellation, retiring every old occurrence.
+    """
+    baseline = {event["UID"]: event for event in parse_feed_events(previous_feed)}
+    payload["calendar_cancellations"] = []
+    for activity in payload.get("activities", []):
+        for window in activity.get("registration_windows", []):
+            start = _parse_datetime(window.get("start"))
+            if not start or window.get("verification") != "supported":
+                continue
+            old_uid = _stable_uid(activity["id"], start, "single")
+            old = baseline.get(old_uid)
+            if old and not old.get("RRULE") and old["DTSTART"] == _utc_ics(start):
+                window["calendar_uid"] = old_uid
+            elif window.get("calendar_uid") not in baseline:
+                window.pop("calendar_uid", None)
+            for action in activity.get("offer_v2", {}).get("registration_actions", []):
+                if action["id"] == window.get("action_id"):
+                    action["calendar_uid"] = window.get("calendar_uid") or f"{window['action_id']}@card-promotion-radar"
+    live_feed = build_registration_feed(payload)
+    live = {event["UID"]: event for event in parse_feed_events(live_feed)}
+    payload["calendar_cancellations"] = cancellation_records(previous_feed, live_feed)
+    payload["calendar_migration"] = {
+        "baseline_sha256": hashlib.sha256(previous_feed.encode("utf-8")).hexdigest(),
+        "baseline_events": len(baseline), "retained_uids": len(set(baseline) & set(live)),
+        "new_uids": len(set(live) - set(baseline)),
+        "cancelled_uids": len(payload["calendar_cancellations"]),
+        "cancelled_recurring_masters": sum(bool(record.get("rrule")) for record in payload["calendar_cancellations"]),
+    }

@@ -1,54 +1,215 @@
 {
-  "schema_version": 9,
-  "generated_at": "2026-11-02T08:01:43+08:00",
+  "schema_version": 10,
+  "generated_at": "2026-12-01T00:27:34+08:00",
   "bank_id": "sinopac",
   "bank_name": "永豐銀行",
-  "activity_count": 21,
+  "activity_count": 67,
   "activities": [
     {
-      "id": "sinopac-381b3b144d41",
+      "id": "sinopac-2d56800e496c",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "旅遊優惠輕鬆享",
-      "merchant": "旅遊優惠輕鬆享",
+      "title": "付費分期新戶滿額最高贈500元",
+      "merchant": "消費分期優惠",
       "categories": [
+        "網購",
         "行動支付",
         "生活消費",
-        "旅遊交通",
         "海外消費",
         "分期"
       ],
-      "start_date": "2026-11-06",
-      "end_date": "2026-11-09",
-      "summary": "旅行社、航空、旅遊平台、飯店、海外消費等享好康優惠，刷永豐越玩越輕鬆!",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "start_date": "2026-07-01",
+      "end_date": "2026-09-30",
+      "summary": "官方條款摘錄：活動內容：符合分期新戶資格之客戶線上申辦單筆消費分期或帳單分期並登錄，每波活動每戶擇優回饋乙次，上限500元刷卡金（單筆滿額回饋400元+指定卡片加碼100元）(限量)",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
       "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [],
+      "parent_activity_id": "sinopac-83d36451e297",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "retroactive_ok"
-      ],
-      "max_reward_percent": 2.0,
-      "max_reward_amount_twd": 10000,
-      "featured": true,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
-        "旅遊優惠輕鬆享",
+        "消費分期優惠",
         "永豐銀行",
+        "網購",
         "行動支付",
         "生活消費",
-        "旅遊交通",
         "海外消費",
         "分期"
       ],
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
-      "detail_ref": "activities/sinopac-381b3b144d41.json"
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-2d56800e496c.json"
+    },
+    {
+      "id": "sinopac-e64eb1b0a9d2",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "國外交易單筆分期滿額最高贈400元",
+      "merchant": "消費分期優惠",
+      "categories": [
+        "網購",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-09-30",
+      "summary": "官方條款摘錄：國外交易單筆分期滿額最高贈400元",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-83d36451e297",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "消費分期優惠",
+        "永豐銀行",
+        "網購",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-e64eb1b0a9d2.json"
+    },
+    {
+      "id": "sinopac-980577fe6959",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "費用代繳輕鬆享回饋｜夏日大作戰 達成任務，加碼最高回饋2%刷卡金！",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2026-08-01",
+      "end_date": "2026-10-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [
+        {
+          "start": "2026-08-01",
+          "end": "2026-10-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-980577fe6959.json"
     },
     {
       "id": "sinopac-ddbe64197116",
@@ -64,7 +225,7 @@
       ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
-      "summary": "永豐JCB卡綁定Google Pay滿額享回饋！",
+      "summary": "官方條款摘錄：國外消費金額依外幣換算為新臺幣計算，每卡戶正附卡合併計算累計消費金額，活動期間每卡戶回饋上限100元，活動回饋刷卡金將於活動結束之次次月(2027/2)起陸續回饋於正卡人信用卡帳上，本活動贈送之「刷卡金」僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/556758267.html",
       "registration_required": true,
       "parent_activity_id": "",
@@ -72,7 +233,7 @@
         {
           "start": "2026-10-01",
           "end": "2026-12-31",
-          "label": "活動期間"
+          "label": "消費期間"
         }
       ],
       "reward_tiers": [],
@@ -83,17 +244,16 @@
           "start": "2026-10-15T15:00:00+08:00",
           "end": null,
           "label": "登錄開放",
-          "source_text": "動期間,使用永豐JCB信用卡綁定Google Pay於國內外消費累計滿1,000元(含)以上,可享100元刷卡金回饋!(限量登錄) 登錄名額 本活動登錄名額總限量20,000名,於2026/10/15 15:00開放登錄,活動期間僅須登錄乙次即享活動資格,無須重複登錄。 備註 Google Pay交易係指消費請款名稱須出現:G、GP、MG開頭之交易。Google Pay限以手機實體感應交易,或網路線上使用Google Pay A",
-          "reminder_minutes": 10,
-          "precision": "datetime"
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
         }
       ],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 15.0,
-      "max_reward_amount_twd": 100,
-      "featured": true,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "Google Pay享回饋",
         "永豐銀行",
@@ -103,88 +263,38 @@
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
+      "review_required": true,
+      "needs_review": true,
       "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
       "detail_ref": "activities/sinopac-ddbe64197116.json"
     },
     {
-      "id": "sinopac-25efb0c26a98",
+      "id": "sinopac-78b2ed46b888",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "壽/產險代繳享優惠",
-      "merchant": "壽/產險代繳享優惠",
+      "title": "【2026數位通路專屬優惠】分期滿額抽萬元禮券！",
+      "merchant": "消費分期優惠",
       "categories": [
-        "行動支付",
-        "生活消費",
-        "海外消費",
-        "繳費稅款",
-        "分期"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "壽/產險保費安心代繳，刷永豐卡享回饋！",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/931137313.html",
-      "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [
-        {
-          "start": "2026-07-15",
-          "end": null,
-          "label": "登錄日期（時間未確認）",
-          "source_text": "完成登錄,即享Marshall Minor IV 真無限藍芽耳機/經典黑! ※贈品為限量提供,每歸戶最高回饋乙份贈品,於2026/7/15 PM15:00開放登錄400名,本活動限量回饋90名,以符合活動門檻且同時成功登錄時間依序回饋~額滿為止,不另行公告。 注意事項 活動期間: 2026/6/2",
-          "reminder_minutes": 10,
-          "precision": "date"
-        },
-        {
-          "start": "2026-07-15T15:00:00+08:00",
-          "end": null,
-          "label": "登錄開放",
-          "source_text": "可獲得Dyson V8 Cyclone SV55 無線吸塵器乙台(每人限領乙次,限量50名)。 活動期間:2026/6/24~2026/8/7 (以永豐銀行收件日為準) 登錄期間:2026/7/15 15:00起~2026/8/7 23:59,額滿將提前關閉 消費期間:2026/6/24~2026/9/30 (依實際消費日為準) *贈品為限量提供,每人限領乙次,於2026/7/15 PM15:00開放登錄100名,本活動限量回",
-          "reminder_minutes": 10,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-08-07T23:59:00+08:00",
-          "end": null,
-          "label": "登錄開放",
-          "source_text": "ne SV55 無線吸塵器乙台(每人限領乙次,限量50名)。 活動期間:2026/6/24~2026/8/7 (以永豐銀行收件日為準) 登錄期間:2026/7/15 15:00起~2026/8/7 23:59,額滿將提前關閉 消費期間:2026/6/24~2026/9/30 (依實際消費日為準) *贈品為限量提供,每人限領乙次,於2026/7/15 PM15:00開放登錄100名,本活動限量回饋50名,以符合活動門檻且同時成",
-          "reminder_minutes": 10,
-          "precision": "datetime"
-        }
-      ],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 2.0,
-      "max_reward_amount_twd": null,
-      "featured": true,
-      "tags": [
-        "壽/產險代繳享優惠",
-        "永豐銀行",
-        "行動支付",
-        "生活消費",
-        "海外消費",
-        "繳費稅款",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
-      "review_message": "",
-      "detail_ref": "activities/sinopac-25efb0c26a98.json"
-    },
-    {
-      "id": "sinopac-52f8c07009f3",
-      "bank_id": "sinopac",
-      "bank_name": "永豐銀行",
-      "title": "支付綁定 有PAY賺回饋",
-      "merchant": "支付綁定 有PAY賺回饋",
-      "categories": [
+        "網購",
         "行動支付",
         "生活消費",
         "海外消費",
@@ -192,30 +302,30 @@
       ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
-      "summary": "指定行動支付綁定永豐卡，月月PAY賺回饋！",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
       "registration_required": true,
-      "parent_activity_id": "",
+      "parent_activity_id": "sinopac-83d36451e297",
       "activity_periods": [
         {
           "start": "2026-10-01",
           "end": "2026-12-31",
-          "label": "活動期間"
+          "label": "消費期間"
         }
       ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 6.0,
-      "max_reward_amount_twd": 200,
-      "featured": true,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
-        "支付綁定 有PAY賺回饋",
+        "消費分期優惠",
         "永豐銀行",
+        "網購",
         "行動支付",
         "生活消費",
         "海外消費",
@@ -224,14 +334,102 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
-      "detail_ref": "activities/sinopac-52f8c07009f3.json"
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-78b2ed46b888.json"
     },
     {
-      "id": "sinopac-cf5ab0782234",
+      "id": "sinopac-0bcd2ee35f6d",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "新戶好禮/揪友送好康",
+      "title": "【2026數位通路專屬優惠】大咖DACARD APP繳稅滿額抽萬元禮券！",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-0bcd2ee35f6d.json"
+    },
+    {
+      "id": "sinopac-212dc55c62d9",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "【優惠二】 薪轉客戶刷永豐信用卡消費滿額，獨享「8,888元刷卡金」抽獎",
       "merchant": "新戶好禮/揪友送好康",
       "categories": [
         "行動支付",
@@ -239,23 +437,28 @@
         "海外消費",
         "分期"
       ],
-      "start_date": "2026-07-01",
+      "start_date": "2026-01-01",
       "end_date": "2026-12-31",
-      "summary": "新戶刷卡滿額享好禮3選1",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
       "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [],
+      "parent_activity_id": "sinopac-cf5ab0782234",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 5.0,
-      "max_reward_amount_twd": 500,
-      "featured": true,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "新戶好禮/揪友送好康",
         "永豐銀行",
@@ -267,8 +470,302 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
-      "detail_ref": "activities/sinopac-cf5ab0782234.json"
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-212dc55c62d9.json"
+    },
+    {
+      "id": "sinopac-2cb8268d7b98",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "分期享筆筆2%刷卡金回饋",
+      "merchant": "消費分期優惠",
+      "categories": [
+        "網購",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：活動內容：活動期間內符合下列任一分期交易條件，並完成登錄，即可享分期交易總金額2%刷卡金回饋，每戶回饋上限500元：",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-83d36451e297",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "消費分期優惠",
+        "永豐銀行",
+        "網購",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-2cb8268d7b98.json"
+    },
+    {
+      "id": "sinopac-f9206b784352",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "分期滿2筆抽500元刷卡金折抵分期利息",
+      "merchant": "消費分期優惠",
+      "categories": [
+        "網購",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-09-15",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-83d36451e297",
+      "activity_periods": [
+        {
+          "start": "2026-09-15",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "消費分期優惠",
+        "永豐銀行",
+        "網購",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "部分登錄時點無法對應本方案，已排除該時點。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_without_local_evidence"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-f9206b784352.json"
+    },
+    {
+      "id": "sinopac-d6274ff9ae80",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "學費代繳享三重優惠，回饋最高500元刷卡金",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-d6274ff9ae80.json"
+    },
+    {
+      "id": "sinopac-68251b76f6ad",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "月月超級Pay",
+      "merchant": "支付綁定 有PAY賺回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：每卡戶正附卡合併計算當月累計消費金額，且擇優門檻回饋一次，不得跨門檻重複回饋，每月每卡戶回饋上限200元",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-52f8c07009f3",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "支付綁定 有PAY賺回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-68251b76f6ad.json"
     },
     {
       "id": "sinopac-0e06c1bae668",
@@ -286,21 +783,26 @@
       ],
       "start_date": "2026-02-10",
       "end_date": "2026-12-31",
-      "summary": "不管是WBC經典賽，還是台/日職棒，永豐投出三顆好球為台灣球員全面應援！",
+      "summary": "官方條款摘錄：2026/02/10~12/31（台灣標準時間），永豐信用卡於下列特選棒球票務平台/周邊網站，單月累計消費達1,000元新臺幣，完成登錄可享6.66%刷卡金回饋，每戶每月上限300元（限量登錄4,000名）",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
       "registration_required": true,
       "parent_activity_id": "",
-      "activity_periods": [],
+      "activity_periods": [
+        {
+          "start": "2026-02-10",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 8.0,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "棒球全面應援",
         "永豐銀行",
@@ -314,14 +816,128 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true
+      },
       "detail_ref": "activities/sinopac-0e06c1bae668.json"
     },
     {
-      "id": "sinopac-83d36451e297",
+      "id": "sinopac-7d471b4a34d9",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "消費分期優惠",
+      "title": "海外消費隨你刷，回饋升級一路拿",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：三、活動內容：於海外實體商店刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)符合下表條件，最高享4%回饋(回饋上限新台幣600元)",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [
+        {
+          "start": "2026-10-15T15:00:00+08:00",
+          "end": null,
+          "label": "指定日期登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-11-15T15:00:00+08:00",
+          "end": null,
+          "label": "指定日期登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-12-15T15:00:00+08:00",
+          "end": null,
+          "label": "指定日期登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 4.0,
+      "max_reward_amount_twd": null,
+      "reward_label": "最高享4%回饋(回饋上限新台幣600元)",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-7d471b4a34d9.json"
+    },
+    {
+      "id": "sinopac-25cb0fb365da",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "特店分期享雙重好禮",
       "merchant": "消費分期優惠",
       "categories": [
         "網購",
@@ -332,70 +948,26 @@
       ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
-      "summary": "特店分期、來電/上網分期，均可享優惠，讓您消費好輕鬆！",
+      "summary": "官方條款摘錄：（每卡號回饋上限100元，每戶回饋上限300元）",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
       "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [],
+      "parent_activity_id": "sinopac-83d36451e297",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [
-        {
-          "start": "2026-07-01",
-          "end": null,
-          "label": "登錄日期（時間未確認）",
-          "source_text": "~2025/12/31期間未申請單筆消費分期或帳單分期之永豐信用卡正卡持卡人)參加 活動方式:每波活動須分別登錄乙次,於2026/7/1、2026/10/1當日開放登錄12,000名。因活動反應熱烈,2026/9/4起增加名額~15,000名。 *排除卡別:公司卡、承銷卡、配銷卡、Debit卡不",
-          "reminder_minutes": 10,
-          "precision": "date"
-        },
-        {
-          "start": "2026-09-04",
-          "end": null,
-          "label": "登錄日期（時間未確認）",
-          "source_text": "加 活動方式:每波活動須分別登錄乙次,於2026/7/1、2026/10/1當日開放登錄12,000名。因活動反應熱烈,2026/9/4起增加名額~15,000名。 *排除卡別:公司卡、承銷卡、配銷卡、Debit卡不適用本活動。 *境外投資交易及幣倍卡外幣交易不得辦理信用卡分期付款。 注意事項 ",
-          "reminder_minutes": 10,
-          "precision": "date"
-        },
-        {
-          "start": "2026-09-15",
-          "end": null,
-          "label": "登錄日期（時間未確認）",
-          "source_text": "領獎:本行將寄送中獎通知專函予得獎者,得獎者依專函領獎程序辦理後,刷卡金將於抽獎日後25個工作天內入帳。 活動須登錄,於2026/9/15當日開放登錄50,000名。 *單持公司卡、承銷卡、配銷卡、Debit卡之客戶不適用本活動。 *境外投資交易及幣倍卡外幣交易不得辦理信用卡分期付款。 注意事項 ",
-          "reminder_minutes": 10,
-          "precision": "date"
-        },
-        {
-          "start": "2026-10-01",
-          "end": null,
-          "label": "登錄日期（時間未確認）",
-          "source_text": " 不限分期申辦通路 活動資格:不分新舊戶,申請單筆消費分期、單筆自動分期或帳單分期之信用卡正卡持卡人 登錄時間與名額:於2026/10/1當日開放登錄2,000名。因活動反應熱烈,2026/10/5起增加名額~4,000名。 *排除卡別:公司卡、承銷卡、配銷卡、Debit卡不適用本活動。 *境外投",
-          "reminder_minutes": 10,
-          "precision": "date"
-        },
-        {
-          "start": "2026-10-05",
-          "end": null,
-          "label": "登錄日期（時間未確認）",
-          "source_text": "單筆自動分期或帳單分期之信用卡正卡持卡人 登錄時間與名額:於2026/10/1當日開放登錄2,000名。因活動反應熱烈,2026/10/5起增加名額~4,000名。 *排除卡別:公司卡、承銷卡、配銷卡、Debit卡不適用本活動。 *境外投資交易及幣倍卡外幣交易不得辦理信用卡分期付款。 注意事項 若",
-          "reminder_minutes": 10,
-          "precision": "date"
-        },
-        {
-          "start": "2027-02-22",
-          "end": null,
-          "label": "登錄日期（時間未確認）",
-          "source_text": "分期,享1次抽獎機會 獎項:享500元刷卡金折抵分期利息 ,每戶最高500元(限量登錄) 名額:共40名 抽獎時間:預計2027/2/22抽獎 領獎:本行將寄送中獎通知專函予得獎者,得獎者依專函領獎程序辦理後,刷卡金將於抽獎日後25個工作天內入帳。 活動須登錄,於2026/9/15當日開放登錄50",
-          "reminder_minutes": 10,
-          "precision": "date"
-        }
-      ],
-      "registration_timing_contracts": [
-        "per_period_reregister"
-      ],
-      "max_reward_percent": 15.0,
-      "max_reward_amount_twd": 600,
-      "featured": true,
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "消費分期優惠",
         "永豐銀行",
@@ -408,8 +980,234 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "登錄時間早於活動期間；登錄時間晚於活動期間。",
-      "detail_ref": "activities/sinopac-83d36451e297.json"
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-25cb0fb365da.json"
+    },
+    {
+      "id": "sinopac-635cff86b8fc",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "特選家具通路單筆分期滿額 最高送1,800元刷卡金",
+      "merchant": "量販/居家/有機商店優惠",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-a416e4255b5a",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "量販/居家/有機商店優惠",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-635cff86b8fc.json"
+    },
+    {
+      "id": "sinopac-4f0913e09f28",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "環遊全球任你行，為今年畫下精彩句點",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：小永於活動期間內之11/15完成登錄，其中10月消費滿2萬元且於指定通路完成分期，符合單月累積滿2萬元贈100元刷卡金、分期再加贈200元，共獲得300元刷卡金",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-4f0913e09f28.json"
+    },
+    {
+      "id": "sinopac-2ab37e7eda86",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "生日之旅！海外餐廳消費加碼10%，再享旅遊專屬優惠碼!",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：三、活動內容：生日當月於海外實體餐廳刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)並完成登錄，享10%回饋(回饋上限新台幣300元)",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "部分登錄時點無法對應本方案，已排除該時點。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_without_local_evidence"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-2ab37e7eda86.json"
     },
     {
       "id": "sinopac-551726e1e0d8",
@@ -426,21 +1224,26 @@
       ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
-      "summary": "各大精選百貨、OUTLET滿額享優惠，讓您購好購滿！",
+      "summary": "官方條款摘錄：活動期間每日每戶(正附卡合併計算)限擇優回饋乙次，活動期間每戶回饋上限1,600元",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/821445043.html",
       "registration_required": true,
       "parent_activity_id": "",
-      "activity_periods": [],
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 0.0,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "百貨購物優惠",
         "永豐銀行",
@@ -453,14 +1256,34 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
       "detail_ref": "activities/sinopac-551726e1e0d8.json"
     },
     {
-      "id": "sinopac-effa8fb207fc",
+      "id": "sinopac-234c44e873d2",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "費用代繳輕鬆享回饋",
+      "title": "費用代繳輕鬆享回饋｜首扣優惠 雙重回饋，最高回饋300元刷卡金！",
       "merchant": "費用代繳輕鬆享回饋",
       "categories": [
         "行動支付",
@@ -469,46 +1292,28 @@
         "繳費稅款",
         "分期"
       ],
-      "start_date": "2026-07-01",
+      "start_date": "2026-01-01",
       "end_date": "2026-12-31",
-      "summary": "費用代繳輕鬆享回饋，生活、學費、指定稅款活動一把罩",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
       "registration_required": true,
-      "parent_activity_id": "",
+      "parent_activity_id": "sinopac-effa8fb207fc",
       "activity_periods": [
         {
           "start": "2026-01-01",
           "end": "2026-12-31",
-          "label": "活動期間"
+          "label": "消費期間"
         }
       ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [
-        {
-          "start": "2026-01-01T00:00:00+08:00",
-          "end": null,
-          "label": "登錄開放",
-          "source_text": "稅方式,不含便利超商代收、公務機關臨櫃繳費及第三方支付繳費) (3)養管費(原汽燃費):請透過監理服務網或下載監理服務APP繳納(含網路及電話) 活動二及活動三皆為限量登錄,統一於1/1 00:00開放登錄,自登錄當月起享活動資格,不得溯及既往。 指定稅款費用不列入本行「一般消費」定義,公司卡、配銷卡、八通卡、儲值卡、簽帳金融卡不適用。 符合交易需於活動期間內刷卡交易且於回饋計算前已完成登錄及入帳,若因特店未請款導",
-          "reminder_minutes": 10,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-08-01T00:00:00+08:00",
-          "end": null,
-          "label": "登錄開放",
-          "source_text": "026/8/1-10/31期間內,代扣繳公共事業費享2%刷卡金回饋(上限50元) ※指定申請方式請詳:三、【申請方式】如何代扣繳公共事業費 活動登錄 立即登錄 (限量5,000名,8/1 00:00開放登錄) 永豐八通卡、公司卡、配銷卡、Debit卡不適用本活動。 ※例如小永於以下日期完成自動代扣繳且完成登錄 ※詳細活動辦法、限制條件等,請詳閱本活動【注意事項】。 三、【申請方式】如何代扣繳公共事業費 線上申請 公",
-          "reminder_minutes": 10,
-          "precision": "datetime"
-        }
-      ],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 0.2,
-      "max_reward_amount_twd": 500,
-      "featured": true,
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "費用代繳輕鬆享回饋",
         "永豐銀行",
@@ -521,100 +1326,103 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "登錄時間早於活動期間。",
-      "detail_ref": "activities/sinopac-effa8fb207fc.json"
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-234c44e873d2.json"
     },
     {
-      "id": "sinopac-a416e4255b5a",
+      "id": "sinopac-3f94353e1d77",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "量販/居家/有機商店優惠",
-      "merchant": "量販/居家/有機商店優惠",
+      "title": "雄獅旅遊 分期買團體行程，滿額最高折2,000元",
+      "merchant": "旅遊優惠輕鬆享",
       "categories": [
         "行動支付",
         "生活消費",
+        "旅遊交通",
         "海外消費",
         "分期"
       ],
-      "start_date": "2026-10-01",
-      "end_date": "2026-12-31",
-      "summary": "指定量販/居家/有機商店刷卡消費，提供您優惠折扣，為您每筆消費都帶來滿足回饋。",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31",
+      "summary": "官方條款摘錄：三、活動內容：雄獅旅遊指定長線團體行程消費刷永豐信用卡且單筆分期滿10萬現折2,000元(限量100份)",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
       "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [],
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-12-01",
+          "end": "2027-03-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 0.0,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
-        "量販/居家/有機商店優惠",
+        "旅遊優惠輕鬆享",
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "旅遊交通",
         "海外消費",
         "分期"
       ],
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
-      "detail_ref": "activities/sinopac-a416e4255b5a.json"
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-3f94353e1d77.json"
     },
     {
-      "id": "sinopac-ed46d0cbd16b",
+      "id": "sinopac-062ed2968ccf",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "永豐帳戶扣繳卡費活動",
-      "merchant": "永豐帳戶扣繳卡費活動",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "2024-12-17",
-      "end_date": "2027-12-31",
-      "summary": "申請永豐帳戶扣繳本人永豐信用卡卡費，登錄享刷卡金回饋！",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
-      "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 15.0,
-      "max_reward_amount_twd": null,
-      "featured": true,
-      "tags": [
-        "永豐帳戶扣繳卡費活動",
-        "永豐銀行",
-        "行動支付",
-        "生活消費",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
-      "detail_ref": "activities/sinopac-ed46d0cbd16b.json"
-    },
-    {
-      "id": "sinopac-ec744f47c2b8",
-      "bank_id": "sinopac",
-      "bank_name": "永豐銀行",
-      "title": "簽署我同意 享抽刷卡金",
+      "title": "2026年簽署我同意 享抽刷卡金",
       "merchant": "簽署我同意 享抽刷卡金",
       "categories": [
         "行動支付",
@@ -622,23 +1430,22 @@
         "海外消費",
         "分期"
       ],
-      "start_date": "2025-06-20",
-      "end_date": "2027-12-31",
-      "summary": "【同意第三人行銷】之信用卡客戶，完成任務後，享抽刷卡金！",
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
       "registration_required": true,
-      "parent_activity_id": "",
+      "parent_activity_id": "sinopac-ec744f47c2b8",
       "activity_periods": [],
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 15.0,
-      "max_reward_amount_twd": 5000,
-      "featured": true,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "簽署我同意 享抽刷卡金",
         "永豐銀行",
@@ -650,8 +1457,30 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。",
-      "detail_ref": "activities/sinopac-ec744f47c2b8.json"
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-062ed2968ccf.json"
     },
     {
       "id": "sinopac-50cb61dc30a2",
@@ -667,9 +1496,9 @@
         "繳費稅款",
         "分期"
       ],
-      "start_date": "2026-10-19",
+      "start_date": "",
       "end_date": null,
-      "summary": "各大3C家電/電信通訊刷永豐，消費滿額享回饋，搭配超省優惠刷卡省更多！",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/928190552.html",
       "registration_required": true,
       "parent_activity_id": "",
@@ -678,12 +1507,11 @@
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 15.0,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "3C家電/電信通訊購物優惠",
         "永豐銀行",
@@ -697,8 +1525,160 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。",
+      "review_message": "活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
       "detail_ref": "activities/sinopac-50cb61dc30a2.json"
+    },
+    {
+      "id": "sinopac-ed46d0cbd16b",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "永豐帳戶扣繳卡費活動",
+      "merchant": "永豐帳戶扣繳卡費活動",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "永豐帳戶扣繳卡費活動",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-ed46d0cbd16b.json"
+    },
+    {
+      "id": "sinopac-7e7cfcceb2b5",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "活動二｜單筆滿額享分6期0利率",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-7e7cfcceb2b5.json"
     },
     {
       "id": "sinopac-6107d1d27b2b",
@@ -713,9 +1693,9 @@
         "海外消費",
         "分期"
       ],
-      "start_date": "2026-10-19",
+      "start_date": "",
       "end_date": null,
-      "summary": "各大精選網購/電視購物刷永豐，消費滿額享優惠，讓您購好購滿！",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/354768986.html",
       "registration_required": true,
       "parent_activity_id": "",
@@ -724,12 +1704,11 @@
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
-      "registration_timing_contracts": [
-        "unknown"
-      ],
-      "max_reward_percent": 15.0,
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "網購/電視購物優惠",
         "永豐銀行",
@@ -742,14 +1721,102 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。",
+      "review_message": "活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
       "detail_ref": "activities/sinopac-6107d1d27b2b.json"
     },
     {
-      "id": "sinopac-964298be52c5",
+      "id": "sinopac-a03eb833f7c7",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "ApplePay綁定 萬元驚喜抽",
+      "title": "2026H1新戶首刷活動",
+      "merchant": "新戶好禮/揪友送好康",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-06-30",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-cf5ab0782234",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "label": "申辦期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "新戶好禮/揪友送好康",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "not_applicable",
+        "period_kind": "application",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-a03eb833f7c7.json"
+    },
+    {
+      "id": "sinopac-5ba68637f74b",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "捷運任你乘 最高享100%回饋",
       "merchant": "ApplePay綁定 萬元驚喜抽",
       "categories": [
         "行動支付",
@@ -759,15 +1826,15 @@
       ],
       "start_date": "2026-07-01",
       "end_date": "2026-09-30",
-      "summary": "2026年10月底前永豐卡首次新綁定Apple Pay有機會抽1萬元刷卡金！",
+      "summary": "官方條款摘錄：每戶回饋上限100元",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
       "registration_required": false,
-      "parent_activity_id": "",
+      "parent_activity_id": "sinopac-964298be52c5",
       "activity_periods": [
         {
-          "start": "2026-08-01",
-          "end": "2026-10-31",
-          "label": "活動期間"
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "label": "消費期間"
         }
       ],
       "reward_tiers": [],
@@ -775,9 +1842,10 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": 20.0,
-      "max_reward_amount_twd": 10000,
-      "featured": true,
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "ApplePay綁定 萬元驚喜抽",
         "永豐銀行",
@@ -787,16 +1855,234 @@
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
+      "review_required": true,
+      "needs_review": true,
       "review_message": "",
-      "detail_ref": "activities/sinopac-964298be52c5.json"
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-5ba68637f74b.json"
     },
     {
-      "id": "sinopac-8264c38d7833",
+      "id": "sinopac-3106dbfa0648",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "交通優惠",
+      "title": "月月超級Pay",
+      "merchant": "ApplePay綁定 萬元驚喜抽",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-09-30",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-964298be52c5",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "ApplePay綁定 萬元驚喜抽",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-3106dbfa0648.json"
+    },
+    {
+      "id": "sinopac-16ea40c63e2a",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "全聯福利中心",
+      "merchant": "量販/居家/有機商店優惠",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-30",
+      "end_date": "2026-12-03",
+      "summary": "官方條款摘錄：以PX Pay、PX Pay Plus支付方式，活動期間每週六和週日全聯APP會員單筆消費滿1,300元贈780點福利點",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-a416e4255b5a",
+      "activity_periods": [
+        {
+          "start": "2026-10-30",
+          "end": "2026-12-03",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "量販/居家/有機商店優惠",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-16ea40c63e2a.json"
+    },
+    {
+      "id": "sinopac-b962d8a78cf9",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "2026H2新戶首刷活動",
+      "merchant": "新戶好禮/揪友送好康",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-cf5ab0782234",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "申辦期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "新戶好禮/揪友送好康",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "not_applicable",
+        "period_kind": "application",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-b962d8a78cf9.json"
+    },
+    {
+      "id": "sinopac-64d4640f1dad",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "2026年高鐵升等 頂級禮遇",
       "merchant": "交通優惠",
       "categories": [
         "行動支付",
@@ -808,11 +2094,17 @@
       ],
       "start_date": "2026-01-01",
       "end_date": "2026-12-31",
-      "summary": "精選各類交通優惠禮遇，讓您自在暢行！",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/536198523.html",
       "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
+      "parent_activity_id": "sinopac-8264c38d7833",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "",
       "registration_url_kind": "unknown",
@@ -820,6 +2112,7 @@
       "registration_timing_contracts": [],
       "max_reward_percent": null,
       "max_reward_amount_twd": null,
+      "reward_label": "",
       "featured": false,
       "tags": [
         "交通優惠",
@@ -832,10 +2125,1522 @@
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
+      "review_required": true,
+      "needs_review": true,
       "review_message": "",
-      "detail_ref": "activities/sinopac-8264c38d7833.json"
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-64d4640f1dad.json"
+    },
+    {
+      "id": "sinopac-9351f480145d",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "KKday 全球商品滿4,000元折400元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-9351f480145d.json"
+    },
+    {
+      "id": "sinopac-e5796a8cfa1a",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "KKday全站商品&新客優惠",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-08-15",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-08-15",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-e5796a8cfa1a.json"
+    },
+    {
+      "id": "sinopac-659f95dfe721",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "Klook eSIM商品享85折",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-659f95dfe721.json"
+    },
+    {
+      "id": "sinopac-95a193f004a0",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "Klook全站商品享96折",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-08-25",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-08-25",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-95a193f004a0.json"
+    },
+    {
+      "id": "sinopac-1132200b0bf6",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "Trip預訂機票或飯店享最高 7% 折扣優惠！",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-05-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-05-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-1132200b0bf6.json"
+    },
+    {
+      "id": "sinopac-54ce6d8fec18",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "【優惠一】新戶獨享行動支付加碼贈300元刷卡金",
+      "merchant": "新戶好禮/揪友送好康",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：四、活動內容：永豐薪轉客戶於活動期間內申辦指定信用卡，新戶除享各指定卡別新戶首刷禮外，於核卡後30日內綁定特選行動支付，一般消費累積滿600元，獨享加碼贈300元刷卡金",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-cf5ab0782234",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "申辦期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "新戶好禮/揪友送好康",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "not_applicable",
+        "period_kind": "application",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-54ce6d8fec18.json"
+    },
+    {
+      "id": "sinopac-84c63a3f5e2a",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "五福旅遊 指定越南團體行程現折1,000元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-84c63a3f5e2a.json"
+    },
+    {
+      "id": "sinopac-217092839d04",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "交通優惠｜適用卡別一 永傳世界卡、永富世界卡、永豐財富無限卡、永豐世界卡、美安悠遊無限卡。",
+      "merchant": "交通優惠",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "加油交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/536198523.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-8264c38d7833",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "交通優惠",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "加油交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-217092839d04.json"
+    },
+    {
+      "id": "sinopac-c0dd7f1ff4d0",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "交通優惠｜適用卡別二 美安聯名卡(不含美安悠遊無限卡，公司卡恕無法適用)。",
+      "merchant": "交通優惠",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "加油交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/536198523.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-8264c38d7833",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "交通優惠",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "加油交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-c0dd7f1ff4d0.json"
+    },
+    {
+      "id": "sinopac-c3de07f6b557",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "低碳生活 迎向美好未來",
+      "merchant": "低碳生活 迎向美好未來",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-15",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/437203357.html",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-10-15",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "低碳生活 迎向美好未來",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported"
+      },
+      "detail_ref": "activities/sinopac-c3de07f6b557.json"
+    },
+    {
+      "id": "sinopac-ae77128ed286",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "可樂旅遊 Club Med精緻全包式假期系列商品享95折優惠",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-ae77128ed286.json"
+    },
+    {
+      "id": "sinopac-8754a06a76e6",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "可樂旅遊高鐵假期．永豐卡友專享9折優惠",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-8754a06a76e6.json"
+    },
+    {
+      "id": "sinopac-6d1c15fd4ba8",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "喜鴻假期 暢遊國內外，兩人成行最高折3,000元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-6d1c15fd4ba8.json"
+    },
+    {
+      "id": "sinopac-25efb0c26a98",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "壽/產險代繳享優惠",
+      "merchant": "壽/產險代繳享優惠",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/931137313.html",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "壽/產險代繳享優惠",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-25efb0c26a98.json"
+    },
+    {
+      "id": "sinopac-2cbeaf196f5c",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "太平洋旅行社 指定極光行程 刷永豐分期每人現折５０００元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-11-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-2cbeaf196f5c.json"
+    },
+    {
+      "id": "sinopac-f8b8c60517fe",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "太平洋旅行社 日本、歐洲團體行程最高現折2,000元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-08-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-08-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-f8b8c60517fe.json"
+    },
+    {
+      "id": "sinopac-55750cda50e8",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "日本MITSUI OUTLET PARK購物，永豐信用卡卡友享專屬優惠！",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-55750cda50e8.json"
+    },
+    {
+      "id": "sinopac-9036f2ce433a",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "易遊網 團旅單筆滿額現折1,200元，分期再加碼贈500元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：易遊網 團旅單筆滿額現折1,200元，分期再加碼贈500元",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-9036f2ce433a.json"
+    },
+    {
+      "id": "sinopac-c9f0cb76bc98",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "易遊網 機加酒單筆滿額現折700元，分期再加碼贈300元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：易遊網 機加酒單筆滿額現折700元，分期再加碼贈300元",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-c9f0cb76bc98.json"
+    },
+    {
+      "id": "sinopac-16bd99df571a",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "有機商品",
+      "merchant": "量販/居家/有機商店優惠",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：四、「GREEN & SAFE」加碼活動：「GREEN & SAFE」真食物專賣店、官網、客服訂購專線單筆消費滿2,000元現折100元(此加碼活動含信用卡及簽帳Debit卡)",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-a416e4255b5a",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "量販/居家/有機商店優惠",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-16bd99df571a.json"
+    },
+    {
+      "id": "sinopac-948a99e0f2e9",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "王品瘋美食「瘋Pay」綁定永豐信用卡，最高享6%回饋!",
+      "merchant": "支付綁定 有PAY賺回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-52f8c07009f3",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "支付綁定 有PAY賺回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "points",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-948a99e0f2e9.json"
+    },
+    {
+      "id": "sinopac-6b761fd294e2",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "線上刷卡好友推薦活動",
+      "merchant": "新戶好禮/揪友送好康",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-cf5ab0782234",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "申辦期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "新戶好禮/揪友送好康",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "not_applicable",
+        "period_kind": "application",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-6b761fd294e2.json"
     },
     {
       "id": "sinopac-9926b67300f3",
@@ -853,19 +3658,26 @@
       ],
       "start_date": "2026-01-01",
       "end_date": "2026-12-31",
-      "summary": "指定餐飲/美食外送享優惠，讓您呷飽呷好康！",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/459643050.html",
       "registration_required": false,
       "parent_activity_id": "",
-      "activity_periods": [],
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "",
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": 15.0,
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "美食餐飲優惠",
         "永豐銀行",
@@ -877,9 +3689,27 @@
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
+      "review_required": true,
+      "needs_review": true,
       "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported"
+      },
       "detail_ref": "activities/sinopac-9926b67300f3.json"
     },
     {
@@ -896,19 +3726,26 @@
       ],
       "start_date": "2026-01-01",
       "end_date": "2026-12-31",
-      "summary": "下載大咖DACARD App，即刻體驗紅利變豐點，豐點自動折抵帳單",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/326609214.html",
       "registration_required": false,
       "parent_activity_id": "",
-      "activity_periods": [],
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "",
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": 15.0,
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "豐點生活圈",
         "永豐銀行",
@@ -918,10 +3755,164 @@
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
+      "review_required": true,
+      "needs_review": true,
       "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
       "detail_ref": "activities/sinopac-6ae0b8add595.json"
+    },
+    {
+      "id": "sinopac-d6d39ecbadfe",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "超值出國eSIM/SIM卡 73折優惠",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-d6d39ecbadfe.json"
+    },
+    {
+      "id": "sinopac-f04bf19a4b9e",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "雄獅旅遊 買機票也可以分期，滿額享現折最高850元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-f04bf19a4b9e.json"
     },
     {
       "id": "sinopac-c307ce7a4fe8",
@@ -937,11 +3928,17 @@
       ],
       "start_date": "2026-04-01",
       "end_date": "2026-12-31",
-      "summary": "國內精選球場，指定卡享高爾夫球擊球禮遇優惠",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/250392714.html",
       "registration_required": false,
       "parent_activity_id": "",
-      "activity_periods": [],
+      "activity_periods": [
+        {
+          "start": "2026-04-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
       "reward_tiers": [],
       "registration_url": "",
       "registration_url_kind": "unknown",
@@ -949,6 +3946,7 @@
       "registration_timing_contracts": [],
       "max_reward_percent": null,
       "max_reward_amount_twd": null,
+      "reward_label": "",
       "featured": false,
       "tags": [
         "高爾夫球擊球",
@@ -959,51 +3957,292 @@
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
+      "review_required": true,
+      "needs_review": true,
       "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
       "detail_ref": "activities/sinopac-c307ce7a4fe8.json"
     },
     {
-      "id": "sinopac-c3de07f6b557",
+      "id": "sinopac-23132b0e122e",
       "bank_id": "sinopac",
       "bank_name": "永豐銀行",
-      "title": "低碳生活 迎向美好未來",
-      "merchant": "低碳生活 迎向美好未來",
+      "title": "鳳凰旅遊 精選行程最高現折2,000元",
+      "merchant": "旅遊優惠輕鬆享",
       "categories": [
         "行動支付",
         "生活消費",
+        "旅遊交通",
         "海外消費",
         "分期"
       ],
-      "start_date": "2022-09-26",
-      "end_date": "2030-12-31",
-      "summary": "永豐消費碳足跡查詢功能，完成啟用享綠色消費回饋，再加碼抽好禮！",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/437203357.html",
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
       "registration_required": false,
-      "parent_activity_id": "",
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-23132b0e122e.json"
+    },
+    {
+      "id": "sinopac-52f9cd94ede8",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "雄獅旅遊 國外機加酒，分期滿額最高享現折800元",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [
+        {
+          "start": "2026-12-01",
+          "end": "2027-03-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-52f9cd94ede8.json"
+    },
+    {
+      "id": "sinopac-ec196cc8bc99",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "AsiaYo平台 全球旅宿滿額折抵優惠",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
       "activity_periods": [],
       "reward_tiers": [],
       "registration_url": "",
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": 15.0,
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
-        "低碳生活 迎向美好未來",
+        "旅遊優惠輕鬆享",
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "旅遊交通",
         "海外消費",
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
+      "review_required": true,
+      "needs_review": true,
       "review_message": "",
-      "detail_ref": "activities/sinopac-c3de07f6b557.json"
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。"
+      },
+      "detail_ref": "activities/sinopac-ec196cc8bc99.json"
+    },
+    {
+      "id": "sinopac-356791225cdc",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "KKday 全球商品享96折優惠",
+      "merchant": "旅遊優惠輕鬆享",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-381b3b144d41",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "旅遊優惠輕鬆享",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。"
+      },
+      "detail_ref": "activities/sinopac-356791225cdc.json"
     },
     {
       "id": "sinopac-b5a12c3730a4",
@@ -1017,9 +4256,9 @@
         "海外消費",
         "分期"
       ],
-      "start_date": "2023-11-20",
-      "end_date": "2033-12-31",
-      "summary": "讓你自由規劃前後六期繳款比例，彈性運用資金，購物更輕鬆！",
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/845537577.html",
       "registration_required": false,
       "parent_activity_id": "",
@@ -1029,9 +4268,10 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": 15.0,
+      "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "featured": true,
+      "reward_label": "",
+      "featured": false,
       "tags": [
         "永豐隨意分期",
         "永豐銀行",
@@ -1041,10 +4281,288 @@
         "分期"
       ],
       "official_status": "published",
-      "review_required": false,
-      "needs_review": false,
-      "review_message": "",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported"
+      },
       "detail_ref": "activities/sinopac-b5a12c3730a4.json"
+    },
+    {
+      "id": "sinopac-c5524c56729d",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "活動Q&A",
+      "merchant": "簽署我同意 享抽刷卡金",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-ec744f47c2b8",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "簽署我同意 享抽刷卡金",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-c5524c56729d.json"
+    },
+    {
+      "id": "sinopac-500a885ed6ad",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "活動一｜免手續費優惠",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-500a885ed6ad.json"
+    },
+    {
+      "id": "sinopac-23b09556a7d6",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "活動三｜好朋友限定!繳納指定稅款享回饋金",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "官方條款摘錄：正附卡合併計算，每卡戶每月總回饋上限100元刷卡金，並於代繳成功之次次月陸續回饋(例: 7月繳納將於9月回饋、8月繳納將於10月回饋，依此類推)，將回饋至有效正卡人之信用卡帳單",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only",
+        "reward_condition_excerpt": true
+      },
+      "detail_ref": "activities/sinopac-23b09556a7d6.json"
+    },
+    {
+      "id": "sinopac-88e9719455cf",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "活動效力與變更",
+      "merchant": "新戶好禮/揪友送好康",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-cf5ab0782234",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "新戶好禮/揪友送好康",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T00:19:14+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "listing_only"
+      },
+      "detail_ref": "activities/sinopac-88e9719455cf.json"
     }
   ]
 }

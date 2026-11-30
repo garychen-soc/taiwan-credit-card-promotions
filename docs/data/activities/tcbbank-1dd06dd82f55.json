@@ -1,13 +1,76 @@
 {
-  "schema_version": 9,
-  "generated_at": "2026-08-16T21:48:45+08:00",
+  "schema_version": 10,
+  "generated_at": "2026-12-01T00:27:34+08:00",
   "activity_id": "tcbbank-1dd06dd82f55",
   "bank_id": "tcbbank",
   "title": "e起轉動新生活",
   "source_url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
   "registration_text": "",
+  "registration_windows": [],
   "terms_raw": "﻿\n台中銀行\n公布欄\n優惠訊息\n優惠訊息",
   "terms_sections": {
     "overview": "﻿\n台中銀行\n公布欄\n優惠訊息"
-  }
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "tcbbank-1dd06dd82f55",
+    "campaign_id": "tcbbank-1dd06dd82f55",
+    "bank_id": "tcbbank",
+    "title": "e起轉動新生活",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+      "text_hash": "a15011f44f9d8aaf30510568adb41457dfc06d1391804dc739e826a640c62f7c",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+        "requested_url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "c8face7200f20ee182e2cb63a6f9979b1af694d750461aa5ad4b73a88343b952",
+        "fetched_at": "2026-11-30T16:22:27.004713+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [],
+    "evidence": [],
+    "issues": [
+      "incomplete_terms_text",
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "優惠訊息"
+  ],
+  "source_document": {
+    "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+    "requested_url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "c8face7200f20ee182e2cb63a6f9979b1af694d750461aa5ad4b73a88343b952",
+    "fetched_at": "2026-11-30T16:22:27.004713+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
 }

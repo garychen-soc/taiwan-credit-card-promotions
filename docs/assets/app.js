@@ -1,11 +1,11 @@
 (() => {
   "use strict";
 
-  const DATA_URL = "./data/promotions.json";
+  let DATA_URL = "./data/promotions.json";
   const DAY_MS = 86400000;
   const MINUTE_MS = 60000;
   const REGISTRATION_CALENDAR_DURATION_MINUTES = 15;
-  const INDEX_FILTERS = new Set(["today", "tomorrow", "registration"]);
+  const INDEX_FILTERS = new Set(["today", "tomorrow", "registration", "open-now", "deadline", "post-spend"]);
   const timeState = window.CardPromotionTime;
   const catalogState = window.CardPromotionCatalog;
   const sourceHealthState = window.CardPromotionSourceHealth;
@@ -87,23 +87,7 @@
     timeZone: "Asia/Taipei"
   });
 
-  function parseDate(value, endOfDay = false) {
-    if (!value) return null;
-    const text = String(value);
-    const date = new Date(/^\d{4}-\d{2}-\d{2}$/.test(text)
-      ? `${text}T${endOfDay ? "23:59:59" : "00:00:00"}+08:00`
-      : text);
-    return Number.isNaN(date.getTime()) ? null : date;
-  }
-
-  function taipeiDateKey(date = new Date()) {
-    return new Intl.DateTimeFormat("en-CA", {
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-      timeZone: "Asia/Taipei"
-    }).format(date);
-  }
+  const { parseDate, taipeiDateKey, isDeadline } = timeState;
 
   function addDays(key, days) {
     const date = parseDate(key);
@@ -181,7 +165,7 @@
   function calendarConfigForWindow(activity, window) {
     const dateOnly = window.precision === "date";
     return {
-      title: `[登錄] ${activity.bank_name}｜${activity.title}`,
+      title: `[${window.kind === "deadline" || String(window.label).includes("截止") ? "登錄截止" : "登錄開放"}] ${activity.bank_name}｜${activity.title}`,
       start: window.start,
       end: dateOnly
         ? (window.end || window.start)
@@ -194,9 +178,12 @@
   }
 
   function registrationLinkText(activity) {
+    if (activity.official_status === "registration_closed") return "查看登錄額滿公告";
+    if (activity.registration_url_kind === "merchant") return "前往商家登錄";
+    if (activity.registration_url_kind === "official_instructions") return "查看官方登錄方式";
     if (activity.registration_url_kind === "bank_portal") return "前往統一登錄頁";
     if (activity.registration_url_kind === "activity_specific") return "前往活動登錄";
-    return activity.bank_id === "dbs" ? "查看登錄方式" : "前往登錄";
+    return "查看官方登錄方式";
   }
 
   function appendPortalHint(target, activity) {
@@ -242,15 +229,7 @@
   }
 
   function windowStatus(window) {
-    const now = new Date();
-    const start = parseDate(window.start);
-    const end = parseDate(window.end, window.precision === "date");
-    if (window.precision === "date") return "時間未確認";
-    if (String(window.label || "").includes("截止")) return start && start <= now ? "已截止" : "即將截止";
-    if (end && end < now) return "已結束";
-    if (start && start <= now && !end) return "已開放";
-    if (start && start <= now && (!end || end >= now)) return "登錄中";
-    return "即將開放";
+    return timeState.registrationState(window);
   }
 
   function renderAgendaColumn(target, dateKey, items, countTarget) {
@@ -269,12 +248,12 @@
       const node = el.agendaTemplate.content.cloneNode(true);
       const article = node.querySelector(".agenda-item");
       const status = windowStatus(item);
-      if (status === "已結束") article.classList.add("is-past");
+      if (["已結束", "已截止"].includes(status)) article.classList.add("is-past");
       node.querySelector(".agenda-time strong").textContent = item.precision === "date"
         ? "時間未確認"
         : timeFmt.format(parseDate(item.start));
-      node.querySelector(".agenda-time span").textContent = status;
-      node.querySelector(".agenda-bank").textContent = `${item.bank_name} · ${item.merchant}`;
+      node.querySelector(".agenda-time span").textContent = isDeadline(item) || status.includes("開放") ? status : `登錄開放 · ${status}`;
+      node.querySelector(".agenda-bank").textContent = item.merchant && item.merchant !== item.title ? `${item.bank_name} · ${item.merchant}` : item.bank_name;
       node.querySelector("h4").textContent = item.title;
       const register = node.querySelector(".agenda-register");
       register.href = item.registration_url || item.source_url;
@@ -283,7 +262,12 @@
       const config = calendarConfigForWindow(activity, item);
       const google = node.querySelector(".agenda-google");
       google.href = googleCalendarUrl(config);
-      setIcsButton(node.querySelector(".ics-button"), config);
+      const icsButton = node.querySelector(".ics-button");
+      if (config.allDay) {
+        icsButton.textContent = "全天 .ics";
+        icsButton.setAttribute("aria-label", "下載全天登錄日期 ICS");
+      }
+      setIcsButton(icsButton, config);
       target.append(node);
     });
   }
@@ -291,9 +275,7 @@
   function agendaItemsFor(dateKey) {
     const values = [];
     state.activities.forEach((activity) => {
-      if (activity.lifecycle === "ended") return;
-      (activity.registration_windows || []).forEach((window) => {
-        if (!window.start || !window.start.startsWith(dateKey)) return;
+      timeState.registrationEventsOn(activity, dateKey).forEach((window) => {
         values.push({
           ...window,
           activity_id: activity.id,
@@ -313,6 +295,7 @@
   }
 
   function renderAgenda() {
+    if (!state.verifiedRelease) return;
     const today = taipeiDateKey();
     const tomorrow = addDays(today, 1);
     state.agendaDate = today;
@@ -323,7 +306,10 @@
   }
 
   function refreshDateSensitiveViews() {
-    if (!state.data || state.agendaDate === taipeiDateKey()) return;
+    if (!state.data || !state.verifiedRelease) return;
+    const nextKey = timeState.clockKey(state.activities);
+    if (state.clockKey === nextKey) return;
+    state.clockKey = nextKey;
     state.activities = state.activities.map((activity) => (
       timeState.deriveActivity(activity, state.data.thresholds)
     ));
@@ -333,19 +319,33 @@
   }
 
   function updateDerivedSummary() {
+    el.statTotal.textContent = state.data.catalog?.activity_count ?? state.activities.length;
+    if (!state.verifiedRelease) return;
     if (!state.catalogLoaded && state.data?.catalog) {
-      el.statRegistration.textContent = state.data.summary.registration_required;
-      el.statHighReturn.textContent = state.data.summary.high_return;
-      el.statTotal.textContent = state.data.catalog.activity_count;
+      el.statRegistration.textContent = state.activities.filter((a) => a.registration_required && a.registration_relevant).length;
+      el.statHighReturn.textContent = "—";
+
       return;
     }
-    const current = state.activities.filter((activity) => activity.lifecycle !== "ended");
-    el.statRegistration.textContent = current.filter((activity) => activity.registration_required).length;
+    const current = state.activities.filter((activity) => activity.lifecycle !== "ended" || activity.registration_relevant);
+    el.statRegistration.textContent = current.filter((activity) => activity.registration_required && activity.registration_relevant).length;
     el.statHighReturn.textContent = current.filter((activity) => activity.high_return).length;
-    el.statTotal.textContent = current.length;
+
   }
 
   function formatPeriod(activity) {
+    if (activity.verification?.period_kind === "service") return "服務設定／操作說明，無固定消費活動期間";
+    if (activity.verification?.spend_period === "not_applicable" && activity.verification?.period_kind === "application" && activity.start_date && activity.end_date) {
+      return `申辦期間 ${shortDateFmt.format(parseDate(activity.start_date))}－${shortDateFmt.format(parseDate(activity.end_date, true))}；消費條件依核卡／申辦日計算`;
+    }
+    if (activity.verification?.version === 2 && activity.verification.spend_period !== "supported") {
+      const label = {booking: "預訂期間", redemption: "兌換期間", program: "方案適用期間", posting: "入帳認列期間"}[activity.verification.period_kind];
+      if (label && activity.verification.spend_period === "not_applicable" && activity.start_date && activity.end_date) {
+        return `${label} ${shortDateFmt.format(parseDate(activity.start_date))}－${shortDateFmt.format(parseDate(activity.end_date, true))}；消費／使用日期依官方條款`;
+      }
+      return activity.verification.period_note || "消費期間尚未確認，請查看官方條款";
+    }
+    if (!activity.start_date) return activity.end_date ? `開始日期未確認－${shortDateFmt.format(parseDate(activity.end_date, true))}` : "活動日期未確認";
     if ((activity.activity_periods || []).length > 1) {
       return activity.activity_periods.map((period) => (
         `${period.label} ${shortDateFmt.format(parseDate(period.start))}－${shortDateFmt.format(parseDate(period.end, true))}`
@@ -357,6 +357,10 @@
   }
 
   function rewardLabel(activity) {
+    if (activity.verification?.version === 2 && activity.verification.reward !== "supported") {
+      return ({discount: "商家折扣（見適用條件）", voucher: "商家禮券（見適用條件）", points: "點數方案（見適用條件）"})[activity.verification.benefit_kind] || "回饋條件待核對";
+    }
+    if (activity.reward_label) return activity.reward_label;
     const values = [];
     if (activity.max_reward_percent != null) values.push(`${activity.max_reward_percent}%`);
     if (activity.max_reward_amount_twd != null) {
@@ -367,21 +371,27 @@
 
   function statusBadges(activity) {
     const badges = [];
-    if (activity.registration_required) badges.push(["重點登錄", "is-registration"]);
+    if (activity.official_status === "registration_closed") badges.push(["登錄已額滿", "is-review"]);
+    else if (activity.registration_required) badges.push([activity.verification?.version === 2 && activity.verification.registration_requirement === "unknown" ? "登錄條件待確認" : "重點登錄", "is-registration"]);
     if (activity.high_return) badges.push(["高回饋", "is-high"]);
     if (activity.needs_review) badges.push(["需人工確認", "is-review"]);
     if (activity.lifecycle === "upcoming") badges.push(["即將開始", "is-upcoming"]);
-    if (activity.lifecycle === "ended") badges.push(["官方已結束", "is-ended"]);
+    if (activity.lifecycle === "unknown" && activity.verification?.period_kind !== "service") badges.push(["日期待核對", "is-review"]);
+    if (activity.lifecycle === "ended") {
+      const label = {application: "申辦期已結束", booking: "預訂期已結束", redemption: "兌換期已結束", program: "方案已結束", posting: "入帳認列期已結束"}[activity.verification?.period_kind];
+      badges.push([label || (activity.registration_relevant ? "消費期已結束，仍可留意登錄" : "消費期已結束"), "is-ended"]);
+    }
     return badges;
   }
 
   function relevantWindows(activity) {
     const now = Date.now();
-    const future = activity.registration_windows.filter((item) => {
+    const supported = timeState.supportedWindows(activity);
+    const future = supported.filter((item) => {
       const boundary = parseDate(item.end, item.precision === "date") || parseDate(item.start);
       return boundary && boundary.getTime() >= now;
     });
-    return (future.length ? future : activity.registration_windows.slice(-1)).slice(0, 3);
+    return (future.length ? future : supported.slice(-1)).slice(0, 3);
   }
 
   const termsLabels = {
@@ -423,7 +433,7 @@
     const details = document.createElement("details");
     details.className = "terms-details";
     const summary = document.createElement("summary");
-    summary.textContent = "查看活動條件";
+    summary.textContent = timeState.hasFieldEvidence(activity) ? "查看活動條件與原文依據" : "查看當次擷取的條款";
     details.append(summary);
     details.addEventListener("toggle", async () => {
       if (!details.open || details.dataset.rendered === "true") return;
@@ -442,12 +452,134 @@
           const response = await fetch(resolveDataUrl(activity.detail_ref), { cache: "no-store" });
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           detail = await response.json();
+          if (detail.activity_id !== activity.id || detail.schema_version !== state.data.schema_version
+              || detail.bank_id !== activity.bank_id || detail.source_url !== activity.source_url || detail.title !== activity.title) throw new Error("活動版本不符");
           state.detailCache.set(activity.id, detail);
         }
         loading.remove();
+        if (!timeState.hasFieldEvidence(activity)) {
+          const paragraph = document.createElement("p");
+          paragraph.className = "terms-content source-quote";
+          paragraph.textContent = detail.terms_raw || "此快照沒有保留條款文字。請查看官方活動頁。";
+          details.append(paragraph);
+          return;
+        }
+        const extraction = detail.source_extraction;
+        if (extraction?.status_reference) {
+          const reference = extraction.status_reference;
+          const notice = document.createElement("p");
+          notice.className = "data-review";
+          notice.style.whiteSpace = "pre-wrap";
+          notice.textContent = `業者額滿公告：${reference.quote}`;
+          const link = document.createElement("a");
+          link.href = reference.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "查看業者官方公告 ↗";
+          details.append(notice, link);
+        }
+
+        if (extraction?.method === "structured_external" && extraction.attachments?.length) {
+          const attachments = document.createElement("p");
+          extraction.attachments.forEach((source) => {
+            const link = document.createElement("a");
+            link.href = source.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = `官方條款 PDF：${source.name}`;
+            attachments.append(link);
+          });
+          details.append(attachments);
+        }
+        if (["image_ocr", "api_image_ocr"].includes(extraction?.method)) {
+          const notice = document.createElement("p");
+          notice.className = "data-review";
+          notice.textContent = "以下為圖片辨識文字，可能有辨識誤差；重要資格、金額與日期請核對銀行原圖。";
+          details.append(notice);
+          const originals = document.createElement("p");
+          extraction.documents.forEach((documentSource, index) => {
+            const link = document.createElement("a");
+            link.href = documentSource.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = `查看銀行原圖 ${index + 1} `;
+            originals.append(link);
+          });
+          details.append(originals);
+        }
         appendTermsSections(details, detail.terms_sections);
+        if (extraction?.text && activity.parent_activity_id && extraction.text !== detail.terms_raw) {
+          const context = document.createElement("details");
+          const title = document.createElement("summary");
+          title.textContent = "完整活動頁條款（含其他方案）";
+          const note = document.createElement("p");
+          note.textContent = "以下包含其他方案及共通限制；各自門檻、卡別與登錄條件不可混用。";
+          const text = document.createElement("p");
+          text.style.whiteSpace = "pre-wrap";
+          text.textContent = extraction.text;
+          context.append(title, note, text);
+          details.append(context);
+        }
+        if (detail.source_alternate_evidence?.length) {
+          const alternate = document.createElement("details");
+          const heading = document.createElement("summary");
+          heading.textContent = "其他官方刊載頁與完整條款";
+          const note = document.createElement("p");
+          note.textContent = "相同累積方案已合併提醒；各刊載頁仍可能包含其他優惠，門檻、日期與登錄條件不可混用。";
+          alternate.append(heading, note);
+          detail.source_alternate_evidence.forEach((source) => {
+            const link = document.createElement("a");
+            link.className = "alternate-source-link";
+            link.href = source.source_url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "查看原官方刊載頁 ↗";
+            const context = document.createElement("details");
+            const title = document.createElement("summary");
+            title.textContent = "原刊載頁完整條款（含其他方案）";
+            const text = document.createElement("p");
+            text.style.whiteSpace = "pre-wrap";
+            text.textContent = source.source_extraction?.text || source.terms_raw;
+            context.append(title, text);
+            alternate.append(link, context);
+          });
+          details.append(alternate);
+        }
+        if (detail.offer_v2?.evidence?.length) {
+          const section = document.createElement("section");
+          section.className = "terms-content";
+          const heading = document.createElement("h4");
+          heading.textContent = ["image_ocr", "api_image_ocr"].includes(extraction?.method) ? "已辨識文字中的欄位依據（請核對原圖）"
+            : extraction?.method === "structured_external" ? "官方結構化資料中的欄位依據" : "時間、回饋與資格的官方原文依據";
+          section.append(heading);
+          const fields = {spend_period: "消費期間", registration: "登錄時間", reward: "回饋", reward_condition: "回饋條件摘錄", eligibility: "適用資格", registration_requirement: "登錄要求", registration_destination: "登錄方式"};
+          for (const proof of detail.offer_v2.evidence) {
+            const paragraph = document.createElement("p");
+            const label = document.createElement("strong");
+            label.textContent = `${fields[proof.field] || "條款"}　`;
+            paragraph.append(label, proof.quote);
+            if (proof.url) {
+              const link = document.createElement("a");
+              link.href = proof.url;
+              link.target = "_blank";
+              link.rel = "noopener noreferrer";
+              link.textContent = " 查看來源 ↗";
+              paragraph.append(link);
+            }
+            section.append(paragraph);
+          }
+          details.append(section);
+        }
       } catch (error) {
-        loading.textContent = "活動條款暫時無法載入，請改看官方活動頁。";
+        const retry = document.createElement("button");
+        retry.type = "button";
+        retry.textContent = "重試";
+        loading.replaceChildren("活動條款暫時無法載入。", retry);
+        retry.addEventListener("click", () => {
+          loading.remove();
+          delete details.dataset.rendered;
+          details.dispatchEvent(new Event("toggle"));
+        });
         console.error(error);
       }
     });
@@ -492,23 +624,61 @@
     const node = el.activityTemplate.content.cloneNode(true);
     const card = node.querySelector(".activity-card");
     card.dataset.bank = activity.bank_id;
+    card.dataset.offerId = activity.id;
     node.querySelector(".bank-badge strong").textContent = activity.bank_name;
     const badgeBox = node.querySelector(".status-badges");
-    statusBadges(activity).forEach(([text, className]) => {
+    if (activity.verification?.title === "listing_only") badgeBox.append("清單名稱待核對 ");
+    const verified = timeState.hasFieldEvidence(activity);
+    (verified ? statusBadges(activity) : [["歷史清單", "is-review"]]).forEach(([text, className]) => {
       const badge = document.createElement("span");
       badge.className = `status-badge ${className}`;
       badge.textContent = text;
       badgeBox.append(badge);
     });
-    node.querySelector(".merchant-name").textContent = activity.merchant;
+    const merchant = node.querySelector(".merchant-name");
+    merchant.hidden = !activity.merchant || activity.title.includes(activity.merchant);
+    merchant.textContent = activity.merchant;
     node.querySelector(".card-body h3").textContent = activity.title;
-    node.querySelector(".summary").textContent = activity.summary;
+    const summary = node.querySelector(".summary");
+    summary.hidden = !verified || !activity.summary || activity.summary === activity.title;
+    summary.textContent = summary.hidden ? "" : activity.summary;
+    const official = node.querySelector(".official-link");
+    official.href = activity.verification?.external_detail_url || activity.source_url;
+    if (activity.verification?.external_detail_url) official.textContent = `${activity.verification.external_detail_label || "Mastercard 官方明細"} ↗`;
+    if (!verified) {
+      node.querySelector(".meta-list").hidden = true;
+      node.querySelector(".registration-box").hidden = true;
+      node.querySelector(".activity-google").hidden = true;
+      node.querySelector(".activity-ics").hidden = true;
+      appendTermsDetails(node.querySelector(".card-body"), activity);
+      return node;
+    }
+    if (activity.verification?.version === 2) {
+      const freshness = document.createElement("p");
+      freshness.className = "data-review";
+      const checked = parseDate(activity.verification.detail_checked_at);
+      const coverage = activity.verification.detail_text_coverage;
+      const label = ["image_only", "listing_only"].includes(coverage) ? "來源頁最後讀取" : "條款最後讀取";
+      freshness.textContent = checked ? `${label}：${dateTimeFmt.format(checked)}` : `${label}時間未確認`;
+      if (coverage === "image_only") freshness.textContent += " · 圖片條款尚未辨識";
+      if (coverage === "listing_only") freshness.textContent += " · 僅有清單資訊，明細未驗證";
+      if (coverage === "ocr_reviewed") freshness.textContent += " · 圖片文字已辨識，原圖及來源雜湊已保留";
+      const threshold = 7 * DAY_MS;
+      if (!checked || Date.now() - checked.getTime() > threshold) freshness.textContent += " · 資料可能過期，請查官網";
+      node.querySelector(".card-body").append(freshness);
+    }
     node.querySelector(".activity-period").textContent = formatPeriod(activity);
     node.querySelector(".reward-value").textContent = rewardLabel(activity);
 
     const registrationBox = node.querySelector(".registration-box");
     if (!activity.registration_required) {
       registrationBox.hidden = true;
+      if (activity.verification?.registration_requirement === "unknown") {
+        const note = document.createElement("p");
+        note.className = "data-review";
+        note.textContent = "是否需要登錄、登錄時間待核對";
+        registrationBox.before(note);
+      }
     } else {
       const registrationLink = node.querySelector(".registration-link");
       registrationLink.href = activity.registration_url || activity.source_url;
@@ -522,14 +692,15 @@
         item.className = "registration-window";
         const text = document.createElement("p");
         const start = parseDate(window.start);
-        const end = parseDate(window.end);
+        const end = parseDate(window.end, true);
         const dateOnly = window.precision === "date";
         const sameDay = end && taipeiDateKey(start) === taipeiDateKey(end);
-        const timing = dateOnly
+        const deadline = isDeadline(window);
+        const timing = deadline ? `登錄截止 · ${windowStatus(window)}` : dateOnly
           ? (end && !sameDay ? `至 ${shortDateFmt.format(end)}（時間未確認）` : "（時間未確認）")
           : (!end
             ? "起（截止時間未確認）"
-            : (sameDay ? windowStatus(window) : `至 ${shortDateFmt.format(end)} ${timeFmt.format(end)}`));
+            : `至 ${sameDay ? "" : shortDateFmt.format(end) + " "}${timeFmt.format(end)} · ${windowStatus(window)}`);
         const startLabel = dateOnly
           ? shortDateFmt.format(start)
           : `${shortDateFmt.format(start)} ${timeFmt.format(start)}`;
@@ -571,15 +742,19 @@
     appendReviewAndTiers(cardBody, activity);
     appendTermsDetails(cardBody, activity);
 
-    node.querySelector(".official-link").href = activity.source_url;
-    const activityConfig = calendarConfigForActivity(activity);
-    node.querySelector(".activity-google").href = googleCalendarUrl(activityConfig);
-    setIcsButton(node.querySelector(".activity-ics"), activityConfig);
+    if (timeState.canExportSpendPeriod(activity)) {
+      const activityConfig = calendarConfigForActivity(activity);
+      node.querySelector(".activity-google").href = googleCalendarUrl(activityConfig);
+      setIcsButton(node.querySelector(".activity-ics"), activityConfig);
+    } else {
+      node.querySelector(".activity-google").hidden = true;
+      node.querySelector(".activity-ics").hidden = true;
+    }
     return node;
   }
 
   function activityHasRegistrationOn(activity, dateKey) {
-    return activity.registration_windows.some((item) => item.start.startsWith(dateKey));
+    return timeState.registrationEventsOn(activity, dateKey).length > 0;
   }
 
   function daysUntil(value) {
@@ -589,14 +764,18 @@
   }
 
   function matchesQuickFilter(activity) {
+    if (state.filter === "all") return true;
     const today = taipeiDateKey();
     const tomorrow = addDays(today, 1);
     switch (state.filter) {
-      case "priority": return activity.featured && activity.lifecycle !== "ended";
+      case "priority": return activity.featured && (activity.lifecycle !== "ended" || activity.registration_relevant);
       case "today": return activityHasRegistrationOn(activity, today);
       case "tomorrow": return activityHasRegistrationOn(activity, tomorrow);
       case "review": return activity.needs_review;
-      case "registration": return activity.registration_required && activity.lifecycle !== "ended";
+      case "registration": return activity.registration_required && activity.registration_relevant;
+      case "open-now": return timeState.hasOpenPeriod(activity);
+      case "deadline": return timeState.registrationEventsOn(activity, today).some(isDeadline);
+      case "post-spend": return activity.verification?.spend_period === "supported" && activity.lifecycle === "ended" && activity.registration_relevant;
       case "high-return": return activity.high_return && activity.lifecycle !== "ended";
       case "upcoming": return activity.lifecycle === "upcoming";
       case "ending": return activity.lifecycle === "active" && daysUntil(activity.end_date) <= 7;
@@ -607,7 +786,7 @@
 
   function registrationSortValue(activity) {
     const now = Date.now();
-    const upcoming = activity.registration_windows
+    const upcoming = timeState.supportedWindows(activity)
       .map((item) => parseDate(item.start).getTime())
       .filter((value) => value >= now)
       .sort((a, b) => a - b);
@@ -616,12 +795,14 @@
 
   function sortActivities(values) {
     const sorted = [...values];
+    if (!state.verifiedRelease) return sorted;
     sorted.sort((a, b) => {
       if (state.sort === "registration") return registrationSortValue(a) - registrationSortValue(b);
       if (state.sort === "ending") return (parseDate(a.end_date, true)?.getTime() ?? Infinity) - (parseDate(b.end_date, true)?.getTime() ?? Infinity);
-      if (state.sort === "reward") {
-        const aValue = Math.max(a.max_reward_percent || 0, (a.max_reward_amount_twd || 0) / 100);
-        const bValue = Math.max(b.max_reward_percent || 0, (b.max_reward_amount_twd || 0) / 100);
+      if (["reward-percent", "reward-amount"].includes(state.sort)) {
+        const field = state.sort === "reward-percent" ? "max_reward_percent" : "max_reward_amount_twd";
+        const aValue = a[field] ?? -1;
+        const bValue = b[field] ?? -1;
         return bValue - aValue;
       }
       const aScore = (a.registration_required ? 4 : 0) + (a.high_return ? 2 : 0) + (a.lifecycle === "upcoming" ? 1 : 0);
@@ -669,6 +850,10 @@
 
   function restoreStateFromUrl() {
     Object.assign(state, catalogState.read(window.location.search));
+    if (state.data && !state.verifiedRelease) {
+      state.filter = "all";
+      state.sort = "recommended";
+    }
   }
 
   function applyStateToControls() {
@@ -691,17 +876,22 @@
   async function loadFullCatalog() {
     if (state.catalogLoaded) return;
     if (state.catalogPromise) return state.catalogPromise;
-    const files = Object.values(state.data?.catalog?.bank_files || {});
+    const files = Object.entries(state.data?.catalog?.bank_files || {});
     if (!files.length) {
       state.catalogLoaded = true;
       return;
     }
-    state.catalogPromise = Promise.all(files.map(async (reference) => {
+    state.catalogPromise = Promise.all(files.map(async ([bankId, reference]) => {
       const response = await fetch(resolveDataUrl(reference), { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}: ${reference}`);
-      return response.json();
+      const bank = await response.json();
+      if (bank.generated_at !== state.data.generated_at || bank.schema_version !== state.data.schema_version) throw new Error("銀行資料版本不符");
+      if (bank.bank_id !== bankId || !Array.isArray(bank.activities) || bank.activity_count !== bank.activities.length
+          || bank.activities.some((activity) => activity.bank_id !== bankId)) throw new Error("銀行目錄不完整");
+      return bank;
     })).then((banks) => {
       const activities = banks.flatMap((bank) => bank.activities || []);
+      if (activities.length !== state.data.catalog.activity_count || new Set(activities.map((item) => item.id)).size !== activities.length) throw new Error("活動筆數不符");
       state.activities = activities.map((activity) => (
         timeState.deriveActivity(activity, state.data.thresholds)
       ));
@@ -729,7 +919,15 @@
       renderActivities();
     } catch (error) {
       el.activityList.setAttribute("aria-busy", "false");
-      el.resultCount.textContent = "完整活動目錄載入失敗";
+      el.activityList.replaceChildren();
+      el.emptyState.hidden = true;
+      el.pagination.hidden = true;
+      el.resultCount.textContent = "完整活動目錄載入失敗，請重試";
+      const retry = document.createElement("button");
+      retry.className = "ghost-button";
+      retry.textContent = "重新載入目錄";
+      retry.addEventListener("click", () => commitCatalogState());
+      el.activityList.append(retry);
       console.error(error);
     }
     if (scroll) document.querySelector("#catalog-title").scrollIntoView({ block: "start" });
@@ -747,7 +945,9 @@
     const health = state.data.source_health;
     const summary = sourceHealthState.deriveSourceHealth(state.data);
     el.sourceDot.className = `source-dot ${summary.allComplete ? "is-ok" : summary.anyFailed ? "is-error" : ""}`;
-    el.updateLabel.textContent = summary.allComplete ? "官方來源正常" : "部分來源需留意";
+    const published = parseDate(summary.websiteUpdatedAt);
+    const stale = !published || Date.now() - published.getTime() > 7 * DAY_MS;
+    el.updateLabel.textContent = stale ? "資料已超過一週，請查官方最新公告" : summary.allComplete ? "來源讀取完成，條件請依個別方案" : "部分來源尚未完成核對";
     const websiteDate = parseDate(summary.websiteUpdatedAt);
     el.websiteUpdateLabel.textContent = `網站更新：${websiteDate ? dateTimeFmt.format(websiteDate) : "時間不明"}`;
     el.partialUpdateLabel.hidden = summary.incomplete.length === 0;
@@ -763,18 +963,28 @@
       const dot = document.createElement("span");
       dot.className = `health-indicator is-${item.status}`;
       const name = document.createElement("strong");
-      name.textContent = item.bank_name;
+      const entry = state.data.sources.find((source) => source.id === item.id)?.source_entry_url;
+      if (entry) {
+        const bankLink = document.createElement("a");
+        bankLink.href = entry;
+        bankLink.target = "_blank";
+        bankLink.rel = "noopener noreferrer";
+        bankLink.textContent = `${item.bank_name} ↗`;
+        name.append(bankLink);
+      } else {
+        name.textContent = item.bank_name;
+      }
       const status = document.createElement("span");
-      const sourceStatus = item.status === "complete" ? "來源正常" : item.status === "partial" ? "部分可讀" : "讀取失敗";
-      const sourceUpdatedAt = item.status === "complete" ? "" : item.last_updated_at;
+      const sourceStatus = item.status === "complete" ? "來源讀取完成" : item.status === "partial" ? "部分可讀，未完整核對" : "讀取失敗，沿用內容需覆核";
+      const sourceUpdatedAt = item.checked_at;
       const sourceUpdatedDate = parseDate(sourceUpdatedAt);
       const sourceUpdateText = sourceUpdatedDate
-        ? ` · 最後更新 ${dateTimeFmt.format(sourceUpdatedDate)}`
+        ? ` · 清單檢查 ${dateTimeFmt.format(sourceUpdatedDate)}`
         : (item.status === "complete" ? "" : " · 最後更新時間不明");
-      const registrationCoverage = item.registration_required_count
-        ? ` · 登錄時點 ${item.registration_time_confirmed_count}/${item.registration_required_count}（${item.registration_time_coverage_percent}%）`
-        : " · 無需登錄活動";
-      status.textContent = `${sourceStatus} · ${item.activity_count} 筆${registrationCoverage}${sourceUpdateText}`;
+      const registrationCoverage = state.verifiedRelease ? ` · ${sourceHealthState.registrationCoverageText(item)}` : "";
+      const validation = (state.data.bank_validation || []).find((row) => row.bank_id === item.id);
+      const validationText = validation ? ` · 有回饋原文依據 ${validation.supported_reward_offers} 筆 · ${validation.review_offers} 筆需覆核` : "";
+      status.textContent = `${sourceStatus} · ${item.activity_count} 筆${registrationCoverage}${sourceUpdateText}${validationText}`;
       li.append(dot, name, status);
       el.sourceHealthList.append(li);
     });
@@ -872,14 +1082,38 @@
     restoreStateFromUrl();
     bindEvents();
     try {
+      let release = null;
+      const releaseResponse = await fetch("./data/release.json", { cache: "no-store" });
+      if (releaseResponse.ok) {
+        release = await releaseResponse.json();
+        if (release.schema_version !== 2 || !/^[a-f0-9]{20}$/.test(release.release_id)
+            || release.index !== `releases/${release.release_id}/promotions.json` || !release.generated_at) throw new Error("無效的資料版本");
+        DATA_URL = `./data/${release.index}`;
+      } else if (releaseResponse.status !== 404) {
+        throw new Error(`Release HTTP ${releaseResponse.status}`);
+      }
       const response = await fetch(DATA_URL, { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.data = await response.json();
+      state.verifiedRelease = state.data.data_model === "evidence_bound_offers_v2";
+      if (Boolean(release) !== state.verifiedRelease || (release && state.data.generated_at !== release.generated_at)) throw new Error("資料發布版本不符");
+      restoreStateFromUrl();
+      document.querySelectorAll("[data-verified-only]").forEach((node) => { node.hidden = !state.verifiedRelease; });
+      if (!state.verifiedRelease) {
+        el.quickFilters.hidden = true;
+        el.sortSelect.closest("label").hidden = true;
+        const notice = document.querySelector("#catalog-notice");
+        notice.hidden = false;
+        const date = parseDate(state.data.generated_at);
+        notice.textContent = `這份歷史清單整理於${date ? shortDateFmt.format(date) : "未知日期"}，收錄當時的活動名稱與條款。消費期間、登錄時點及回饋尚待核對，請從各卡片的官方頁面確認最新優惠。`;
+      }
       state.activities = state.data.activities.map((activity) => (
         timeState.deriveActivity(activity, state.data.thresholds)
       ));
       updateDerivedSummary();
-      el.thresholdNote.textContent = `高回饋：回饋率 ≥ ${state.data.thresholds.percent_at_least}% 或單筆／每期最高回饋 ≥ NT$${Number(state.data.thresholds.amount_twd_at_least).toLocaleString("zh-TW")}`;
+      el.thresholdNote.textContent = state.verifiedRelease
+        ? `高回饋：回饋率 ≥ ${state.data.thresholds.percent_at_least}% 或單筆／每期最高回饋 ≥ NT$${Number(state.data.thresholds.amount_twd_at_least).toLocaleString("zh-TW")}`
+        : "歷史清單 · 可查詢官方活動頁與當次擷取的條款";
       populateFilters();
       applyStateToControls();
       renderAgenda();
@@ -893,6 +1127,9 @@
       el.updateLabel.textContent = "資料載入失敗";
       el.websiteUpdateLabel.textContent = "網站更新：無法取得";
       el.partialUpdateLabel.hidden = true;
+      document.querySelectorAll("[data-verified-only]").forEach((node) => { node.hidden = true; });
+      el.activityList.setAttribute("aria-busy", "false");
+      el.resultCount.textContent = "無法讀取資料";
       el.activityList.replaceChildren();
       const message = document.createElement("p");
       message.className = "empty-state";

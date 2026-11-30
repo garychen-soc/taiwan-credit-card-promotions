@@ -1,0 +1,77 @@
+"""Small, evidence-preserving value parsers shared by adapters and v2.
+
+These parse a scoped offer, never infer a reward from an arbitrary percentage.
+Offsets refer to the exact input text, so verification is reproducible offline.
+"""
+from __future__ import annotations
+
+import re
+
+
+def reward_claims(text: str) -> list[dict]:
+    claims = []
+    for clause in re.finditer(r"(?:[^\n。；;，,]|(?<=\d),(?=\d{3}(?:\D|$)))+", text):
+        value = clause.group()
+        if re.search(r"抽獎|抽出|抽中|有機會|機會獲得", value):
+            continue
+        for match in re.finditer(r"(?<![\d.])(\d{1,3}(?:\.\d+)?)\s*[%％]", value):
+            percent = float(match.group(1))
+            before, after = value[:match.start()], value[match.end():]
+            if not 0 < percent <= 100:
+                continue
+            if any(word in value for word in ("折抵", "利率", "利息", "團費", "交通工具費", "手續費", "活儲", "存款")):
+                continue
+            if not (re.search(r"(?:回饋|刷卡金|現金|加碼|mo幣|POINTS|點數)", value, re.I)
+                    or re.search(r"最高(?:再)?(?:享|達)?\s*$", before)):
+                continue
+            # A payment ratio, discount or redeemed points are not earned rewards.
+            if re.match(r"\s*(?:以上|以下|折|抵|OFF)", after, re.I):
+                continue
+            claims.append({"kind": "percent", "value": percent,
+                           "start": clause.start() + match.start(),
+                           "end": clause.start() + match.end(), "quote": match.group(),
+                           "context": value.strip()})
+        patterns = (
+            r"(?:最高(?:可)?(?:再)?(?:享|贈|回饋)?|加贈|贈|送|享)\s*(?:賞利點|現金紅利點數|全聯福利點數)?\s*(?:NT\$|\$)?\s*([\d,]+)\s*(?:元|點|mo幣|(?=刷卡金))(?:刷卡金|現折|回饋|玉山)?",
+            r"(?:回饋上限|刷卡金|現折)\s*(?:為|新臺幣|新台幣)?\s*(?:NT\$|\$)?\s*([\d,]+)(?![\d,.%％])\s*元?",
+        )
+        if any(word in value for word in ("保險", "保額", "旅平險", "利率", "循環利息")):
+            continue
+        for pattern in patterns:
+            for match in re.finditer(pattern, value, re.I):
+                amount = int(match.group(1).replace(",", ""))
+                if amount > 0:
+                    claims.append({"kind": "amount", "value": amount,
+                                   "start": clause.start() + match.start(),
+                                   "end": clause.start() + match.end(), "quote": match.group(),
+                                   "context": value.strip()})
+    for match in re.finditer(r"(?:贈|享)\s*\n\s*([\d,]+)\s*(?:元|點)", text):
+        claims.append({"kind": "amount", "value": int(match.group(1).replace(",", "")),
+                       "start": match.start(), "end": match.end(), "quote": match.group(), "context": match.group()})
+    # A native column label followed by its bound cell is also literal
+    # evidence. Neither thresholds nor quota counts match these labels.
+    for kind,pattern in [('percent',r'(?m)^回饋率\s*\n([\d.]+)%'),('amount',r'(?m)^回饋上限\s*\n\(元\)\s*\n([\d,]+)(?![\d,])')]:
+        for match in re.finditer(pattern,text):
+            value=float(match.group(1)) if kind=='percent' else int(match.group(1).replace(',',''))
+            if value>0 and (kind!='percent' or value<=100):
+                claims.append({'kind':kind,'value':value,'start':match.start(1),'end':match.end(1),'quote':match.group(1),'context':match.group()})
+    unique = {(item["kind"], item["start"], item["end"]): item for item in claims}
+    return list(unique.values())
+
+
+def reward_values(text: str) -> tuple[float | None, int | None]:
+    claims = reward_claims(text)
+    return (
+        max((item["value"] for item in claims if item["kind"] == "percent"), default=None),
+        max((item["value"] for item in claims if item["kind"] == "amount" and reward_unit(item) == "TWD"), default=None),
+    )
+
+
+def reward_unit(claim: dict) -> str:
+    if claim["kind"] == "percent":
+        return "percent"
+    text = claim["context"]
+    for unit, pattern in (("CNY", r"人民幣|RMB|CNY"), ("JPY", r"日圓|日元|JPY"), ("USD", r"美元|美金|USD|US\$"), ("HKD", r"港幣|港元|HKD")):
+        if re.search(pattern, text, re.I):
+            return unit
+    return "points" if re.search(r"點|mo幣|mo點|蝦幣|POINT", text, re.I) else "TWD"

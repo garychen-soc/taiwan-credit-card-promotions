@@ -5,6 +5,7 @@ import http.cookiejar
 import http.client
 import json
 import os
+import re
 import ssl
 import subprocess
 import tempfile
@@ -31,6 +32,27 @@ class FetchResult:
     text: str
     content_type: str
     content_hash: str
+
+    def __post_init__(self) -> None:
+        from .documents import capture
+        capture(self)
+
+
+def decode_body(body: bytes, declared: str | None = None) -> str:
+    """Honor HTML's own encoding when an HTTP charset is absent."""
+    meta = re.search(br'<meta\b[^>]*charset\s*=\s*["\']?\s*([a-zA-Z0-9_-]+)', body[:8192], re.I)
+    candidates = [declared] if declared else []
+    if meta:
+        candidates.append(meta.group(1).decode('ascii'))
+    candidates.append('utf-8')
+    for encoding in dict.fromkeys(candidates):
+        if not encoding:
+            continue
+        try:
+            return body.decode(encoding)
+        except (UnicodeDecodeError, LookupError):
+            pass
+    return body.decode('utf-8', errors='replace')
 
 
 def is_allowed_url(url: str, allowed_domains: list[str]) -> bool:
@@ -110,12 +132,12 @@ class FetchSession:
                         raise ValueError(
                             f"Final URL is outside official domains: {final_url}"
                         )
-                    charset = response.headers.get_content_charset() or "utf-8"
+                    charset = response.headers.get_content_charset()
                     return FetchResult(
                         requested_url=url,
                         final_url=final_url,
                         status_code=response.status,
-                        text=body.decode(charset, errors="replace"),
+                        text=decode_body(body, charset),
                         content_type=response.headers.get_content_type(),
                         content_hash=hashlib.sha256(body).hexdigest(),
                     )
@@ -275,12 +297,12 @@ class PersistentHTTPSession:
                     f"Persistent HTTPS fetch failed for {current_url}: "
                     f"HTTP {response.status}"
                 )
-            charset = response.headers.get_content_charset() or "utf-8"
+            charset = response.headers.get_content_charset()
             return FetchResult(
                 requested_url=url,
                 final_url=current_url,
                 status_code=response.status,
-                text=response_body.decode(charset, errors="replace"),
+                text=decode_body(response_body, charset),
                 content_type=response.headers.get_content_type(),
                 content_hash=hashlib.sha256(response_body).hexdigest(),
             )
@@ -321,10 +343,13 @@ class SystemCurlSession:
         url: str,
         *,
         data: dict[str, str] | None = None,
+        json_body: dict | None = None,
         headers: dict[str, str] | None = None,
         timeout: float = 25.0,
         max_bytes: int = 8_000_000,
     ) -> FetchResult:
+        if data is not None and json_body is not None:
+            raise ValueError("choose one request body encoding")
         marker = b"\n__CARD_PROMOTIONS_SESSION_META__"
         current_url = url
         for _ in range(11):
@@ -357,6 +382,8 @@ class SystemCurlSession:
                     "--data",
                     urllib.parse.urlencode(data),
                 ])
+            if json_body is not None:
+                command.extend(["--header", "Content-Type: application/json", "--data", json.dumps(json_body, ensure_ascii=False)])
             command.extend([
                 "--write-out",
                 marker.decode()
@@ -393,6 +420,7 @@ class SystemCurlSession:
                     raise ValueError(f"Redirected outside official domains: {target}")
                 if status_code in {301, 302, 303}:
                     data = None
+                    json_body = None
                 current_url = target
                 continue
             if len(body) > max_bytes:
@@ -401,7 +429,7 @@ class SystemCurlSession:
                 requested_url=url,
                 final_url=effective_url or current_url,
                 status_code=status_code,
-                text=body.decode("utf-8", errors="replace"),
+                text=decode_body(body),
                 content_type=content_type.split(";", 1)[0] if content_type else "",
                 content_hash=hashlib.sha256(body).hexdigest(),
             )
@@ -457,8 +485,8 @@ def fetch_text(
                 final_url = response.geturl()
                 if not is_allowed_url(final_url, domains):
                     raise ValueError(f"Final URL is outside official domains: {final_url}")
-                charset = response.headers.get_content_charset() or "utf-8"
-                text = body.decode(charset, errors="replace")
+                charset = response.headers.get_content_charset()
+                text = decode_body(body, charset)
                 return FetchResult(
                     requested_url=url,
                     final_url=final_url,
@@ -561,7 +589,7 @@ def _fetch_with_system_curl(
             requested_url=url,
             final_url=effective_url or current_url,
             status_code=status_code,
-            text=body.decode("utf-8", errors="replace"),
+            text=decode_body(body),
             content_type=content_type.split(";", 1)[0] if content_type else "",
             content_hash=hashlib.sha256(body).hexdigest(),
         )

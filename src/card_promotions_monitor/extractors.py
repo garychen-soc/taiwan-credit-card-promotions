@@ -1,12 +1,15 @@
 from __future__ import annotations
 
+from pathlib import Path
+
 import calendar
 import hashlib
+import json
 import re
 import unicodedata
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, time
+from datetime import date, datetime, time, timedelta
 from html import escape as html_escape
 from typing import Any, Callable
 from urllib.parse import urljoin, urlsplit
@@ -26,6 +29,7 @@ from .fetch import (
 )
 from .html_tools import clean_inline, parse_page, strip_html, walk_strings
 from .models import Alert, Promotion, RegistrationWindow, SourceHealth
+from .semantics import reward_values
 
 
 TAIPEI = ZoneInfo("Asia/Taipei")
@@ -115,7 +119,7 @@ def _date_text(value: date | None) -> str | None:
 
 def _normalize_roc_dates(value: str) -> str:
     return re.sub(
-        r"(?<!\d)(1\d{2})(?=(?:年|/)\d{1,2}(?:月|/)\d{1,2})",
+        r"(?<!\d)(1\d{2})(?=\s*(?:年|/)\s*\d{1,2}\s*(?:月|/)\s*\d{1,2})",
         lambda match: str(int(match.group(1)) + 1911),
         value,
     )
@@ -151,21 +155,7 @@ def _categories(text: str, base: str | None = "網購") -> list[str]:
 
 
 def _reward_values(text: str) -> tuple[float | None, int | None]:
-    percents = [
-        float(value)
-        for value in re.findall(r"(?:最高(?:享)?|加碼)?\s*(\d{1,2}(?:\.\d+)?)\s*%", text)
-        if float(value) <= 100
-    ]
-    amount_patterns = (
-        r"(?:最高(?:享|贈|回饋)?|贈)\s*(?:NT\$|\$)\s*([\d,]+)\s*(?:元)?(?:刷卡金|現折|回饋)?",
-        r"(?:最高(?:享|贈|回饋)?|贈)\s*([\d,]+)\s*元(?:刷卡金|現折|回饋)",
-        r"(?:刷卡金|現折)\s*(?:NT\$|\$)?\s*([\d,]+)",
-        r"(?:每戶)?回饋上限(?:為)?\s*(?:NT\$|\$)?\s*([\d,]+)\s*元?",
-    )
-    amounts: list[int] = []
-    for pattern in amount_patterns:
-        amounts.extend(int(value.replace(",", "")) for value in re.findall(pattern, text, flags=re.I))
-    return (max(percents) if percents else None, max(amounts) if amounts else None)
+    return reward_values(text)
 
 
 def _time_parts(hour_text: str, minute_text: str | None, marker: str | None) -> tuple[int, int]:
@@ -185,6 +175,7 @@ def _registration_windows(
     activity_year: int,
     activity_start: date | None = None,
     activity_end: date | None = None,
+    *, date_column: bool = False,
 ) -> list[RegistrationWindow]:
     normalized_text = unicodedata.normalize("NFKC", text)
     normalized_text = (
@@ -200,6 +191,8 @@ def _registration_windows(
         r":\1",
         normalized_text,
     )
+    if date_column:
+        normalized_text = re.sub(r"(?<![\d.])(\d{1,2})\.(\d{1,2})(?=\s*(?:上午|下午|中午|\d{1,2}:))", r"\1/\2", normalized_text)
     # First Bank uses full Gregorian dates with dots.  Only normalize the
     # four-digit-year form so percentages such as 2.5% cannot become dates.
     normalized_text = re.sub(
@@ -214,9 +207,29 @@ def _registration_windows(
     seen: set[tuple[str, str | None]] = set()
     range_spans: list[tuple[int, int]] = []
 
+    # Explicit lists share one time (not a guessed monthly recurrence).
+    date_list_pattern = re.compile(
+        r"((?:(?:20\d{2}/)?\d{1,2}/\d{1,2}\s*[、,]\s*)+"
+        r"(?:20\d{2}/)?\d{1,2}/\d{1,2})\s*(?:的|於)?\s*"
+        r"(上午|下午|中午)?\s*(\d{1,2}):(\d{2})\s*(?:起)?(?:開放|開始)登錄"
+    )
+    for match in date_list_pattern.finditer(normalized):
+        hour, minute = _time_parts(match.group(3), match.group(4), match.group(2))
+        for item in re.finditer(r"(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})", match.group(1)):
+            try:
+                start = datetime(int(item.group(1) or activity_year), int(item.group(2)),
+                                 int(item.group(3)), hour, minute, tzinfo=TAIPEI)
+            except ValueError:
+                continue
+            key = (start.isoformat(), None)
+            if key not in seen:
+                seen.add(key)
+                windows.append(RegistrationWindow(*key, "指定日期登錄開放", match.group()))
+        range_spans.append(match.span())
+
     range_pattern = re.compile(
         r"(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})\s*(上午|下午)?\s*(\d{1,2})[:點](\d{2})?"
-        r"\s*~\s*(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})\s*(上午|下午)?\s*(\d{1,2})[:點](\d{2})?"
+        r"\s*(?:起)?\s*~\s*(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})\s*(上午|下午)?\s*(\d{1,2})[:點](\d{2})?"
     )
     for match in range_pattern.finditer(normalized):
         before = normalized[max(0, match.start() - 80): match.start()]
@@ -224,7 +237,7 @@ def _registration_windows(
         context = f"{before}{match.group(0)}{after}"
         direct_marker = any(
             marker in context
-            for marker in ("登錄期間", "開放登錄", "完成活動登錄", "登錄時間", "波登錄", "檔登錄")
+            for marker in ("登錄期間", "開放登錄", "完成活動登錄", "完成會員登錄", "登錄時間", "波登錄", "檔登錄")
         )
         if not direct_marker and "登錄" not in before[-30:]:
             continue
@@ -253,6 +266,13 @@ def _registration_windows(
     )
     for match in same_day_range_pattern.finditer(normalized):
         context = normalized[max(0, match.start() - 70): min(len(normalized), match.end() + 90)]
+        # A neighbouring sentence about registration does not turn a
+        # midnight spending interval into a registration opening.
+        clause_start = max(normalized.rfind(mark, 0, match.start()) for mark in '。；;！？') + 1
+        endings = [normalized.find(mark, match.end()) for mark in '。；;！？']
+        clause_end = min([n for n in endings if n >= 0], default=len(normalized))
+        if '登錄' not in normalized[clause_start:clause_end]:
+            continue
         if not any(marker in context for marker in ("開放登錄", "登錄期間", "完成活動登錄", "波登錄", "檔登錄")):
             continue
         year = int(match.group(1) or activity_year)
@@ -279,8 +299,14 @@ def _registration_windows(
     for match in point_pattern.finditer(normalized):
         if any(start <= match.start() < end for start, end in range_spans):
             continue
+        clause_start = max(normalized.rfind(mark, 0, match.start()) for mark in '。；;！？') + 1
+        endings = [normalized.find(mark, match.end()) for mark in '。；;！？']
+        clause_end = min([n for n in endings if n >= 0], default=len(normalized))
+        if '登錄' not in normalized[clause_start:clause_end]:
+            continue
         context = normalized[max(0, match.start() - 90): min(len(normalized), match.end() + 110)]
-        if not any(marker in context for marker in ("開始登錄", "開放登錄", "開放限量登錄", "活動登錄日期")):
+        markers = ("開始登錄", "開放登錄", "開放限量登錄", "活動登錄日期") + (("登錄日期",) if date_column else ())
+        if not any(marker in context for marker in markers):
             continue
         nearby = normalized[max(0, match.start() - 25): min(len(normalized), match.end() + 20)]
         if (
@@ -333,7 +359,7 @@ def _registration_windows(
         windows.append(RegistrationWindow(*key, "登錄截止", context))
 
     date_range_pattern = re.compile(
-        r"(20\d{2})/(\d{1,2})/(\d{1,2})\s*~\s*"
+        r"(20\d{2})/(\d{1,2})/(\d{1,2})\s*[~-]\s*"
         r"(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})"
     )
     for match in date_range_pattern.finditer(normalized):
@@ -342,6 +368,8 @@ def _registration_windows(
         before = normalized[max(0, match.start() - 30): match.start()]
         context = normalized[max(0, match.start() - 70): min(len(normalized), match.end() + 100)]
         if not re.search(r"登錄(?:日期|時間|期間)?\s*[:：]?\s*$", before):
+            continue
+        if re.search(r"每月.{0,30}(?:開放|開始)登錄", normalized[match.end():match.end()+100]):
             continue
         start_year = int(match.group(1))
         end_year = int(match.group(4) or start_year)
@@ -430,17 +458,18 @@ def _registration_windows(
         windows.append(RegistrationWindow(*key, label, source_text))
 
     explicit_dates_found = False
-    for explicit in re.finditer(r"登錄日期如下.{0,180}", normalized):
+    for explicit in re.finditer(r"登錄日期(?:如下|如|為|[:：])\s*[:：]?[^)）]{0,180}", normalized):
         before = normalized[max(0, explicit.start() - 180):explicit.start()]
-        time_match = re.search(
+        time_matches = list(re.finditer(
             r"(上午|下午|中午)?\s*(\d{1,2})\s*(?::|點)\s*(\d{2})",
             before,
-        )
-        if not time_match:
+        ))
+        if not time_matches:
             continue
+        time_match = time_matches[-1]
         hour, minute = _time_parts(time_match.group(2), time_match.group(3), time_match.group(1))
         for date_match in re.finditer(
-            r"\d{1,2}月\s*[:：]\s*(\d{1,2})/(\d{1,2})",
+            r"(?:\d{1,2}月\s*[:：]\s*)?(\d{1,2})(?:/|月)(\d{1,2})日?",
             explicit.group(0),
         ):
             try:
@@ -457,6 +486,10 @@ def _registration_windows(
     for match in ([] if explicit_dates_found else monthly_day_pattern.finditer(normalized)):
         context = normalized[max(0, match.start() - 30): min(len(normalized), match.end() + 60)]
         if "登錄" not in context:
+            continue
+        if re.search(r"假日|營業日|工作日|順延", context):
+            # A Gregorian weekday calendar does not establish bank holidays.
+            # Only the explicitly announced dates above can support reminders.
             continue
         day_of_month = int(match.group(1))
         hour, minute = _time_parts(match.group(3), match.group(4), match.group(2))
@@ -475,6 +508,19 @@ def _registration_windows(
 
     chinese_number = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5}
     weekday_number = {"一": 0, "二": 1, "三": 2, "四": 3, "五": 4, "六": 5, "日": 6, "天": 6}
+    weekly_pattern = re.compile(
+        r"每(?:週|周|星期)([一二三四五六日天])\s*(上午|下午|中午)?\s*(\d{1,2}):(\d{2})\s*(?:起)?開放(?:登錄)?"
+    )
+    if activity_start and activity_end:
+        for match in weekly_pattern.finditer(normalized):
+            context = normalized[max(0, match.start()-30):match.end()+150]
+            if "登錄" not in context:
+                continue
+            hour, minute = _time_parts(match.group(3), match.group(4), match.group(2))
+            day = activity_start + timedelta(days=(weekday_number[match.group(1)]-activity_start.weekday()) % 7)
+            while day <= activity_end:
+                add_recurring(day, hour, minute, "每週登錄開放", context)
+                day += timedelta(days=7)
     nth_weekday_pattern = re.compile(
         r"每月第([一二三四五])(?:個|周)?(?:星期|週)([一二三四五六日天])"
         r"[」』】)\]）]?\s*"
@@ -501,6 +547,44 @@ def _registration_windows(
             if month == 13:
                 year += 1
                 month = 1
+
+    # A literal monthly rule is a bounded schedule, even when the bank uses
+    # 當月/次月 instead of repeating Gregorian dates. Both ends and the monthly
+    # qualifier must be present in the same sentence; absent bounds stay unknown.
+    relative_rule = re.compile(
+        r"(活動次月|次月|當月)(\d{1,2})日(?:早上|上午)?\s*(\d{1,2}):(\d{2})\s*~\s*"
+        r"(次月|當月)(最後一日|\d{1,2}日)\s*(\d{1,2}):(\d{2})"
+    )
+    if activity_start and activity_end:
+        for match in relative_rule.finditer(normalized):
+            sentence_start=max(normalized.rfind('。',0,match.start()),normalized.rfind('；',0,match.start()))+1
+            sentence_end=normalized.find('。',match.end())
+            context=normalized[sentence_start:sentence_end+1 if sentence_end>=0 else len(normalized)]
+            if '每月' not in context or '登錄' not in context or re.search(r'假日|營業日|工作日|順延',context):
+                continue
+            offset=1 if '次月' in match.group(1) else 0
+            if ('次月' in match.group(5)) != bool(offset):
+                continue
+            year,month=activity_start.year,activity_start.month
+            while (year,month)<=(activity_end.year,activity_end.month):
+                target_year,target_month=year,month+offset
+                if target_month>12:target_year,target_month=target_year+1,1
+                last_day=calendar.monthrange(target_year,target_month)[1]
+                end_day=last_day if match.group(6)=='最後一日' else int(match.group(6)[:-1])
+                try:
+                    opens=datetime(target_year,target_month,int(match.group(2)),int(match.group(3)),int(match.group(4)),tzinfo=TAIPEI)
+                    closes=datetime(target_year,target_month,end_day,int(match.group(7)),int(match.group(8)),tzinfo=TAIPEI)
+                except ValueError:
+                    break
+                # A same-month activity that begins after the opening does not
+                # establish a retroactive opening. Next-month rules refer to
+                # each activity month, including the final month across years.
+                if opens<=closes and (offset or activity_start<=opens.date()<=activity_end):
+                    key=(opens.isoformat(),closes.isoformat())
+                    if key not in seen:
+                        seen.add(key);windows.append(RegistrationWindow(*key,'每月登錄開放',context))
+                month+=1
+                if month>12:year,month=year+1,1
 
     by_start: dict[str, RegistrationWindow] = {}
     for window in sorted(windows, key=lambda item: (item.start, item.end or "")):
@@ -563,7 +647,7 @@ def _terms_content(text: str) -> tuple[str, dict[str, str]]:
         for anchor in values
     )
     expanded = re.sub(
-        rf"(?<!\n)(?=(?:{'|'.join(map(re.escape, anchors))})[：:])",
+        rf"(?<![\n不未非無])(?=(?:{'|'.join(map(re.escape, anchors))})[：:])",
         "\n",
         raw,
     )
@@ -651,7 +735,7 @@ def _subactivity_period(
         return periods[0]["start"], periods[-1]["end"]
     parsed = _official_detail_period(text, fallback_start, fallback_end, today)
     single = re.search(
-        r"活動日期[：:\s]*(20\d{2})/(\d{1,2})/(\d{1,2})",
+        r"活動日期[：:\s]*(20\d{2})/(\d{1,2})/(\d{1,2})(?!\d|\s*[~～－–—至-])",
         _normalize_roc_dates(text),
     )
     if single:
@@ -821,10 +905,8 @@ def _promotion_invariants(promotion: Promotion) -> None:
         window_end = _window_datetime(window.end, end_of_day=True) if window.end else None
         if window_end and window_end <= window_start:
             issues.append("登錄截止時間不晚於開始時間")
-        if start and window_start.date() < start:
-            issues.append("登錄時間早於活動期間")
-        if end and window_start.date() > end:
-            issues.append("登錄時間晚於活動期間")
+        # Registration may legitimately precede or follow spending. Its own
+        # interval is validated; spending dates are not registration bounds.
     for previous, current in zip(ordered, ordered[1:]):
         previous_end = _window_datetime(previous.end, end_of_day=True) if previous.end else None
         current_start = _window_datetime(current.start)
@@ -1241,6 +1323,7 @@ def _has_registration_requirement(text: str) -> bool:
         "月月活動登錄",
         "每波活動須分別登錄",
         "各檔須分別登錄",
+        "各門檻須分別登錄",
         "需於本行網站登錄",
         "活動採登錄制",
     )
@@ -1498,6 +1581,17 @@ def _class_text(block: str, class_name: str) -> str:
 
 
 def _parse_period(value: str, default_year: int) -> tuple[date, date | None] | None:
+    # Weekday annotations and typography are not date boundaries. Keep the
+    # original quote in evidence; normalization is only for value parsing.
+    value = unicodedata.normalize("NFKC", value)
+    one_day = re.fullmatch(r"刷卡指定\s*消費期間\s*(?:(20\d{2})[/.])?(\d{1,2})[/.](\d{1,2})(?:\s*\(限當日下單\))?", value.strip())
+    if one_day:
+        try:
+            day=date(int(one_day.group(1) or default_year),int(one_day.group(2)),int(one_day.group(3)))
+            return day,day
+        except ValueError:
+            return None
+    value = re.sub(r"[（(]\s*(?:週|星期)?[一二三四五六日天]\s*[）)]", "", value)
     normalized = (
         _normalize_roc_dates(value).replace("年", "/")
         .replace("月", "/")
@@ -1506,13 +1600,26 @@ def _parse_period(value: str, default_year: int) -> tuple[date, date | None] | N
         .replace("起", "")
         .replace("止", "")
     )
+    normalized = re.sub(r"(?<!\d)(20\d{2})-(\d{1,2})-(\d{1,2})(?!\d)", r"\1/\2/\3", normalized)
+    normalized = re.sub(r"\s*/\s*", "/", normalized)
+    normalized = re.sub(r"/\s*(?=[~～〜－–—至-])", "", normalized)
     match = re.search(
-        r"(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})\s*(?:[~～－–—-]|至)\s*"
+        r"(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})\s*(?:[~～〜－–—-]|至)\s*"
         r"(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})",
         normalized,
     )
     if not match:
-        return None
+        months = re.search(r"(20\d{2})/(\d{1,2})\s*[~～〜－–—至-]\s*(?:(20\d{2})/)?(\d{1,2})(?![/\d])", normalized)
+        if not months:
+            return None
+        try:
+            sy, sm = int(months.group(1)), int(months.group(2))
+            ey, em = int(months.group(3) or sy), int(months.group(4))
+            start = date(sy, sm, 1)
+            end = date(ey, em, calendar.monthrange(ey, em)[1])
+            return (start, end) if start <= end else None
+        except ValueError:
+            return None
     start_year = int(match.group(1) or default_year)
     end_year = int(match.group(4) or start_year)
     try:
@@ -2569,6 +2676,22 @@ def _esun_cards(html: str, base_url: str, bank_id: str) -> list[dict[str, Any]]:
     return cards
 
 
+def _esun_external_listing(source, entry_url, card, destination, today, checked_at):
+    raw, sections = _terms_content(card['title'] + "\n" + card['summary'])
+    return Promotion(id=card["id"], bank_id=source["id"], bank_name=source["bank_name"],
+        title=card["title"], merchant=card["title"], categories=_categories(raw, None),
+        start_date=today.isoformat(), end_date=None, source_url=entry_url,
+        source_entry_url=source["entry_url"], observed_at=checked_at,
+        summary="官方清單連結至外部優惠；尚未核對明細及適用條件。",
+        terms_raw=raw, terms_sections=sections,
+        source_document={**card.get("listing_document", {}), "text_coverage": "listing_only"},
+        source_listing={"url": card["listing_url"], "text": raw,
+            "document": card.get("listing_document", {}), "external_url": destination},
+        needs_review=True, review_required=True,
+        review_message="官方清單之外部優惠連結已保留，未抓取外部明細，停用回饋數值及定時提醒。",
+        source_fingerprint=card["fingerprint"])
+
+
 def extract_esun(
     source: dict[str, Any],
     *,
@@ -2639,6 +2762,9 @@ def extract_esun(
             continue
         for card in _esun_cards(result.text, entry.final_url, source["id"]):
             if card["url"] not in seen_urls:
+                from .documents import receipt_for_body
+                card["listing_document"] = receipt_for_body(result.text)
+                card["listing_url"] = result.final_url
                 seen_urls.add(card["url"])
                 cards.append(card)
 
@@ -2665,7 +2791,7 @@ def extract_esun(
             )) is not None
         ]
         card["cached"] = cached_items if cached_ids and len(cached_items) == len(cached_ids) else []
-        if not card["cached"]:
+        if not card["cached"] and is_allowed_url(card["url"], source["official_domains"]):
             urls_to_fetch.append(card["url"])
     record_detail_requests(stats, len(urls_to_fetch))
     fetched = _fetch_many(urls_to_fetch, source["official_domains"], workers=10)
@@ -2673,6 +2799,7 @@ def extract_esun(
     activities: list[Promotion] = []
     failed_details = 0
     invalid_urls: list[str] = []
+    external_details = 0
     for card in cards:
         if card["cached"]:
             for cached in card["cached"]:
@@ -2680,13 +2807,24 @@ def extract_esun(
                 if cached.lifecycle != "ended":
                     activities.append(cached)
             continue
+        if not is_allowed_url(card["url"], source["official_domains"]):
+            external_details += 1
+            failed_details += 1
+            activities.append(_esun_external_listing(source, entry.final_url, card, card["url"], today, checked_at))
+            continue
         result = fetched[card["url"]]
         detail_verified = not isinstance(result, Exception)
         if isinstance(result, Exception):
             failed_details += 1
             invalid_url = _invalid_detail_url(result)
             if invalid_url:
-                invalid_urls.append(invalid_url)
+                promotion = _esun_external_listing(source, entry.final_url, card, invalid_url, today, checked_at)
+                from .external_offers import verify_external_offer
+                if verify_external_offer(promotion, invalid_url):
+                    failed_details -= 1
+                else:
+                    external_details += 1
+                activities.append(promotion)
                 continue
             page = None
             text = f"{card['title']} {card['summary']}"
@@ -2714,7 +2852,7 @@ def extract_esun(
             )
             title = f"{card['title']}｜{heading}" if blocks else card["title"]
             reward_text = (
-                f"{title} {card['summary']} {activity_text[:4500]}"
+                f"{heading} {activity_text[:4500]}"
                 if blocks else f"{card['title']} {card['summary']}"
             )
             reward_percent, reward_amount = _reward_values(reward_text)
@@ -2774,9 +2912,14 @@ def extract_esun(
     issues = []
     if failed_listing_pages:
         issues.append(f"{failed_listing_pages} 個 API 清單分頁暫時無法讀取")
-    if failed_details:
+    if total and len(cards) != total:
+        status = "partial" if activities else "failed"
+    issues.insert(0, f"API 公告 {total} 筆，已枚舉 {len(cards)} 個不重複連結、{len(page_results)}/{requested_pages} 頁")
+    if external_details:
+        issues.append(f"{external_details} 個外部優惠僅保留官方清單來源，尚未驗證外部明細")
+    if failed_details > external_details:
         issues.append(_detail_failure_message(
-            failed_details,
+            failed_details - external_details,
             "優惠明細轉往非玉山網域或",
             invalid_urls,
         ))
@@ -2835,6 +2978,16 @@ def extract_sunny(
         entry = fetch_text(source["entry_url"], source["official_domains"], attempts=1)
     except RuntimeError as exc:
         access_error = str(exc)
+
+    if entry:
+        from .sunny import campaign_cards, extract_live
+        try:
+            cards, grid_count = campaign_cards(entry.text, entry.final_url)
+            if cards:
+                return extract_live(source, entry, cards, grid_count, now=now,
+                                    percent_threshold=percent_threshold, amount_threshold=amount_threshold)
+        except ValueError as exc:
+            access_error = str(exc)
 
     activities: list[Promotion] = []
     for item in source.get("fallback_activities", []):
@@ -4131,15 +4284,20 @@ def _firstbank_category_requests(html: str) -> list[dict[str, str]]:
 
 
 def _firstbank_rest_page(xml_text: str) -> tuple[list[dict[str, str]], int]:
-    try:
-        root = ET.fromstring(xml_text)
-    except ET.ParseError as exc:
-        raise RuntimeError("第一銀行官方 REST 未回傳有效 XML。") from exc
-    rows = [
-        {child.tag: child.text or "" for child in element}
-        for element in root.findall("./activityListData")
-    ]
-    pagination = root.findtext("./pageSpacingHtml") or ""
+    if xml_text.lstrip().startswith("{"):
+        payload = json.loads(xml_text)
+        rows = payload.get("activityListData")
+        if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+            raise ValueError("第一銀行分類回應缺少活動清單。")
+        pagination = payload.get("pageSpacingHtml") or ""
+    else:
+        try:
+            root = ET.fromstring(xml_text)
+        except ET.ParseError as exc:
+            raise RuntimeError("第一銀行官方 REST 未回傳有效活動資料。") from exc
+        rows = [{child.tag: child.text or "" for child in element}
+                for element in root.findall("./activityListData")]
+        pagination = root.findtext("./pageSpacingHtml") or ""
     page_numbers = [int(value) for value in re.findall(r"第(\d+)頁", pagination)]
     return rows, max([1, *page_numbers])
 
@@ -4264,6 +4422,18 @@ def extract_first(
             resolved_url, "failed", 0, checked_at, message,
         ), [Alert("source_failed", source["bank_name"], message, source["entry_url"])]
 
+    # These reviewed native table layouts carry registration columns not
+    # representable by the flat REST summary. Fetch their public HTML using
+    # the same issuer-specific transport as the listing, without logging in.
+    table_policy = Path(__file__).resolve().parents[2] / 'config/source_table_plans.json'
+    table_urls = set(json.loads(table_policy.read_text())) if table_policy.exists() else set()
+    native_failures = 0
+    with SystemCurlSession(source['official_domains'], user_agent=FIRSTBANK_REST_USER_AGENT) as session:
+        for url in sorted({card['url'] for card in cards} & table_urls):
+            try:
+                session.fetch_text(url)
+            except (RuntimeError, ValueError):
+                native_failures += 1
     unique_cards: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
     for card in cards:
@@ -4286,6 +4456,7 @@ def extract_first(
         activity_cache=activity_cache,
         cache_stats=cache_stats,
     )
+    failed_details += native_failures
     status = (
         "complete"
         if activities and not failed_categories and failed_pages == 0 and failed_details == 0
@@ -4325,7 +4496,7 @@ def _chb_cards(
         html,
         flags=re.I | re.S,
     ):
-        title = strip_html(match.group(2))
+        title = re.sub(r"^\s*\d+[.、]\s*", "", strip_html(match.group(2)))
         public_url = urljoin(base_url, match.group(1))
         parsed_url = urlsplit(public_url)
         if (

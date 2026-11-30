@@ -67,7 +67,7 @@ class RegistrationWindowTests(unittest.TestCase):
             terms_raw="登錄時間：2026/8/7 17:00:00~2026/8/31 23:59:00\n最高 12% 回饋",
             max_reward_percent=3,
             source_fingerprint=fingerprint,
-            last_detail_checked_at="2026-08-01T10:00:00+08:00",
+            last_detail_checked_at="2026-08-04T10:00:00+08:00",
         )
         stats = new_cache_stats()
 
@@ -75,7 +75,7 @@ class RegistrationWindowTests(unittest.TestCase):
             {promotion.id: promotion.to_dict()},
             activity_id=promotion.id,
             fingerprint=fingerprint,
-            now=datetime(2026, 8, 10, 10, 0, tzinfo=ZoneInfo("Asia/Taipei")),
+            now=datetime(2026, 8, 11, 10, 0, tzinfo=ZoneInfo("Asia/Taipei")),
             source_entry_url="https://bank.example",
             percent_threshold=10,
             amount_threshold=500,
@@ -105,7 +105,7 @@ class RegistrationWindowTests(unittest.TestCase):
                 {"start": "2026-07-01", "end": "2026-09-30", "label": "目前活動"},
             ],
             source_fingerprint=fingerprint,
-            last_detail_checked_at="2026-08-01T10:00:00+08:00",
+            last_detail_checked_at="2026-08-04T10:00:00+08:00",
         )
 
         value = reuse_cached_promotion(
@@ -147,7 +147,7 @@ class RegistrationWindowTests(unittest.TestCase):
                 "活動二 登錄時間：2026/8/9 12:00~2026/8/10 12:00"
             ),
             source_fingerprint=fingerprint,
-            last_detail_checked_at="2026-08-01T10:00:00+08:00",
+            last_detail_checked_at="2026-08-04T10:00:00+08:00",
         )
 
         value = reuse_cached_promotion(
@@ -200,7 +200,7 @@ class RegistrationWindowTests(unittest.TestCase):
         self.assertEqual(periods[0]["start"].isoformat(), "2026-07-30")
         self.assertEqual(periods[1]["end"].isoformat(), "2026-10-31")
 
-    def test_marks_out_of_period_registration_for_manual_review(self) -> None:
+    def test_post_spend_registration_is_not_a_period_error(self) -> None:
         promotion = Promotion(
             id="offer", bank_id="bank", bank_name="銀行", title="活動",
             merchant="商店", categories=["網購"], start_date="2026-08-01",
@@ -213,8 +213,8 @@ class RegistrationWindowTests(unittest.TestCase):
             )],
         )
         _promotion_invariants(promotion)
-        self.assertTrue(promotion.needs_review)
-        self.assertIn("晚於活動期間", promotion.review_message)
+        self.assertFalse(promotion.needs_review)
+        self.assertNotIn("晚於活動期間", promotion.review_message)
 
     def test_marks_missing_registration_time_and_period_for_review(self) -> None:
         promotion = Promotion(

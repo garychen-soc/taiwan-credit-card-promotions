@@ -2,8 +2,8 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const catalog = require("../docs/assets/catalog-state.js");
 
-test("registration is the lightweight default view", () => {
-  assert.equal(catalog.read("").filter, "registration");
+test("global search opens the full catalog", () => {
+  assert.equal(catalog.read("").filter, "all");
   assert.equal(catalog.search({ filter: "registration", page: 1 }), "?filter=registration");
 });
 
@@ -17,9 +17,9 @@ test("fixed pagination never appends more than 50 activities", () => {
   assert.equal(last.items.length, 13);
 });
 
-test("today tomorrow and review views stay unpaginated", () => {
+test("today and tomorrow views stay unpaginated", () => {
   const values = Array.from({ length: 75 }, (_, index) => index);
-  for (const filter of ["today", "tomorrow", "review"]) {
+  for (const filter of ["today", "tomorrow"]) {
     const result = catalog.paginate(values, filter, 2);
     assert.equal(result.paginated, false);
     assert.equal(result.items.length, 75);

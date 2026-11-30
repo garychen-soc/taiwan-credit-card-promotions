@@ -23,5 +23,13 @@
     };
   }
 
-  return { deriveSourceHealth };
+  function registrationCoverageText(item) {
+    if (item.registration_required_count) {
+      return `登錄時點 ${item.registration_time_confirmed_count}/${item.registration_required_count}（${item.registration_time_coverage_percent}%）`;
+    }
+    // Absence of a detected requirement cannot prove registration is waived.
+    return "未確認需登錄方案，請查個別條款";
+  }
+
+  return { deriveSourceHealth, registrationCoverageText };
 });
