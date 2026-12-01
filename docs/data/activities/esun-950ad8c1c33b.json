@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-950ad8c1c33b",
   "bank_id": "esun",
   "title": "東森購物12月網購活動｜活動一 雙12全月優惠活動，最高享1,700元回饋",
@@ -46,6 +46,27 @@
     },
     "registration_actions": [],
     "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 250,
+        "conditions": "累積分期滿6,000元，享250點玉山e point回饋，1點＝1元",
+        "unit": "points",
+        "evidence_id": "e307d22c82359db691fe8a8a"
+      },
+      {
+        "kind": "amount",
+        "value": 700,
+        "conditions": "累積分期滿12,000元，享700點玉山e point回饋，1點＝1元",
+        "unit": "points",
+        "evidence_id": "ff7a5f3384e06e6ba8d3062c"
+      },
+      {
+        "kind": "amount",
+        "value": 1700,
+        "conditions": "累積分期滿25,000元，享1,700點玉山e point回饋，1點＝1元",
+        "unit": "points",
+        "evidence_id": "d057f6d9c168e1cc6bd25e08"
+      },
       {
         "kind": "amount",
         "value": 1700,
@@ -147,19 +168,22 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "e307d22c82359db691fe8a8a"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "ff7a5f3384e06e6ba8d3062c"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "d057f6d9c168e1cc6bd25e08"
       },

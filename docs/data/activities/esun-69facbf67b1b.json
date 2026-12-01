@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-69facbf67b1b",
   "bank_id": "esun",
   "title": "Yahoo購物中心12月網購活動｜活動二 年末全月優惠活動",
@@ -45,6 +45,20 @@
     },
     "registration_actions": [],
     "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 280,
+        "conditions": "單筆滿5,000元以上，享280點玉山e point，1點＝1元",
+        "unit": "points",
+        "evidence_id": "86e9ec4271a60cc2c0766ba5"
+      },
+      {
+        "kind": "amount",
+        "value": 850,
+        "conditions": "單筆分期滿12,000元以上，享850點玉山e point，1點＝1元",
+        "unit": "points",
+        "evidence_id": "20ad87af94bcc617f49ca1f3"
+      },
       {
         "kind": "percent",
         "value": 3.0,
@@ -140,13 +154,15 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "86e9ec4271a60cc2c0766ba5"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "20ad87af94bcc617f49ca1f3"
       },

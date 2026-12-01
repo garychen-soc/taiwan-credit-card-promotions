@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-fa31a66f5901",
   "bank_id": "esun",
   "title": "IKEA",
@@ -48,7 +48,15 @@
       "evidence_id": "2e0ed497d4b171e844367cb3"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1300,
+        "conditions": "刷玉山信用卡分期 最高享1,300點玉山e point",
+        "unit": "points",
+        "evidence_id": "312c83cd90df177f78a9524e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -82,7 +90,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "reward"
         ],
         "evidence_id": "312c83cd90df177f78a9524e"
       }

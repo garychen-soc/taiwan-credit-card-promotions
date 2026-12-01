@@ -1,0 +1,116 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-02T05:06:24+08:00",
+  "activity_id": "obank-46062f1c56fc",
+  "bank_id": "obank",
+  "title": "🌈王道彩虹成真．點亮生活！最高10%現金回饋及享專屬禮遇",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/2026062507",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "活動期間：2026/07/01~2026/12/31 活動對象：王道銀行彩虹認同卡/王道銀行簽帳金融卡持卡人 活動內容：用美食點亮生活！活動期間持王道指定卡片，即可解鎖雙重專屬優惠： 【活動一】彩虹卡友專屬．成真咖啡享最高10%現金回饋。 【活動二】王道卡友專屬．指定彩虹飯系列，招待「單層舒芙蕾」一份。 活動詳情>>",
+  "terms_sections": {
+    "period": "活動期間：2026/07/01~2026/12/31 活動對象：王道銀行彩虹認同卡/王道銀行簽帳金融卡持卡人",
+    "offer": "活動內容：用美食點亮生活！活動期間持王道指定卡片，即可解鎖雙重專屬優惠： 【活動一】彩虹卡友專屬．成真咖啡享最高10%現金回饋。 【活動二】王道卡友專屬．指定彩虹飯系列，招待「單層舒芙蕾」一份。 活動詳情>>"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-46062f1c56fc",
+    "campaign_id": "obank-46062f1c56fc",
+    "bank_id": "obank",
+    "title": "🌈王道彩虹成真．點亮生活！最高10%現金回饋及享專屬禮遇",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/2026062507",
+      "text_hash": "03282f7bf86a0cdc2fd46aa130288d92cfa35e7af58971a0dcdb0af2c3fbef08",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026062507",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026062507",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "245159f9e59633821324bc7d9fb7b031d0c805e88cb7bb7b94e70c2d29a50dda",
+        "fetched_at": "2026-12-01T15:49:31.041329+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動期間：2026/07/01~2026/12/31 活動對象：王道銀行彩虹認同卡/王道銀行簽帳金融卡持卡人 活動內容：用美食點亮生活！活動期間持王道指定卡片，即可解鎖雙重專屬優惠： 【活動一】彩虹卡友專屬．成真咖啡享最高10%現金回饋。 【活動二】王道卡友專屬．指定彩虹飯系列，招待「單層舒芙蕾」一份。 活動詳情>>",
+        "evidence_id": "ab1c4969ebeaa6730bbaded3"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ab1c4969ebeaa6730bbaded3",
+        "field": "eligibility",
+        "document_hash": "03282f7bf86a0cdc2fd46aa130288d92cfa35e7af58971a0dcdb0af2c3fbef08",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026062507",
+        "start": 0,
+        "end": 159,
+        "quote": "活動期間：2026/07/01~2026/12/31 活動對象：王道銀行彩虹認同卡/王道銀行簽帳金融卡持卡人 活動內容：用美食點亮生活！活動期間持王道指定卡片，即可解鎖雙重專屬優惠： 【活動一】彩虹卡友專屬．成真咖啡享最高10%現金回饋。 【活動二】王道卡友專屬．指定彩虹飯系列，招待「單層舒芙蕾」一份。 活動詳情>>"
+      },
+      {
+        "id": "d9f7794f7dd69757d4557076",
+        "field": "offer_condition",
+        "document_hash": "03282f7bf86a0cdc2fd46aa130288d92cfa35e7af58971a0dcdb0af2c3fbef08",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026062507",
+        "start": 0,
+        "end": 118,
+        "quote": "活動期間：2026/07/01~2026/12/31 活動對象：王道銀行彩虹認同卡/王道銀行簽帳金融卡持卡人 活動內容：用美食點亮生活！活動期間持王道指定卡片，即可解鎖雙重專屬優惠： 【活動一】彩虹卡友專屬．成真咖啡享最高10%現金回饋"
+      }
+    ],
+    "issues": [
+      "ambiguous_offer_scope",
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "period_scope"
+        ],
+        "evidence_id": "d9f7794f7dd69757d4557076"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026062507",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026062507",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "245159f9e59633821324bc7d9fb7b031d0c805e88cb7bb7b94e70c2d29a50dda",
+    "fetched_at": "2026-12-01T15:49:31.041329+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

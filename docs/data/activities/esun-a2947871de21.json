@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-a2947871de21",
   "bank_id": "esun",
   "title": "Gogoro",
@@ -47,7 +47,15 @@
       "evidence_id": "8aee88dce72ac0d43506f2dc"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1600,
+        "conditions": "實體門市購車刷卡滿額登錄最高享1,600點玉山e point回饋",
+        "unit": "points",
+        "evidence_id": "bb1531a34b422de124c0328a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -64,12 +72,28 @@
         "start": 40,
         "end": 64,
         "quote": "活動期間：2026/11/1~2027/3/31"
+      },
+      {
+        "id": "bb1531a34b422de124c0328a",
+        "field": "offer_condition",
+        "document_hash": "80a665e135bda5cde59a3d8ba315207f968dc6c482af9c05ef0c0e2c251bbd38",
+        "url": "https://event.esunbank.com.tw/credit/credit-card-activity/index.html",
+        "start": 7,
+        "end": 39,
+        "quote": "實體門市購車刷卡滿額登錄最高享1,600點玉山e point回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "bb1531a34b422de124c0328a"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [

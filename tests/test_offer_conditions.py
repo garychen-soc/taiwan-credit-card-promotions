@@ -47,3 +47,10 @@ class OfferConditionTests(unittest.TestCase):
         classify_source_terms(row)
         self.assertEqual(row["offer_v2"]["reward_rules"], [])
         self.assertEqual(set(row["verification"]["benefit_types"]), {"gift", "installment", "lottery"})
+
+    def test_issuer_cash_table_distinguishes_threshold_reward_and_quota(self):
+        row = self.activity("活動門檻\n回饋刷卡金\n限量回饋名額\n單筆分期滿6,000元\n180元\n400份\n單筆分期滿12,000元\n360元\n注意事項", bank="ubot")
+        enrich_conditions(row)
+        self.assertEqual(row["max_reward_amount_twd"], 360)
+        self.assertEqual([r["value"] for r in row["offer_v2"]["reward_rules"]], [180, 360])
+        self.assertIn("回饋刷卡金", row["offer_v2"]["evidence"][-1]["quote"])

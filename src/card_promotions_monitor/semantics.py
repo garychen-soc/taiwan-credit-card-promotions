@@ -67,6 +67,9 @@ def reward_claims(text: str) -> list[dict]:
     for match in re.finditer(r"(?:單筆|累積)[^\n。]{0,40}(?:滿|達)[^\n。]{1,24}\n([\d,]+)\s*(元刷卡金|點小樹點)", text):
         claims.append({"kind":"amount","value":int(match[1].replace(",","")),"start":match.start(1),
                        "end":match.end(),"quote":match[1]+match[2],"context":match[0]})
+    for block, _, number, start in issuer_cash_tiers(text):
+        claims.append({"kind":"amount", "value":int(number.replace(",", "")), "start":start,
+                       "end":start + len(number), "quote":number, "context":block})
     unique = {(item["kind"], item["start"], item["end"]): item for item in claims}
     return list(unique.values())
 
@@ -87,3 +90,18 @@ def reward_unit(claim: dict) -> str:
         if re.search(pattern, text, re.I):
             return unit
     return "points" if re.search(r"點|mo幣|mo點|蝦幣|P幣|POINT", text, re.I) else "TWD"
+
+def issuer_cash_tiers(raw, bank_id=None):
+    """Retain table headers, thresholds, rewards and quotas in one literal proof."""
+    schemas = {
+        "first": (r"回饋門檻\n回饋金額\n(?:20\d\d年)?每季名額", r"單筆分期滿[\d,]+元\n([\d,]+)元\n[\d,]+名"),
+        "ubot": (r"活動門檻\n回饋刷卡金\n限量回饋名額", r"單筆分期滿[\d,]+元\n([\d,]+)元(?:\n[\d,]+份)?"),
+        "megabank": (r"單月累積消費\n回饋刷卡金\n每月名額", r"NT\$[\d,]+\s*萬\nNT\$([\d,]+)\n[\d,]+\s*名"),
+    }
+    for issuer, (header, tier) in schemas.items():
+        if bank_id is not None and bank_id != issuer:
+            continue
+        for block in re.finditer(header + "\n(?:" + tier + "(?:\n|$))+", raw):
+            text = block.group().rstrip()
+            for match in re.finditer(tier, text):
+                yield text, match.group(), match[1], block.start() + match.start(1)

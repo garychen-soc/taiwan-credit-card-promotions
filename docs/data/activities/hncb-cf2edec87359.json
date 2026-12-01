@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "hncb-cf2edec87359",
   "bank_id": "hncb",
   "title": "電子票證任你選~搭配華南卡享好康",
@@ -57,6 +57,13 @@
         "conditions": "(當期新增一般消費達NT$1,000以上且使用電子帳單，當期自動加值紅利2倍回饋，若同時持有紅黑卡，當期紅黑卡消費各達NT$1,000以上且使用電子帳單，當期自動加值享5倍紅利回饋(原2倍+3倍額外加碼回饋)，3倍額外回饋上限1,000點",
         "unit": "points",
         "evidence_id": "ea0b6dd00417f15c2025ae51"
+      },
+      {
+        "kind": "amount",
+        "value": 1,
+        "conditions": "(自動加值每25元享1點紅利點數回饋，回饋無上限)",
+        "unit": "points",
+        "evidence_id": "61ca293c2b6252058b0f890c"
       }
     ],
     "offer_period": {
@@ -212,7 +219,8 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "reward"
         ],
         "evidence_id": "61ca293c2b6252058b0f890c"
       }

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-a618f4fcc559",
   "bank_id": "esun",
   "title": "蝦皮購物12 月網購活動｜活動三 12.12生日慶_高額購物優惠，最高享5,000元回饋",
@@ -44,7 +44,15 @@
       "evidence_id": "791cdeed2ef3830284d8c919"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 3000,
+        "conditions": "單筆分期滿40,000元享3,000點玉山e point，1點＝1元",
+        "unit": "points",
+        "evidence_id": "5e9643f3ef050a03c12c6870"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-09",
@@ -121,7 +129,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "5e9643f3ef050a03c12c6870"
       },

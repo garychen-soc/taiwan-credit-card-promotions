@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-ae32fde5f874",
   "bank_id": "esun",
   "title": "momo購物12月網購活動｜活動三 雙12高額購物加碼，最高享5,875元回饋",
@@ -45,7 +45,15 @@
       "evidence_id": "2dc64d70ae73d5fd56777bf9"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 3500,
+        "conditions": "單筆分期滿45,000元以上，享3,500點玉山e point，1點＝1元",
+        "unit": "points",
+        "evidence_id": "db04f8edce89f1a6dd9d1f1f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-09",
@@ -122,7 +130,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "db04f8edce89f1a6dd9d1f1f"
       },

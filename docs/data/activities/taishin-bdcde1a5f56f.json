@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "taishin-bdcde1a5f56f",
   "bank_id": "taishin",
   "title": "永旺夢樂城享500日圓折扣券",
@@ -64,6 +64,15 @@
         "start": 17,
         "end": 40,
         "quote": "活動期間：2026/4/1-2027/3/31"
+      },
+      {
+        "id": "77ba2a61e57cc1a015b7f5b3",
+        "field": "offer_condition",
+        "document_hash": "a231f281f7e3dd98122fdf2e943ce862d0f47d6d4df0ce900f075734570ddb39",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 41,
+        "end": 88,
+        "quote": "在永旺夢樂城指定活動櫃檯，出示台新JCB信用卡及會員專屬優惠券，享500日圓折扣券或一份小禮品"
       }
     ],
     "issues": [
@@ -74,7 +83,14 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
       "content_hash": "346db4c447fd2e7ce3215968c50cf422555187301a43c244c6c37c2cec99858b"
     },
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "77ba2a61e57cc1a015b7f5b3"
+      }
+    ]
   },
   "source_links": [
     {

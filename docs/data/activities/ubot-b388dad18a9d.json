@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:07:02+08:00",
   "activity_id": "ubot-b388dad18a9d",
   "bank_id": "ubot",
   "title": "大全聯",
@@ -45,7 +45,22 @@
       "evidence_id": "5db8de0c7edb9e35c74094cb"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 180,
+        "unit": "TWD",
+        "conditions": "單筆分期滿6,000元\n180元\n400份",
+        "evidence_id": "4f108d548bcae92e3a325ead"
+      },
+      {
+        "kind": "amount",
+        "value": 360,
+        "unit": "TWD",
+        "conditions": "單筆分期滿12,000元\n360元",
+        "evidence_id": "4f108d548bcae92e3a325ead"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-30",
@@ -182,6 +197,15 @@
         "start": 1183,
         "end": 1292,
         "quote": "凡於活動期間前後信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、信用卡到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用之情形，聯邦銀行得撤銷其兌獎或回饋資格"
+      },
+      {
+        "id": "4f108d548bcae92e3a325ead",
+        "field": "offer_condition",
+        "document_hash": "0a2589ddc6cefedeed75bd1fa9b6dd7fb113603b258957d1b4ea98ad30c8579e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261030megapxmart/index.htm",
+        "start": 79,
+        "end": 136,
+        "quote": "活動門檻\n回饋刷卡金\n限量回饋名額\n單筆分期滿6,000元\n180元\n400份\n單筆分期滿12,000元\n360元"
       }
     ],
     "issues": [
@@ -236,6 +260,13 @@
           "card"
         ],
         "evidence_id": "d3ce48b64c9bd3064f81a81d"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "4f108d548bcae92e3a325ead"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-8e8f64cfa830",
   "bank_id": "esun",
   "title": "PChome線上購物12月網購活動｜活動二 雙12高額購物優惠，最高享5,000元回饋",
@@ -44,7 +44,15 @@
       "evidence_id": "7f03028a3f59764bf4a8ee07"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 3000,
+        "conditions": "單筆分期滿38,000元享3,000點玉山e point，1點＝1元",
+        "unit": "points",
+        "evidence_id": "55c3279f7af74a2f997bc765"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-09",
@@ -112,7 +120,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "55c3279f7af74a2f997bc765"
       }

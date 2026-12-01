@@ -9,7 +9,7 @@ from html import unescape
 from urllib.parse import parse_qs, urldefrag, urlsplit
 
 from .html_tools import parse_page
-from .semantics import reward_claims, reward_unit
+from .semantics import issuer_cash_tiers, reward_claims, reward_unit
 
 FIELD_PATTERNS = {
     "card": re.compile(r"活動卡別|排除卡別|指定卡片|指定卡別|全卡友|信用卡正卡持卡人|限正卡|正、附卡|適用卡別|指定卡別|活動對象|適用對象|(?:持|刷|限以|使用|綁定|限)[^。；]{0,22}(?:信用卡|聯名卡|金融卡|Visa卡|御璽卡|世界卡|CUBE卡|J卡)"),
@@ -20,7 +20,7 @@ FIELD_PATTERNS = {
 }
 NON_BENEFIT = re.compile(r"例如|舉例|試算|範例|假設|抽獎|抽出|有機會|中獎|抽[中送]|利率|保額|旅平險|違約|手續費|最低應繳|折抵上限|團費.{0,8}以上")
 STOP = re.compile(r"優惠總覽與更多服務|你可能也喜歡|推薦其他活動|其他推薦活動|謹慎理財|循環信用利率")
-REWARD = re.compile(r"(?:贈(?:環保綠點|紅利點數)\s*[\d,]+點|[\d,.]+\s*(?:[%％]\s*)?(?:全點|mo幣|mo點|P幣|蝦幣)(?:回饋)?|刷卡金\s*(?:NT\$)?\s*[\d,]+|(?:NT\$)?\s*[\d,]+\s*(?:元)?\s*刷卡金)|(?:回饋|刷卡金|LINE POINTS|紅利點|現金回饋).{0,12}\d[\d,.]*(?:[%％]|元|點)|\d[\d,.]*\s*(?:[%％]|元|點)\s*(?:現金|刷卡金|回饋|LINE POINTS|OPENPOINT|小樹點)|(?:贈|送)\s*(?:新臺幣|NT\$)?[\d,]+(?:元刷卡金|點)" , re.I)
+REWARD = re.compile(r"(?:贈(?:環保綠點|紅利點數)\s*[\d,]+點|[\d,.]+\s*(?:[%％]\s*)?(?:全點|mo幣|mo點|P幣|蝦幣)(?:回饋)?|刷卡金\s*(?:NT\$)?\s*[\d,]+|(?:NT\$)?\s*[\d,]+\s*(?:元)?\s*刷卡金)|(?:回饋|刷卡金|LINE POINTS|紅利點|現金回饋).{0,12}\d[\d,.]*(?:[%％]|元|點)|\d[\d,.]*\s*(?:[%％]|元|點)\s*(?:現金|刷卡金|回饋|LINE POINTS|OPENPOINT|小樹點)|(?:贈|送|享)\s*(?:新臺幣|NT\$)?[\d,]+(?:元刷卡金|點(?:玉山e point|小樹點)?)" , re.I)
 
 
 def bind_ctbc(rows):
@@ -270,6 +270,15 @@ def enrich_conditions(item):
         for c in claims:
             rules.append({"kind":c["kind"],"value":c["value"],"conditions":line,
                           "unit":reward_unit(c),"evidence_id":proof["id"]})
+    if fields["scope"] == "supported" and not extraction.get("review", {}).get("suppress_reward"):
+        for block, tier, number, _ in issuer_cash_tiers(raw, item["bank_id"]):
+            amount = int(number.replace(",", ""))
+            proof = evidence(raw, block, "offer_condition", item["source_url"])
+            if proof["id"] not in {row["evidence_id"] for row in rows}:
+                offer["evidence"].append(proof)
+                rows.append({"fields":["threshold","reward"], "evidence_id":proof["id"]})
+            rules.append({"kind":"amount", "value":amount, "unit":"TWD",
+                          "conditions":tier, "evidence_id":proof["id"]})
     offer["condition_clauses"] = rows
     if fields["reward"] != "supported" and rules:
         # A single sentence mixing units cannot establish a comparable amount.
@@ -288,6 +297,8 @@ def enrich_conditions(item):
         # Present the actual condition rather than adding rates from different tiers.
         best = next((r for r in rules if r["kind"]=="percent" and r["value"]==percent),rules[0])
         item["reward_label"] = best["conditions"] if len(best["conditions"])<=180 else "依各級距（展開查看回饋數值與條件）"
+        if best["kind"] == "amount" and best["conditions"].count("\n") and "刷卡金" not in best["conditions"]:
+            item["reward_label"] = "刷卡金依級距，最高 NT$" + format(item["max_reward_amount_twd"] or 0, ",") if best["unit"] == "TWD" else item["reward_label"]
         if item["summary"].startswith("回饋資格、門檻及上限待核對"):
             item["summary"] = best["conditions"]
         item["high_return"] = bool((item["max_reward_amount_twd"] or 0)>=500 or (percent or 0)>=10 and fields["reward_rate_unit"]=="cash_equivalent")
@@ -363,9 +374,9 @@ def match_source_title(item):
 
 NONCASH = {
     "lottery": re.compile(r"(?:可|享|獲得|參加|參與|即可|還能|再|登錄|消費|滿額|刷卡|有機會)抽(?:獎|中|出|取|得|送|[0-9萬千百萬元刷旅機住])|抽獎(?:機會|資格)|(?:每月|每週|將|隨機)抽出"),
-    "installment": re.compile(r"(?:分期.{0,13}(?:零利率|0\s*[%％]?\s*利率|免息)|(?:[0-9０-９]+期|分[0-9０-９]+期).{0,7}(?:零利率|0\s*[%％]?\s*利率|免息))"),
-    "voucher": re.compile(r"(?:領|送|贈|享|獲得|兌換|現折|回饋).{0,26}(?:優惠券|即享券|抵用券|折價券|禮券|購物金|折抵金)"),
-    "gift": re.compile(r"(?:贈|送|換領)(?:送|得)?(?:[「【『][^」】』]{2,45}[」】』]|[^，。；]{2,38}(?:乙|一|1)(?:份|組|只|個|盒|杯|瓶|件|包|張|支))|(?:贈|送)[^，。；]{1,16}(?:行李箱|保溫杯|旅行組|便當盒|炸雞年糕|咖啡乙杯)"),
+    "installment": re.compile(r"(?:分期.{0,18}(?:優惠利率|零利率|0\s*[%％]?\s*利率|免息)|(?:[0-9０-９]+期|分[0-9０-９]+期).{0,7}(?:零利率|0\s*[%％]?\s*利率|免息))"),
+    "voucher": re.compile(r"(?:領|送|贈|享|獲得|兌換|現折|回饋).{0,26}(?:優惠券|即享券|抵用券|折價券|禮券|購物金|折抵金|數位券)"),
+    "gift": re.compile(r"(?:贈|送|換領|享)(?:送|得)?[^，。；]{2,38}(?:乙|一|1)(?:份|組|只|個|盒|杯|瓶|件|包|支)|(?:贈|送)[^，。；]{1,16}(?:行李箱|行李束帶|摺疊購物車|保溫杯|旅行組|便當盒|炸雞年糕|咖啡乙杯|收納袋)"),
 }
 NEGATIVE = re.compile(r"總費用年百分率|試算|範例|舉例|例如|不得要求|無法兌換|不可兌換|不予贈送|不享|恕不|不適用.{0,12}(?:分期|抽獎|贈品)|贈品.{0,8}(?:寄送|寄出|發放|圖示|更換|保固)")
 TIMING = re.compile(r"(?:登錄|登記|報名)(?:時間|期間|日期)|(?:開始|開放|完成)(?:活動)?登錄|(?:免|無須|無需|毋須)登錄")
@@ -388,7 +399,7 @@ def classify_source_terms(item):
             labels = [k for k,pattern in NONCASH.items() if pattern.search(line)] if not NEGATIVE.search(line) else []
             if reviewed_kind in {"voucher", "lottery"}:
                 labels = [k for k in labels if k not in NONCASH or k == reviewed_kind]
-            if "voucher" in labels or "lottery" in labels or re.search(r"刷卡金|紅利點|現金回饋",line):
+            if "voucher" in labels or "lottery" in labels or re.search(r"刷卡金|紅利點|現金回饋|數位券|折價券|抵用券|贈點|e point|[%％]回饋|分期0利率",line,re.I):
                 labels = [k for k in labels if k != "gift"]
             if v["spend_period"] == "unknown" and SPENDING.search(line) and DATE_CLUE.search(line):
                 labels.append("period_scope")

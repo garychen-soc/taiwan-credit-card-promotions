@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-5785cd191083",
   "bank_id": "esun",
   "title": "秋楓冬雪漫遊趣",
@@ -121,6 +121,41 @@
       }
     ],
     "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "✦累積滿3萬元享500點玉山e point",
+        "unit": "points",
+        "evidence_id": "4251612570134fbe2e80da24"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "✦累積滿5萬元享1,000點玉山e point",
+        "unit": "points",
+        "evidence_id": "d556f78d3459c1d8676083a8"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "✦累積滿9萬元享2,000點玉山e point",
+        "unit": "points",
+        "evidence_id": "83a1a757a9ef5130205c0d9a"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "2.滿額禮：每歸戶擇優領取1份回饋 ，最高上限享2,000點玉山e point，符合活動資格的顧客將於2027/2/25起回饋",
+        "unit": "points",
+        "evidence_id": "627db03a6f84a4e02b0d8e4d"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "滿額禮-每歸戶擇優領取1份回饋，最高上限享2,000點玉山e point，符合活動資格的顧客將於2027/2/25起回饋",
+        "unit": "points",
+        "evidence_id": "1755764fb639922d9397f846"
+      },
       {
         "kind": "percent",
         "value": 4.5,
@@ -396,19 +431,22 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "4251612570134fbe2e80da24"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "d556f78d3459c1d8676083a8"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "83a1a757a9ef5130205c0d9a"
       },
@@ -421,7 +459,8 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "reward"
         ],
         "evidence_id": "627db03a6f84a4e02b0d8e4d"
       },
@@ -439,7 +478,8 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "reward"
         ],
         "evidence_id": "1755764fb639922d9397f846"
       },

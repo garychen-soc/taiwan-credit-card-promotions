@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-bae1697ef531",
   "bank_id": "esun",
   "title": "玉山信用卡 綠能充電享優惠",
@@ -121,6 +121,13 @@
       }
     ],
     "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "當月使用玉山信用卡至指定充電站支付充電消費累積滿1,000元 (含) 以上，並登錄活動，享50點玉山e point回饋！",
+        "unit": "points",
+        "evidence_id": "1bf4968fa151e7a01b40a717"
+      },
       {
         "kind": "amount",
         "value": 50,
@@ -266,7 +273,8 @@
       {
         "fields": [
           "card",
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "1bf4968fa151e7a01b40a717"
       },

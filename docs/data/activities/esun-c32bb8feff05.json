@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-c32bb8feff05",
   "bank_id": "esun",
   "title": "玉山信用卡∣台塑石油PAY｜新申辦專屬 首次申辦玉山Unicard滿額享200點玉山e point回饋",
@@ -49,7 +49,22 @@
       "evidence_id": "9263c30452d3f23da7889a3a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "【新申辦專屬】首次申辦玉山Unicard滿額享200點玉山e point回饋",
+        "unit": "points",
+        "evidence_id": "922b8a1242039e01f19edd5a"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "活動期間內透過台塑石油專屬連結首次申辦玉山Unicard正卡，不分新舊戶，於核卡後30天內持該卡綁定台塑石油PAY於台亞、福懋、台塑石油加油站內新增加油消費累積滿999元，享200點玉山e point回饋",
+        "unit": "points",
+        "evidence_id": "3a0067e213dec36776143a09"
+      }
+    ],
     "offer_period": {
       "kind": "application",
       "start": "2026-10-01",
@@ -92,6 +107,15 @@
         "quote": "須於活動期間透過台塑石油專屬連結首次申辦玉山Unicard正卡且核卡成功，不分新舊戶，於核卡後30天內持該卡綁定台塑石油PAY於台亞、福懋、台塑石油加油站內新增新增加油消費累積滿999元，始符合回饋資格，每歸戶限回饋1次，回饋上限200點"
       },
       {
+        "id": "922b8a1242039e01f19edd5a",
+        "field": "offer_condition",
+        "document_hash": "a14e3b367f62c36567f404f1b2c1c90cc14575ca03a17e1a8980a2f758e1b301",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7034",
+        "start": 0,
+        "end": 38,
+        "quote": "【新申辦專屬】首次申辦玉山Unicard滿額享200點玉山e point回饋"
+      },
+      {
         "id": "3a0067e213dec36776143a09",
         "field": "offer_condition",
         "document_hash": "a14e3b367f62c36567f404f1b2c1c90cc14575ca03a17e1a8980a2f758e1b301",
@@ -112,7 +136,14 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "reward"
+        ],
+        "evidence_id": "922b8a1242039e01f19edd5a"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
         ],
         "evidence_id": "3a0067e213dec36776143a09"
       }

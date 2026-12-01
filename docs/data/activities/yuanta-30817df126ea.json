@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "yuanta-30817df126ea",
   "bank_id": "yuanta",
   "title": "《學費》分期優惠",
@@ -78,6 +78,15 @@
         "start": 51,
         "end": 60,
         "quote": "指定卡別：\n全卡友"
+      },
+      {
+        "id": "1040824a86c02800df74e874",
+        "field": "offer_condition",
+        "document_hash": "88c177a7501eb9c9f714b27b5947691df44d7ae478b1b7f5091ee84c3ae906a9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6721b0b69100000141e8",
+        "start": 67,
+        "end": 129,
+        "quote": "活動期間不分公、私立學校刷元大信用卡繳學費，繳完學費後於下方「指定通路」申請分期，享優惠利率2.88%起，最高可分到30期！"
       }
     ],
     "issues": [
@@ -89,6 +98,12 @@
           "card"
         ],
         "evidence_id": "2ab059f9d807f8355cc5a40c"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "1040824a86c02800df74e874"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-b94999c5e51f",
   "bank_id": "esun",
   "title": "玉山信用卡綁定全支付",
@@ -44,6 +44,13 @@
     },
     "registration_actions": [],
     "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 88,
+        "conditions": "玉山信用卡首次綁定全支付，不限通路消費或全聯APP儲值 (儲值金)，首筆金額滿388元，享88點全點回饋！",
+        "unit": "points",
+        "evidence_id": "eeef95d0b1c4fe0ef93aa043"
+      },
       {
         "kind": "amount",
         "value": 88,
@@ -107,6 +114,15 @@
         "quote": "玉山信用卡綁定全支付，於全聯及大全聯以外通路消費，不限金額，筆筆最高享3%全點回饋！(每全支付會員每週回饋上限30點)"
       },
       {
+        "id": "eeef95d0b1c4fe0ef93aa043",
+        "field": "offer_condition",
+        "document_hash": "7456cef71648283880c35fd7af2b2dc4e65d0bfd65929b0b510573dcc42bebcd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5100",
+        "start": 1269,
+        "end": 1322,
+        "quote": "玉山信用卡首次綁定全支付，不限通路消費或全聯APP儲值 (儲值金)，首筆金額滿388元，享88點全點回饋！"
+      },
+      {
         "id": "ba096d57c9909b4a65c8563a",
         "field": "offer_condition",
         "document_hash": "7456cef71648283880c35fd7af2b2dc4e65d0bfd65929b0b510573dcc42bebcd",
@@ -138,6 +154,12 @@
       "offer_conditions_unconfirmed"
     ],
     "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "eeef95d0b1c4fe0ef93aa043"
+      },
       {
         "fields": [
           "cap",

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-7419013da33e",
   "bank_id": "esun",
   "title": "酷澎Coupang 12月網購活動｜活動二 年末狂歡購物節！分期滿額享1,600點回饋",
@@ -78,6 +78,13 @@
         "conditions": "【活動二】年末狂歡購物節！分期滿額享1,600點回饋",
         "unit": "points",
         "evidence_id": "b80586f9100258d13d3229cb"
+      },
+      {
+        "kind": "amount",
+        "value": 1600,
+        "conditions": "活動期間內刷玉山信用卡單筆分期滿38,000元享1,600點玉山e point回饋",
+        "unit": "points",
+        "evidence_id": "b8924e0d2b0df7f09cc1b0b6"
       },
       {
         "kind": "amount",
@@ -177,7 +184,8 @@
       {
         "fields": [
           "card",
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "b8924e0d2b0df7f09cc1b0b6"
       },

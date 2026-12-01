@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:07:02+08:00",
   "activity_id": "first-bf3854f160e2",
   "bank_id": "first",
   "title": "電信通路分期滿額贈-肯驛國際Apple Rewards Store",
@@ -36,7 +36,36 @@
       "evidence_id": "3aa7223dd1962c58c4a8fa69"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "unit": "TWD",
+        "conditions": "單筆分期滿16,000元\n500元\n150名",
+        "evidence_id": "68bb4a2744deb728bf717d78"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "unit": "TWD",
+        "conditions": "單筆分期滿30,000元\n1,000元\n80名",
+        "evidence_id": "68bb4a2744deb728bf717d78"
+      },
+      {
+        "kind": "amount",
+        "value": 1800,
+        "unit": "TWD",
+        "conditions": "單筆分期滿50,000元\n1,800元\n50名",
+        "evidence_id": "68bb4a2744deb728bf717d78"
+      },
+      {
+        "kind": "amount",
+        "value": 3000,
+        "unit": "TWD",
+        "conditions": "單筆分期滿80,000元\n3,000元\n30名",
+        "evidence_id": "68bb4a2744deb728bf717d78"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -174,6 +203,15 @@
         "quote": "本活動以第一銀行信用卡會員於上述直營通路之新增消費為準，不含其設立於百貨公司、大賣場之專櫃通路等交易"
       },
       {
+        "id": "68bb4a2744deb728bf717d78",
+        "field": "offer_condition",
+        "document_hash": "b72011b0a1cb469dcf6f3c73e7eff8acd3c40a74e7862f46f3d9d2a1dfe0540d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700013377",
+        "start": 159,
+        "end": 268,
+        "quote": "回饋門檻\n回饋金額\n每季名額\n單筆分期滿16,000元\n500元\n150名\n單筆分期滿30,000元\n1,000元\n80名\n單筆分期滿50,000元\n1,800元\n50名\n單筆分期滿80,000元\n3,000元\n30名"
+      },
+      {
         "id": "c3bad50e27c7f6afeec0ad5d",
         "field": "offer_condition",
         "document_hash": "b72011b0a1cb469dcf6f3c73e7eff8acd3c40a74e7862f46f3d9d2a1dfe0540d",
@@ -240,6 +278,13 @@
           "channel"
         ],
         "evidence_id": "bc16f79b02f5ef275f542b50"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "68bb4a2744deb728bf717d78"
       },
       {
         "fields": [

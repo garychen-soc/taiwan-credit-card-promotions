@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:08:20+08:00",
   "activity_id": "taishin-0d2242fc5d54",
   "bank_id": "taishin",
   "title": "餐飲多一盤、享最高18.3%優惠",
@@ -396,6 +396,15 @@
         "quote": "－雞湯桑：贈「直火燒雞腿」乙份(價值39元)"
       },
       {
+        "id": "db3038fb77849fcf54ab3d48",
+        "field": "offer_condition",
+        "document_hash": "8c4eb97561efbee90291cfa6bdc1c23971d3987c43c41b28184dec9e35f2149d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20230313141741890",
+        "start": 1325,
+        "end": 1349,
+        "quote": "－麵屋一燈：享「招牌綜合叉燒」乙份(價值59元)"
+      },
+      {
         "id": "174cb844629b44706e97b334",
         "field": "offer_condition",
         "document_hash": "8c4eb97561efbee90291cfa6bdc1c23971d3987c43c41b28184dec9e35f2149d",
@@ -430,6 +439,15 @@
         "start": 2471,
         "end": 2504,
         "quote": "平日(週一至週四) 領券即享指定品牌，滿額現折150元！👉點我領券"
+      },
+      {
+        "id": "20640e32df9d28804ceeef5a",
+        "field": "offer_condition",
+        "document_hash": "8c4eb97561efbee90291cfa6bdc1c23971d3987c43c41b28184dec9e35f2149d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20230313141741890",
+        "start": 3149,
+        "end": 3225,
+        "quote": "－foodpanda pandapro 一個月免費試用，2026/11/1-2027/3/31透過【台新卡友專屬連結】，綁定台新卡支付即享免費試用一個月"
       },
       {
         "id": "655fd82acdb1c4c7a3158729",
@@ -495,7 +513,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "gift"
         ],
         "evidence_id": "15490b29a988f49dc0346a35"
       },
@@ -521,8 +540,7 @@
       },
       {
         "fields": [
-          "threshold",
-          "gift"
+          "threshold"
         ],
         "evidence_id": "b1769e4eddbbeaeee965f75d"
       },
@@ -665,6 +683,12 @@
         "fields": [
           "gift"
         ],
+        "evidence_id": "db3038fb77849fcf54ab3d48"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
         "evidence_id": "174cb844629b44706e97b334"
       },
       {
@@ -684,6 +708,12 @@
           "discount"
         ],
         "evidence_id": "b1ddd417d5d4763e17b815b1"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "20640e32df9d28804ceeef5a"
       },
       {
         "fields": [

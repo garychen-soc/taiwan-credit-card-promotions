@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:06:24+08:00",
   "activity_id": "esun-d37589a63809",
   "bank_id": "esun",
   "title": "蝦皮購物12 月網購活動｜活動五 蝦皮狂購日 最高享3,450元回饋",
@@ -45,6 +45,20 @@
     },
     "registration_actions": [],
     "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 800,
+        "conditions": "單筆分期滿15,000元享800點玉山e point，1點＝1元",
+        "unit": "points",
+        "evidence_id": "8b92f73b69a5aa7dffb111d0"
+      },
+      {
+        "kind": "amount",
+        "value": 1800,
+        "conditions": "單筆分期滿30,000元享1,800點玉山e point，1點＝1元",
+        "unit": "points",
+        "evidence_id": "4f6cfa90129e29af1ec40726"
+      },
       {
         "kind": "amount",
         "value": 1800,
@@ -179,13 +193,15 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "8b92f73b69a5aa7dffb111d0"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "4f6cfa90129e29af1ec40726"
       },

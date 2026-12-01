@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T23:57:13+08:00",
+  "generated_at": "2026-12-02T05:07:02+08:00",
   "activity_id": "megabank-83ea55f34316",
   "bank_id": "megabank",
   "title": "精選旅行社滿額回饋NT$5,000",
@@ -45,7 +45,36 @@
       "evidence_id": "ed5102352329937e994a65e0"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "unit": "TWD",
+        "conditions": "NT$2 萬\nNT$300\n300 名",
+        "evidence_id": "a955359331aa2e178d30311f"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "unit": "TWD",
+        "conditions": "NT$6 萬\nNT$1,000\n80 名",
+        "evidence_id": "a955359331aa2e178d30311f"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "unit": "TWD",
+        "conditions": "NT$12 萬\nNT$2,000\n50 名",
+        "evidence_id": "a955359331aa2e178d30311f"
+      },
+      {
+        "kind": "amount",
+        "value": 5000,
+        "unit": "TWD",
+        "conditions": "NT$25 萬\nNT$5,000\n20 名",
+        "evidence_id": "a955359331aa2e178d30311f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -145,6 +174,15 @@
         "start": 1239,
         "end": 1311,
         "quote": "持卡人於本活動期間內至刷卡金贈送時須為正常繳款之有效卡，如獲回饋資格之正、附卡有停卡、延滯繳款或違反本行信用卡契約等情事者，將喪失本活動回饋資格"
+      },
+      {
+        "id": "a955359331aa2e178d30311f",
+        "field": "offer_condition",
+        "document_hash": "f9b015d6c74b72a75451ad7bed97565d4d105cbbc4b7b824a01d13fe650e2fe1",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4travel",
+        "start": 157,
+        "end": 259,
+        "quote": "單月累積消費\n回饋刷卡金\n每月名額\nNT$2 萬\nNT$300\n300 名\nNT$6 萬\nNT$1,000\n80 名\nNT$12 萬\nNT$2,000\n50 名\nNT$25 萬\nNT$5,000\n20 名"
       }
     ],
     "issues": [
@@ -193,6 +231,13 @@
           "card"
         ],
         "evidence_id": "1e5f238683f664ffbe30cdd6"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "a955359331aa2e178d30311f"
       }
     ]
   },
