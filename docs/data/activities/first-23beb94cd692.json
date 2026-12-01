@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-23beb94cd692",
   "bank_id": "first",
   "title": "美妝通路滿額享回饋-躍獅藥局",
@@ -43,7 +43,22 @@
       "evidence_id": "6d62c980364115d09e3e613a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 88,
+        "conditions": "實體門市單筆滿1,000元贈88元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "4685e946762fa63d0c20170d"
+      },
+      {
+        "kind": "amount",
+        "value": 88,
+        "conditions": "於躍獅藥局全台實體門市刷卡單筆滿1,000元贈88元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "8e402adae927c4bbbc2d8638"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -98,11 +113,106 @@
         "start": 42,
         "end": 62,
         "quote": "實體門市單筆滿1,000元贈88元刷卡金"
+      },
+      {
+        "id": "4685e946762fa63d0c20170d",
+        "field": "offer_condition",
+        "document_hash": "69490a69e01ef326cd7c5908ff67bea1b8577a0efdc5644e6fd2b44af7f2c522",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+        "start": 42,
+        "end": 62,
+        "quote": "實體門市單筆滿1,000元贈88元刷卡金"
+      },
+      {
+        "id": "8e402adae927c4bbbc2d8638",
+        "field": "offer_condition",
+        "document_hash": "69490a69e01ef326cd7c5908ff67bea1b8577a0efdc5644e6fd2b44af7f2c522",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+        "start": 63,
+        "end": 92,
+        "quote": "於躍獅藥局全台實體門市刷卡單筆滿1,000元贈88元刷卡金"
+      },
+      {
+        "id": "2b8bc514534c052f7d52b3f7",
+        "field": "offer_condition",
+        "document_hash": "69490a69e01ef326cd7c5908ff67bea1b8577a0efdc5644e6fd2b44af7f2c522",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+        "start": 233,
+        "end": 292,
+        "quote": "本活動優惠僅適用於台灣地區躍獅藥局實體門市(排除百貨門市及量販門市)，活動以消費日為準，分期交易金額以該筆分期總額計算"
+      },
+      {
+        "id": "1335701ccfd63aa66eaf99a0",
+        "field": "offer_condition",
+        "document_hash": "69490a69e01ef326cd7c5908ff67bea1b8577a0efdc5644e6fd2b44af7f2c522",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+        "start": 318,
+        "end": 522,
+        "quote": "且計入【美妝通路滿額享回饋】活動特店交易(即本活動特店：大樹藥局、杏一、日藥本舖、佳瑪百貨、躍獅藥局、小三美日、三友藥妝全台實體門市及雅集團指定品牌之官方購物網站(蘭蔻LANCOME/契爾氏Kiehl´s/植村秀/HR赫蓮娜/亞曼尼ARMANI BEAUTY/YSL Beauty/VALENTINO BEAUTY/TAKAMI)，每月交易金額一併計算)，每戶每月八特店擇優回饋一次，八特店每月最高回饋88元"
+      },
+      {
+        "id": "f92006e51999c821c78f0bdf",
+        "field": "offer_condition",
+        "document_hash": "69490a69e01ef326cd7c5908ff67bea1b8577a0efdc5644e6fd2b44af7f2c522",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+        "start": 614,
+        "end": 695,
+        "quote": "本活動獲贈之刷卡金預計於消費後次月底前統一撥入正卡持卡人之信用卡帳戶中，持卡人不得要求將刷卡金折換現金或轉讓予他人，逾期6個月未折抵刷卡消費則本行有權將刷卡金收回"
+      },
+      {
+        "id": "fede6a088b3e3bb4f14832ca",
+        "field": "offer_condition",
+        "document_hash": "69490a69e01ef326cd7c5908ff67bea1b8577a0efdc5644e6fd2b44af7f2c522",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+        "start": 697,
+        "end": 795,
+        "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "4685e946762fa63d0c20170d"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "8e402adae927c4bbbc2d8638"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2b8bc514534c052f7d52b3f7"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "1335701ccfd63aa66eaf99a0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f92006e51999c821c78f0bdf"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fede6a088b3e3bb4f14832ca"
+      }
     ]
   },
   "source_links": [

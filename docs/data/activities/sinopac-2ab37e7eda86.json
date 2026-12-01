@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-2ab37e7eda86",
   "bank_id": "sinopac",
   "title": "生日之旅！海外餐廳消費加碼10%，再享旅遊專屬優惠碼!",
@@ -55,7 +55,15 @@
       "evidence_id": "46bf2917f2cb1793493c4416"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "三、活動內容：生日當月於海外實體餐廳刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)並完成登錄，享10%回饋(回饋上限新台幣300元)",
+        "unit": "percent",
+        "evidence_id": "3f78db174165ec557ed1b600"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -166,11 +174,91 @@
         "start": 81,
         "end": 150,
         "quote": "三、活動內容：生日當月於海外實體餐廳刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)並完成登錄，享10%回饋(回饋上限新台幣300元)"
+      },
+      {
+        "id": "57eb9121998913fbbde4dc47",
+        "field": "offer_condition",
+        "document_hash": "9a2a261dbfcf7c411602ce7687933612e69b90117da3da052a354a3e605c1e74",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 56,
+        "end": 80,
+        "quote": "二、活動對象：永豐信用卡持卡人且為當月生日壽星者"
+      },
+      {
+        "id": "3f78db174165ec557ed1b600",
+        "field": "offer_condition",
+        "document_hash": "9a2a261dbfcf7c411602ce7687933612e69b90117da3da052a354a3e605c1e74",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 81,
+        "end": 150,
+        "quote": "三、活動內容：生日當月於海外實體餐廳刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)並完成登錄，享10%回饋(回饋上限新台幣300元)"
+      },
+      {
+        "id": "892e57548829161abb101abd",
+        "field": "offer_condition",
+        "document_hash": "9a2a261dbfcf7c411602ce7687933612e69b90117da3da052a354a3e605c1e74",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 748,
+        "end": 798,
+        "quote": "活動消費以正附卡合併計算，以正卡人生日月為準，正卡人當月壽星之正附卡合併消費回饋上限共新臺幣300元"
+      },
+      {
+        "id": "ecde798e436b0467dcc2d8a6",
+        "field": "offer_condition",
+        "document_hash": "9a2a261dbfcf7c411602ce7687933612e69b90117da3da052a354a3e605c1e74",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 799,
+        "end": 816,
+        "quote": "回饋以新臺幣回饋至持卡人信用卡帳上"
+      },
+      {
+        "id": "7424f15a5c462669ae59da17",
+        "field": "offer_condition",
+        "document_hash": "9a2a261dbfcf7c411602ce7687933612e69b90117da3da052a354a3e605c1e74",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 1574,
+        "end": 1684,
+        "quote": "本優惠限於活動期間內於易遊網APP預訂並以永豐銀行信用卡刷付訂單全額費用方可享有，若以易遊網門市刷卡消費、傳真刷卡單或Apple Pay、Google Pay、LINE Pay等相關綁定行動載具(APP) 支付恕無法參加"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_without_local_evidence"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "57eb9121998913fbbde4dc47"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "3f78db174165ec557ed1b600"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "892e57548829161abb101abd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ecde798e436b0467dcc2d8a6"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "7424f15a5c462669ae59da17"
+      }
     ]
   },
   "source_links": [

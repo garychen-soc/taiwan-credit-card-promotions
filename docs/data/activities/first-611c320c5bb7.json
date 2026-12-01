@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-611c320c5bb7",
   "bank_id": "first",
-  "title": "活動二",
+  "title": "學費滿額贈｜活動二",
   "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
   "registration_text": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)。 參加本活動之持卡人於活動期間僅需登錄一次。",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "first-611c320c5bb7",
     "campaign_id": "first-a70b25005771",
     "bank_id": "first",
-    "title": "活動二",
+    "title": "學費滿額贈｜活動二",
     "product_kind": "credit_card",
     "source": {
       "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
@@ -47,7 +47,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)",
+        "unit": "percent",
+        "evidence_id": "6254c8563fae54104447468d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -64,11 +72,50 @@
         "start": 6,
         "end": 76,
         "quote": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)"
+      },
+      {
+        "id": "6254c8563fae54104447468d",
+        "field": "offer_condition",
+        "document_hash": "2bbffeef6f518db4f9484ff1901b01e7712f6faf70eb01fb30e3e0a6453b53eb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+        "start": 6,
+        "end": 76,
+        "quote": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)"
+      },
+      {
+        "id": "6278a7f3a62ddc292511f80e",
+        "field": "offer_condition",
+        "document_hash": "2bbffeef6f518db4f9484ff1901b01e7712f6faf70eb01fb30e3e0a6453b53eb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+        "start": 205,
+        "end": 280,
+        "quote": "信用卡繳付學雜費申請主要是提供申請人繳付學雜費方式之選擇，若申請人已申請助學貸款或已使用其他學雜費繳付方式，請勿再使用信用卡繳付學雜費以免造成重複繳款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "title_source": {
+      "quote": "學費滿額贈",
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+      "content_hash": "0a52a2901a25fab377b51bf2944e2f65e0878f158436e93ff473535b04d12f56"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "6254c8563fae54104447468d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6278a7f3a62ddc292511f80e"
+      }
     ]
   },
   "source_links": [

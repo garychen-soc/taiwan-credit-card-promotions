@@ -1,15 +1,15 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ctbc-bb4277234a33",
   "bank_id": "ctbc",
   "title": "IKEA",
   "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
   "registration_text": "",
   "registration_windows": [],
-  "terms_raw": "LINE Pay支付 IKEA享最高享LINE POINTS 4% 2026/10/1~2026/12/31 每週六/週日單筆滿額享回饋 限綁定卡片並使用LINE Pay支付 活動詳情",
+  "terms_raw": "IKEA\n2026/10/1~2026/12/31\n最高享LINE POINTS 4%\n每週六/週日單筆滿額享回饋",
   "terms_sections": {
-    "overview": "LINE Pay支付 IKEA享最高享LINE POINTS 4% 2026/10/1~2026/12/31 每週六/週日單筆滿額享回饋 限綁定卡片並使用LINE Pay支付 活動詳情"
+    "overview": "IKEA\n2026/10/1~2026/12/31\n最高享LINE POINTS 4%\n每週六/週日單筆滿額享回饋"
   },
   "offer_v2": {
     "schema_version": 2,
@@ -21,39 +21,117 @@
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
-      "text_hash": "2d4753a1f2a33d9fee4871a62ab636f28c691ab681c5739ac0d0ddf3b185e0d9",
+      "text_hash": "5bf1b6146ed907e5f2b09e3e29cfeab6b699459c39484b122319778dc36fec98",
       "listing_aliases": [],
       "document": {
         "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
         "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "d7479111e59e81d6fea5246e63fe2014805c17821116ae49fb6827aba9517b0f",
-        "fetched_at": "2026-11-30T16:19:56.544168+00:00"
+        "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+        "fetched_at": "2026-11-30T16:35:11.118205+00:00"
       },
       "listing": {},
-      "extraction": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+          "fetched_at": "2026-11-30T16:35:11.118205+00:00"
+        },
+        "text": "IKEA\n2026/10/1~2026/12/31\n最高享LINE POINTS 4%\n每週六/週日單筆滿額享回饋",
+        "card_title": "IKEA",
+        "period": "2026/10/1~2026/12/31",
+        "headline": "最高享LINE POINTS 4%",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/1~2026/12/31",
+          "reward_excerpts": [
+            "最高享LINE POINTS 4%"
+          ]
+        }
+      },
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "e5845ca8fa0ede3213c37bb1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "最高享LINE POINTS 4%",
+        "evidence_id": "bba3bb16b7eb750acda88dad",
+        "unit": "percent"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
-    "issues": [
-      "incomplete_terms_text",
-      "offer_conditions_unconfirmed"
+    "evidence": [
+      {
+        "id": "e5845ca8fa0ede3213c37bb1",
+        "field": "spend_period",
+        "document_hash": "5bf1b6146ed907e5f2b09e3e29cfeab6b699459c39484b122319778dc36fec98",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 5,
+        "end": 25,
+        "quote": "2026/10/1~2026/12/31"
+      },
+      {
+        "id": "bba3bb16b7eb750acda88dad",
+        "field": "reward",
+        "document_hash": "5bf1b6146ed907e5f2b09e3e29cfeab6b699459c39484b122319778dc36fec98",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 26,
+        "end": 43,
+        "quote": "最高享LINE POINTS 4%"
+      },
+      {
+        "id": "3913f6081bb14e60674b6f5e",
+        "field": "offer_condition",
+        "document_hash": "5bf1b6146ed907e5f2b09e3e29cfeab6b699459c39484b122319778dc36fec98",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 0,
+        "end": 4,
+        "quote": "IKEA"
+      },
+      {
+        "id": "4d61747f53d11ef0c3693a14",
+        "field": "offer_condition",
+        "document_hash": "5bf1b6146ed907e5f2b09e3e29cfeab6b699459c39484b122319778dc36fec98",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 26,
+        "end": 43,
+        "quote": "最高享LINE POINTS 4%"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3913f6081bb14e60674b6f5e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "4d61747f53d11ef0c3693a14"
+      }
     ]
   },
   "source_links": [
@@ -129,11 +207,33 @@
     "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "d7479111e59e81d6fea5246e63fe2014805c17821116ae49fb6827aba9517b0f",
-    "fetched_at": "2026-11-30T16:19:56.544168+00:00"
+    "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+    "fetched_at": "2026-11-30T16:35:11.118205+00:00"
   },
   "source_listing": {},
-  "source_extraction": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+      "fetched_at": "2026-11-30T16:35:11.118205+00:00"
+    },
+    "text": "IKEA\n2026/10/1~2026/12/31\n最高享LINE POINTS 4%\n每週六/週日單筆滿額享回饋",
+    "card_title": "IKEA",
+    "period": "2026/10/1~2026/12/31",
+    "headline": "最高享LINE POINTS 4%",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/1~2026/12/31",
+      "reward_excerpts": [
+        "最高享LINE POINTS 4%"
+      ]
+    }
+  },
   "source_aliases": [],
   "source_alternate_evidence": []
 }

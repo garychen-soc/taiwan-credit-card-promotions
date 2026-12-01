@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-ec196cc8bc99",
   "bank_id": "sinopac",
   "title": "AsiaYo平台 全球旅宿滿額折抵優惠",
@@ -90,10 +90,42 @@
         "start": 618,
         "end": 691,
         "quote": "本優惠折扣僅適用於完成線上刷卡付費，且非每一家旅宿皆適用，不適用旅宿請參閱AsiaYo 亞洲遊官方網頁。參與活動的旅宿名單若有異動，恕不另行通知。"
+      },
+      {
+        "id": "9bf4d9b0e550ee974f58e170",
+        "field": "offer_condition",
+        "document_hash": "b6e031eb3725d1904d9e92341d824804b21f6ebc638775bb86beddbc874a9e71",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 332,
+        "end": 371,
+        "quote": "折扣碼僅限於AsiaYo 亞洲遊指定旅宿，以 AsiaYo 亞洲遊官網開放為主"
+      },
+      {
+        "id": "f8a6b0fb08b2ecc1f3b22df7",
+        "field": "offer_condition",
+        "document_hash": "b6e031eb3725d1904d9e92341d824804b21f6ebc638775bb86beddbc874a9e71",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 461,
+        "end": 541,
+        "quote": "優惠代碼適用於2026年1月1日起至2026年12月31日的訂房交易，入住時間不限，全永豐卡(含簽帳金融卡)活動僅適用於AsiaYo APP及指定旅宿之訂房房費"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "9bf4d9b0e550ee974f58e170"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f8a6b0fb08b2ecc1f3b22df7"
+      }
     ]
   },
   "source_links": [

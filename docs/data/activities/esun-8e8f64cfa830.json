@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-8e8f64cfa830",
   "bank_id": "esun",
   "title": "PChome線上購物12月網購活動｜活動二 雙12高額購物優惠，最高享5,000元回饋",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "verification": "supported",
+      "evidence_id": "7f03028a3f59764bf4a8ee07"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -64,6 +64,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "7f03028a3f59764bf4a8ee07",
+        "field": "spend_period",
+        "document_hash": "6a5c80693c18a848c7b773e07dba683f4f9cb059c7a6a18846121d62ad39dfc0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 32,
+        "end": 52,
+        "quote": "2026/12/9~2026/12/13"
+      },
       {
         "id": "657be708b4b1023aa68dc785",
         "field": "eligibility",
@@ -81,10 +90,27 @@
         "start": 464,
         "end": 486,
         "quote": "※ 簽帳金融卡、公司卡及採購卡等，恕不適用。"
+      },
+      {
+        "id": "55c3279f7af74a2f997bc765",
+        "field": "offer_condition",
+        "document_hash": "6a5c80693c18a848c7b773e07dba683f4f9cb059c7a6a18846121d62ad39dfc0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 53,
+        "end": 87,
+        "quote": "單筆分期滿38,000元享3,000點玉山e point，1點＝1元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "55c3279f7af74a2f997bc765"
+      }
     ]
   },
   "source_links": [

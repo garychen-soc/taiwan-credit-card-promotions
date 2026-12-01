@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-fd5c8925473c",
   "bank_id": "taishin",
   "title": "高鐵臺鐵 享最高3.3%，天天刷Richart卡！",
@@ -45,7 +45,22 @@
       "evidence_id": "513c03df386b1a42d39d206f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "◎ 高鐵臺鐵 最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "8681940bdbd8cd05c94e2491"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "※若選擇其他權益方案，將依一般消費0.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "9366d797e30b95dfd841fe96"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -62,10 +77,87 @@
         "start": 231,
         "end": 257,
         "quote": "活動期間\n2026-07-01~2027-12-31"
+      },
+      {
+        "id": "8681940bdbd8cd05c94e2491",
+        "field": "offer_condition",
+        "document_hash": "470479321d9da16d37955ebda9c5afe09236de8cac56110e58be25d1a1a342a7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230190143055",
+        "start": 263,
+        "end": 279,
+        "quote": "◎ 高鐵臺鐵 最高3.3%回饋！"
+      },
+      {
+        "id": "c000b89e8f7d562df9f0eb82",
+        "field": "offer_condition",
+        "document_hash": "470479321d9da16d37955ebda9c5afe09236de8cac56110e58be25d1a1a342a7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230190143055",
+        "start": 280,
+        "end": 337,
+        "quote": "刷台新Richart卡，於「高鐵」、「臺鐵」購票，切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "9366d797e30b95dfd841fe96",
+        "field": "offer_condition",
+        "document_hash": "470479321d9da16d37955ebda9c5afe09236de8cac56110e58be25d1a1a342a7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230190143055",
+        "start": 349,
+        "end": 374,
+        "quote": "※若選擇其他權益方案，將依一般消費0.3%回饋計算"
+      },
+      {
+        "id": "5384c876c6b595f8e0a0d4d7",
+        "field": "offer_condition",
+        "document_hash": "470479321d9da16d37955ebda9c5afe09236de8cac56110e58be25d1a1a342a7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230190143055",
+        "start": 375,
+        "end": 443,
+        "quote": "※限使用實體信用卡(含線上輸入卡號)、台新Pay、Apple Pay、Google 錢包或Samsung Pay綁定消費，享加碼回饋資格"
+      },
+      {
+        "id": "376e4860c3c5909cb5b1eba7",
+        "field": "offer_condition",
+        "document_hash": "470479321d9da16d37955ebda9c5afe09236de8cac56110e58be25d1a1a342a7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230190143055",
+        "start": 497,
+        "end": 554,
+        "quote": "2026/1/1-2026/12/31高鐵購票，刷指定台新信用卡，享NT$450/張信用卡專案優惠價，限量商務升等"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8681940bdbd8cd05c94e2491"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c000b89e8f7d562df9f0eb82"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9366d797e30b95dfd841fe96"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5384c876c6b595f8e0a0d4d7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "376e4860c3c5909cb5b1eba7"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-3f94353e1d77",
   "bank_id": "sinopac",
   "title": "雄獅旅遊 分期買團體行程，滿額最高折2,000元",
@@ -136,11 +136,74 @@
         "start": 81,
         "end": 133,
         "quote": "三、活動內容：雄獅旅遊指定長線團體行程消費刷永豐信用卡且單筆分期滿10萬現折2,000元(限量100份)"
+      },
+      {
+        "id": "a03b2b390a41e954f6cf1d3d",
+        "field": "offer_condition",
+        "document_hash": "694c278f54232c94499cb44fc28323bdd87de1c7048dfd8fa0a1047609884dd9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 65,
+        "end": 80,
+        "quote": "二、活動對象：永豐信用卡持卡人"
+      },
+      {
+        "id": "0d47305b0e7776e074fbff32",
+        "field": "offer_condition",
+        "document_hash": "694c278f54232c94499cb44fc28323bdd87de1c7048dfd8fa0a1047609884dd9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 81,
+        "end": 133,
+        "quote": "三、活動內容：雄獅旅遊指定長線團體行程消費刷永豐信用卡且單筆分期滿10萬現折2,000元(限量100份)"
+      },
+      {
+        "id": "6b15c9a7a1369a420d0dde36",
+        "field": "offer_condition",
+        "document_hash": "694c278f54232c94499cb44fc28323bdd87de1c7048dfd8fa0a1047609884dd9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 171,
+        "end": 215,
+        "quote": "請於訂購前主動告知雄獅業務人員使用「永豐信用卡優惠」，無法事後追溯，線上直接下單恕不適用"
+      },
+      {
+        "id": "9c8937b9fd9efc30fb213138",
+        "field": "offer_condition",
+        "document_hash": "694c278f54232c94499cb44fc28323bdd87de1c7048dfd8fa0a1047609884dd9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 558,
+        "end": 591,
+        "quote": "活動期間折扣名額數量有限，額滿即止，額滿與否以雄獅旅遊官網公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a03b2b390a41e954f6cf1d3d"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "0d47305b0e7776e074fbff32"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6b15c9a7a1369a420d0dde36"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "9c8937b9fd9efc30fb213138"
+      }
     ]
   },
   "source_links": [

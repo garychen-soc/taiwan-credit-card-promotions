@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-a3f92fbe8b0b",
   "bank_id": "kgi",
   "title": "Trip.com刷凱基Visa卡 優惠拿到手軟",
@@ -60,11 +60,74 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "623ba9d85fa4468f45bfab62",
+        "field": "offer_condition",
+        "document_hash": "3563f3c1d263baf42d8b8580af61b90761deb555af255b0b8dd534e17fe8ede5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tripcomvisa-a",
+        "start": 15,
+        "end": 31,
+        "quote": "Trip.com刷凱基Visa卡"
+      },
+      {
+        "id": "76a7523265cb9dbd33957c28",
+        "field": "offer_condition",
+        "document_hash": "3563f3c1d263baf42d8b8580af61b90761deb555af255b0b8dd534e17fe8ede5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tripcomvisa-a",
+        "start": 208,
+        "end": 250,
+        "quote": "於每月25日至30日月底救星活動期間，輸入優惠代碼並刷凱基Visa卡，享優惠雙重奏！"
+      },
+      {
+        "id": "0831ffc09189dae1af364764",
+        "field": "offer_condition",
+        "document_hash": "3563f3c1d263baf42d8b8580af61b90761deb555af255b0b8dd534e17fe8ede5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tripcomvisa-a",
+        "start": 374,
+        "end": 413,
+        "quote": "本活動須於付款頁面「輸入優惠代碼」，使用凱基Visa信用卡，並以新臺幣完成交易"
+      },
+      {
+        "id": "ec98192b5ea703d60e2585a5",
+        "field": "offer_condition",
+        "document_hash": "3563f3c1d263baf42d8b8580af61b90761deb555af255b0b8dd534e17fe8ede5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tripcomvisa-a",
+        "start": 583,
+        "end": 653,
+        "quote": "凱基銀行及Visa及Trip.com保留詮釋、裁決與終止本活動辦法之權利，其他未盡事宜將於凱基銀行、Visa及Trip.com官網公告後實施"
+      }
+    ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "623ba9d85fa4468f45bfab62"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "76a7523265cb9dbd33957c28"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0831ffc09189dae1af364764"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ec98192b5ea703d60e2585a5"
+      }
     ]
   },
   "source_links": [

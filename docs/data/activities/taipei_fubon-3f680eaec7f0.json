@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-3f680eaec7f0",
   "bank_id": "taipei_fubon",
   "title": "墾丁福華渡假飯店",
@@ -108,10 +108,118 @@
         "start": 659,
         "end": 860,
         "quote": "國定假日、連續假期及特殊節慶或檔期(元旦1/1、農曆春節2/14-2/22、二二八和平紀念日連假2/27-3/1、清明連假4/3-4/6、勞動節5/1-5/3、端午節6/19-6/21、中秋節和教師節9/25-9/28、雙十節10/9-10/11、臺灣光復節10/24-10/26、行憲紀念日12/24-12/27、跨年12/31)、飯店週年慶及美食節等促銷活動恕不適用。未標示之國定假日以假日為定義。"
+      },
+      {
+        "id": "b4c4afcce63e2e2510ee6f8c",
+        "field": "offer_condition",
+        "document_hash": "128941bfc791befcc439b0da7e68bd870e1ac05740460e0ac30ff74798855f65",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000148",
+        "start": 71,
+        "end": 88,
+        "quote": "住宿享最高4折、餐飲享最高9折優惠"
+      },
+      {
+        "id": "e08384ee7d67c08bca0dda14",
+        "field": "offer_condition",
+        "document_hash": "128941bfc791befcc439b0da7e68bd870e1ac05740460e0ac30ff74798855f65",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000148",
+        "start": 138,
+        "end": 163,
+        "quote": "淡季(11-03月)：享定價平日4折、一般假日5折"
+      },
+      {
+        "id": "815beb0970e7e93ec218e783",
+        "field": "offer_condition",
+        "document_hash": "128941bfc791befcc439b0da7e68bd870e1ac05740460e0ac30ff74798855f65",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000148",
+        "start": 165,
+        "end": 199,
+        "quote": "旺季(04-10月)：享定價平日4折+10%、一般假日75折+10%"
+      },
+      {
+        "id": "ec2a0c1b5ae02423c1bd4512",
+        "field": "offer_condition",
+        "document_hash": "128941bfc791befcc439b0da7e68bd870e1ac05740460e0ac30ff74798855f65",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000148",
+        "start": 201,
+        "end": 237,
+        "quote": "暑假(07-08月)：享定價週日至週五65折+10%、週六85折+10%"
+      },
+      {
+        "id": "444fb9376a64dd708f45b93a",
+        "field": "offer_condition",
+        "document_hash": "128941bfc791befcc439b0da7e68bd870e1ac05740460e0ac30ff74798855f65",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000148",
+        "start": 239,
+        "end": 268,
+        "quote": "全年度大假日：享定價85折+10%、特殊假日95折+10%"
+      },
+      {
+        "id": "075d90da99a4574c4ba4fed1",
+        "field": "offer_condition",
+        "document_hash": "128941bfc791befcc439b0da7e68bd870e1ac05740460e0ac30ff74798855f65",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000148",
+        "start": 306,
+        "end": 332,
+        "quote": "餐飲優惠：麗香苑、蓬萊邨、七賢吧享週一到週五9折優惠"
+      },
+      {
+        "id": "a1af4826e08ce1255eb0a11b",
+        "field": "offer_condition",
+        "document_hash": "128941bfc791befcc439b0da7e68bd870e1ac05740460e0ac30ff74798855f65",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000148",
+        "start": 484,
+        "end": 545,
+        "quote": "本優惠僅限透過福華電話訂房之指定銀行信用卡卡友使用，不適用於網路訂房及透過其他通路訂房者，且需以指定銀行信用卡支付當次房帳"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b4c4afcce63e2e2510ee6f8c"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e08384ee7d67c08bca0dda14"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "815beb0970e7e93ec218e783"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ec2a0c1b5ae02423c1bd4512"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "444fb9376a64dd708f45b93a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "075d90da99a4574c4ba4fed1"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "a1af4826e08ce1255eb0a11b"
+      }
     ]
   },
   "source_links": [],

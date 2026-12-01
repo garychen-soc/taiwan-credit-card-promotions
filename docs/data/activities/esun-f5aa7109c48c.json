@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-f5aa7109c48c",
   "bank_id": "esun",
   "title": "三創生活",
@@ -114,10 +114,57 @@
         "start": 1253,
         "end": 1292,
         "quote": "單筆分期滿25,000元，贈「三創生活商品抵用券300元」1份(限量300份)"
+      },
+      {
+        "id": "95fdadef0c580351527beb50",
+        "field": "offer_condition",
+        "document_hash": "f263bec205bb134151e69239921e8e310849918d33d4d00a9a8a1d9158039aaa",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0022",
+        "start": 1253,
+        "end": 1292,
+        "quote": "單筆分期滿25,000元，贈「三創生活商品抵用券300元」1份(限量300份)"
+      },
+      {
+        "id": "3da3d9ca862e57d92280f2e4",
+        "field": "offer_condition",
+        "document_hash": "f263bec205bb134151e69239921e8e310849918d33d4d00a9a8a1d9158039aaa",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0022",
+        "start": 1294,
+        "end": 1333,
+        "quote": "單筆分期滿50,000元，贈「三創生活商品抵用券700元」1份(限量100份)"
+      },
+      {
+        "id": "baa13b5d825770ec65200bda",
+        "field": "offer_condition",
+        "document_hash": "f263bec205bb134151e69239921e8e310849918d33d4d00a9a8a1d9158039aaa",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0022",
+        "start": 1335,
+        "end": 1376,
+        "quote": "單筆分期滿100,000元，贈「三創生活商品抵用券1,500元」1份(限量20份)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "95fdadef0c580351527beb50"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3da3d9ca862e57d92280f2e4"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "baa13b5d825770ec65200bda"
+      }
     ]
   },
   "source_links": [

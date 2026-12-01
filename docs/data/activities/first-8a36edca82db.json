@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-8a36edca82db",
   "bank_id": "first",
   "title": "新戶數位帳戶加碼禮",
@@ -36,7 +36,15 @@
       "evidence_id": "f16613fb93c8b841daa5c248"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "新申辦iLEO數位帳戶之義享卡新戶，核卡後90天內不限金額任刷一筆(義享卡消費)，贈100元刷卡金，每戶限回饋乙次",
+        "unit": "TWD",
+        "evidence_id": "fc06cf46a5537d2044cb2637"
+      }
+    ],
     "offer_period": {
       "kind": "application",
       "start": "2026-07-01",
@@ -96,10 +104,89 @@
         "start": 670,
         "end": 745,
         "quote": "第一銀行擁有本活動最終解釋權及決定權，並對本活動之參加資格、回饋資格等，保留最後審核權及修正、暫停與終止本活動之權利，並於本行網站公告，無須事先通知。"
+      },
+      {
+        "id": "fc06cf46a5537d2044cb2637",
+        "field": "offer_condition",
+        "document_hash": "b277e05ac07b695c5489d9d2185416749ff59e67b9060de36dcff3e2310c198a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711912497",
+        "start": 86,
+        "end": 143,
+        "quote": "新申辦iLEO數位帳戶之義享卡新戶，核卡後90天內不限金額任刷一筆(義享卡消費)，贈100元刷卡金，每戶限回饋乙次"
+      },
+      {
+        "id": "03cad2c69b82fc8d3813ae6e",
+        "field": "offer_condition",
+        "document_hash": "b277e05ac07b695c5489d9d2185416749ff59e67b9060de36dcff3e2310c198a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711912497",
+        "start": 159,
+        "end": 244,
+        "quote": "新申辦iLEO數位帳戶之義享卡新戶成功綁定台灣PAY，核卡後90天內不限金額消費一筆(帳戶/金融卡扣款)，贈台灣Pay紅利點數500點(等值新臺幣50元)，每戶限回饋乙次"
+      },
+      {
+        "id": "677daa05661d0bbc33bb4e87",
+        "field": "offer_condition",
+        "document_hash": "b277e05ac07b695c5489d9d2185416749ff59e67b9060de36dcff3e2310c198a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711912497",
+        "start": 246,
+        "end": 297,
+        "quote": "註:新戶係指義享天地聯名卡核卡日前1年內未曾持有第一銀行任一張信用卡正卡，曾停卡後重新申辦不適用本活動"
+      },
+      {
+        "id": "cee87714d70c56eb3482d208",
+        "field": "offer_condition",
+        "document_hash": "b277e05ac07b695c5489d9d2185416749ff59e67b9060de36dcff3e2310c198a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711912497",
+        "start": 315,
+        "end": 358,
+        "quote": "符合刷卡金回饋資格之義享卡客戶，刷卡金將於符合回饋資格後2個月內回饋至義享卡信用卡帳戶"
+      },
+      {
+        "id": "e7175ce66f482cdf95c5e679",
+        "field": "offer_condition",
+        "document_hash": "b277e05ac07b695c5489d9d2185416749ff59e67b9060de36dcff3e2310c198a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711912497",
+        "start": 570,
+        "end": 668,
+        "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "fc06cf46a5537d2044cb2637"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "03cad2c69b82fc8d3813ae6e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "677daa05661d0bbc33bb4e87"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cee87714d70c56eb3482d208"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e7175ce66f482cdf95c5e679"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-1fae880e68ff",
   "bank_id": "esun",
   "title": "首次申辦玉山Unicard享8%回饋",
@@ -49,7 +49,22 @@
       "evidence_id": "26bde1c4879bf614b3e43717"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "【首次申辦玉山Unicard享8%回饋】",
+        "unit": "percent",
+        "evidence_id": "1a598430eee04cf10c278bd4"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "※ 歸戶回饋上限300點",
+        "unit": "points",
+        "evidence_id": "335641e5b42ffe8f7cb6cefc"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -104,10 +119,43 @@
         "start": 321,
         "end": 411,
         "quote": "須於活動期間透過華歌爾專屬連結首次申辦玉山Unicard正卡 (不分新舊戶) 且核卡成功，核卡後30天內持該卡至華歌爾刷卡消費享8%玉山e point回饋 (歸戶回饋上限300點)"
+      },
+      {
+        "id": "1a598430eee04cf10c278bd4",
+        "field": "offer_condition",
+        "document_hash": "c6af163f039a7cd027c57e62f45589907c9e37ad234927e85924570afbb6b285",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4005",
+        "start": 0,
+        "end": 20,
+        "quote": "【首次申辦玉山Unicard享8%回饋】"
+      },
+      {
+        "id": "335641e5b42ffe8f7cb6cefc",
+        "field": "offer_condition",
+        "document_hash": "c6af163f039a7cd027c57e62f45589907c9e37ad234927e85924570afbb6b285",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4005",
+        "start": 116,
+        "end": 128,
+        "quote": "※ 歸戶回饋上限300點"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1a598430eee04cf10c278bd4"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "335641e5b42ffe8f7cb6cefc"
+      }
     ]
   },
   "source_links": [

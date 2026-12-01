@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-30993e8bb3e3",
   "bank_id": "taishin",
   "title": "活動二、台新Richart卡，最高3.8%回饋",
@@ -49,7 +49,15 @@
       "evidence_id": "c93b826965ec1a9ff64aa149"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "活動二、台新Richart卡，最高3.8%回饋",
+        "unit": "percent",
+        "evidence_id": "8f30f853da9c5059c3ba4d32"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -81,10 +89,57 @@
         "start": 49,
         "end": 134,
         "quote": "活動內容：LINE Pay綁定台新Richart卡，於Blueseeds消費，並切換「Pay著刷」方案，享最高3.8%台新Point(信用卡)回饋，0利率分期交易不適用。"
+      },
+      {
+        "id": "8f30f853da9c5059c3ba4d32",
+        "field": "offer_condition",
+        "document_hash": "aa7840cfaf58f355a5d6bea5168e4007559ceb28fce1da240051d8bace2db4e7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260421180739333",
+        "start": 0,
+        "end": 23,
+        "quote": "活動二、台新Richart卡，最高3.8%回饋"
+      },
+      {
+        "id": "7ebd378f1d43211bdcfdc0f6",
+        "field": "offer_condition",
+        "document_hash": "aa7840cfaf58f355a5d6bea5168e4007559ceb28fce1da240051d8bace2db4e7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260421180739333",
+        "start": 170,
+        "end": 238,
+        "quote": "※LINE Pay券1.5%加碼：每戶每月上限500點，需完成台新銀行LINE官方帳號個人化服務綁定，始符合加碼回饋資格，綁定說明詳官網"
+      },
+      {
+        "id": "b33a7d2e396ac09a871d06ab",
+        "field": "offer_condition",
+        "document_hash": "aa7840cfaf58f355a5d6bea5168e4007559ceb28fce1da240051d8bace2db4e7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260421180739333",
+        "start": 240,
+        "end": 289,
+        "quote": "👉️2026/10/31前，新戶申辦且核卡30天內，累積消費滿2,000元，贈20吋前開式行李箱！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8f30f853da9c5059c3ba4d32"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7ebd378f1d43211bdcfdc0f6"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "b33a7d2e396ac09a871d06ab"
+      }
     ]
   },
   "source_links": [

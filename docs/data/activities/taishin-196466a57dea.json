@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-196466a57dea",
   "bank_id": "taishin",
   "title": "【刷台新Richart卡最高3.3%回饋】",
@@ -48,7 +48,43 @@
       "evidence_id": "d9a0c2a9538f90c4ce044847"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【刷台新Richart卡最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "0ed151427f1387a76e1580e2"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "切換「好饗刷」，指定飯店最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "afe7944f0c6b8594fb98888b"
+      },
+      {
+        "kind": "percent",
+        "value": 2.3,
+        "conditions": "切換「Pay著刷」，LINE Pay綁定支付最高2.3%回饋",
+        "unit": "percent",
+        "evidence_id": "ee2b4b4ee66a059da82c9277"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "切換「假日刷」，國內節假日最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "cd997f6d944067290dec591d"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "※若選擇其他權益方案，將依一般消費0.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "f14a66dd22c85b5baa7ac1fa"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2027-01-01",
@@ -108,10 +144,87 @@
         "start": 1066,
         "end": 1386,
         "quote": "飯店/餐廳優惠除特殊註明，平、假日均適用。惟不適用於國定假日、特殊節日及連續假期及其前夕(如：元旦假期 (1/1-1/3)、農曆春節 (2/4-2/10)、和平紀念日 (2/27-3/1)、兒童及清明連假 (4/3-4/6)、勞動連假 (4/30-5/2)、端午節 (6/9)、中秋節 (9/15)、教師節 (9/28)、國慶假期 (10/9-10/11)、臺灣光復假期 (10/23-10/25)、行憲紀念假期 (12/24-12/26)、跨年 (12/31)等、餐廳不定期包場、主題美食節、春酒尾牙等各別促銷專案活動期間)，部分餐廳於節慶前一週亦不適用。平假日定義、優惠適用範圍、特殊節日及其他不適用日期，請依各飯店/餐廳現場公告為準。"
+      },
+      {
+        "id": "0ed151427f1387a76e1580e2",
+        "field": "offer_condition",
+        "document_hash": "1817e19f031dcdec4f395dafa5867e81cbc467eae21c0251457b6cafdaa5c560",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261127134641795",
+        "start": 0,
+        "end": 21,
+        "quote": "【刷台新Richart卡最高3.3%回饋】"
+      },
+      {
+        "id": "afe7944f0c6b8594fb98888b",
+        "field": "offer_condition",
+        "document_hash": "1817e19f031dcdec4f395dafa5867e81cbc467eae21c0251457b6cafdaa5c560",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261127134641795",
+        "start": 52,
+        "end": 72,
+        "quote": "切換「好饗刷」，指定飯店最高3.3%回饋"
+      },
+      {
+        "id": "ee2b4b4ee66a059da82c9277",
+        "field": "offer_condition",
+        "document_hash": "1817e19f031dcdec4f395dafa5867e81cbc467eae21c0251457b6cafdaa5c560",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261127134641795",
+        "start": 73,
+        "end": 103,
+        "quote": "切換「Pay著刷」，LINE Pay綁定支付最高2.3%回饋"
+      },
+      {
+        "id": "cd997f6d944067290dec591d",
+        "field": "offer_condition",
+        "document_hash": "1817e19f031dcdec4f395dafa5867e81cbc467eae21c0251457b6cafdaa5c560",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261127134641795",
+        "start": 104,
+        "end": 123,
+        "quote": "切換「假日刷」，國內節假日最高2%回饋"
+      },
+      {
+        "id": "f14a66dd22c85b5baa7ac1fa",
+        "field": "offer_condition",
+        "document_hash": "1817e19f031dcdec4f395dafa5867e81cbc467eae21c0251457b6cafdaa5c560",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261127134641795",
+        "start": 124,
+        "end": 149,
+        "quote": "※若選擇其他權益方案，將依一般消費0.3%回饋計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0ed151427f1387a76e1580e2"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "afe7944f0c6b8594fb98888b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ee2b4b4ee66a059da82c9277"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "cd997f6d944067290dec591d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f14a66dd22c85b5baa7ac1fa"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-a1b66c5ffa5f",
   "bank_id": "esun",
   "title": "《維也納-柏林愛樂獨奏家合奏團》音樂會",
@@ -51,10 +51,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "497da8c777b728b0215bf734",
+        "field": "offer_condition",
+        "document_hash": "5aba41a7c7f0fc11b539742c3104503c45408707b02f15a4eb9c735551acb0dd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9042",
+        "start": 1257,
+        "end": 1277,
+        "quote": "▐ 玉山卡購買指定票區，享購票88折優惠"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "497da8c777b728b0215bf734"
+      }
     ]
   },
   "source_links": [

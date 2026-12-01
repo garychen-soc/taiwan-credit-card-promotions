@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-d68a2bd1d3a1",
   "bank_id": "esun",
   "title": "大地酒店",
@@ -209,10 +209,117 @@
         "start": 3322,
         "end": 3403,
         "quote": "獨立湯屋每間限2人使用，最多可加1位大人或2位小孩，超過6歲 (含) 以上每位需加收500元，湯屋每卡每日限訂2間，加人加價恕不適用優惠，正卡及附卡不可合併使用。"
+      },
+      {
+        "id": "c662c9cd54b2924411024e2e",
+        "field": "offer_condition",
+        "document_hash": "885ad603fbc49951ddbd840a53b18c08d82991453150db10dbb6c2cad60cf4a0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3104",
+        "start": 1300,
+        "end": 1348,
+        "quote": "大地酒店之喜歡廳 (西餐廳)、月兒彎彎涮涮鍋、奇岩一號，享餐價9折優惠 (原價10%服務費另計)"
+      },
+      {
+        "id": "d427ba96370fcc7116379938",
+        "field": "offer_condition",
+        "document_hash": "885ad603fbc49951ddbd840a53b18c08d82991453150db10dbb6c2cad60cf4a0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3104",
+        "start": 1369,
+        "end": 1395,
+        "quote": "大眾風呂、獨立湯屋淡季享85折優惠、旺季享95折優惠"
+      },
+      {
+        "id": "c8276bbf50b56325cb031b37",
+        "field": "offer_condition",
+        "document_hash": "885ad603fbc49951ddbd840a53b18c08d82991453150db10dbb6c2cad60cf4a0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3104",
+        "start": 1591,
+        "end": 1628,
+        "quote": "須透過大地酒店官網、電話訂房，並須以指定卡別支付全額款項，始可享此專案優惠"
+      },
+      {
+        "id": "770a9f7c4be53316d4e89d5a",
+        "field": "offer_condition",
+        "document_hash": "885ad603fbc49951ddbd840a53b18c08d82991453150db10dbb6c2cad60cf4a0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3104",
+        "start": 1972,
+        "end": 2012,
+        "quote": "持卡本人需為入住人之一，若持卡人持有2張 (含) 以上之指定卡別，恕無法同時使用"
+      },
+      {
+        "id": "5fc01cfe2218a432e38fecf1",
+        "field": "offer_condition",
+        "document_hash": "885ad603fbc49951ddbd840a53b18c08d82991453150db10dbb6c2cad60cf4a0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3104",
+        "start": 2461,
+        "end": 2506,
+        "quote": "享用此優惠，限指定卡別持卡人本人刷卡使用，須以刷付全額費用方可享有，恕不接受結帳後再提折扣"
+      },
+      {
+        "id": "8ac2e8c29281b50840d4762b",
+        "field": "offer_condition",
+        "document_hash": "885ad603fbc49951ddbd840a53b18c08d82991453150db10dbb6c2cad60cf4a0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3104",
+        "start": 2908,
+        "end": 2942,
+        "quote": "享用此優惠，須以指定卡別刷付全額費用方可享有，恕不接受結帳後再提折扣"
+      },
+      {
+        "id": "4e1c148f7152b031bc6d0815",
+        "field": "offer_condition",
+        "document_hash": "885ad603fbc49951ddbd840a53b18c08d82991453150db10dbb6c2cad60cf4a0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3104",
+        "start": 4036,
+        "end": 4144,
+        "quote": "指定卡別定義：玉山世界卡、玉山星宇航空聯名卡 (世界卡 / 世界之極卡)、南山人壽世界卡、玉山醫師尊榮無限卡、玉山牙醫師無限卡、玉山中醫師無限卡、玉山會計師無限卡、玉山建築師無限卡及玉山藥師無限卡、玉山漢神巨蛋無限卡"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "c662c9cd54b2924411024e2e"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d427ba96370fcc7116379938"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c8276bbf50b56325cb031b37"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "770a9f7c4be53316d4e89d5a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5fc01cfe2218a432e38fecf1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8ac2e8c29281b50840d4762b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4e1c148f7152b031bc6d0815"
+      }
     ]
   },
   "source_links": [

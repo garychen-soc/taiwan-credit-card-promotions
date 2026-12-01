@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "obank-586f01f47a9c",
   "bank_id": "obank",
   "title": "日本遊刷王道Visa卡 享全球精品名牌、機票住宿優惠折扣｜活動一 日本旅遊刷 Visa全球精品名牌享最高10%現金回饋 活動時間 :",
@@ -23,7 +23,14 @@
       "url": "https://www.o-bank.com/retail/event/event-announce/2026060803",
       "text_hash": "0ab043264666fd98dbeccf8b3b0690fdcdff59abcdc53acbfb85786685455d8e",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026060803",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026060803",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "5931dc2c8b148366a0f2e4344f37fe783d5faf57b1c7b993b29506a3f6b8a4a4",
+        "fetched_at": "2026-11-30T16:35:17.370296+00:00"
+      },
       "listing": {},
       "extraction": {
         "method": "text_context",
@@ -33,28 +40,78 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-27",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "805ef1fdb146f626b90437c8"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "【活動一】日本旅遊刷 Visa全球精品名牌享最高10%現金回饋 活動時間 : 2026/04/27至2026/12/31",
+        "unit": "percent",
+        "evidence_id": "e52b33bf38ec6f1f176fb39f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-27",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "805ef1fdb146f626b90437c8",
+        "field": "spend_period",
+        "document_hash": "0ab043264666fd98dbeccf8b3b0690fdcdff59abcdc53acbfb85786685455d8e",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026060803",
+        "start": 39,
+        "end": 60,
+        "quote": "2026/04/27至2026/12/31"
+      },
+      {
+        "id": "e52b33bf38ec6f1f176fb39f",
+        "field": "offer_condition",
+        "document_hash": "0ab043264666fd98dbeccf8b3b0690fdcdff59abcdc53acbfb85786685455d8e",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026060803",
+        "start": 0,
+        "end": 60,
+        "quote": "【活動一】日本旅遊刷 Visa全球精品名牌享最高10%現金回饋 活動時間 : 2026/04/27至2026/12/31"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e52b33bf38ec6f1f176fb39f"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "日本遊刷王道Visa卡 享全球精品名牌、機票住宿優惠折扣",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026060803",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026060803",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "5931dc2c8b148366a0f2e4344f37fe783d5faf57b1c7b993b29506a3f6b8a4a4",
+    "fetched_at": "2026-11-30T16:35:17.370296+00:00"
+  },
   "source_listing": {},
   "source_extraction": {
     "method": "text_context",

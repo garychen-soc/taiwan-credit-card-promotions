@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-1a6d80b5635f",
   "bank_id": "yuanta",
   "title": "衛武營國家藝術文化中心 刷元大信用卡購票享95折優惠",
@@ -99,10 +99,59 @@
         "start": 635,
         "end": 692,
         "quote": "1.本活動需以元大信用卡支付全額消費票券款項方可享有(VISA金融卡不適用)，恕不得與其他優惠合併使用或兌換現金。"
+      },
+      {
+        "id": "af1a1107514e6b0c939e93bc",
+        "field": "offer_condition",
+        "document_hash": "40dbac009a7511b08780b33f64f5022465b1a78de2da971ccb8c3682cc0bd5b6",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f23d5bdb50000028f41",
+        "start": 0,
+        "end": 26,
+        "quote": "衛武營國家藝術文化中心 刷元大信用卡購票享95折優惠"
+      },
+      {
+        "id": "d057f3671a588a4f49ef1090",
+        "field": "offer_condition",
+        "document_hash": "40dbac009a7511b08780b33f64f5022465b1a78de2da971ccb8c3682cc0bd5b6",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f23d5bdb50000028f41",
+        "start": 84,
+        "end": 150,
+        "quote": "持元大信用卡於OPENTIX兩廳院文化生活售票平台或實體售票現場購買「衛武營國家藝術文化中心」主辦之指定節目票券，享原票價95折優惠"
+      },
+      {
+        "id": "b62c897b6e35b6986491f768",
+        "field": "offer_condition",
+        "document_hash": "40dbac009a7511b08780b33f64f5022465b1a78de2da971ccb8c3682cc0bd5b6",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f23d5bdb50000028f41",
+        "start": 874,
+        "end": 888,
+        "quote": "持卡人不得因此拒付信用卡款項"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "af1a1107514e6b0c939e93bc"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "d057f3671a588a4f49ef1090"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b62c897b6e35b6986491f768"
+      }
     ]
   },
   "source_links": [

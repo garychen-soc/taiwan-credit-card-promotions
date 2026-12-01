@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-6721a7d67550",
   "bank_id": "esun",
   "title": "玉山Unicard｜U-POWER專屬活動｜玉山Unicard新卡專屬優惠 首次申辦充電消費最高享8%回饋",
@@ -48,7 +48,22 @@
       "evidence_id": "adf38f79b4c3098edcf7d242"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "【玉山Unicard新卡專屬優惠】首次申辦充電消費最高享8%回饋",
+        "unit": "percent",
+        "evidence_id": "5681a696c270e68db2a88475"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "(每歸戶回饋上限300點)",
+        "unit": "points",
+        "evidence_id": "9e372a111a67c36f5fafd5dd"
+      }
+    ],
     "offer_period": {
       "kind": "application",
       "start": "2026-09-01",
@@ -117,10 +132,43 @@
         "start": 649,
         "end": 698,
         "quote": "消費回饋玉山e point 1點=1元，採逐筆四捨五入計算至整數，若四捨五入後未滿1點將不列入回饋"
+      },
+      {
+        "id": "5681a696c270e68db2a88475",
+        "field": "offer_condition",
+        "document_hash": "0c55e0299b281f112ae86f9aadee88fe98fbc0e6f4e1c026565429d77f99d586",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7007",
+        "start": 0,
+        "end": 32,
+        "quote": "【玉山Unicard新卡專屬優惠】首次申辦充電消費最高享8%回饋"
+      },
+      {
+        "id": "9e372a111a67c36f5fafd5dd",
+        "field": "offer_condition",
+        "document_hash": "0c55e0299b281f112ae86f9aadee88fe98fbc0e6f4e1c026565429d77f99d586",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7007",
+        "start": 147,
+        "end": 160,
+        "quote": "(每歸戶回饋上限300點)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "5681a696c270e68db2a88475"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "9e372a111a67c36f5fafd5dd"
+      }
     ]
   },
   "source_links": [

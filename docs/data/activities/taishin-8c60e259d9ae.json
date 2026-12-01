@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-8c60e259d9ae",
   "bank_id": "taishin",
   "title": "陽明山天籟渡假酒店",
@@ -80,10 +80,57 @@
         "start": 32,
         "end": 42,
         "quote": "適用卡別：台新信用卡"
+      },
+      {
+        "id": "b907e46c4b7e1c24c328dc72",
+        "field": "offer_condition",
+        "document_hash": "1bacdf170f522d017885edab91b0e5f68ee16495270acc1d6c74f2a4a1364605",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 32,
+        "end": 42,
+        "quote": "適用卡別：台新信用卡"
+      },
+      {
+        "id": "737e73f2e3e7289c5b9628e3",
+        "field": "offer_condition",
+        "document_hash": "1bacdf170f522d017885edab91b0e5f68ee16495270acc1d6c74f2a4a1364605",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 43,
+        "end": 63,
+        "quote": "露天風呂 週一至週五平日5折、假日75折"
+      },
+      {
+        "id": "2f03fa4c5230cefb242a7860",
+        "field": "offer_condition",
+        "document_hash": "1bacdf170f522d017885edab91b0e5f68ee16495270acc1d6c74f2a4a1364605",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 64,
+        "end": 95,
+        "quote": "住房優惠 草山雙人房、和風雙人房平日入住5折；假日入住須加價，"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b907e46c4b7e1c24c328dc72"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "737e73f2e3e7289c5b9628e3"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2f03fa4c5230cefb242a7860"
+      }
     ]
   },
   "source_links": [

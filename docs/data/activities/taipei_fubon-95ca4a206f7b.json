@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-95ca4a206f7b",
   "bank_id": "taipei_fubon",
   "title": "DRUGELEVEN藥妝",
@@ -38,23 +38,65 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "9d4e4168cd5955a59c031258"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "9d4e4168cd5955a59c031258",
+        "field": "spend_period",
+        "document_hash": "ce71bd94bcc31c4e920856c5297d59232384198b19a25a6a0a9d6ea9c006aad2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000132",
+        "start": 98,
+        "end": 119,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "df205f94e2b348001820ad4c",
+        "field": "offer_condition",
+        "document_hash": "ce71bd94bcc31c4e920856c5297d59232384198b19a25a6a0a9d6ea9c006aad2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000132",
+        "start": 79,
+        "end": 97,
+        "quote": "至九州及沖繩門市刷富邦最高18%優惠"
+      },
+      {
+        "id": "4e3d21409286d9eee3516376",
+        "field": "offer_condition",
+        "document_hash": "ce71bd94bcc31c4e920856c5297d59232384198b19a25a6a0a9d6ea9c006aad2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000132",
+        "start": 516,
+        "end": 602,
+        "quote": "(4)以上優惠由DRUGELEVEN提供，限於日本九州及沖繩地區指定門市使用，優惠辦法請依DRUGELEVEN規定，特定商品或其他連鎖店鋪不得使用，請依現場公告或洽服務人員"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "df205f94e2b348001820ad4c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "4e3d21409286d9eee3516376"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c0ef0d831ee5",
   "bank_id": "taishin",
   "title": "【美味金大放送，領券即享滿額現抵優惠】",
@@ -80,10 +80,42 @@
         "start": 56,
         "end": 72,
         "quote": "適用卡別：台新信用卡／簽帳金融卡"
+      },
+      {
+        "id": "44cc4361113388bb392b6c50",
+        "field": "offer_condition",
+        "document_hash": "5d3d65cb667df8b277591ad9d1fc4eeac3f12b894714fc0dcc33f1c662f650ae",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260908095400961",
+        "start": 56,
+        "end": 72,
+        "quote": "適用卡別：台新信用卡／簽帳金融卡"
+      },
+      {
+        "id": "c6ba506aa0a4e6a8e6bc5af0",
+        "field": "offer_condition",
+        "document_hash": "5d3d65cb667df8b277591ad9d1fc4eeac3f12b894714fc0dcc33f1c662f650ae",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260908095400961",
+        "start": 112,
+        "end": 153,
+        "quote": "內用、現場/電話外帶消費滿1,500元(不含服務費) 方可使用 「150元抵用券」"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "44cc4361113388bb392b6c50"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c6ba506aa0a4e6a8e6bc5af0"
+      }
     ]
   },
   "source_links": [

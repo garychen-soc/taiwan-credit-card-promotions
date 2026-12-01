@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-e36b3066e88e",
   "bank_id": "esun",
   "title": "eSIM4Travel",
@@ -61,10 +61,42 @@
         "start": 1231,
         "end": 1257,
         "quote": "活動期間：2025/10/15~2026/12/31"
+      },
+      {
+        "id": "18f1b656353e5415d0f3a7b5",
+        "field": "offer_condition",
+        "document_hash": "356e4537e9f751536fae34650ef084293fa8f7f333845cfbae595ff023f6845a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0021",
+        "start": 1258,
+        "end": 1298,
+        "quote": "活動期間內持玉山信用卡於eSIM4Travel專屬網頁購買eSIM，享八折優惠！"
+      },
+      {
+        "id": "438ccb6380e317ac56e81011",
+        "field": "offer_condition",
+        "document_hash": "356e4537e9f751536fae34650ef084293fa8f7f333845cfbae595ff023f6845a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0021",
+        "start": 1309,
+        "end": 1340,
+        "quote": "本優惠限透過專屬網頁訂購，並使用玉山銀行信用卡刷卡完成線上訂購"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "18f1b656353e5415d0f3a7b5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "438ccb6380e317ac56e81011"
+      }
     ]
   },
   "source_links": [

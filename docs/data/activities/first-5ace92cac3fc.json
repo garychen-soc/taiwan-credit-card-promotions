@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-5ace92cac3fc",
   "bank_id": "first",
   "title": "原燒 日式燒肉 沙拉烤物放題",
@@ -91,10 +91,42 @@
         "start": 49,
         "end": 84,
         "quote": "於原燒 日式燒肉 沙拉烤物放題單筆消費滿2,500元，享現折200元！"
+      },
+      {
+        "id": "cdd3d02fac0a4b35c5d5afcf",
+        "field": "offer_condition",
+        "document_hash": "ff4be6b9c08bf7cad301074f8fc927de41133a1a49357e1a8b53823f243e9e08",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712258233",
+        "start": 49,
+        "end": 84,
+        "quote": "於原燒 日式燒肉 沙拉烤物放題單筆消費滿2,500元，享現折200元！"
+      },
+      {
+        "id": "16996aea62cbd13dc6a254b1",
+        "field": "offer_condition",
+        "document_hash": "ff4be6b9c08bf7cad301074f8fc927de41133a1a49357e1a8b53823f243e9e08",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712258233",
+        "start": 85,
+        "end": 122,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "cdd3d02fac0a4b35c5d5afcf"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "16996aea62cbd13dc6a254b1"
+      }
     ]
   },
   "source_links": [],

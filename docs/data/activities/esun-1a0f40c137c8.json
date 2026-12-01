@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-1a0f40c137c8",
   "bank_id": "esun",
   "title": "分期付款 好輕鬆",
@@ -64,10 +64,27 @@
         "start": 100,
         "end": 124,
         "quote": "活動期間：2026/7/1~2026/12/31"
+      },
+      {
+        "id": "df4e0a32826e1f72eedb13cd",
+        "field": "offer_condition",
+        "document_hash": "b4a5e0f817f54ffbab67a38722000d5ec7aea579130f6d0fc5df57bcad2cf02a",
+        "url": "https://event.esunbank.com.tw/credit/1080101tuition/index.html",
+        "start": 29,
+        "end": 39,
+        "quote": "單筆滿10,000元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "df4e0a32826e1f72eedb13cd"
+      }
     ]
   },
   "source_links": [

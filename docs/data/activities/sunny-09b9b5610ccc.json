@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-09b9b5610ccc",
   "bank_id": "sunny",
   "title": "115年尊寵生日獻禮",
@@ -468,9 +468,116 @@
         "extraction_hash": "7abb4928c96de0d068096a3be98efb199de0e344b077cc2423117f54576f6904",
         "image_sha256": "e6a33d3ea77fa4a7326ef234ae965faf7a11e8f03a7a66d630371b580bc0be1e",
         "ocr_sha256": "87393a74c8c2c36909a691bb6cf4cbee4726b42cea3d2813955e93e77bebea0b"
+      },
+      {
+        "id": "6f660863e356720ae4e1e99b",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 175,
+        "end": 201,
+        "quote": "正卡人生日富月,新增一般消費累積滿1萬元(含)以上,"
+      },
+      {
+        "id": "d79342338775b1b3087f8e3f",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 202,
+        "end": 221,
+        "quote": "並於生日當月完成登錄•贈500元刷卡金"
+      },
+      {
+        "id": "f5a74e5e29fde2242a880145",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 388,
+        "end": 439,
+        "quote": "本活動限正卡人生日當月,正附卡新增一般消費滿新臺幣1萬元(含)以上,並於生日當月完成登錄,方享回饋資格"
+      },
+      {
+        "id": "0af0d814a17704e9a6872ff7",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 967,
+        "end": 1017,
+        "quote": "500元刷卡金,本行最逐將於消費月之次次月月底前回饋至正卡持卡人信用卡帳戶,本活動贈送之「刷卡金」僅"
+      },
+      {
+        "id": "90ae711b8a86012d024d6c25",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 1018,
+        "end": 1068,
+        "quote": "500元剧卡金,本行最還將於消費月之次次月月底前回饋至正卡持卡人信用卡帳戶,本活動贈送之「刷卡金」僅"
+      },
+      {
+        "id": "7f918002fb2aa45cb2507a17",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 1069,
+        "end": 1092,
+        "quote": "限折抵信用卡消費款,恕不得要求聰讓、提領或兌現"
+      },
+      {
+        "id": "868658456912302f70cc2dc7",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 1094,
+        "end": 1117,
+        "quote": "限折抵信用卡消費款,恕不得要求輛讓、提領或兌現"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "6f660863e356720ae4e1e99b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d79342338775b1b3087f8e3f"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f5a74e5e29fde2242a880145"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0af0d814a17704e9a6872ff7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "90ae711b8a86012d024d6c25"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7f918002fb2aa45cb2507a17"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "868658456912302f70cc2dc7"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-799612f7b214",
   "bank_id": "esun",
   "title": "雄獅旅遊｜鐵道旅行最高現折1,000元",
@@ -110,9 +110,26 @@
         "start": 40,
         "end": 50,
         "quote": "適用卡別：玉山全卡友"
+      },
+      {
+        "id": "84e527e5aced7a5fb2526e64",
+        "field": "offer_condition",
+        "document_hash": "1e3a25703257d52f5fb56e9793f01a0fef7220d8039dd205ab1abfa223463c12",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3112",
+        "start": 40,
+        "end": 50,
+        "quote": "適用卡別：玉山全卡友"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "84e527e5aced7a5fb2526e64"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

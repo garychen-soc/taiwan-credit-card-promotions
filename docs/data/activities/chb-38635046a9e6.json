@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-38635046a9e6",
   "bank_id": "chb",
   "title": "【線上購物】Coupang 酷澎刷彰銀最好購",
@@ -54,7 +54,29 @@
       "evidence_id": "91a8959c1bf26d65c72522fc"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "於Coupang酷澎刷My購卡當月消費享6%現金回饋 (含卡片原始回饋，每歸戶每月加碼回饋上限300元)",
+        "unit": "percent",
+        "evidence_id": "dd6a08fd3d13c1dfc1738c5b"
+      },
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "本活動6%現金回饋【含原卡片回饋網購最高2%；即行銷活動加碼4%】，正、附卡合併計算，每歸戶加碼回饋上限新臺幣300元/月，與原卡片每月加碼回饋上限新臺幣300元分開計算",
+        "unit": "percent",
+        "evidence_id": "7ce36e44250ab18a87255d84"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "本活動6%現金回饋【含原卡片回饋網購最高2%；即行銷活動加碼4%】，正、附卡合併計算，每歸戶加碼回饋上限新臺幣300元/月，與原卡片每月加碼回饋上限新臺幣300元分開計算",
+        "unit": "percent",
+        "evidence_id": "7ce36e44250ab18a87255d84"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -109,10 +131,74 @@
         "start": 64,
         "end": 116,
         "quote": "於Coupang酷澎刷My購卡當月消費享6%現金回饋 (含卡片原始回饋，每歸戶每月加碼回饋上限300元)"
+      },
+      {
+        "id": "174e7ef5ea418a6f0dd518f9",
+        "field": "offer_condition",
+        "document_hash": "ffa1f3346f03220ea4573d934f9ee6cd7fc99e55c0d26c464aaa618f309998db",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3581",
+        "start": 48,
+        "end": 57,
+        "quote": "適用卡別：My購卡"
+      },
+      {
+        "id": "dd6a08fd3d13c1dfc1738c5b",
+        "field": "offer_condition",
+        "document_hash": "ffa1f3346f03220ea4573d934f9ee6cd7fc99e55c0d26c464aaa618f309998db",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3581",
+        "start": 64,
+        "end": 116,
+        "quote": "於Coupang酷澎刷My購卡當月消費享6%現金回饋 (含卡片原始回饋，每歸戶每月加碼回饋上限300元)"
+      },
+      {
+        "id": "7ce36e44250ab18a87255d84",
+        "field": "offer_condition",
+        "document_hash": "ffa1f3346f03220ea4573d934f9ee6cd7fc99e55c0d26c464aaa618f309998db",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3581",
+        "start": 145,
+        "end": 230,
+        "quote": "本活動6%現金回饋【含原卡片回饋網購最高2%；即行銷活動加碼4%】，正、附卡合併計算，每歸戶加碼回饋上限新臺幣300元/月，與原卡片每月加碼回饋上限新臺幣300元分開計算"
+      },
+      {
+        "id": "3ef13208be75357e9896d2dd",
+        "field": "offer_condition",
+        "document_hash": "ffa1f3346f03220ea4573d934f9ee6cd7fc99e55c0d26c464aaa618f309998db",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3581",
+        "start": 455,
+        "end": 559,
+        "quote": "本活動現金回饋將於消費日之次月底前撥入正卡持卡人信用卡帳戶，回饋金額計算方式：每月符合回饋之消費金額加總後乘以回饋比例，再於小數點以下四捨五入至整數，限抵扣持卡人信用卡消費款，不得要求轉發現金或申請溢繳款領回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "174e7ef5ea418a6f0dd518f9"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "dd6a08fd3d13c1dfc1738c5b"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "7ce36e44250ab18a87255d84"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3ef13208be75357e9896d2dd"
+      }
     ]
   },
   "source_links": [

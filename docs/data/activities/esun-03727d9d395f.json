@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-03727d9d395f",
   "bank_id": "esun",
   "title": "金湖飯店",
@@ -76,10 +76,27 @@
         "start": 1608,
         "end": 1637,
         "quote": "旺季 / 平假日定義，特殊節日及不適用日期依飯店公告為準。"
+      },
+      {
+        "id": "4106620317c9f20ecaf477e0",
+        "field": "offer_condition",
+        "document_hash": "da61b919082a1d18b2dbb4a110271a1a79c851d69f8a612d3152abcb8011ccff",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3089",
+        "start": 1476,
+        "end": 1506,
+        "quote": "住房優惠限刷玉山信用卡或簽帳金融卡支付訂金及尾款全額始享優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4106620317c9f20ecaf477e0"
+      }
     ]
   },
   "source_links": [

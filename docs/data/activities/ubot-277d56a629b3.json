@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-277d56a629b3",
   "bank_id": "ubot",
   "title": "數位帳戶優惠",
@@ -56,11 +56,29 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "2ec64c863f6bf94e7b50267c",
+        "field": "offer_condition",
+        "document_hash": "a599a56d3757ad1ff51c96e85b46970b2c9da857480017e22e08698f84f8400f",
+        "url": "https://activity.ubot.com.tw/2026JiHoCard/index.htm",
+        "start": 93,
+        "end": 110,
+        "quote": "(每次上限300元，歸戶限領3次)"
+      }
+    ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "2ec64c863f6bf94e7b50267c"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-dff601394e25",
   "bank_id": "yuanta",
   "title": "元大信用卡x全支付週週享5%，首綁滿299元再享50全點",
@@ -53,7 +53,15 @@
       "evidence_id": "44d0ba809543b494cc59c65a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "【指定場域消費回饋】消費享5%全點",
+        "unit": "percent",
+        "evidence_id": "4ae36a9d3fb7ed7e67bdc6bd"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -99,10 +107,133 @@
         "start": 1961,
         "end": 2223,
         "quote": "十、持卡人同意元大銀行及全支付公司(下稱主辦單位)留存有關本活動之資料及紀錄，且內容皆以主辦單位之電腦系統與時間為準。主辦單位有權檢視本活動之交易行為及回饋情況是否有人為操作之情形，對於有偽造、詐欺或冒名等行為，或以其他不正當方式意圖受領回饋之持卡人，經查證屬實者，主辦單位除有權撤銷其參加資格或排除其參與本活動外，並得依法對該持卡人提起相關法律訴訟程序。若有違反者，將取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，請洽全支付客服中心詢問：客服專線02-2278-5200(服務時間：09:00~22:00)。"
+      },
+      {
+        "id": "4ae36a9d3fb7ed7e67bdc6bd",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 86,
+        "end": 103,
+        "quote": "【指定場域消費回饋】消費享5%全點"
+      },
+      {
+        "id": "7bed6febd45b421cbd101558",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 104,
+        "end": 197,
+        "quote": "持元大銀行任一信用卡綁定全支付APP，活動期間於全聯／大全聯場域外之境內通路消費不限金額，筆筆消費最高享5%全點回饋，回饋之全點以四捨五入計算至個位，每一全支付帳號每週最高享30全點回饋"
+      },
+      {
+        "id": "49ae654dc2f611b1aca46152",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 236,
+        "end": 291,
+        "quote": "活動期間首次以元大銀行信用卡綁定全支付APP，並完成單筆消費滿299元，享50全點回饋，每一全支付帳號限領乙次"
+      },
+      {
+        "id": "8f9e48846787de2123296005",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 336,
+        "end": 396,
+        "quote": "一、本活動須以全支付APP綁定元大銀行信用卡，正、附卡消費金額及回饋分開計算，正、附卡持卡人之全支付帳戶需分別註冊及綁定"
+      },
+      {
+        "id": "ff4aa3dae7b0f16dfc472519",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 397,
+        "end": 443,
+        "quote": "本活動須為單筆全額使用全支付APP綁定元大銀行信用卡支付，部份或缺額支付、條件不符者恕不加贈"
+      },
+      {
+        "id": "e8805d07cb10898c4fa14dbd",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 558,
+        "end": 733,
+        "quote": "二、【指定場域消費回饋】活動不適用於全聯場域（包括但不限於全聯福利中心實體門市、Px Pay儲值或全聯線上購購物（包含PX GO、全電商）、大全聯實體門市、大全聯線上購物等）、電支雞服務（全支付及好好證券提供）、繳費及使用全支付儲值（包含現金儲值、銀行帳戶儲值等）、AFTEE先享後付、日本及韓國跨境支付、元大基金授權扣款服務、公益捐款、乘車碼服務等"
+      },
+      {
+        "id": "2d81cdabd36d9b89b8be5e3a",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 1142,
+        "end": 1287,
+        "quote": "四、全點由全支付APP提供，本活動回饋之全點1點等值新臺幣1元，使用期限為點數發放日起至次年度之12月31日止，僅限下次以全支付APP消費時折抵使用，惟購買法令規定不可促銷之商品，包括但不限於菸品、嬰兒與較大嬰兒配方食品、塑膠袋等不可使用，折抵百分比(%) 與使用規範依據全支付公司規定為準"
+      },
+      {
+        "id": "681d9763185666c1a8d016ab",
+        "field": "offer_condition",
+        "document_hash": "26d46f0a0d5e36b66c93618adb88d16ac08f2c373f93d3e01500681d1707e1ff",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4df20ba2e0000005363c",
+        "start": 1691,
+        "end": 1778,
+        "quote": "八、倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反元大銀行信用卡會員約定條款情事者，即喪失參加本活動資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "4ae36a9d3fb7ed7e67bdc6bd"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "7bed6febd45b421cbd101558"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "49ae654dc2f611b1aca46152"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8f9e48846787de2123296005"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ff4aa3dae7b0f16dfc472519"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "e8805d07cb10898c4fa14dbd"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2d81cdabd36d9b89b8be5e3a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "681d9763185666c1a8d016ab"
+      }
     ]
   },
   "source_links": [

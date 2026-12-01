@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-d6fdf603543d",
   "bank_id": "taishin",
   "title": "Booking.com專屬訂房網，享最高13.3%優惠",
@@ -47,7 +47,43 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "1.【全臺獨家】Booking.com刷台新專屬網頁訂房，最高10%回饋",
+        "unit": "percent",
+        "evidence_id": "f697b30589453ba16ab812b2"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "2.Booking.com刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "b07af5f39de5731023ff2b12"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "Booking.com x台新專屬網頁訂房，最高10%回饋",
+        "unit": "percent",
+        "evidence_id": "6fbdeaa02929bce8852244cb"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "訂房最高享10%回饋優惠為歐元計算，並依回饋當時Booking.com所列示歐元之匯率換算回饋旅遊點數",
+        "unit": "percent",
+        "evidence_id": "6f20154026775fdea5686112"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡玩旅刷，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "06bafb847423e63a6178d493"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -112,10 +148,193 @@
         "start": 2120,
         "end": 2178,
         "quote": "本活動不適用於直接進入Booking.com網頁或Booking.com App的預訂，且恕不另行提供該交易之款項。"
+      },
+      {
+        "id": "f697b30589453ba16ab812b2",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 288,
+        "end": 324,
+        "quote": "1.【全臺獨家】Booking.com刷台新專屬網頁訂房，最高10%回饋"
+      },
+      {
+        "id": "b07af5f39de5731023ff2b12",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 325,
+        "end": 366,
+        "quote": "2.Booking.com刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋"
+      },
+      {
+        "id": "6fbdeaa02929bce8852244cb",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 367,
+        "end": 396,
+        "quote": "Booking.com x台新專屬網頁訂房，最高10%回饋"
+      },
+      {
+        "id": "7bf462bfc9b346a62d733fbb",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 446,
+        "end": 456,
+        "quote": "適用卡別：台新信用卡"
+      },
+      {
+        "id": "268e890427cf42077f29aa2d",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 457,
+        "end": 541,
+        "quote": "於Booking.com x台新專屬網頁，刷台新信用卡訂房且完成入住，享稅前房價最高10% Booking Wallet旅遊點數回饋(單筆訂單回饋上限為等值200歐元)"
+      },
+      {
+        "id": "e524afde2b0bab3c94878c13",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 584,
+        "end": 626,
+        "quote": "本活動回饋旅遊點數由 Booking.com 提供，單筆訂單回饋上限為等值200歐元"
+      },
+      {
+        "id": "6f20154026775fdea5686112",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 1471,
+        "end": 1522,
+        "quote": "訂房最高享10%回饋優惠為歐元計算，並依回饋當時Booking.com所列示歐元之匯率換算回饋旅遊點數"
+      },
+      {
+        "id": "06bafb847423e63a6178d493",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 1777,
+        "end": 1799,
+        "quote": "Richart卡玩旅刷，再享最高3.3%回饋"
+      },
+      {
+        "id": "5fcc74159390d98c98cb264b",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 1827,
+        "end": 1879,
+        "quote": "Booking.com刷Richart卡，切換「玩旅刷」，再享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "9dda04ce995f3860ada93f5c",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 2013,
+        "end": 2042,
+        "quote": "本活動僅限台新銀行信用卡正附卡持卡人（以下簡稱持卡人）參加"
+      },
+      {
+        "id": "6472263198ff637500080bb1",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 2044,
+        "end": 2118,
+        "quote": "本活動限刷台新銀行信用卡於指定Booking.com x台新活動專屬網頁預訂，並請於入住時出示或使用與訂房交易相同之台新銀行信用卡付款，方得適用優惠"
+      },
+      {
+        "id": "870ac51a655368989cd8b608",
+        "field": "offer_condition",
+        "document_hash": "27935c5ed77240477b1649d20aa8c2217cfbd63a9c1ccd92d1543ffe2232355f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226094925184",
+        "start": 3048,
+        "end": 3091,
+        "quote": "Booking.com網頁為國外授權網站，使用信用卡消費將依消費金額收取國外交易服務費"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f697b30589453ba16ab812b2"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b07af5f39de5731023ff2b12"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6fbdeaa02929bce8852244cb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7bf462bfc9b346a62d733fbb"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "268e890427cf42077f29aa2d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e524afde2b0bab3c94878c13"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6f20154026775fdea5686112"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "06bafb847423e63a6178d493"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5fcc74159390d98c98cb264b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9dda04ce995f3860ada93f5c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6472263198ff637500080bb1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "870ac51a655368989cd8b608"
+      }
     ]
   },
   "source_links": [

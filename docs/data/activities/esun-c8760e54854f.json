@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-c8760e54854f",
   "bank_id": "esun",
   "title": "誠品生活",
@@ -87,10 +87,42 @@
         "start": 1336,
         "end": 1385,
         "quote": "活動期間持玉山Unicard當日累積消費滿6,000元，贈「誠品禮券100元」(限量1,100份)"
+      },
+      {
+        "id": "80d0a687bb158432436b7971",
+        "field": "offer_condition",
+        "document_hash": "99539b8f66b364252b5dcb9abb0dc9ca18ab0f9e22a0acf9d9be98558788fe6c",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1004",
+        "start": 1336,
+        "end": 1385,
+        "quote": "活動期間持玉山Unicard當日累積消費滿6,000元，贈「誠品禮券100元」(限量1,100份)"
+      },
+      {
+        "id": "73d069cdb2c9d90973bc81c7",
+        "field": "offer_condition",
+        "document_hash": "99539b8f66b364252b5dcb9abb0dc9ca18ab0f9e22a0acf9d9be98558788fe6c",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1004",
+        "start": 1541,
+        "end": 1619,
+        "quote": "※玉山Unicard 專屬滿額禮及玉山卡分期禮每卡每日限擇一門檻兌換1份，且需於消費當日持信用卡、同卡號簽單及發票兌換，數量有限送完為止，恕不跨門檻重複兌換"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "80d0a687bb158432436b7971"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "73d069cdb2c9d90973bc81c7"
+      }
     ]
   },
   "source_links": [

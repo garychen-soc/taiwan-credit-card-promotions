@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-0f391d46e4b6",
   "bank_id": "esun",
   "title": "澎澄飯店",
@@ -76,10 +76,42 @@
         "start": 1592,
         "end": 1629,
         "quote": "淡 / 旺季 / 平假日定義依官網公告為準，特殊節日不適用依飯店公告為準。"
+      },
+      {
+        "id": "8b5ff198a4a03d3fc9bdd010",
+        "field": "offer_condition",
+        "document_hash": "8d996422bc046b9e0015c89fe3c9bfb03580e03ca1b616e6a7b4085cb72d2ca5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3075",
+        "start": 1410,
+        "end": 1474,
+        "quote": "本優惠需事先訂房且限刷玉山信用卡或簽帳金融卡支付訂金及尾款全額始享優惠，不得與飯店內其他住房優惠同時併用，亦不得要折抵現金、退款"
+      },
+      {
+        "id": "1997745afd1492a1dc3a4e09",
+        "field": "offer_condition",
+        "document_hash": "8d996422bc046b9e0015c89fe3c9bfb03580e03ca1b616e6a7b4085cb72d2ca5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3075",
+        "start": 1540,
+        "end": 1590,
+        "quote": "住房優惠每卡每日限使用1間，限持卡本人入住，入住時須出示玉山信用卡或簽帳金融卡刷卡消費，方得享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8b5ff198a4a03d3fc9bdd010"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1997745afd1492a1dc3a4e09"
+      }
     ]
   },
   "source_links": [

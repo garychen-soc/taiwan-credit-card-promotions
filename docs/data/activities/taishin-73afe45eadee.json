@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-73afe45eadee",
   "bank_id": "taishin",
   "title": "沖繩RYUBO百貨，享最高免稅10%+5%回饋",
@@ -46,7 +46,85 @@
       "evidence_id": "138d4d4ff26193db60e45fd5"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "沖繩RYUBO百貨，享最高免稅10%+5%回饋 ： 台新銀行",
+        "unit": "percent",
+        "evidence_id": "d235d35d70d631644b29adb6"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "沖繩RYUBO百貨，享最高免稅10%+5%回饋 ： 台新銀行",
+        "unit": "percent",
+        "evidence_id": "d235d35d70d631644b29adb6"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "沖繩RYUBO百貨，享最高免稅10%+5%回饋",
+        "unit": "percent",
+        "evidence_id": "bc1d389773ffb13f2bd32e6d"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "沖繩RYUBO百貨，享最高免稅10%+5%回饋",
+        "unit": "percent",
+        "evidence_id": "bc1d389773ffb13f2bd32e6d"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "台新Richart卡切換「玩旅刷」，海外消費再享最高3.3%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "33bdd078f4ba6c7d84cac8a4"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "當日消費滿5,000日圓(未稅)以上，至退稅櫃檯出示優惠條碼，退稅後金額享5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "3ca1dfcd0e3f8b33b36b7fc3"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "※消費5%現金回饋，採正附卡消費分開計算，統一回饋至正卡人信用卡帳戶；請務必於購物當日辦理退稅時，出示台新行動銀行App優惠條碼序號予退稅櫃台人員登記以取得回饋資格，若未能出示將無法於事後享有回饋資格",
+        "unit": "percent",
+        "evidence_id": "719e3b394e8a345038175959"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!詳官網",
+        "unit": "percent",
+        "evidence_id": "e0054328c3f58a775d55415a"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "(1)當日購物結帳金額滿5,000日圓(未稅)以上，並至退稅櫃台出示台新行動銀行App優惠條碼序號，退稅後金額方可享加碼5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "74039572b4b9feb1c29067fd"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "每筆消費5%現金回饋採正附卡消費分開計算，統一回饋至正卡人信用卡帳戶；回饋金額依每筆消費金額未稅之5%計算並四捨五入至個位數；回饋時間預計於交易日後之3個月月底前(如: 2026/10/15消費，將於2027/1/31前收到回饋)，實際回饋以系統作業時間為準",
+        "unit": "percent",
+        "evidence_id": "05ea28895b23fbb76b50c5cb"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "每筆消費5%現金回饋採正附卡消費分開計算，統一回饋至正卡人信用卡帳戶；回饋金額依每筆消費金額未稅之5%計算並四捨五入至個位數；回饋時間預計於交易日後之3個月月底前(如: 2026/10/15消費，將於2027/1/31前收到回饋)，實際回饋以系統作業時間為準",
+        "unit": "percent",
+        "evidence_id": "05ea28895b23fbb76b50c5cb"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-04",
@@ -106,10 +184,193 @@
         "start": 2223,
         "end": 2259,
         "quote": "購買禮券、遊樂幣、加工修理費、配送費、旅遊商品及其他部分指定商品不適用。"
+      },
+      {
+        "id": "d235d35d70d631644b29adb6",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 0,
+        "end": 30,
+        "quote": "沖繩RYUBO百貨，享最高免稅10%+5%回饋 ： 台新銀行"
+      },
+      {
+        "id": "bc1d389773ffb13f2bd32e6d",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 0,
+        "end": 23,
+        "quote": "沖繩RYUBO百貨，享最高免稅10%+5%回饋"
+      },
+      {
+        "id": "33bdd078f4ba6c7d84cac8a4",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 285,
+        "end": 323,
+        "quote": "台新Richart卡切換「玩旅刷」，海外消費再享最高3.3%回饋!(詳官網)"
+      },
+      {
+        "id": "3ca1dfcd0e3f8b33b36b7fc3",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 395,
+        "end": 438,
+        "quote": "當日消費滿5,000日圓(未稅)以上，至退稅櫃檯出示優惠條碼，退稅後金額享5%現金回饋"
+      },
+      {
+        "id": "719e3b394e8a345038175959",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 600,
+        "end": 700,
+        "quote": "※消費5%現金回饋，採正附卡消費分開計算，統一回饋至正卡人信用卡帳戶；請務必於購物當日辦理退稅時，出示台新行動銀行App優惠條碼序號予退稅櫃台人員登記以取得回饋資格，若未能出示將無法於事後享有回饋資格"
+      },
+      {
+        "id": "e0054328c3f58a775d55415a",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 722,
+        "end": 760,
+        "quote": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!詳官網"
+      },
+      {
+        "id": "19f04949ca2b6cedeb6aa6cc",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 1127,
+        "end": 1170,
+        "quote": "本活動限台新銀行信用卡參加，正、附卡消費分開計算(不含簽帳金融卡、單持雙幣卡及企業卡)"
+      },
+      {
+        "id": "a7484f83841672083fae4e85",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 1171,
+        "end": 1264,
+        "quote": "僅限日本沖繩RYUBO百貨適用，限實體卡或Apple Pay、Google錢包、Samsung Pay綁定信用卡交易，不適用行動支付及其他型態支付工具綁定（如：街口支付、全支付等）之交易"
+      },
+      {
+        "id": "74039572b4b9feb1c29067fd",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 1274,
+        "end": 1340,
+        "quote": "(1)當日購物結帳金額滿5,000日圓(未稅)以上，並至退稅櫃台出示台新行動銀行App優惠條碼序號，退稅後金額方可享加碼5%現金回饋"
+      },
+      {
+        "id": "05ea28895b23fbb76b50c5cb",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 1484,
+        "end": 1613,
+        "quote": "每筆消費5%現金回饋採正附卡消費分開計算，統一回饋至正卡人信用卡帳戶；回饋金額依每筆消費金額未稅之5%計算並四捨五入至個位數；回饋時間預計於交易日後之3個月月底前(如: 2026/10/15消費，將於2027/1/31前收到回饋)，實際回饋以系統作業時間為準"
+      },
+      {
+        "id": "d9a08e212e8c53776b379309",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 1742,
+        "end": 1863,
+        "quote": "持卡人所持有之台新信用卡於活動期間至回饋日前，皆需為有效卡且無逾期未繳款情況；持卡人若有不符合或違反本活動規定事項、或持有之台新銀行信用卡遭限制、停止使用、延滯繳款，或違反台新銀行信用卡會員約定條款等情事者，台新銀行得取消持卡人獲得回饋之權利"
+      },
+      {
+        "id": "f0483e16d040f4d5150e6b95",
+        "field": "offer_condition",
+        "document_hash": "6477ed5b2510c7ae9a5a2815404ae14d72cefddfbee3860997cc5ca303b67879",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250417095106727",
+        "start": 2407,
+        "end": 2524,
+        "quote": "持卡人所持有之台新信用卡於活動期間至回饋日前，皆需為有效卡且無逾期未繳款情況；持卡人若有不符合或違反本活動規定事項或持有之台新信用卡遭限制或停止使用或延滯繳款或違反台新銀行信用卡會員約定條款等情事者，台新銀行得取消持卡人獲得回饋之權利"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d235d35d70d631644b29adb6"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "bc1d389773ffb13f2bd32e6d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "33bdd078f4ba6c7d84cac8a4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "3ca1dfcd0e3f8b33b36b7fc3"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "719e3b394e8a345038175959"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e0054328c3f58a775d55415a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "19f04949ca2b6cedeb6aa6cc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a7484f83841672083fae4e85"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "74039572b4b9feb1c29067fd"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "05ea28895b23fbb76b50c5cb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d9a08e212e8c53776b379309"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f0483e16d040f4d5150e6b95"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-ebff6710a1d5",
   "bank_id": "ubot",
   "title": "刷聯邦Visa信用卡繳保費",
@@ -127,10 +127,102 @@
         "start": 2803,
         "end": 2867,
         "quote": "持卡人若使用理財型無限卡或理財型白金卡之消費，於申請「滿額分期0利率」想分就分專案後，分期期金將不適用卡片每月年費回饋金之抵用。"
+      },
+      {
+        "id": "88d62347af72e13445acd27c",
+        "field": "offer_condition",
+        "document_hash": "480772f2a77624e13d33b0820fb6fbc54c89169010aeced70d2f03b85db1735f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 0,
+        "end": 13,
+        "quote": "刷聯邦Visa信用卡繳保費"
+      },
+      {
+        "id": "c261f42a78b45eb25619e5f6",
+        "field": "offer_condition",
+        "document_hash": "480772f2a77624e13d33b0820fb6fbc54c89169010aeced70d2f03b85db1735f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 29,
+        "end": 38,
+        "quote": "單筆滿6,000元"
+      },
+      {
+        "id": "91cf4fde812b8f7cd19bb5cb",
+        "field": "offer_condition",
+        "document_hash": "480772f2a77624e13d33b0820fb6fbc54c89169010aeced70d2f03b85db1735f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 52,
+        "end": 62,
+        "quote": "單筆滿12,000元"
+      },
+      {
+        "id": "82e82e4b7868419bd51c4933",
+        "field": "offer_condition",
+        "document_hash": "480772f2a77624e13d33b0820fb6fbc54c89169010aeced70d2f03b85db1735f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 155,
+        "end": 226,
+        "quote": "賴點卡新戶定義為核卡前6個月內未曾持有任何一張聯邦信用卡者，首次繳保費定義為114/7/1-115/6/30未使用任何一張聯邦信用卡繳納保費者"
+      },
+      {
+        "id": "c2bc4ef9298dbd3630bd9b51",
+        "field": "offer_condition",
+        "document_hash": "480772f2a77624e13d33b0820fb6fbc54c89169010aeced70d2f03b85db1735f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 262,
+        "end": 340,
+        "quote": "保費6,000–11,999元請登錄「115年保費Visa卡分期活動滿6千」；保費12,000元（含）以上請登錄「115年保費Visa卡分期活動滿1萬2千」"
+      },
+      {
+        "id": "bb2e67a3bcbe1b9d1385c488",
+        "field": "offer_condition",
+        "document_hash": "480772f2a77624e13d33b0820fb6fbc54c89169010aeced70d2f03b85db1735f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 470,
+        "end": 506,
+        "quote": "活動僅限國內保險交易，各保險公司使用信用卡規定，依各保險公司公告規定為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "88d62347af72e13445acd27c"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c261f42a78b45eb25619e5f6"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "91cf4fde812b8f7cd19bb5cb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "82e82e4b7868419bd51c4933"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c2bc4ef9298dbd3630bd9b51"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bb2e67a3bcbe1b9d1385c488"
+      }
     ]
   },
   "source_links": [

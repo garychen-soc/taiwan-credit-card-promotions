@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-ca0e690e18ff",
   "bank_id": "taishin",
   "title": "THE WHOO后，尊享來店禮遇，滿額贈美肌2件組",
@@ -47,7 +47,15 @@
       "evidence_id": "283e03edcdc5b440f8764e77"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "台新Richart卡，指定百貨，切換「大筆刷」，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "6eb90f0c67d0aae3566c16fb"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-05",
@@ -107,10 +115,72 @@
         "start": 1481,
         "end": 1518,
         "quote": "本活動限全臺后百貨櫃點適用，網路購物恕不適用；亦不得與后其他優惠活動併行。"
+      },
+      {
+        "id": "5e837b2ea10d12c4d48ee988",
+        "field": "offer_condition",
+        "document_hash": "2ae114d0194a6a17f4fd12d296b39e5152002015e41d841f7f57e012362423ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814142513557",
+        "start": 320,
+        "end": 357,
+        "quote": "適用卡別：新光三越聯名卡(不含新光三越無限/世界卡)、台新Richart卡"
+      },
+      {
+        "id": "b23a92e9fd36b7f511278793",
+        "field": "offer_condition",
+        "document_hash": "2ae114d0194a6a17f4fd12d296b39e5152002015e41d841f7f57e012362423ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814142513557",
+        "start": 445,
+        "end": 502,
+        "quote": "●消費滿5,000元，加贈「后 天氣丹PRO光耀重生晶露旅行瓶 25ml」乙瓶 (全臺限量100份，價值800元)"
+      },
+      {
+        "id": "25205cc906cd079b779f017b",
+        "field": "offer_condition",
+        "document_hash": "2ae114d0194a6a17f4fd12d296b39e5152002015e41d841f7f57e012362423ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814142513557",
+        "start": 508,
+        "end": 594,
+        "quote": "適用卡別：卓富無限卡、環球無限卡、財富無限卡、昇恆昌無限卡、國泰航空世界卡、Mercedes-Benz無限卡/御璽卡、尊爵世界卡、台新商務卡、雙幣卡、新光三越無限/世界卡)"
+      },
+      {
+        "id": "6eb90f0c67d0aae3566c16fb",
+        "field": "offer_condition",
+        "document_hash": "2ae114d0194a6a17f4fd12d296b39e5152002015e41d841f7f57e012362423ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814142513557",
+        "start": 1406,
+        "end": 1440,
+        "quote": "台新Richart卡，指定百貨，切換「大筆刷」，再享最高3.3%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5e837b2ea10d12c4d48ee988"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "b23a92e9fd36b7f511278793"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "25205cc906cd079b779f017b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6eb90f0c67d0aae3566c16fb"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-65fe4a5ec158",
   "bank_id": "ubot",
   "title": "可樂旅遊高鐵假期",
@@ -76,10 +76,57 @@
         "start": 41,
         "end": 56,
         "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "c481be4ab2cea5092d9cb921",
+        "field": "offer_condition",
+        "document_hash": "fd4c6bca0fee32237faae4a6591dbadb7b8cf888fa688ece0df24df6492a510a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026colatour_hsr/index.htm",
+        "start": 41,
+        "end": 56,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "acf0cbe62970a039d44d98d7",
+        "field": "offer_condition",
+        "document_hash": "fd4c6bca0fee32237faae4a6591dbadb7b8cf888fa688ece0df24df6492a510a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026colatour_hsr/index.htm",
+        "start": 87,
+        "end": 107,
+        "quote": "於可樂旅遊官網購買『高鐵假期』全系列商品"
+      },
+      {
+        "id": "6eb0baca0f0b5a6d5a0a4e91",
+        "field": "offer_condition",
+        "document_hash": "fd4c6bca0fee32237faae4a6591dbadb7b8cf888fa688ece0df24df6492a510a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026colatour_hsr/index.htm",
+        "start": 108,
+        "end": 133,
+        "quote": "結帳頁面輸入優惠代碼「UBOT2026」立享 9折"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c481be4ab2cea5092d9cb921"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "acf0cbe62970a039d44d98d7"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6eb0baca0f0b5a6d5a0a4e91"
+      }
     ]
   },
   "source_links": [],

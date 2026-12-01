@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-d7dc33f8887a",
   "bank_id": "taipei_fubon",
   "title": "J卡KLOOK優惠",
@@ -81,10 +81,42 @@
         "start": 1746,
         "end": 1787,
         "quote": "4.獨家及優惠商品及部分指定商品恕不提供折扣，不適用商品以Klook官網公告為準。"
+      },
+      {
+        "id": "f553f8772a7a97aa288beb17",
+        "field": "offer_condition",
+        "document_hash": "927cb8011e8bb50ebc44e937a711dfafee7825fad37d4a575f1718f5b648e53d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+        "start": 73,
+        "end": 85,
+        "quote": "韓國鐵路最高享75折優惠"
+      },
+      {
+        "id": "dcab036e2b25fd0e9d8946b9",
+        "field": "offer_condition",
+        "document_hash": "927cb8011e8bb50ebc44e937a711dfafee7825fad37d4a575f1718f5b648e53d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+        "start": 1644,
+        "end": 1687,
+        "quote": "2.優惠碼限用於Klook台灣地區用戶使用Klook預訂，並以富邦J卡全額付款方可折抵"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f553f8772a7a97aa288beb17"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dcab036e2b25fd0e9d8946b9"
+      }
     ]
   },
   "source_links": [],

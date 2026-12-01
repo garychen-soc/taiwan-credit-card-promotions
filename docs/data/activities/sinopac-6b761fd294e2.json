@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-6b761fd294e2",
   "bank_id": "sinopac",
   "title": "線上刷卡好友推薦活動",
@@ -53,7 +53,29 @@
       "evidence_id": "9a9a83bd90d6c0ff0cc226e9"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "推薦人於活動期間內成功推薦(詳注意事項成功推薦之定義)新戶申辦指定信用卡，即享每卡300元刷卡金，成功推薦第6卡(含)以上每卡享500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "8bd69c5b2e141752d0c06b7c"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "(一)推薦人成功推薦第1-5卡，每卡享300元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "57cb8d009addd09444eb7ffe"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "(二)推薦人成功推薦第6卡(含)以上，每卡享500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "6b95687c3845f9f1fc88e7fa"
+      }
+    ],
     "offer_period": {
       "kind": "application",
       "start": "2026-07-01",
@@ -99,10 +121,162 @@
         "start": 231,
         "end": 337,
         "quote": "※被推薦人申辦之指定信用卡： DAWAY卡、MITSUI OUTLET PARK聯名卡、55688聯名卡、SPORT卡、幣倍卡、永豐現金回饋JCB卡、現金回饋Green卡、保倍卡。DAWHO現金回饋信用卡不適用。"
+      },
+      {
+        "id": "a538dd81db6ce34526fd52fe",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 46,
+        "end": 75,
+        "quote": "推薦人：限永豐信用卡正卡持卡人且為本國籍，並取得推薦代碼者"
+      },
+      {
+        "id": "ffc6ba63c5f26fa46d68ff60",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 77,
+        "end": 113,
+        "quote": "被推薦人：限新戶（指從未持有永豐信用卡或停卡已滿6個月(含)以上之客戶）"
+      },
+      {
+        "id": "8bd69c5b2e141752d0c06b7c",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 136,
+        "end": 207,
+        "quote": "推薦人於活動期間內成功推薦(詳注意事項成功推薦之定義)新戶申辦指定信用卡，即享每卡300元刷卡金，成功推薦第6卡(含)以上每卡享500元刷卡金"
+      },
+      {
+        "id": "1333db577e6808dd1dcbb6cc",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 338,
+        "end": 383,
+        "quote": "＊本活動期間回饋推薦人上限4,000卡，以符合成功推薦時間順序為準，回饋額滿即活動提前終止"
+      },
+      {
+        "id": "5d67582a9fe61563b6f03f5d",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 430,
+        "end": 477,
+        "quote": "限於[永豐線上辦卡平台]輸入信用卡申請資料且完成申請者，不含自行下載列印空白申請書手寫之申請件"
+      },
+      {
+        "id": "427159cd2e02ea4693287c88",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 860,
+        "end": 906,
+        "quote": "九、本活動期間回饋推薦人上限4,000卡，以符合成功推薦時間順序為準，回饋額滿即活動提前終止"
+      },
+      {
+        "id": "57cb8d009addd09444eb7ffe",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 945,
+        "end": 971,
+        "quote": "(一)推薦人成功推薦第1-5卡，每卡享300元刷卡金"
+      },
+      {
+        "id": "6b95687c3845f9f1fc88e7fa",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 973,
+        "end": 1002,
+        "quote": "(二)推薦人成功推薦第6卡(含)以上，每卡享500元刷卡金"
+      },
+      {
+        "id": "a98a0718154890a17f65cfe6",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1094,
+        "end": 1133,
+        "quote": "三、推薦人所獲贈之推薦刷卡金，將於符合成功推薦之次月底前撥入推薦人信用卡帳戶中"
+      },
+      {
+        "id": "e202708fd3c577e4620955e6",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1173,
+        "end": 1259,
+        "quote": "五、本活動刷卡金回饋時，推薦人所持之永豐卡須為有效正卡，被推薦人所持之指定卡須為有效正卡，如有遭限制或停止使用、延遲繳款或其他違反信用卡契約之情事，本行將取消刷卡禮回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a538dd81db6ce34526fd52fe"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ffc6ba63c5f26fa46d68ff60"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8bd69c5b2e141752d0c06b7c"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "1333db577e6808dd1dcbb6cc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5d67582a9fe61563b6f03f5d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "427159cd2e02ea4693287c88"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "57cb8d009addd09444eb7ffe"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6b95687c3845f9f1fc88e7fa"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a98a0718154890a17f65cfe6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e202708fd3c577e4620955e6"
+      }
     ]
   },
   "source_links": [

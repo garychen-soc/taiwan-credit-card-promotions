@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, time, timedelta
 from html import escape as html_escape
 from typing import Any, Callable
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 from zoneinfo import ZoneInfo
 
 from .cache import (
@@ -191,6 +191,11 @@ def _registration_windows(
         r":\1",
         normalized_text,
     )
+    if re.search(r"日本時間|日本當地時間|\bJST\b", normalized_text, re.I):
+        return []
+    normalized_text = re.sub(r"\((\d{1,2}:\d{2})\)", r"\1", normalized_text)
+    normalized_text = re.sub(r"(?<=\d)\s*\([一二三四五六日天]\)\s*(?=\d{1,2}:)", " ", normalized_text)
+    normalized_text = re.sub(r"(?<=\d)\s*-\s*(?=(?:20\d{2}/)?\d{1,2}/\d{1,2})", "~", normalized_text)
     if date_column:
         normalized_text = re.sub(r"(?<![\d.])(\d{1,2})\.(\d{1,2})(?=\s*(?:上午|下午|中午|\d{1,2}:))", r"\1/\2", normalized_text)
     # First Bank uses full Gregorian dates with dots.  Only normalize the
@@ -3640,6 +3645,15 @@ def extract_tcbbank(
         )
         if not card["end"] or card["end"] >= today
     ]
+    for card in cards:
+        key = parse_qs(urlsplit(card["url"]).query).get("ID", [""])[0]
+        if not key.isdigit():
+            continue
+        try:
+            fetch_text("https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=" + key,
+                       source["official_domains"], attempts=1, max_bytes=16_000_000)
+        except RuntimeError:
+            continue
     activities, failed_details, invalid_urls = _listing_promotions(
         source,
         cards,

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-3c481e1025fc",
   "bank_id": "cathay",
   "title": "活動1：CUBE信用卡領券加碼最高享7%回饋",
@@ -23,7 +23,14 @@
       "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
       "text_hash": "78e752c03237491d239b18fad009a1b96b0dbda6040d391503cb6c356623613c",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612",
+        "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "a907d86ba89e123c7f3b77c7fbc73b38bd85ddb8cb54f7607103fef2a087761a",
+        "fetched_at": "2026-11-30T16:35:07.366705+00:00"
+      },
       "listing": {},
       "extraction": {
         "method": "text_context",
@@ -39,7 +46,50 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 7.0,
+        "conditions": "【活動1：CUBE信用卡領券加碼最高享7%回饋】 活動期間於CUBE App領取「雙12限時加碼 7%」優惠券，刷CUBE 信用卡享指定消費加碼最高 7%小樹點(信用卡) ，回饋上限700點！ * 須於活動期間至CUBE App領取7%加碼優惠券，7%加碼回饋之計算限於領取後(含當日)至活動截止日(2026/12/31)之新增指定消費之刷卡交易方符合回饋計算",
+        "unit": "percent",
+        "evidence_id": "495ab908be33699511bffdc1"
+      },
+      {
+        "kind": "percent",
+        "value": 7.0,
+        "conditions": "【活動1：CUBE信用卡領券加碼最高享7%回饋】 活動期間於CUBE App領取「雙12限時加碼 7%」優惠券，刷CUBE 信用卡享指定消費加碼最高 7%小樹點(信用卡) ，回饋上限700點！ * 須於活動期間至CUBE App領取7%加碼優惠券，7%加碼回饋之計算限於領取後(含當日)至活動截止日(2026/12/31)之新增指定消費之刷卡交易方符合回饋計算",
+        "unit": "percent",
+        "evidence_id": "495ab908be33699511bffdc1"
+      },
+      {
+        "kind": "percent",
+        "value": 7.0,
+        "conditions": "【活動1：CUBE信用卡領券加碼最高享7%回饋】 活動期間於CUBE App領取「雙12限時加碼 7%」優惠券，刷CUBE 信用卡享指定消費加碼最高 7%小樹點(信用卡) ，回饋上限700點！ * 須於活動期間至CUBE App領取7%加碼優惠券，7%加碼回饋之計算限於領取後(含當日)至活動截止日(2026/12/31)之新增指定消費之刷卡交易方符合回饋計算",
+        "unit": "percent",
+        "evidence_id": "495ab908be33699511bffdc1"
+      },
+      {
+        "kind": "percent",
+        "value": 7.0,
+        "conditions": "【活動1：CUBE信用卡領券加碼最高享7%回饋】 活動期間於CUBE App領取「雙12限時加碼 7%」優惠券，刷CUBE 信用卡享指定消費加碼最高 7%小樹點(信用卡) ，回饋上限700點！ * 須於活動期間至CUBE App領取7%加碼優惠券，7%加碼回饋之計算限於領取後(含當日)至活動截止日(2026/12/31)之新增指定消費之刷卡交易方符合回饋計算",
+        "unit": "percent",
+        "evidence_id": "495ab908be33699511bffdc1"
+      },
+      {
+        "kind": "amount",
+        "value": 700,
+        "conditions": "【活動1：CUBE信用卡領券加碼最高享7%回饋】 活動期間於CUBE App領取「雙12限時加碼 7%」優惠券，刷CUBE 信用卡享指定消費加碼最高 7%小樹點(信用卡) ，回饋上限700點！ * 須於活動期間至CUBE App領取7%加碼優惠券，7%加碼回饋之計算限於領取後(含當日)至活動截止日(2026/12/31)之新增指定消費之刷卡交易方符合回饋計算",
+        "unit": "points",
+        "evidence_id": "495ab908be33699511bffdc1"
+      },
+      {
+        "kind": "amount",
+        "value": 700,
+        "conditions": "* 本活動之指定消費回饋排除含有「小樹購電子票券商品」之整筆訂單消費，正附卡消費合併計算，每一正卡戶回饋上限700點",
+        "unit": "points",
+        "evidence_id": "a1527f123b01ad0692bf524a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -56,16 +106,60 @@
         "start": 0,
         "end": 180,
         "quote": "【活動1：CUBE信用卡領券加碼最高享7%回饋】 活動期間於CUBE App領取「雙12限時加碼 7%」優惠券，刷CUBE 信用卡享指定消費加碼最高 7%小樹點(信用卡) ，回饋上限700點！ * 須於活動期間至CUBE App領取7%加碼優惠券，7%加碼回饋之計算限於領取後(含當日)至活動截止日(2026/12/31)之新增指定消費之刷卡交易方符合回饋計算"
+      },
+      {
+        "id": "495ab908be33699511bffdc1",
+        "field": "offer_condition",
+        "document_hash": "78e752c03237491d239b18fad009a1b96b0dbda6040d391503cb6c356623613c",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
+        "start": 0,
+        "end": 180,
+        "quote": "【活動1：CUBE信用卡領券加碼最高享7%回饋】 活動期間於CUBE App領取「雙12限時加碼 7%」優惠券，刷CUBE 信用卡享指定消費加碼最高 7%小樹點(信用卡) ，回饋上限700點！ * 須於活動期間至CUBE App領取7%加碼優惠券，7%加碼回饋之計算限於領取後(含當日)至活動截止日(2026/12/31)之新增指定消費之刷卡交易方符合回饋計算"
+      },
+      {
+        "id": "a1527f123b01ad0692bf524a",
+        "field": "offer_condition",
+        "document_hash": "78e752c03237491d239b18fad009a1b96b0dbda6040d391503cb6c356623613c",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
+        "start": 182,
+        "end": 240,
+        "quote": "* 本活動之指定消費回饋排除含有「小樹購電子票券商品」之整筆訂單消費，正附卡消費合併計算，每一正卡戶回饋上限700點"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "495ab908be33699511bffdc1"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "a1527f123b01ad0692bf524a"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "小樹購_CUBE信用卡雙12限定加碼"
+  ],
+  "source_document": {
+    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612",
+    "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "a907d86ba89e123c7f3b77c7fbc73b38bd85ddb8cb54f7607103fef2a087761a",
+    "fetched_at": "2026-11-30T16:35:07.366705+00:00"
+  },
   "source_listing": {},
   "source_extraction": {
     "method": "text_context",

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-bec6bee969a6",
   "bank_id": "megabank",
   "title": "Mega One海外消費最高4%",
@@ -44,7 +44,43 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋",
+        "unit": "percent",
+        "evidence_id": "1efe56d8a752040a2b9786b8"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋",
+        "unit": "percent",
+        "evidence_id": "1efe56d8a752040a2b9786b8"
+      },
+      {
+        "kind": "percent",
+        "value": 1.38,
+        "conditions": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋",
+        "unit": "percent",
+        "evidence_id": "1efe56d8a752040a2b9786b8"
+      },
+      {
+        "kind": "percent",
+        "value": 0.12,
+        "conditions": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋",
+        "unit": "percent",
+        "evidence_id": "1efe56d8a752040a2b9786b8"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋",
+        "unit": "percent",
+        "evidence_id": "1efe56d8a752040a2b9786b8"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -61,11 +97,59 @@
         "start": 298,
         "end": 418,
         "quote": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋"
+      },
+      {
+        "id": "3b5054995fb8d4b35a7f77c7",
+        "field": "offer_condition",
+        "document_hash": "ac09600ad92641802abb35b1a7c9855e9de81beb57fa393e963e0f7c0109a26b",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
+        "start": 95,
+        "end": 111,
+        "quote": "0.12%(月上限NT$500)"
+      },
+      {
+        "id": "9818f6e24dd9443bd73a03d6",
+        "field": "offer_condition",
+        "document_hash": "ac09600ad92641802abb35b1a7c9855e9de81beb57fa393e963e0f7c0109a26b",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
+        "start": 124,
+        "end": 137,
+        "quote": "1%(月上限NT$200)"
+      },
+      {
+        "id": "1efe56d8a752040a2b9786b8",
+        "field": "offer_condition",
+        "document_hash": "ac09600ad92641802abb35b1a7c9855e9de81beb57fa393e963e0f7c0109a26b",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
+        "start": 298,
+        "end": 418,
+        "quote": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "3b5054995fb8d4b35a7f77c7"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "9818f6e24dd9443bd73a03d6"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "1efe56d8a752040a2b9786b8"
+      }
     ]
   },
   "source_links": [

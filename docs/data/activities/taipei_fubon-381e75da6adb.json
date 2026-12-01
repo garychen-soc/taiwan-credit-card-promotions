@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-381e75da6adb",
   "bank_id": "taipei_fubon",
   "title": "日韓泰旅遊最高6%回饋",
@@ -41,25 +41,232 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "df96a357caef8853c9ecefdc"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "富邦信用卡 - 日韓泰旅遊最高6%回饋",
+        "unit": "percent",
+        "evidence_id": "67538aca9801d3ebcdeda733"
+      },
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "日韓泰旅遊最高6%回饋",
+        "unit": "percent",
+        "evidence_id": "914b8a3948236f05d1cbb6c1"
+      },
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "活動期間Ｊ卡單筆滿新台幣1,000元，日韓泰實體消費加碼3%，享最高６％回饋",
+        "unit": "percent",
+        "evidence_id": "45fc4bce4e94b35e11c8a270"
+      },
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "※6%回饋=日韓泰原權益最高3%無上限+本活動加碼3%(回饋上限每季1,000元/戶)",
+        "unit": "percent",
+        "evidence_id": "ff1f34f357845adc2e6a95fe"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※6%回饋=日韓泰原權益最高3%無上限+本活動加碼3%(回饋上限每季1,000元/戶)",
+        "unit": "percent",
+        "evidence_id": "ff1f34f357845adc2e6a95fe"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※6%回饋=日韓泰原權益最高3%無上限+本活動加碼3%(回饋上限每季1,000元/戶)",
+        "unit": "percent",
+        "evidence_id": "ff1f34f357845adc2e6a95fe"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "df96a357caef8853c9ecefdc",
+        "field": "spend_period",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 89,
+        "end": 110,
+        "quote": "2026/04/01~2026/12/31"
+      },
+      {
+        "id": "67538aca9801d3ebcdeda733",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 0,
+        "end": 19,
+        "quote": "富邦信用卡 - 日韓泰旅遊最高6%回饋"
+      },
+      {
+        "id": "914b8a3948236f05d1cbb6c1",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 8,
+        "end": 19,
+        "quote": "日韓泰旅遊最高6%回饋"
+      },
+      {
+        "id": "45fc4bce4e94b35e11c8a270",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 117,
+        "end": 155,
+        "quote": "活動期間Ｊ卡單筆滿新台幣1,000元，日韓泰實體消費加碼3%，享最高６％回饋"
+      },
+      {
+        "id": "ff1f34f357845adc2e6a95fe",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 157,
+        "end": 200,
+        "quote": "※6%回饋=日韓泰原權益最高3%無上限+本活動加碼3%(回饋上限每季1,000元/戶)"
+      },
+      {
+        "id": "915bd87b30a71d04756d5e9e",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 201,
+        "end": 219,
+        "quote": "※活動需登錄，每季上限60,000名"
+      },
+      {
+        "id": "22d23d9717000563f9959b9b",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 341,
+        "end": 375,
+        "quote": "1.限日韓泰當地實體消費單筆滿新台幣1,000元且成功登錄始可享回饋"
+      },
+      {
+        "id": "f4914844bcebdb843cdf9294",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 376,
+        "end": 457,
+        "quote": "活動期間每季每戶加碼上限1,000元，每季限量60,000名，須以正卡持卡人資料登錄，額滿後恕無法補登及享有回饋資格，登錄未成功者亦同，登錄結果以本行系統顯示為準"
+      },
+      {
+        "id": "a90e40303bc83ed1e2c43d57",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 514,
+        "end": 737,
+        "quote": "3.加碼回饋採每季以刷卡金回饋，2026/4/1~2026/6/30單筆消費金額滿新台幣1,000元且於2026/7/15前請款入帳之交易，預計於2026/8底起回饋，2026/7/1~2026/9/30單筆消費金額滿新台幣1,000元且於2026/10/15前請款入帳之交易，預計於2026/11底起回饋，2026/10/1~2026/12/31單筆消費金額滿新台幣1,000元且於2027/1/15前請款入帳之交易，預計於2027/2底起回饋"
+      },
+      {
+        "id": "5d4fe1ffa2215fdd9b418c76",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 738,
+        "end": 811,
+        "quote": "回饋之刷卡金將入至正卡持卡人信用卡帳上，持卡人不得要求折換現金或轉讓予他人，如商家未於期限內請款或為付款失敗、訂單取消、銷退等訂單恕不列入計算範圍"
+      },
+      {
+        "id": "c14fc386c63b0d7ffd30176f",
+        "field": "offer_condition",
+        "document_hash": "56787200e19d20489cfa1d613bcda6709c8016f604e626a01da536a0356b7ed2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+        "start": 1542,
+        "end": 1607,
+        "quote": "6.被回饋客戶所持之富邦信用卡於回饋當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失本活動資格"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "registration_without_local_evidence"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "67538aca9801d3ebcdeda733"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "914b8a3948236f05d1cbb6c1"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "45fc4bce4e94b35e11c8a270"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "ff1f34f357845adc2e6a95fe"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "915bd87b30a71d04756d5e9e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "22d23d9717000563f9959b9b"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f4914844bcebdb843cdf9294"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "a90e40303bc83ed1e2c43d57"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5d4fe1ffa2215fdd9b418c76"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c14fc386c63b0d7ffd30176f"
+      }
     ]
   },
   "source_links": [

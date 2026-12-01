@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-7de6d1e8fe13",
   "bank_id": "ubot",
   "title": "全球飯店訂房",
@@ -79,10 +79,42 @@
         "start": 115,
         "end": 232,
         "quote": "需透過『JCB x Hotels.com專屬網頁』預訂住宿且須於預訂時付款。恕不適用於直接進入Hotels.com網頁或Hotels.com App之預訂交易，且客戶將不會獲得退還相關折扣款項，實際折扣金額以Hotels.com為準。"
+      },
+      {
+        "id": "e7e7e14351b5a99973cf1778",
+        "field": "offer_condition",
+        "document_hash": "6f8878c854f243ab2832ee8cc6faa0bd57b5463a3f9d2b292df783461284b645",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202605jcb_hotels/index.htm",
+        "start": 237,
+        "end": 312,
+        "quote": "日本飯店訂房每筆訂單最高優惠金額為新臺幣1,890元，全球飯店訂房每筆訂單最高優惠金額為新臺幣1,580元；總優惠上限金額為新臺幣7,000,000元"
+      },
+      {
+        "id": "ee6969306a8c6bf482f33801",
+        "field": "offer_condition",
+        "document_hash": "6f8878c854f243ab2832ee8cc6faa0bd57b5463a3f9d2b292df783461284b645",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202605jcb_hotels/index.htm",
+        "start": 313,
+        "end": 358,
+        "quote": "若活動期間達到優惠總金額上限，將提早結束並於JCB官網、Hotels.com指定網站頁公告"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e7e7e14351b5a99973cf1778"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ee6969306a8c6bf482f33801"
+      }
     ]
   },
   "source_links": [],

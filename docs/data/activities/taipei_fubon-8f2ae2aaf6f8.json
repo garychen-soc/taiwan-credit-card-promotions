@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-8f2ae2aaf6f8",
   "bank_id": "taipei_fubon",
   "title": "京王百貨新宿店最高享15%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "verification": "supported",
+      "evidence_id": "77beb07f6f50db821e3847dc"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "77beb07f6f50db821e3847dc",
+        "field": "spend_period",
+        "document_hash": "e8546778ce0e46703e7e18016330fd21dddb3d08ac768d34ffaa4157d6648870",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000211",
+        "start": 99,
+        "end": 120,
+        "quote": "2026/04/01~2027/03/31"
+      },
+      {
         "id": "98735a5805f312522445c549",
         "field": "eligibility",
         "document_hash": "e8546778ce0e46703e7e18016330fd21dddb3d08ac768d34ffaa4157d6648870",
@@ -67,10 +76,57 @@
         "start": 516,
         "end": 555,
         "quote": "優惠辦法或不適用商品請依各品牌規定辦理，活動商家保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "807e078938d1bc93e46c5789",
+        "field": "offer_condition",
+        "document_hash": "e8546778ce0e46703e7e18016330fd21dddb3d08ac768d34ffaa4157d6648870",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000211",
+        "start": 81,
+        "end": 98,
+        "quote": "憑優券消費滿3千日幣刷富邦卡享優惠"
+      },
+      {
+        "id": "7c8eab9217debd5fcb730e7f",
+        "field": "offer_condition",
+        "document_hash": "e8546778ce0e46703e7e18016330fd21dddb3d08ac768d34ffaa4157d6648870",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000211",
+        "start": 121,
+        "end": 206,
+        "quote": "【活動內容】活動期間到日本京王百貨新宿店，消費滿日幣3千元(未稅)，刷富邦信用卡結帳同時出示優惠券(手機畫面或列印出)，享最高5%指定商品優惠，及10%退稅(需出示護照)"
+      },
+      {
+        "id": "2a7afcfddc9328f60a07098a",
+        "field": "offer_condition",
+        "document_hash": "e8546778ce0e46703e7e18016330fd21dddb3d08ac768d34ffaa4157d6648870",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000211",
+        "start": 313,
+        "end": 353,
+        "quote": "優惠僅限各品牌指定門市使用，本優惠不可與店內其他優惠併用，詳細以現場店員公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "807e078938d1bc93e46c5789"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7c8eab9217debd5fcb730e7f"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2a7afcfddc9328f60a07098a"
+      }
     ]
   },
   "source_links": [],

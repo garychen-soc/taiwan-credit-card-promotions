@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-cc8c89656a85",
   "bank_id": "esun",
   "title": "台灣大哥大",
@@ -43,7 +43,57 @@
       "evidence_id": "5b24c2211b00fc9f6e18a94c"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "持玉山U Bear信用卡於台灣大哥大myfone網路門市消費，最高享3%現金回饋!",
+        "unit": "percent",
+        "evidence_id": "58bddb1c1ee5c97053110e3f"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%回饋，申辦上述兩者享1%回饋)+網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "1465a3b1aa7f3c8f284c16cf"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%回饋，申辦上述兩者享1%回饋)+網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "1465a3b1aa7f3c8f284c16cf"
+      },
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "※本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%回饋，申辦上述兩者享1%回饋)+網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "1465a3b1aa7f3c8f284c16cf"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%回饋，申辦上述兩者享1%回饋)+網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "1465a3b1aa7f3c8f284c16cf"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%回饋，申辦上述兩者享1%回饋)+網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "1465a3b1aa7f3c8f284c16cf"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%回饋，申辦上述兩者享1%回饋)+網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "1465a3b1aa7f3c8f284c16cf"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -60,10 +110,44 @@
         "start": 1232,
         "end": 1255,
         "quote": "活動期間：2026/9/1~2027/2/28"
+      },
+      {
+        "id": "58bddb1c1ee5c97053110e3f",
+        "field": "offer_condition",
+        "document_hash": "822fafbd7ff2e3c685c607434348688a5fb6463d78e5c14d6eacb614355f6aee",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0002",
+        "start": 1256,
+        "end": 1297,
+        "quote": "持玉山U Bear信用卡於台灣大哥大myfone網路門市消費，最高享3%現金回饋!"
+      },
+      {
+        "id": "1465a3b1aa7f3c8f284c16cf",
+        "field": "offer_condition",
+        "document_hash": "822fafbd7ff2e3c685c607434348688a5fb6463d78e5c14d6eacb614355f6aee",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0002",
+        "start": 1298,
+        "end": 1384,
+        "quote": "※本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%回饋，申辦上述兩者享1%回饋)+網路消費加碼2% (加碼2%需綁定帳單e化)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "58bddb1c1ee5c97053110e3f"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1465a3b1aa7f3c8f284c16cf"
+      }
     ]
   },
   "source_links": [

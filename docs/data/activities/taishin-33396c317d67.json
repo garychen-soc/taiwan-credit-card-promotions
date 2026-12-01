@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-33396c317d67",
   "bank_id": "taishin",
   "title": "【永續旅遊，享2%折扣】",
@@ -48,7 +48,22 @@
       "evidence_id": "06b5e02112b0302020c7ace1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【台新Richart卡「玩旅刷」，再享3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "57210a013f9c48d2495bbe81"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "搭配台新Richart卡切換「玩旅刷」，再享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "bf1921b9d1f451772b2b3d43"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -65,10 +80,57 @@
         "start": 13,
         "end": 32,
         "quote": "活動期間：2026/1/1-12/31"
+      },
+      {
+        "id": "e50b384056a3b4683485de03",
+        "field": "offer_condition",
+        "document_hash": "dedf669f8c4f5e942ed9ab0421ff97c6daf9401150ddb7198e14f806b723f9d3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 33,
+        "end": 62,
+        "quote": "指定「永續旅行」行程，刷台新信用卡，並支付全額，享2%折扣"
+      },
+      {
+        "id": "57210a013f9c48d2495bbe81",
+        "field": "offer_condition",
+        "document_hash": "dedf669f8c4f5e942ed9ab0421ff97c6daf9401150ddb7198e14f806b723f9d3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 92,
+        "end": 118,
+        "quote": "【台新Richart卡「玩旅刷」，再享3.3%回饋】"
+      },
+      {
+        "id": "bf1921b9d1f451772b2b3d43",
+        "field": "offer_condition",
+        "document_hash": "dedf669f8c4f5e942ed9ab0421ff97c6daf9401150ddb7198e14f806b723f9d3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 119,
+        "end": 150,
+        "quote": "搭配台新Richart卡切換「玩旅刷」，再享最高3.3%回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e50b384056a3b4683485de03"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "57210a013f9c48d2495bbe81"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "bf1921b9d1f451772b2b3d43"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-067d7ce5f02d",
   "bank_id": "taipei_fubon",
   "title": "富邦J卡獨享",
@@ -76,10 +76,57 @@
         "start": 445,
         "end": 577,
         "quote": "本活動優惠不適用於 Junglia、Xpark、香港迪士尼、東京迪士尼、環球影城、JR PASS系列、國內餐券/票券、機票、部分票券商品，於結帳時輸入指定折扣碼後，若該筆交易符合優惠資格，即可立即折抵訂單金額，以KKday商品頁顯示是否適用本折價券為準，敬請見諒。"
+      },
+      {
+        "id": "fc2460c09e9510ecfcc43af8",
+        "field": "offer_condition",
+        "document_hash": "b2af1b0443204bc65c7c4d9dccd1931f2fd7f20229957daf9346dd1e9766ed51",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000293",
+        "start": 146,
+        "end": 183,
+        "quote": "滿2,400元，並輸入指定優惠碼「KKFBJ202601」最高現折300元"
+      },
+      {
+        "id": "202f49edef7db5dabf68b5f2",
+        "field": "offer_condition",
+        "document_hash": "b2af1b0443204bc65c7c4d9dccd1931f2fd7f20229957daf9346dd1e9766ed51",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000293",
+        "start": 184,
+        "end": 221,
+        "quote": "滿5,000元，並輸入指定優惠碼「KKFBJ202602」最高現折500元"
+      },
+      {
+        "id": "d2b68070430097bfccc46369",
+        "field": "offer_condition",
+        "document_hash": "b2af1b0443204bc65c7c4d9dccd1931f2fd7f20229957daf9346dd1e9766ed51",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000293",
+        "start": 286,
+        "end": 320,
+        "quote": "以上優惠需使用富邦J卡結帳，且輸入指定折扣碼，享 KKday活動優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "fc2460c09e9510ecfcc43af8"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "202f49edef7db5dabf68b5f2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d2b68070430097bfccc46369"
+      }
     ]
   },
   "source_links": [],

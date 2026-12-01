@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-a6fa9d80fd86",
   "bank_id": "taipei_fubon",
   "title": "意舍酒店",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "4c45a58ece6fed43a59608ff"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "4c45a58ece6fed43a59608ff",
+        "field": "spend_period",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 78,
+        "end": 99,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
         "id": "fc8be6f0d20ce9567d8a90fd",
         "field": "eligibility",
         "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
@@ -67,10 +76,117 @@
         "start": 1586,
         "end": 1790,
         "quote": "不適用之特殊節日:115/2/14情人節~115/2/16-115/2/18農曆春節連假 、115/5/1~115/5/3 勞動節、115/5/9-115/5/10母親節 、115/8/8 父親節 、115/8/19七夕情人節、115/9/25~115/9/27 中秋節、115/11/26-115/11-29感恩節、115/12/24-115/12/25聖誕節、115/12/31跨年，以餐廳最新公告為準。"
+      },
+      {
+        "id": "4f7d14b60bbe640cb69b6e9f",
+        "field": "offer_condition",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 63,
+        "end": 77,
+        "quote": "指定餐廳刷富邦卡享88折優惠"
+      },
+      {
+        "id": "64408d78848aa20dbf2a5e2d",
+        "field": "offer_condition",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 100,
+        "end": 131,
+        "quote": "活動期間刷富邦信用卡/簽帳金融卡只以下指定餐廳消費，享消費優惠"
+      },
+      {
+        "id": "ae1d5baca4d100d5e7c6ba3d",
+        "field": "offer_condition",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 148,
+        "end": 215,
+        "quote": "於Que原木燒烤餐廳(17樓)用餐刷富邦信用卡/簽帳金融卡，享晚餐菜單、週末早午餐(週六及週日)及平日商業午餐(週一至週五)88折優惠"
+      },
+      {
+        "id": "7822849c465d66e2a0b6c825",
+        "field": "offer_condition",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 484,
+        "end": 515,
+        "quote": "1.於Buttermilk餐廳(5樓)用餐享全日菜單88折優惠"
+      },
+      {
+        "id": "5ce733c5d222eee5c94cd6bb",
+        "field": "offer_condition",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 516,
+        "end": 545,
+        "quote": "2.於Buttermilk戶外餐廳(1樓)用餐享88折優惠"
+      },
+      {
+        "id": "c938fb44afdf5aa0adfa7218",
+        "field": "offer_condition",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 546,
+        "end": 569,
+        "quote": "3.於聽吧音樂吧用餐享酒單及輕食菜單88折優惠"
+      },
+      {
+        "id": "11444dc2a816d3295b60cdae",
+        "field": "offer_condition",
+        "document_hash": "e1a78ef8c64fa4a12c3d77d40cf774ba527f831b9189c10128a98e1239048b8e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000164",
+        "start": 927,
+        "end": 958,
+        "quote": "1.於Buttermilk餐廳(1樓)享全日菜單可享88折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4f7d14b60bbe640cb69b6e9f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "64408d78848aa20dbf2a5e2d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ae1d5baca4d100d5e7c6ba3d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7822849c465d66e2a0b6c825"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5ce733c5d222eee5c94cd6bb"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "c938fb44afdf5aa0adfa7218"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "11444dc2a816d3295b60cdae"
+      }
     ]
   },
   "source_links": [],

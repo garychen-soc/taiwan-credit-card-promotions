@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-f5d3c00284d4",
   "bank_id": "first",
   "title": "Klook【刷一銀卡享專屬折扣】",
@@ -96,10 +96,72 @@
         "start": 1183,
         "end": 1255,
         "quote": "上述優惠碼數量有限換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。"
+      },
+      {
+        "id": "589235f2656a58ee2f0b0508",
+        "field": "offer_condition",
+        "document_hash": "7432bcf240dc19e1bd244c90c6698a0d44c9dde9ce630ff3f8073a4d966571b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712015828",
+        "start": 98,
+        "end": 201,
+        "quote": "透過指定連結消費Klook全站商品，綁定第一銀行信用卡結帳，並輸入指定活動優惠碼(如下)成功完成付款，方可適用「Klook 全站商品96折」優惠；本優惠碼不適用於「美食品嚐」類別，亦不得與第三方平台回饋併用"
+      },
+      {
+        "id": "4c06944c7402a2ea05bcefe6",
+        "field": "offer_condition",
+        "document_hash": "7432bcf240dc19e1bd244c90c6698a0d44c9dde9ce630ff3f8073a4d966571b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712015828",
+        "start": 319,
+        "end": 389,
+        "quote": "消費Klook海外商品，綁定第一銀行信用卡結帳，並輸入指定活動優惠碼(如下每月更新)成功完成付款，方可適用「Klook 海外商品95折」優惠"
+      },
+      {
+        "id": "8a0c7eb9c640e827ed2dbc51",
+        "field": "offer_condition",
+        "document_hash": "7432bcf240dc19e1bd244c90c6698a0d44c9dde9ce630ff3f8073a4d966571b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712015828",
+        "start": 524,
+        "end": 595,
+        "quote": "消費Klook全球飯店，綁定第一銀行信用卡結帳，並輸入指定活動優惠碼(如下每月更新)成功完成付款，方可適用「Klook全球飯店 85 折」優惠"
+      },
+      {
+        "id": "d01a1f0fcad4282924fe67ae",
+        "field": "offer_condition",
+        "document_hash": "7432bcf240dc19e1bd244c90c6698a0d44c9dde9ce630ff3f8073a4d966571b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712015828",
+        "start": 824,
+        "end": 881,
+        "quote": "不限新舊客，需單筆消費綁定第一銀行信用卡並全額付款，且輸入指定活動優惠碼方可適用；本優惠碼不得與第三方平台回饋併用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "589235f2656a58ee2f0b0508"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4c06944c7402a2ea05bcefe6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8a0c7eb9c640e827ed2dbc51"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d01a1f0fcad4282924fe67ae"
+      }
     ]
   },
   "source_links": [],

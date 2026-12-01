@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-5ba68637f74b",
   "bank_id": "sinopac",
   "title": "捷運任你乘 最高享100%回饋",
@@ -52,7 +52,22 @@
       "evidence_id": "1f44185b004d29056f7ed64b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 100.0,
+        "conditions": "【捷運任你乘 最高享100%回饋】",
+        "unit": "percent",
+        "evidence_id": "8445c41022a7994befe823db"
+      },
+      {
+        "kind": "percent",
+        "value": 100.0,
+        "conditions": "活動內容：搭捷運使用Apple Pay刷永豐信用卡，登錄享「100%刷卡金回饋」",
+        "unit": "percent",
+        "evidence_id": "eddf962f2aa0d9d0b5811daa"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -93,10 +108,74 @@
         "start": 78,
         "end": 88,
         "quote": "每戶回饋上限100元"
+      },
+      {
+        "id": "8445c41022a7994befe823db",
+        "field": "offer_condition",
+        "document_hash": "c4a789592f5a6adbc02412bbce60e21405de20fd7af7365fc900e60811e47c70",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+        "start": 0,
+        "end": 17,
+        "quote": "【捷運任你乘 最高享100%回饋】"
+      },
+      {
+        "id": "eddf962f2aa0d9d0b5811daa",
+        "field": "offer_condition",
+        "document_hash": "c4a789592f5a6adbc02412bbce60e21405de20fd7af7365fc900e60811e47c70",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+        "start": 37,
+        "end": 77,
+        "quote": "活動內容：搭捷運使用Apple Pay刷永豐信用卡，登錄享「100%刷卡金回饋」"
+      },
+      {
+        "id": "d1ebee09af21c6251cee946d",
+        "field": "offer_condition",
+        "document_hash": "c4a789592f5a6adbc02412bbce60e21405de20fd7af7365fc900e60811e47c70",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+        "start": 78,
+        "end": 88,
+        "quote": "每戶回饋上限100元"
+      },
+      {
+        "id": "7e970ac5164961bb4bfb15c9",
+        "field": "offer_condition",
+        "document_hash": "c4a789592f5a6adbc02412bbce60e21405de20fd7af7365fc900e60811e47c70",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+        "start": 90,
+        "end": 127,
+        "quote": "※排除卡別：永豐八通卡、公司卡、配銷卡、承銷卡、Debit卡等不適用本活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8445c41022a7994befe823db"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "eddf962f2aa0d9d0b5811daa"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "d1ebee09af21c6251cee946d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7e970ac5164961bb4bfb15c9"
+      }
     ]
   },
   "source_links": [

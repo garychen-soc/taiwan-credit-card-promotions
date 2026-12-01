@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-ca21e1d65550",
   "bank_id": "first",
   "title": "eSIM4Travel",
@@ -53,10 +53,59 @@
         "start": 12,
         "end": 36,
         "quote": "活動期間：2026.1.1-2026.12.31"
+      },
+      {
+        "id": "04fa663c66274880b6e63752",
+        "field": "offer_condition",
+        "document_hash": "aa8af3d95dab785f92d0ad5284ed4feb454051318a081b9c024b034c08cd4ba5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709008848",
+        "start": 73,
+        "end": 129,
+        "quote": "使用第一銀行信用卡於eSIM4Travel線上刷卡消費，結帳時輸入【FirstBank】享全館8折優惠！了解更多"
+      },
+      {
+        "id": "5954183011ec3269c27cdbd4",
+        "field": "offer_condition",
+        "document_hash": "aa8af3d95dab785f92d0ad5284ed4feb454051318a081b9c024b034c08cd4ba5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709008848",
+        "start": 371,
+        "end": 410,
+        "quote": "註冊會員帳號，刷第一銀行信用卡並輸入〔FirstBank優惠碼即可享8折優惠〕"
+      },
+      {
+        "id": "5194b310794bc1c411c2250d",
+        "field": "offer_condition",
+        "document_hash": "aa8af3d95dab785f92d0ad5284ed4feb454051318a081b9c024b034c08cd4ba5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709008848",
+        "start": 1047,
+        "end": 1108,
+        "quote": "第一銀行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商家提供之商品或服務內容有任何爭議，請逕與各指定通路尋求協助"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "04fa663c66274880b6e63752"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "5954183011ec3269c27cdbd4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5194b310794bc1c411c2250d"
+      }
     ]
   },
   "source_links": [],

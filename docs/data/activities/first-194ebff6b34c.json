@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-194ebff6b34c",
   "bank_id": "first",
   "title": "漢神巨蛋就愛台灣Pay",
@@ -63,10 +63,43 @@
         "start": 118,
         "end": 265,
         "quote": "至活動地點以台灣Pay付款，當日消費單筆滿新臺幣2,000元(含)以上者，即可憑漢神APP會員條碼、當日發票及交易明細至「贈品處」兌換「200元漢神巨蛋商品券」乙份，活動期間每一會員限兌換「200元漢神巨蛋商品券」2份，單筆不累送，本活動之商品券回饋上限為5,750份，如達回饋上限，即停止兌換"
+      },
+      {
+        "id": "7a51bce3060229076aa38f2c",
+        "field": "offer_condition",
+        "document_hash": "179c00b4650418b13fd23c15036d4c84148d9b75c2dceef79456e97d3a1e93e2",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714185017",
+        "start": 118,
+        "end": 265,
+        "quote": "至活動地點以台灣Pay付款，當日消費單筆滿新臺幣2,000元(含)以上者，即可憑漢神APP會員條碼、當日發票及交易明細至「贈品處」兌換「200元漢神巨蛋商品券」乙份，活動期間每一會員限兌換「200元漢神巨蛋商品券」2份，單筆不累送，本活動之商品券回饋上限為5,750份，如達回饋上限，即停止兌換"
+      },
+      {
+        "id": "19b5b7845714bbe526e46d3c",
+        "field": "offer_condition",
+        "document_hash": "179c00b4650418b13fd23c15036d4c84148d9b75c2dceef79456e97d3a1e93e2",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714185017",
+        "start": 266,
+        "end": 276,
+        "quote": "並公告於主辦單位官網"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "7a51bce3060229076aa38f2c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "19b5b7845714bbe526e46d3c"
+      }
     ]
   },
   "source_links": [],

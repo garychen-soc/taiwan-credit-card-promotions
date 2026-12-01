@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-b70bf1f51d8a",
   "bank_id": "taishin",
   "title": "四大超商 享最高3.8%，Pay著刷Richart卡！",
@@ -45,7 +45,15 @@
       "evidence_id": "bc46fa7fa52a3ccfe775abbe"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "※若選擇其他權益方案，將依一般消費0.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "149cee97b766463693ef1a2e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -62,10 +70,42 @@
         "start": 239,
         "end": 265,
         "quote": "活動期間\n2026-07-01~2027-03-31"
+      },
+      {
+        "id": "83dd7afb914398b0ce4e5068",
+        "field": "offer_condition",
+        "document_hash": "83a04fe2ece11ab32b4b5fd8cf3c608d25c0e02109a271ee870e4f18828be7cd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230213526683",
+        "start": 276,
+        "end": 368,
+        "quote": "刷台新Richart卡，於「四大超商」：全家便利商店、7-ELEVEN、萊爾富、OK Mart，切換「Pay著刷」方案，享最高3.8%台新Point(信用卡)回饋！詳官網> 立即申辦>"
+      },
+      {
+        "id": "149cee97b766463693ef1a2e",
+        "field": "offer_condition",
+        "document_hash": "83a04fe2ece11ab32b4b5fd8cf3c608d25c0e02109a271ee870e4f18828be7cd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230213526683",
+        "start": 369,
+        "end": 394,
+        "quote": "※若選擇其他權益方案，將依一般消費0.3%回饋計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "83dd7afb914398b0ce4e5068"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "149cee97b766463693ef1a2e"
+      }
     ]
   },
   "source_links": [

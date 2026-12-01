@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-51af5f1ce544",
   "bank_id": "esun",
   "title": "消費攻略",
@@ -48,7 +48,22 @@
       "evidence_id": "b7b7c3d6f81c4e05351ae497"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.5,
+        "conditions": "刷「玉山Unicard」於Apple直營店消費滿2萬元，最多可獲得200點 (一般消費1%)＋700點 (UP選百大指定消費加碼3.5%，上限5,000點)，合計回饋為900點玉山e point，相當於4.5%回饋",
+        "unit": "percent",
+        "evidence_id": "ba572d2053b0ac9531b67ceb"
+      },
+      {
+        "kind": "percent",
+        "value": 4.33,
+        "conditions": "刷「玉山Unicard」於Apple直營店消費滿15萬元，最多可獲得1,500點 (一般消費1%)＋5,000點 (UP選百大指定消費加碼3.5%，上限5,000點)，合計回饋為6,500點玉山e point，相當於4.33%回饋",
+        "unit": "percent",
+        "evidence_id": "8f5f9c52d5533a1860eae7f0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -74,10 +89,61 @@
         "start": 37,
         "end": 144,
         "quote": "刷「玉山Unicard」於Apple直營店消費滿2萬元，最多可獲得200點 (一般消費1%)＋700點 (UP選百大指定消費加碼3.5%，上限5,000點)，合計回饋為900點玉山e point，相當於4.5%回饋"
+      },
+      {
+        "id": "ba572d2053b0ac9531b67ceb",
+        "field": "offer_condition",
+        "document_hash": "1ca33f92e08fcdecf8dcc033beaab7d69285a102fe78ca2db4e3449be1f06e66",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0026",
+        "start": 37,
+        "end": 144,
+        "quote": "刷「玉山Unicard」於Apple直營店消費滿2萬元，最多可獲得200點 (一般消費1%)＋700點 (UP選百大指定消費加碼3.5%，上限5,000點)，合計回饋為900點玉山e point，相當於4.5%回饋"
+      },
+      {
+        "id": "8f5f9c52d5533a1860eae7f0",
+        "field": "offer_condition",
+        "document_hash": "1ca33f92e08fcdecf8dcc033beaab7d69285a102fe78ca2db4e3449be1f06e66",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0026",
+        "start": 151,
+        "end": 266,
+        "quote": "刷「玉山Unicard」於Apple直營店消費滿15萬元，最多可獲得1,500點 (一般消費1%)＋5,000點 (UP選百大指定消費加碼3.5%，上限5,000點)，合計回饋為6,500點玉山e point，相當於4.33%回饋"
+      },
+      {
+        "id": "60fec9a080b4f50d537183c7",
+        "field": "offer_condition",
+        "document_hash": "1ca33f92e08fcdecf8dcc033beaab7d69285a102fe78ca2db4e3449be1f06e66",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0026",
+        "start": 373,
+        "end": 401,
+        "quote": "【UP選】方案-加碼3.5% (歸戶月上限5,000點)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "ba572d2053b0ac9531b67ceb"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "8f5f9c52d5533a1860eae7f0"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "60fec9a080b4f50d537183c7"
+      }
     ]
   },
   "source_links": [

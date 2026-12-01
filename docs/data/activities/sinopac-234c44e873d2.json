@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-234c44e873d2",
   "bank_id": "sinopac",
   "title": "費用代繳輕鬆享回饋｜首扣優惠 雙重回饋，最高回饋300元刷卡金！",
@@ -53,7 +53,36 @@
       "evidence_id": "59b694c5b409bce02203b734"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "【首扣優惠】雙重回饋，最高回饋300元刷卡金！",
+        "unit": "TWD",
+        "evidence_id": "11110de5a8075a77fe414e87"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "【首扣優惠】雙重回饋，最高回饋300元刷卡金！",
+        "unit": "TWD",
+        "evidence_id": "11110de5a8075a77fe414e87"
+      },
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "首次成功代扣繳任一項費用，即送50元刷卡金(上限250元)",
+        "unit": "TWD",
+        "evidence_id": "cf7b99c12c96b6747c7efb73"
+      },
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "於同一月份首次成功代扣繳任二項費用，加碼再送50元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "6f32585f42cad454d99f5a5c"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -85,11 +114,91 @@
         "start": 418,
         "end": 445,
         "quote": "永豐八通卡、公司卡、配銷卡、Debit卡不適用本活動。"
+      },
+      {
+        "id": "11110de5a8075a77fe414e87",
+        "field": "offer_condition",
+        "document_hash": "2badd87139762e15860e71f2d111e16832053f8367f3b1a06d72b8c8871591a0",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 0,
+        "end": 23,
+        "quote": "【首扣優惠】雙重回饋，最高回饋300元刷卡金！"
+      },
+      {
+        "id": "6cff0e727cc285890a4dc6ce",
+        "field": "offer_condition",
+        "document_hash": "2badd87139762e15860e71f2d111e16832053f8367f3b1a06d72b8c8871591a0",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 49,
+        "end": 171,
+        "quote": "活動期間內，持永豐信用卡透過指定申請方式(線上申請、DACARD大咖APP、公用事業費代繳約定書或於信用卡申請書)申請公共事業費(水費、電費、瓦斯費、公有路邊停車費、中華電信費)並完成自動代扣繳，可享雙重優惠(上限300元，限量4萬名，須登錄)"
+      },
+      {
+        "id": "cf7b99c12c96b6747c7efb73",
+        "field": "offer_condition",
+        "document_hash": "2badd87139762e15860e71f2d111e16832053f8367f3b1a06d72b8c8871591a0",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 217,
+        "end": 246,
+        "quote": "首次成功代扣繳任一項費用，即送50元刷卡金(上限250元)"
+      },
+      {
+        "id": "6f32585f42cad454d99f5a5c",
+        "field": "offer_condition",
+        "document_hash": "2badd87139762e15860e71f2d111e16832053f8367f3b1a06d72b8c8871591a0",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 311,
+        "end": 339,
+        "quote": "於同一月份首次成功代扣繳任二項費用，加碼再送50元刷卡金"
+      },
+      {
+        "id": "8581caa68eeb32ee84fc4645",
+        "field": "offer_condition",
+        "document_hash": "2badd87139762e15860e71f2d111e16832053f8367f3b1a06d72b8c8871591a0",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 446,
+        "end": 498,
+        "quote": "※首次代繳係指2025/1/1~2025/12/31未曾使用永豐信用卡申請自動代扣繳並成功繳納上述費用者"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "11110de5a8075a77fe414e87"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "6cff0e727cc285890a4dc6ce"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "cf7b99c12c96b6747c7efb73"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6f32585f42cad454d99f5a5c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8581caa68eeb32ee84fc4645"
+      }
     ]
   },
   "source_links": [

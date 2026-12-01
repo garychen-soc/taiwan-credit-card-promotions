@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-d97305a1ee77",
   "bank_id": "esun",
   "title": "喜鴻假期｜日韓行程 兩人成行最高折3,000元",
@@ -139,9 +139,41 @@
         "start": 341,
         "end": 428,
         "quote": "促銷特惠團不適用，不得與其他折扣合併使用，如：旅展優惠、企業優惠、同業優惠、優惠折扣 (如：早鳥優惠、第二人折扣、LINE旅遊) 等不適用。下單時請主動告知喜鴻假期業務人員。"
+      },
+      {
+        "id": "c3ed2a38aea410f8828d2eb7",
+        "field": "offer_condition",
+        "document_hash": "1d784c0524c3c51f2659087b385b41e4b6ad79b13ba8d070c577368a9adb8bcd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3176",
+        "start": 69,
+        "end": 79,
+        "quote": "適用卡別：玉山全卡友"
+      },
+      {
+        "id": "6c37b6b0c954d1ffd28326b3",
+        "field": "offer_condition",
+        "document_hash": "1d784c0524c3c51f2659087b385b41e4b6ad79b13ba8d070c577368a9adb8bcd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3176",
+        "start": 217,
+        "end": 244,
+        "quote": "※ 請於報名及結帳前主動告知業務人員使用玉山信用卡優惠"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c3ed2a38aea410f8828d2eb7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6c37b6b0c954d1ffd28326b3"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

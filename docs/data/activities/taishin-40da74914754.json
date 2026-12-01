@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-40da74914754",
   "bank_id": "taishin",
   "title": "五福旅遊行程折1,000元，台新指定卡再享最高3.3%",
@@ -46,7 +46,22 @@
       "evidence_id": "5146d815cd04bdb777dd1d9f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "搭配台新Richart卡「玩旅刷」，最高3.3%回饋(詳官網)",
+        "unit": "percent",
+        "evidence_id": "215f6f15d7a11a986672edd5"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "五福旅遊，刷台新Richart卡，切換「玩旅刷」再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "60a961a913a0a95942c7cf42"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -78,10 +93,87 @@
         "start": 594,
         "end": 679,
         "quote": "*適用2026/7/1-2027/3/31之消費，需完成指定任務，限使用實體信用卡(含線上輸入卡號)，其他型態支付工具(如LINE Pay及街口支付) 不適用，詳官網說明"
+      },
+      {
+        "id": "215f6f15d7a11a986672edd5",
+        "field": "offer_condition",
+        "document_hash": "e163d1f494f175212f214a2e86f612c56f8514aa6ff794922a44d314717a6272",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260618145136833",
+        "start": 294,
+        "end": 325,
+        "quote": "搭配台新Richart卡「玩旅刷」，最高3.3%回饋(詳官網)"
+      },
+      {
+        "id": "60a961a913a0a95942c7cf42",
+        "field": "offer_condition",
+        "document_hash": "e163d1f494f175212f214a2e86f612c56f8514aa6ff794922a44d314717a6272",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260618145136833",
+        "start": 559,
+        "end": 593,
+        "quote": "五福旅遊，刷台新Richart卡，切換「玩旅刷」再享最高3.3%回饋"
+      },
+      {
+        "id": "ee19f8e4d698c25f1ce79e47",
+        "field": "offer_condition",
+        "document_hash": "e163d1f494f175212f214a2e86f612c56f8514aa6ff794922a44d314717a6272",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260618145136833",
+        "start": 594,
+        "end": 679,
+        "quote": "*適用2026/7/1-2027/3/31之消費，需完成指定任務，限使用實體信用卡(含線上輸入卡號)，其他型態支付工具(如LINE Pay及街口支付) 不適用，詳官網說明"
+      },
+      {
+        "id": "cca13fa5f3badcf5273ec7c3",
+        "field": "offer_condition",
+        "document_hash": "e163d1f494f175212f214a2e86f612c56f8514aa6ff794922a44d314717a6272",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260618145136833",
+        "start": 740,
+        "end": 777,
+        "quote": "【日本關西團體行程折1,000元】活動限台新信用卡持卡人參加(不含企業卡)"
+      },
+      {
+        "id": "b2469cc1aa21660a6bac560e",
+        "field": "offer_condition",
+        "document_hash": "e163d1f494f175212f214a2e86f612c56f8514aa6ff794922a44d314717a6272",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260618145136833",
+        "start": 799,
+        "end": 857,
+        "quote": "本活動需於報名前主動告知五福旅遊業務人員欲使用【台新信用卡優惠】，由業務員確認折扣，優惠恕不追溯，亦不接受出遊後折扣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "215f6f15d7a11a986672edd5"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "60a961a913a0a95942c7cf42"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ee19f8e4d698c25f1ce79e47"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cca13fa5f3badcf5273ec7c3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b2469cc1aa21660a6bac560e"
+      }
     ]
   },
   "source_links": [

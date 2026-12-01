@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-1ed03fb1b52a",
   "bank_id": "taipei_fubon",
   "title": "長榮酒店(連鎖系列)",
@@ -151,10 +151,57 @@
         "start": 1207,
         "end": 1234,
         "quote": "農曆春節期間(2026/2/16-2/19)恕不適用。"
+      },
+      {
+        "id": "7cd7cb93fa591405b71d55f9",
+        "field": "offer_condition",
+        "document_hash": "f38b4b23e5ee7c2fe18d7327047aed3402bcdc41a6cc1c237fa6c59a537b4fe5",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000286",
+        "start": 832,
+        "end": 851,
+        "quote": "平日入住，各式房型定價6折（免服務費）"
+      },
+      {
+        "id": "fee00ad97fd9102b1ef9a2d3",
+        "field": "offer_condition",
+        "document_hash": "f38b4b23e5ee7c2fe18d7327047aed3402bcdc41a6cc1c237fa6c59a537b4fe5",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000286",
+        "start": 1089,
+        "end": 1139,
+        "quote": "平日入住，各式房型定價7折（另加定價10%服務費），依房型付費人數提供早午餐(Brunch)、岩盤浴"
+      },
+      {
+        "id": "a355d757900d340d3a9293e2",
+        "field": "offer_condition",
+        "document_hash": "f38b4b23e5ee7c2fe18d7327047aed3402bcdc41a6cc1c237fa6c59a537b4fe5",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000286",
+        "start": 1341,
+        "end": 1376,
+        "quote": "持卡人需於辦理退房時以台北富邦銀行所發行之信用卡刷卡消費，方得享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7cd7cb93fa591405b71d55f9"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "fee00ad97fd9102b1ef9a2d3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a355d757900d340d3a9293e2"
+      }
     ]
   },
   "source_links": [],

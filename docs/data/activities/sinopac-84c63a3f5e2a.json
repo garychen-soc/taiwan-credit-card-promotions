@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-84c63a3f5e2a",
   "bank_id": "sinopac",
   "title": "五福旅遊 指定越南團體行程現折1,000元",
@@ -85,10 +85,43 @@
         "start": 49,
         "end": 64,
         "quote": "二、活動對象：永豐信用卡持卡人"
+      },
+      {
+        "id": "5cbb7b9fd6d00caedf5e6bc2",
+        "field": "offer_condition",
+        "document_hash": "593d39ab7863daba5486023506e3337675d202df5edd911f4dc84430ff8cbd48",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 49,
+        "end": 64,
+        "quote": "二、活動對象：永豐信用卡持卡人"
+      },
+      {
+        "id": "d924cb4769391893807096bd",
+        "field": "offer_condition",
+        "document_hash": "593d39ab7863daba5486023506e3337675d202df5edd911f4dc84430ff8cbd48",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 65,
+        "end": 123,
+        "quote": "三、活動內容：活動期間，於五福旅遊官網刷永豐信用卡支付指定「越南團體行程」全額費用，每卡享折抵NT$1,000優惠！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5cbb7b9fd6d00caedf5e6bc2"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "d924cb4769391893807096bd"
+      }
     ]
   },
   "source_links": [

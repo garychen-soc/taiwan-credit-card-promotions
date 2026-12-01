@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-91b07cbb323e",
   "bank_id": "taipei_fubon",
   "title": "和逸飯店 高雄中山館",
@@ -94,10 +94,42 @@
         "start": 591,
         "end": 632,
         "quote": "5. 特殊商品及季節性商品不適用優惠活動，不適用優惠活動之品項由現場保留調整權益。"
+      },
+      {
+        "id": "dabddf7ae7c763f1ed3ca5e9",
+        "field": "offer_condition",
+        "document_hash": "6d882dfc506ae78a14eded47dd08ed40deb7174cc1f78ba44583970a99defdea",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000153",
+        "start": 103,
+        "end": 137,
+        "quote": "於Cozzi THE Roof餐廳，刷富邦卡享午、晚餐用餐95折優惠"
+      },
+      {
+        "id": "d5109cd1bb8a044f2271e833",
+        "field": "offer_condition",
+        "document_hash": "6d882dfc506ae78a14eded47dd08ed40deb7174cc1f78ba44583970a99defdea",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000153",
+        "start": 742,
+        "end": 865,
+        "quote": "9. 使用此信用卡優惠的貴賓恕無法同時合併於和逸飯店使用國泰飯店觀光事業 AMAZZING CLUB、亞洲萬里通、LINE 會員等優惠折扣與獎勵積點，以及於台北慕軒飯店，臻品之選使用萬豪旅享家Marriott Bonvoy 會員優惠與累積會員點數"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "dabddf7ae7c763f1ed3ca5e9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d5109cd1bb8a044f2271e833"
+      }
     ]
   },
   "source_links": [],

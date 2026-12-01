@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-e6448e00b7a7",
   "bank_id": "taipei_fubon",
   "title": "查核定稅(養管費)分期優惠",
@@ -90,10 +90,102 @@
         "start": 2042,
         "end": 2111,
         "quote": "信用卡繳納養管費及各查核定稅不適用本行各項回饋辦法(含紅利回饋、現金回饋、哩程數回饋、LINE POINTS回饋、momo幣或好多金等)。"
+      },
+      {
+        "id": "eab9cb1a54709cba1fe82e38",
+        "field": "offer_condition",
+        "document_hash": "bc429a55915cc38bd3bf72434ff83d42ac35723e629c0c4b38fc36b3fbd99495",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000035",
+        "start": 164,
+        "end": 189,
+        "quote": "●單筆繳稅金額滿1,000元，3–30 期彈性分期"
+      },
+      {
+        "id": "5dbc44e89346103bbd9914e0",
+        "field": "offer_condition",
+        "document_hash": "bc429a55915cc38bd3bf72434ff83d42ac35723e629c0c4b38fc36b3fbd99495",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000035",
+        "start": 306,
+        "end": 366,
+        "quote": "本活動限本行信用卡正卡持卡人提出申請，並限於活動期間115年3月1日起至115年12月31日止之刷卡消費(以刷卡日為準)"
+      },
+      {
+        "id": "cc8d3852db4f2b77e0730e39",
+        "field": "offer_condition",
+        "document_hash": "bc429a55915cc38bd3bf72434ff83d42ac35723e629c0c4b38fc36b3fbd99495",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000035",
+        "start": 893,
+        "end": 963,
+        "quote": "申辦分期請於「該筆款項刷卡繳納成功後」至「當期信用卡帳單結帳日前三個營業日前」至Fubon＋台北富邦行動銀行APP或本行數位客服進行分期設定"
+      },
+      {
+        "id": "00bc5a5518affeb5b4a83afb",
+        "field": "offer_condition",
+        "document_hash": "bc429a55915cc38bd3bf72434ff83d42ac35723e629c0c4b38fc36b3fbd99495",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000035",
+        "start": 964,
+        "end": 1017,
+        "quote": "分期一經申請即不得變更申請金額及分期期數，且分期金額不得超過持卡人之信用卡固定信用額度(不含臨時調整額度)"
+      },
+      {
+        "id": "7fd883272d3fc6a1ec3b8dfa",
+        "field": "offer_condition",
+        "document_hash": "bc429a55915cc38bd3bf72434ff83d42ac35723e629c0c4b38fc36b3fbd99495",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000035",
+        "start": 1412,
+        "end": 1501,
+        "quote": "符合活動利息減免資格者，減免之利息將分別於持卡人第1期、第2期及第3期月付金(含本金和利息)之當期帳單以「利息退款」入帳至正卡持卡人之信用卡帳戶，且計算方式採小數點第一位四捨五入"
+      },
+      {
+        "id": "403fa181b1a6157f4679d9af",
+        "field": "offer_condition",
+        "document_hash": "bc429a55915cc38bd3bf72434ff83d42ac35723e629c0c4b38fc36b3fbd99495",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000035",
+        "start": 1570,
+        "end": 1637,
+        "quote": "獲得利息退款客戶所持之富邦信用卡於退款入帳當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "eab9cb1a54709cba1fe82e38"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5dbc44e89346103bbd9914e0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cc8d3852db4f2b77e0730e39"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "00bc5a5518affeb5b4a83afb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7fd883272d3fc6a1ec3b8dfa"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "403fa181b1a6157f4679d9af"
+      }
     ]
   },
   "source_links": [],

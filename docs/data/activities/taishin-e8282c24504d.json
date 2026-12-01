@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e8282c24504d",
   "bank_id": "taishin",
   "title": "平日滿額現折100元(活動已結束)",
@@ -118,10 +118,57 @@
         "start": 82,
         "end": 117,
         "quote": "平日(週一至週五)點購正價套餐，享「單筆滿800元、現折100元」優惠"
+      },
+      {
+        "id": "6d1c24b09cf951e1c5c86ddd",
+        "field": "offer_condition",
+        "document_hash": "e180d00146eee308113f48bc79c5134aae91c2044b1fc4a057e5b1517de3b8cb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250401161551428",
+        "start": 44,
+        "end": 60,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "3b69ba0665bc10d16ee67dd5",
+        "field": "offer_condition",
+        "document_hash": "e180d00146eee308113f48bc79c5134aae91c2044b1fc4a057e5b1517de3b8cb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250401161551428",
+        "start": 61,
+        "end": 81,
+        "quote": "於呷哺呷哺刷台新信用卡／簽帳金融卡消費，"
+      },
+      {
+        "id": "9ec92da2aaa85fdccd048dc3",
+        "field": "offer_condition",
+        "document_hash": "e180d00146eee308113f48bc79c5134aae91c2044b1fc4a057e5b1517de3b8cb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250401161551428",
+        "start": 82,
+        "end": 117,
+        "quote": "平日(週一至週五)點購正價套餐，享「單筆滿800元、現折100元」優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6d1c24b09cf951e1c5c86ddd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3b69ba0665bc10d16ee67dd5"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "9ec92da2aaa85fdccd048dc3"
+      }
     ]
   },
   "source_links": [

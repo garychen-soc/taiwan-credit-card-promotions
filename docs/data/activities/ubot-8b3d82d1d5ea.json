@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-8b3d82d1d5ea",
   "bank_id": "ubot",
   "title": "yesgogogo即食購",
@@ -45,7 +45,29 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "加碼4%回饋",
+        "unit": "percent",
+        "evidence_id": "ee812c092fee76682b68e824"
+      },
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "最高6%回饋",
+        "unit": "percent",
+        "evidence_id": "171d37df714a6ceb8cc5f400"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "加碼5%回饋",
+        "unit": "percent",
+        "evidence_id": "c25c2ef3430acf72e4240705"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -110,11 +132,238 @@
         "start": 969,
         "end": 1003,
         "quote": "每月抽200名聯邦卡友會員贈送50元購物金(每月上限10,000元)"
+      },
+      {
+        "id": "f88dbec2c0f12ae4f9c13d40",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 43,
+        "end": 60,
+        "quote": "活動對象：聯邦信用卡正、附卡持卡人"
+      },
+      {
+        "id": "b9b39ad30b93e8e76b71bcd4",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 61,
+        "end": 130,
+        "quote": "活動期間至聯邦信用卡官網進行開卡並點選註冊成為yesgogogo會員或經由yesgogogo聯邦卡友專屬註冊頁完成註冊者，即可獲贈多重好禮"
+      },
+      {
+        "id": "c2560cd84e3e6b541675432e",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 168,
+        "end": 201,
+        "quote": "本活動以聯邦信用卡正卡持卡人為參加活動之名義人，排除Visa金融卡"
+      },
+      {
+        "id": "3692fcebe6f6cfa06c5b6afe",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 454,
+        "end": 582,
+        "quote": "【首購獨享20%購物金回饋】：聯邦卡友於開卡頁同意註冊成為yesgogogo新會員，自加入會員的30天內完成首購(以訂單成立日期為準，且訂單付款完成，無取消訂單與退貨)，首筆訂單可加碼20%購物金回饋，每會員帳戶回饋上限2,000元(1購物金=1元新台幣)"
+      },
+      {
+        "id": "4334c11868bace5f9e77aba3",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 816,
+        "end": 888,
+        "quote": "【聯邦卡友日，每周二下單加送CITY CAFE乙杯】：當月每週二持聯邦信用卡消費，將於次月的21號前發送CITY CAFE的兌換簡訊至會員手機內"
+      },
+      {
+        "id": "f2c501e2c56e488b7ccacbcc",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 969,
+        "end": 1003,
+        "quote": "每月抽200名聯邦卡友會員贈送50元購物金(每月上限10,000元)"
+      },
+      {
+        "id": "2fdc29e3735a12a51f884404",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 1047,
+        "end": 1060,
+        "quote": "活動內容及限制請詳活動官網"
+      },
+      {
+        "id": "ee812c092fee76682b68e824",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 1078,
+        "end": 1084,
+        "quote": "加碼4%回饋"
+      },
+      {
+        "id": "171d37df714a6ceb8cc5f400",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 1103,
+        "end": 1109,
+        "quote": "最高6%回饋"
+      },
+      {
+        "id": "c25c2ef3430acf72e4240705",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 1124,
+        "end": 1130,
+        "quote": "加碼5%回饋"
+      },
+      {
+        "id": "c5be1710704c1135b67ca9d8",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 1618,
+        "end": 1785,
+        "quote": "每個會員帳號限領一次，總計折價券面額包含$80一張(消費滿$81可使用)、$80一張(消費滿$80可使用)、$100一張(消費滿101可使用)、$220一張(消費滿$2,200可使用)、$520一張(消費滿$3,500可使用)，折價券使用期限及規範可至yesgogogo購物網登入「會員中心」→「我的優惠券」→「折價券」內查看券面說明"
+      },
+      {
+        "id": "f0b01e4a3bab3584e010a543",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 469,
+        "end": 582,
+        "quote": "聯邦卡友於開卡頁同意註冊成為yesgogogo新會員，自加入會員的30天內完成首購(以訂單成立日期為準，且訂單付款完成，無取消訂單與退貨)，首筆訂單可加碼20%購物金回饋，每會員帳戶回饋上限2,000元(1購物金=1元新台幣)"
+      },
+      {
+        "id": "f04c4188b1bbe49f9dce24ee",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 2174,
+        "end": 2250,
+        "quote": "活動期間內，每週二使用聯邦信用卡於yesgogogo購物網消費付款，訂單不限消費金額，每筆訂單加碼送7-11超商 CITY CAFE乙杯，回饋次數無上限"
+      },
+      {
+        "id": "60a4366f5b149b08882c5c93",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 2251,
+        "end": 2295,
+        "quote": "本活動限定使用聯邦信用卡消費付款，排除Visa金融卡、LINE pay、ATM轉帳之交易"
+      },
+      {
+        "id": "4e24c4828b0ee3f87df3c30c",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 2885,
+        "end": 3010,
+        "quote": "凡於活動期間至購物金點數回饋前，持卡人之聯邦銀行信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、信用卡到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用之情形，聯邦銀行得撤銷其兌獎或回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f88dbec2c0f12ae4f9c13d40"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "b9b39ad30b93e8e76b71bcd4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c2560cd84e3e6b541675432e"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "3692fcebe6f6cfa06c5b6afe"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4334c11868bace5f9e77aba3"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f2c501e2c56e488b7ccacbcc"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2fdc29e3735a12a51f884404"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ee812c092fee76682b68e824"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "171d37df714a6ceb8cc5f400"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c25c2ef3430acf72e4240705"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c5be1710704c1135b67ca9d8"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f0b01e4a3bab3584e010a543"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f04c4188b1bbe49f9dce24ee"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "60a4366f5b149b08882c5c93"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4e24c4828b0ee3f87df3c30c"
+      }
     ]
   },
   "source_links": [],

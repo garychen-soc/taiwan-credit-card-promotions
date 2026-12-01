@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-980577fe6959",
   "bank_id": "sinopac",
   "title": "費用代繳輕鬆享回饋｜夏日大作戰 達成任務，加碼最高回饋2%刷卡金！",
@@ -54,7 +54,29 @@
       "evidence_id": "4381e166adb73271457bb8a5"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "【夏日大作戰】達成任務，加碼最高回饋2%刷卡金！",
+        "unit": "percent",
+        "evidence_id": "512ed20be741af791a04a88a"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動期間內，持永豐信用卡透過指定申請方式(線上申請、DACARD大咖APP、公用事業費代繳約定書或於信用卡申請書)申請公共事業費(水費、電費、瓦斯費、公有路邊停車費、中華電信費)並完成自動代扣繳，完成任務可享最高回饋2%(上限50元，限量5,000名，須登錄)",
+        "unit": "percent",
+        "evidence_id": "b3db43ee4ba5e4537a8f98f9"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動回饋：完成上述任務後，可享2026/8/1-10/31期間內，代扣繳公共事業費享2%刷卡金回饋(上限50元)",
+        "unit": "percent",
+        "evidence_id": "63a3f84b3d8d3d3387da0650"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-08-01",
@@ -86,10 +108,61 @@
         "start": 375,
         "end": 402,
         "quote": "永豐八通卡、公司卡、配銷卡、Debit卡不適用本活動。"
+      },
+      {
+        "id": "512ed20be741af791a04a88a",
+        "field": "offer_condition",
+        "document_hash": "c3ffee17c066323d43aed81b1b5367f36a9884b94a71541e247ae584fc5731d8",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 0,
+        "end": 24,
+        "quote": "【夏日大作戰】達成任務，加碼最高回饋2%刷卡金！"
+      },
+      {
+        "id": "b3db43ee4ba5e4537a8f98f9",
+        "field": "offer_condition",
+        "document_hash": "c3ffee17c066323d43aed81b1b5367f36a9884b94a71541e247ae584fc5731d8",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 77,
+        "end": 207,
+        "quote": "活動期間內，持永豐信用卡透過指定申請方式(線上申請、DACARD大咖APP、公用事業費代繳約定書或於信用卡申請書)申請公共事業費(水費、電費、瓦斯費、公有路邊停車費、中華電信費)並完成自動代扣繳，完成任務可享最高回饋2%(上限50元，限量5,000名，須登錄)"
+      },
+      {
+        "id": "63a3f84b3d8d3d3387da0650",
+        "field": "offer_condition",
+        "document_hash": "c3ffee17c066323d43aed81b1b5367f36a9884b94a71541e247ae584fc5731d8",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 254,
+        "end": 310,
+        "quote": "活動回饋：完成上述任務後，可享2026/8/1-10/31期間內，代扣繳公共事業費享2%刷卡金回饋(上限50元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "512ed20be741af791a04a88a"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b3db43ee4ba5e4537a8f98f9"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "63a3f84b3d8d3d3387da0650"
+      }
     ]
   },
   "source_links": [

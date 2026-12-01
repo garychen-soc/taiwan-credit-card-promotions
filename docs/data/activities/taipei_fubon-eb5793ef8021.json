@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-eb5793ef8021",
   "bank_id": "taipei_fubon",
   "title": "青山洋服最高享20%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-06-01",
+      "end": "2027-06-30",
+      "verification": "supported",
+      "evidence_id": "24d77b20c3d5f092db9b2e9c"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-06-01",
+      "end": "2027-06-30",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "24d77b20c3d5f092db9b2e9c",
+        "field": "spend_period",
+        "document_hash": "fb6b90f9ee08aa4fe72d08930e8ad4e24b09c3dd077bd62465c783996422e559",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000197",
+        "start": 94,
+        "end": 115,
+        "quote": "2026/06/01~2027/06/30"
+      },
+      {
         "id": "c31df288b71ae0256ca87fdb",
         "field": "eligibility",
         "document_hash": "fb6b90f9ee08aa4fe72d08930e8ad4e24b09c3dd077bd62465c783996422e559",
@@ -67,10 +76,42 @@
         "start": 456,
         "end": 495,
         "quote": "優惠辦法或不適用商品請依各品牌規定辦理，活動商家保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "bc4cbc32585d63c0f670b73d",
+        "field": "offer_condition",
+        "document_hash": "fb6b90f9ee08aa4fe72d08930e8ad4e24b09c3dd077bd62465c783996422e559",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000197",
+        "start": 116,
+        "end": 205,
+        "quote": "【活動辦法】活動期間到全日本青山洋服分店，消費滿日幣5千元(未稅)，刷富邦信用卡結帳同時出示優惠券(手機畫面或列印出)，享最高10%指定商品優惠，及10%退稅(需出示非日本護照)"
+      },
+      {
+        "id": "6bdbedceac2fe8058140c328",
+        "field": "offer_condition",
+        "document_hash": "fb6b90f9ee08aa4fe72d08930e8ad4e24b09c3dd077bd62465c783996422e559",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000197",
+        "start": 295,
+        "end": 335,
+        "quote": "優惠僅限各品牌指定門市使用，本優惠不可與店內其他優惠併用，詳細以現場店員公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bc4cbc32585d63c0f670b73d"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6bdbedceac2fe8058140c328"
+      }
     ]
   },
   "source_links": [],

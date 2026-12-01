@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-eea2021f13d9",
   "bank_id": "scsb",
   "title": "台灣行動支付綁定上海卡感應支付加碼２%回饋金",
@@ -44,7 +44,15 @@
       "evidence_id": "4f639a5fcd717e8e1a2c9d58"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "「台灣行動支付APP」綁定上海商銀信用卡感應支付加碼２%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "8c168cf9ff2ea5c3ab9470fb"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -61,10 +69,118 @@
         "start": 141,
         "end": 169,
         "quote": "活動時間：2026/01/01 ~ 2026/12/31"
+      },
+      {
+        "id": "8c168cf9ff2ea5c3ab9470fb",
+        "field": "offer_condition",
+        "document_hash": "91f23c1015f70e0927884a4001146f704d106a6732f291a93870ead9738cb904",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3947",
+        "start": 170,
+        "end": 203,
+        "quote": "「台灣行動支付APP」綁定上海商銀信用卡感應支付加碼２%刷卡金回饋"
+      },
+      {
+        "id": "ea7faa04c24a3a3f444dc096",
+        "field": "offer_condition",
+        "document_hash": "91f23c1015f70e0927884a4001146f704d106a6732f291a93870ead9738cb904",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3947",
+        "start": 204,
+        "end": 239,
+        "quote": "(每卡每月回饋上限NT$100，達當月活動回饋總金額上限，即停止回饋)"
+      },
+      {
+        "id": "172762ee8c9ba75330b5a4f1",
+        "field": "offer_condition",
+        "document_hash": "91f23c1015f70e0927884a4001146f704d106a6732f291a93870ead9738cb904",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3947",
+        "start": 259,
+        "end": 290,
+        "quote": "本活動僅限上海商銀（下稱本行）VISA與萬事達信用卡持卡人參加"
+      },
+      {
+        "id": "dc4fd4f8141f228cb1c34bbe",
+        "field": "offer_condition",
+        "document_hash": "91f23c1015f70e0927884a4001146f704d106a6732f291a93870ead9738cb904",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3947",
+        "start": 498,
+        "end": 563,
+        "quote": "每月每卡回饋上限NT$100，每月回饋金總金額上限NT$60萬；如提前達上限，將以「台灣行動支付APP」推播通知，並於活動網頁公告"
+      },
+      {
+        "id": "35b8a2c3a5940385564b88c7",
+        "field": "offer_condition",
+        "document_hash": "91f23c1015f70e0927884a4001146f704d106a6732f291a93870ead9738cb904",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3947",
+        "start": 578,
+        "end": 655,
+        "quote": "刷卡金回饋將每2個月(2025年1-2月、3-4月、5-6月、7-8月、9-10月、11-12月)結算乙次並分別於次次月月底回饋至符合回饋資格之持卡人帳戶"
+      },
+      {
+        "id": "84a400633c7c8c35d24bf62b",
+        "field": "offer_condition",
+        "document_hash": "91f23c1015f70e0927884a4001146f704d106a6732f291a93870ead9738cb904",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3947",
+        "start": 731,
+        "end": 862,
+        "quote": "回饋金入帳時，持卡人須持有任一正常有效之本行信用卡及綁定有效之「台灣行動支付APP」，持卡人如因任何原因致其正卡卡片遭限制或停卡(含信用卡強制停用、申請停用、掛失不補發)、延滯繳款、到期不續卡、取消交易致未達活動要求之金額或違反信用卡契約等情事者，將取消回饋資格"
+      },
+      {
+        "id": "25918d25d070c4a51c4ca4a3",
+        "field": "offer_condition",
+        "document_hash": "91f23c1015f70e0927884a4001146f704d106a6732f291a93870ead9738cb904",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3947",
+        "start": 864,
+        "end": 907,
+        "quote": "回饋刷卡金限折抵信用卡刷卡消費金額，無法要求領現或溢繳領回、兌換其他商品或轉讓予第三人"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "8c168cf9ff2ea5c3ab9470fb"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "ea7faa04c24a3a3f444dc096"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "172762ee8c9ba75330b5a4f1"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "dc4fd4f8141f228cb1c34bbe"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "35b8a2c3a5940385564b88c7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "84a400633c7c8c35d24bf62b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "25918d25d070c4a51c4ca4a3"
+      }
     ]
   },
   "source_links": [],

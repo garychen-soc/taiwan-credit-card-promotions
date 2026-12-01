@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-fc8319dbc64f",
   "bank_id": "esun",
   "title": "LAC保健食品",
@@ -76,10 +76,88 @@
         "start": 1459,
         "end": 1482,
         "quote": "活動適用於全臺LAC實體門市，網路商店不適用。"
+      },
+      {
+        "id": "e66a4c4aa9c813ae5ad15fc5",
+        "field": "offer_condition",
+        "document_hash": "64a1664c3f3f40fd3206f017685949aaa8715b4d51e0cde644034edcaced4b94",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4130",
+        "start": 1234,
+        "end": 1296,
+        "quote": "至LAC實體門市刷玉山卡 (含簽帳金融卡) 消費，即可免費加入LAC會員 (原價400元，2年會員資格)，並立即享有會員優惠"
+      },
+      {
+        "id": "3c9fabed608d922eb1233f9b",
+        "field": "offer_condition",
+        "document_hash": "64a1664c3f3f40fd3206f017685949aaa8715b4d51e0cde644034edcaced4b94",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4130",
+        "start": 1317,
+        "end": 1346,
+        "quote": "每年生日當月享有一次商品65折優惠，每項商品最多可購買6件"
+      },
+      {
+        "id": "6431d984ce00751a2d9d4086",
+        "field": "offer_condition",
+        "document_hash": "64a1664c3f3f40fd3206f017685949aaa8715b4d51e0cde644034edcaced4b94",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4130",
+        "start": 1366,
+        "end": 1389,
+        "quote": "新會員首次購買享指定商品6折優惠，每人限購1次"
+      },
+      {
+        "id": "a3f9f90695b811645cc09950",
+        "field": "offer_condition",
+        "document_hash": "64a1664c3f3f40fd3206f017685949aaa8715b4d51e0cde644034edcaced4b94",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4130",
+        "start": 1391,
+        "end": 1420,
+        "quote": "※ 以上活動限實體門市，LAC保留修改及終止活動辦法之權利"
+      },
+      {
+        "id": "4f6f40b86bcb95a32ba6ae5f",
+        "field": "offer_condition",
+        "document_hash": "64a1664c3f3f40fd3206f017685949aaa8715b4d51e0cde644034edcaced4b94",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4130",
+        "start": 1459,
+        "end": 1481,
+        "quote": "活動適用於全臺LAC實體門市，網路商店不適用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "e66a4c4aa9c813ae5ad15fc5"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3c9fabed608d922eb1233f9b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6431d984ce00751a2d9d4086"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "a3f9f90695b811645cc09950"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "4f6f40b86bcb95a32ba6ae5f"
+      }
     ]
   },
   "source_links": [

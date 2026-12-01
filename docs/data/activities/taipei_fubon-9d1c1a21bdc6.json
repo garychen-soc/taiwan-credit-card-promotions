@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-9d1c1a21bdc6",
   "bank_id": "taipei_fubon",
   "title": "統一超商自動加值贈50元",
@@ -39,18 +39,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-11-06",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "a31dd13a02c4961520cf5e25"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-11-06",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -61,6 +61,15 @@
     ],
     "evidence": [
       {
+        "id": "a31dd13a02c4961520cf5e25",
+        "field": "spend_period",
+        "document_hash": "9d99f5ab9e20d7b2d8822b76e08556e04daab91fe664218619e1391f1c682961",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000022",
+        "start": 96,
+        "end": 117,
+        "quote": "2026/11/06~2026/12/31"
+      },
+      {
         "id": "c2ab1b20ef534b94af68b843",
         "field": "eligibility",
         "document_hash": "9d99f5ab9e20d7b2d8822b76e08556e04daab91fe664218619e1391f1c682961",
@@ -68,10 +77,73 @@
         "start": 1699,
         "end": 1827,
         "quote": "悠遊卡公司為本活動主辦單位，相關活動辦法及注意事項如有疑義或爭議，主辦單位有最終解釋權及決定權，且保留對本活動之交易訂單、參加資格、回饋、贈送資格等最後審核權。本活動辦法及注意事項如有未盡事宜，主辦單位得隨時補充、修正或變更，且以主辦單位官網最新公告為準。"
+      },
+      {
+        "id": "b00c6c348331ec9d7f52b837",
+        "field": "offer_condition",
+        "document_hash": "9d99f5ab9e20d7b2d8822b76e08556e04daab91fe664218619e1391f1c682961",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000022",
+        "start": 123,
+        "end": 201,
+        "quote": "活動期間內，持卡人持已記名之悠遊聯名卡(不含悠遊Debit卡) 於「統一超商」完成該卡之「首次自動加值」交易，贈50元悠遊付現金回饋券組乙份，每卡限回饋乙份"
+      },
+      {
+        "id": "ba9fef730d7fa0983c083e09",
+        "field": "offer_condition",
+        "document_hash": "9d99f5ab9e20d7b2d8822b76e08556e04daab91fe664218619e1391f1c682961",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000022",
+        "start": 432,
+        "end": 472,
+        "quote": "本活動限已記名之悠遊聯名卡(不含悠遊Debit卡/悠遊金融卡)參加，為活動參加人"
+      },
+      {
+        "id": "21238de2136c8cb6e0a7893c",
+        "field": "offer_condition",
+        "document_hash": "9d99f5ab9e20d7b2d8822b76e08556e04daab91fe664218619e1391f1c682961",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000022",
+        "start": 610,
+        "end": 668,
+        "quote": "115年9月30日(含)前已使用過自動加值功能之悠遊聯名卡無法參加本活動，本活動依自動加值交易時間排序回饋，額滿即止"
+      },
+      {
+        "id": "336815c61fd558be64b84a01",
+        "field": "offer_condition",
+        "document_hash": "9d99f5ab9e20d7b2d8822b76e08556e04daab91fe664218619e1391f1c682961",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000022",
+        "start": 669,
+        "end": 726,
+        "quote": "額滿將於悠遊卡官網活動網頁公告，額滿之公告時間並不等同活動實際額滿之時間，實際額滿時間依悠遊卡公司系統紀錄判定為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "b00c6c348331ec9d7f52b837"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ba9fef730d7fa0983c083e09"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "21238de2136c8cb6e0a7893c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "336815c61fd558be64b84a01"
+      }
     ]
   },
   "source_links": [],

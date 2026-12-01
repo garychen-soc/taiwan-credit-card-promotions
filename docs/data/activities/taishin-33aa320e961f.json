@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-33aa320e961f",
   "bank_id": "taishin",
   "title": "訂購票券，享2%折扣",
@@ -48,7 +48,22 @@
       "evidence_id": "9a7a9ad460c102a38294b9c7"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡玩旅刷，享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "a8e9b47f47c63b7bf06b3e1e"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "可樂旅遊刷台新Richart卡，切換「玩旅刷」，享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "50ffb2881c75e38b2a01276c"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -94,10 +109,72 @@
         "start": 581,
         "end": 608,
         "quote": "本活動適用或不適用之詳細商品悉依可樂旅遊官網說明為準。"
+      },
+      {
+        "id": "e15a7e578a7e29f8c9e9aac6",
+        "field": "offer_condition",
+        "document_hash": "ae264e060d9f8f2980b7483014ef9a38d56a04170dd3754c3e5ebf66b30cb2de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+        "start": 72,
+        "end": 104,
+        "quote": "並刷台新Richart卡支付全額，享2%折扣(單筆上限200元)"
+      },
+      {
+        "id": "a8e9b47f47c63b7bf06b3e1e",
+        "field": "offer_condition",
+        "document_hash": "ae264e060d9f8f2980b7483014ef9a38d56a04170dd3754c3e5ebf66b30cb2de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+        "start": 112,
+        "end": 133,
+        "quote": "Richart卡玩旅刷，享最高3.3%回饋"
+      },
+      {
+        "id": "50ffb2881c75e38b2a01276c",
+        "field": "offer_condition",
+        "document_hash": "ae264e060d9f8f2980b7483014ef9a38d56a04170dd3754c3e5ebf66b30cb2de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+        "start": 168,
+        "end": 201,
+        "quote": "可樂旅遊刷台新Richart卡，切換「玩旅刷」，享最高3.3%回饋"
+      },
+      {
+        "id": "85e1cc84103656da3db97f68",
+        "field": "offer_condition",
+        "document_hash": "ae264e060d9f8f2980b7483014ef9a38d56a04170dd3754c3e5ebf66b30cb2de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+        "start": 202,
+        "end": 253,
+        "quote": "*適用2026/7/1-2027/3/31之消費，需完成指定任務，限使用實體信用卡(含線上輸入卡號)，"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e15a7e578a7e29f8c9e9aac6"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a8e9b47f47c63b7bf06b3e1e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "50ffb2881c75e38b2a01276c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "85e1cc84103656da3db97f68"
+      }
     ]
   },
   "source_links": [

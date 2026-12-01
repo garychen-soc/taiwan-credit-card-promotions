@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-cd544e8d45fd",
   "bank_id": "sunny",
   "title": "115年全國電子 陽信卡友日 單筆分期滿額享回饋",
@@ -182,9 +182,116 @@
         "extraction_hash": "b7f44d3d9fb9ab9771eb11bdce3ae776636b1984da6e8b66c99cb0fa171d88ce",
         "image_sha256": "df22a9426542af48673343017d35f820ae3f094db1a997185cadff2a9bbd5510",
         "ocr_sha256": "5b6db2086556aeb240546b136b80120770bc73d1c416a2614e4b5340cef44585"
+      },
+      {
+        "id": "17d82b95afab33b1fb8a4e2e",
+        "field": "offer_condition",
+        "document_hash": "d48923c4e0c81e580f91ab0b8284842556b46e0cddf97cbc24cb612c217c889d",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1943",
+        "start": 94,
+        "end": 121,
+        "quote": "活動期間至全台全國電子(含實體門市及線上購物網站)刷陽"
+      },
+      {
+        "id": "43f877fb3eaad9b364e9d3ba",
+        "field": "offer_condition",
+        "document_hash": "d48923c4e0c81e580f91ab0b8284842556b46e0cddf97cbc24cb612c217c889d",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1943",
+        "start": 122,
+        "end": 151,
+        "quote": "信信用卡,於現場/線上單筆分期滿10,000元(含)以上,"
+      },
+      {
+        "id": "721de58870a2c9060e5f5bad",
+        "field": "offer_condition",
+        "document_hash": "d48923c4e0c81e580f91ab0b8284842556b46e0cddf97cbc24cb612c217c889d",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1943",
+        "start": 152,
+        "end": 177,
+        "quote": "即贈 200元刷卡金(每一歸戶1D每月限回饋一次)"
+      },
+      {
+        "id": "2cbc04d76d6df642566e5e10",
+        "field": "offer_condition",
+        "document_hash": "d48923c4e0c81e580f91ab0b8284842556b46e0cddf97cbc24cb612c217c889d",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1943",
+        "start": 184,
+        "end": 245,
+        "quote": "1.本活動限信用卡參加分期活動•VISA金融卡、行動支付如LINE PAY、街口支付等亦不適用此分期活動,活動期間內每一歸"
+      },
+      {
+        "id": "4c2ce014a5a856c6f3c4ec3e",
+        "field": "offer_condition",
+        "document_hash": "d48923c4e0c81e580f91ab0b8284842556b46e0cddf97cbc24cb612c217c889d",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1943",
+        "start": 246,
+        "end": 262,
+        "quote": "FID每月限回饋一次上限200元"
+      },
+      {
+        "id": "1b5259500dede1961b50dc4e",
+        "field": "offer_condition",
+        "document_hash": "d48923c4e0c81e580f91ab0b8284842556b46e0cddf97cbc24cb612c217c889d",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1943",
+        "start": 264,
+        "end": 320,
+        "quote": "2.本活動之消費像以消費日為準,並限於指定通路之刷卡交易,消費金額以實際刷卡金額計算,交易消費日期需介於活動期間"
+      },
+      {
+        "id": "5202d69006ab09ae2ab73913",
+        "field": "offer_condition",
+        "document_hash": "d48923c4e0c81e580f91ab0b8284842556b46e0cddf97cbc24cb612c217c889d",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1943",
+        "start": 931,
+        "end": 958,
+        "quote": "9.本活動之消费像以消費日為準•限於指定通路之刷卡交易"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "17d82b95afab33b1fb8a4e2e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "43f877fb3eaad9b364e9d3ba"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "721de58870a2c9060e5f5bad"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2cbc04d76d6df642566e5e10"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "4c2ce014a5a856c6f3c4ec3e"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "1b5259500dede1961b50dc4e"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5202d69006ab09ae2ab73913"
+      }
+    ]
   },
   "source_links": [
     {

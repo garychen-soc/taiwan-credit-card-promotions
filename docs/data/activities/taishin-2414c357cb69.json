@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2414c357cb69",
   "bank_id": "taishin",
   "title": "【台新Richart卡限定】滿額享最高16.6%優惠",
@@ -80,10 +80,57 @@
         "start": 53,
         "end": 68,
         "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "4b7e443644ad771383068fbc",
+        "field": "offer_condition",
+        "document_hash": "33b1b2949aedef99ee359796bde26e1ceaa271430e5056734971c4d2368b506d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 53,
+        "end": 68,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "e2f3d83bd7c41faad7711a39",
+        "field": "offer_condition",
+        "document_hash": "33b1b2949aedef99ee359796bde26e1ceaa271430e5056734971c4d2368b506d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 271,
+        "end": 309,
+        "quote": "🎫天天優惠：天天瘋搶～全球商品滿6,500元，現折530元！（=最高折8%）"
+      },
+      {
+        "id": "32e5805bccec1743dc4effc5",
+        "field": "offer_condition",
+        "document_hash": "33b1b2949aedef99ee359796bde26e1ceaa271430e5056734971c4d2368b506d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 370,
+        "end": 411,
+        "quote": "🎫 每週五限定：週週瘋搶訂～全球商品滿3,000元，現折240元！（=最高折8%）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4b7e443644ad771383068fbc"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e2f3d83bd7c41faad7711a39"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "32e5805bccec1743dc4effc5"
+      }
     ]
   },
   "source_links": [

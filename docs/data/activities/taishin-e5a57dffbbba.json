@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e5a57dffbbba",
   "bank_id": "taishin",
   "title": "台新Richart卡：「好饗刷」方案，購票享最高3.3%回饋",
@@ -47,7 +47,15 @@
       "evidence_id": "49357d19d18d753d50320065"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【台新Richart卡：「好饗刷」方案，購票享最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "a04975e4d9b5b1af899369c9"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +72,42 @@
         "start": 33,
         "end": 57,
         "quote": "活動期間：2026/1/1-2027/12/31"
+      },
+      {
+        "id": "a04975e4d9b5b1af899369c9",
+        "field": "offer_condition",
+        "document_hash": "afcc48e322e43e1ce41bff6cad5852aadb12827daf2dd2315b9b478069af708f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261021113627959",
+        "start": 0,
+        "end": 32,
+        "quote": "【台新Richart卡：「好饗刷」方案，購票享最高3.3%回饋】"
+      },
+      {
+        "id": "8478e2d04c159fe1bdf65d96",
+        "field": "offer_condition",
+        "document_hash": "afcc48e322e43e1ce41bff6cad5852aadb12827daf2dd2315b9b478069af708f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261021113627959",
+        "start": 63,
+        "end": 121,
+        "quote": "刷台新Richart卡，購買指定售票系統*展演票券，切換「好饗刷」方案，享最高3.3%台新Point(信用卡)回饋!"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a04975e4d9b5b1af899369c9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8478e2d04c159fe1bdf65d96"
+      }
     ]
   },
   "source_links": [

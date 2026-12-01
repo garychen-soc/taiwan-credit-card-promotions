@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-a701fb14b925",
   "bank_id": "ubot",
   "title": "免費機場接送",
@@ -77,10 +77,57 @@
         "start": 67,
         "end": 71,
         "quote": "活動對象"
+      },
+      {
+        "id": "9c5d90e79c7d649b822aebe6",
+        "field": "offer_condition",
+        "document_hash": "9cc394a63eed0f9a203a351756028c9c8512dfb4314ddf20c4b409383cc9488a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/airport/index.htm?",
+        "start": 67,
+        "end": 71,
+        "quote": "活動對象"
+      },
+      {
+        "id": "ee42606062d81ab6b1843348",
+        "field": "offer_condition",
+        "document_hash": "9cc394a63eed0f9a203a351756028c9c8512dfb4314ddf20c4b409383cc9488a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/airport/index.htm?",
+        "start": 87,
+        "end": 212,
+        "quote": "活動期間刷聯邦JCB卡購買國際航線機票或支付國外旅遊團費金額「單筆達NT$30,000（含）以上且付款成功者」，於本活動期間內可享「指定台灣國際機場限定區域接機或送機1次免費」之優惠；持卡人本人（或授權委任者），透過網路或預約中心進行預約，享有此優惠"
+      },
+      {
+        "id": "38dc59499b398a9a9902e432",
+        "field": "offer_condition",
+        "document_hash": "9cc394a63eed0f9a203a351756028c9c8512dfb4314ddf20c4b409383cc9488a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/airport/index.htm?",
+        "start": 387,
+        "end": 480,
+        "quote": "*本活動每月服務總計上限1,000趟次，依持卡人預約先後順序，預約額滿該月份活動即截止無候補機制；持卡人仍可選擇JCB卡友獨享優惠貴賓價專案（請參閱JCB卡友獨享優惠貴賓價專案預約網頁）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9c5d90e79c7d649b822aebe6"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ee42606062d81ab6b1843348"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "38dc59499b398a9a9902e432"
+      }
     ]
   },
   "source_links": [

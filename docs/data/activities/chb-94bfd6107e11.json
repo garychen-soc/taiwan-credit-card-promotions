@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-94bfd6107e11",
   "bank_id": "chb",
   "title": "【保險/費用】繳學費~刷彰銀卡最輕鬆",
@@ -100,11 +100,58 @@
         "start": 509,
         "end": 553,
         "quote": "(六) 學費金額不計算紅利點數及現金回饋，已享零利率分期之學費亦不適用其他優惠專案活動。"
+      },
+      {
+        "id": "a3fdc85a10dc5e7c76c5447f",
+        "field": "offer_condition",
+        "document_hash": "3126503c2160d51504e2528ebfe486e2559884d4a883940a92bd4cb76b1cdcf7",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3400",
+        "start": 38,
+        "end": 69,
+        "quote": "適用卡別：彰銀信用卡（不含公司商務卡、VISA Debit卡）"
+      },
+      {
+        "id": "1219f947ac8024b1c3ed589a",
+        "field": "offer_condition",
+        "document_hash": "3126503c2160d51504e2528ebfe486e2559884d4a883940a92bd4cb76b1cdcf7",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3400",
+        "start": 156,
+        "end": 220,
+        "quote": "(一) 持卡人需於活動期間至彰化銀行官網之活動登錄專區登錄分期期數，限以正卡人資料登錄，正卡申請成功者，附卡亦得享有同等分期優惠"
+      },
+      {
+        "id": "dfdd86b99534faabdf9cfec6",
+        "field": "offer_condition",
+        "document_hash": "3126503c2160d51504e2528ebfe486e2559884d4a883940a92bd4cb76b1cdcf7",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3400",
+        "start": 437,
+        "end": 507,
+        "quote": "(五) 使用彰銀信用卡完成學費繳款後，即無法取消交易，若重複繳款請自行向學校辦理退費事宜，惟退費前已發生之分期設定帳務仍會出帳至款項結清為止"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a3fdc85a10dc5e7c76c5447f"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "1219f947ac8024b1c3ed589a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dfdd86b99534faabdf9cfec6"
+      }
     ]
   },
   "source_links": [

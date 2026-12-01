@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-05218f25f12f",
   "bank_id": "first",
   "title": "新戶綁定數位帳戶扣繳卡費最高享13%回饋",
@@ -37,7 +37,78 @@
       "evidence_id": "b8a0429eea990ed2537bbb16"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 13.0,
+        "conditions": "新戶綁定數位帳戶扣繳卡費最高享13%回饋",
+        "unit": "percent",
+        "evidence_id": "3e946ef47b7179436cdb0273"
+      },
+      {
+        "kind": "percent",
+        "value": 13.0,
+        "conditions": "海外消費&指定支付最高享13%回饋",
+        "unit": "percent",
+        "evidence_id": "3d5d33afcf80112d1b84f74a"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "綁定指定支付一般消費筆筆10%現金回饋",
+        "unit": "percent",
+        "evidence_id": "f3ca65caa9458258c77eab94"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "筆筆10%現金回饋",
+        "unit": "percent",
+        "evidence_id": "483d1a4d58756ef46117ba66"
+      },
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "一般消費回饋0.5%：回饋145元 (=29,000元 x 0.5%)",
+        "unit": "percent",
+        "evidence_id": "758a0fb0e872f62218378203"
+      },
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "一般消費回饋0.5%：回饋145元 (=29,000元 x 0.5%)",
+        "unit": "percent",
+        "evidence_id": "758a0fb0e872f62218378203"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "指定通路再加碼1.5%回饋：回饋435元 (=29,000元 x 1.5%)",
+        "unit": "percent",
+        "evidence_id": "1b9d2669645c24c8662cc923"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "指定通路再加碼1.5%回饋：回饋435元 (=29,000元 x 1.5%)",
+        "unit": "percent",
+        "evidence_id": "1b9d2669645c24c8662cc923"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "新戶綁定指定支付加碼10%回饋：回饋500元",
+        "unit": "percent",
+        "evidence_id": "ff44811a7000d309f24a4320"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "新戶海外外幣消費加碼10%回饋：回饋500元",
+        "unit": "percent",
+        "evidence_id": "52a8b216b388b818efb19f39"
+      }
+    ],
     "offer_period": {
       "kind": "application",
       "start": "2026-07-01",
@@ -134,10 +205,268 @@
         "start": 672,
         "end": 707,
         "quote": "(=5,000元 x 10%，因每戶回饋上限500元，故回饋500元)"
+      },
+      {
+        "id": "3e946ef47b7179436cdb0273",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 0,
+        "end": 20,
+        "quote": "新戶綁定數位帳戶扣繳卡費最高享13%回饋"
+      },
+      {
+        "id": "3d5d33afcf80112d1b84f74a",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 46,
+        "end": 63,
+        "quote": "海外消費&指定支付最高享13%回饋"
+      },
+      {
+        "id": "f3ca65caa9458258c77eab94",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 137,
+        "end": 156,
+        "quote": "綁定指定支付一般消費筆筆10%現金回饋"
+      },
+      {
+        "id": "483d1a4d58756ef46117ba66",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 147,
+        "end": 156,
+        "quote": "筆筆10%現金回饋"
+      },
+      {
+        "id": "8de6dd815efae7fcc4fdf61b",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 335,
+        "end": 412,
+        "quote": "※新戶係指核卡日前1年內未曾持有第一銀行任一張信用卡正卡，且於活動期間內申辦指定卡別之正卡並核卡成功者，其餘則視為舊戶，曾停卡再重新申辦同一卡別者恕不適用"
+      },
+      {
+        "id": "758a0fb0e872f62218378203",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 549,
+        "end": 584,
+        "quote": "一般消費回饋0.5%：回饋145元 (=29,000元 x 0.5%)"
+      },
+      {
+        "id": "1b9d2669645c24c8662cc923",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 585,
+        "end": 623,
+        "quote": "指定通路再加碼1.5%回饋：回饋435元 (=29,000元 x 1.5%)"
+      },
+      {
+        "id": "ff44811a7000d309f24a4320",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 649,
+        "end": 671,
+        "quote": "新戶綁定指定支付加碼10%回饋：回饋500元"
+      },
+      {
+        "id": "6b43598b21dfa48fa822b309",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 672,
+        "end": 707,
+        "quote": "(=5,000元 x 10%，因每戶回饋上限500元，故回饋500元)"
+      },
+      {
+        "id": "52a8b216b388b818efb19f39",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 708,
+        "end": 730,
+        "quote": "新戶海外外幣消費加碼10%回饋：回饋500元"
+      },
+      {
+        "id": "a26e018e2e0f1224a24726f2",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 731,
+        "end": 766,
+        "quote": "(=9,000元 x 10%，因每戶回饋上限500元，故回饋500元)"
+      },
+      {
+        "id": "8adeb88471d63754ad627903",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 767,
+        "end": 841,
+        "quote": "新戶定義：係指核卡日前1年內未曾持有第一銀行任一張信用卡正卡，且於活動期間內申辦正卡並核卡成功者，其餘則視為舊戶，曾停卡再重新申辦同一卡別者恕不適用"
+      },
+      {
+        "id": "9b592651d687f81d349f1fe3",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 842,
+        "end": 925,
+        "quote": "活動期間同時核發本行多張信用卡正卡者，則以第一張刷卡消費且入帳之信用卡正卡視為新戶卡別，並須以該卡刷卡達指定金額始符合回饋資格，不得與持卡人名下其他非新戶卡別合併計算"
+      },
+      {
+        "id": "0f8a62e0fdf764ab1970d1ed",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 1120,
+        "end": 1156,
+        "quote": "持卡人於核卡後90天內使用「指定行動支付」綁定iLEO信用卡新增一般消費"
+      },
+      {
+        "id": "3070be2afc0a248ab3dac7f3",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 1419,
+        "end": 1493,
+        "quote": "持卡人消費回饋計算以當地幣別依信用卡國際組織換算匯率後，入帳至持卡人帳單上之新臺幣為計算基準，當期帳單每筆消費乘以 10%，回饋金額元以下無條件捨去"
+      },
+      {
+        "id": "ea7194aa3b742a2a0d98474b",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 1503,
+        "end": 1575,
+        "quote": "本活動僅限從未持有本行信用卡且未開立數位帳戶之自然人新戶參加；如申辦前曾持有或目前持有本行任一信用卡或 iLEO 數位帳戶者，恕不符合本活動資格"
+      },
+      {
+        "id": "8a41cd6afa0ce118cfb5703e",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 2285,
+        "end": 2322,
+        "quote": "本專案活動與其他專案優惠不得併用，包括但不限於各信用卡通路特案活動、旅展等"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3e946ef47b7179436cdb0273"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3d5d33afcf80112d1b84f74a"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f3ca65caa9458258c77eab94"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "483d1a4d58756ef46117ba66"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8de6dd815efae7fcc4fdf61b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "758a0fb0e872f62218378203"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1b9d2669645c24c8662cc923"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ff44811a7000d309f24a4320"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "6b43598b21dfa48fa822b309"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "52a8b216b388b818efb19f39"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a26e018e2e0f1224a24726f2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8adeb88471d63754ad627903"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9b592651d687f81d349f1fe3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0f8a62e0fdf764ab1970d1ed"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3070be2afc0a248ab3dac7f3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ea7194aa3b742a2a0d98474b"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "8a41cd6afa0ce118cfb5703e"
+      }
     ]
   },
   "source_links": [],

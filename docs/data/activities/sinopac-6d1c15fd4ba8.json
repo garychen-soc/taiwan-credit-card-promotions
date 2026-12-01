@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-6d1c15fd4ba8",
   "bank_id": "sinopac",
   "title": "喜鴻假期 暢遊國內外，兩人成行最高折3,000元",
@@ -99,10 +99,27 @@
         "start": 477,
         "end": 530,
         "quote": "以外幣結帳之消費及使用第三方支付，如Pi拍錢包、街口、LINE Pay、歐付寶、綠界…等，恕不適用本活動。"
+      },
+      {
+        "id": "7c65aebc3de86fe44747eb91",
+        "field": "offer_condition",
+        "document_hash": "f8dcf1dfa9e09c17b4f1bda7a21937521f8d9ecf5caf11ea5b7401ace92eba5c",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 444,
+        "end": 475,
+        "quote": "團費需全額使用永豐信用卡結帳，結帳時若無特別註明均以新台幣計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7c65aebc3de86fe44747eb91"
+      }
     ]
   },
   "source_links": [

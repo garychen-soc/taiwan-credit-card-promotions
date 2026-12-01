@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-fe99da7ee88e",
   "bank_id": "taishin",
   "title": "【訂房享最低86折起】(已額滿)",
@@ -80,10 +80,42 @@
         "start": 38,
         "end": 54,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "5bf845f9fed6d05f48f20ae8",
+        "field": "offer_condition",
+        "document_hash": "1fda3b2a95779cbc3c4dac6d95786c69c3e1e722a89418b78712d0fb0ae1fc7d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240827093846396",
+        "start": 0,
+        "end": 16,
+        "quote": "【訂房享最低86折起】(已額滿)"
+      },
+      {
+        "id": "b44466938380af74211a8401",
+        "field": "offer_condition",
+        "document_hash": "1fda3b2a95779cbc3c4dac6d95786c69c3e1e722a89418b78712d0fb0ae1fc7d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240827093846396",
+        "start": 38,
+        "end": 54,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5bf845f9fed6d05f48f20ae8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b44466938380af74211a8401"
+      }
     ]
   },
   "source_links": [

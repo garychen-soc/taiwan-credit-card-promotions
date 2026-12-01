@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-3501f6ce5942",
   "bank_id": "ubot",
   "title": "消費禮",
@@ -49,7 +49,22 @@
       "evidence_id": "e7cefb75c1cd60d57ae3d26a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "全點3%回饋",
+        "unit": "percent",
+        "evidence_id": "e26a4077d08fbfd401b390dc"
+      },
+      {
+        "kind": "amount",
+        "value": 20,
+        "conditions": "(每全支付帳號最高回饋20點/週)",
+        "unit": "points",
+        "evidence_id": "fa2f8265808cb50af94de3c4"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-06-29",
@@ -118,10 +133,72 @@
         "start": 385,
         "end": 452,
         "quote": "註2：活動採週週限量，每一全支付帳號每週皆可參與【消費禮】活動，每一全支付帳號每週最高回饋20點，活動每週限量回饋4.5萬點，額滿為止"
+      },
+      {
+        "id": "e26a4077d08fbfd401b390dc",
+        "field": "offer_condition",
+        "document_hash": "308f1e282ab2735e3f8fa2658559d1e2db7f316004eaa3327148e33a45c7a344",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607pxpayplus/index.htm",
+        "start": 45,
+        "end": 51,
+        "quote": "全點3%回饋"
+      },
+      {
+        "id": "fa2f8265808cb50af94de3c4",
+        "field": "offer_condition",
+        "document_hash": "308f1e282ab2735e3f8fa2658559d1e2db7f316004eaa3327148e33a45c7a344",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607pxpayplus/index.htm",
+        "start": 52,
+        "end": 69,
+        "quote": "(每全支付帳號最高回饋20點/週)"
+      },
+      {
+        "id": "9a4f407994c1a59d1fdb828c",
+        "field": "offer_condition",
+        "document_hash": "308f1e282ab2735e3f8fa2658559d1e2db7f316004eaa3327148e33a45c7a344",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607pxpayplus/index.htm",
+        "start": 176,
+        "end": 255,
+        "quote": "【首綁禮】註1：首綁禮資格：該全支付帳號於綁定當週前從未以任一張聯邦信用卡綁定該帳號且活動期間單筆消費滿額者；儲值全聯PX Pay儲值金之交易亦適用首綁禮活動"
+      },
+      {
+        "id": "8c1c3ee5c66fe2e39f059698",
+        "field": "offer_condition",
+        "document_hash": "308f1e282ab2735e3f8fa2658559d1e2db7f316004eaa3327148e33a45c7a344",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607pxpayplus/index.htm",
+        "start": 293,
+        "end": 384,
+        "quote": "【消費禮】註1：全聯及大全聯場域(包含但不限於全聯福利中心實體門市、PX Pay儲值、全聯線上購、大全聯實體門市、大全聯線上購物等)之消費不適用【消費禮】回饋，詳依全支付網站公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e26a4077d08fbfd401b390dc"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "fa2f8265808cb50af94de3c4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9a4f407994c1a59d1fdb828c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8c1c3ee5c66fe2e39f059698"
+      }
     ]
   },
   "source_links": [],

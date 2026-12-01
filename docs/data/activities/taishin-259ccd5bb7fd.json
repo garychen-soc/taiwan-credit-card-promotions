@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-259ccd5bb7fd",
   "bank_id": "taishin",
   "title": "【台新Richart卡「數趣刷」，再享最高3.3%回饋】",
@@ -48,7 +48,15 @@
       "evidence_id": "2cc9f9733af0f3be10c450bb"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【台新Richart卡「數趣刷」，再享最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "e7ca516338278b2a7f6de5cf"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -65,11 +73,43 @@
         "start": 29,
         "end": 54,
         "quote": "活動期間：2026/7/1 -2027/12/30"
+      },
+      {
+        "id": "e7ca516338278b2a7f6de5cf",
+        "field": "offer_condition",
+        "document_hash": "ccdf5da409eb8654b5f272de18b8080026ca97e088e97c7d3cbf827cfaa648b7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028093409077",
+        "start": 0,
+        "end": 28,
+        "quote": "【台新Richart卡「數趣刷」，再享最高3.3%回饋】"
+      },
+      {
+        "id": "fe22387b0675ba60ba9a276e",
+        "field": "offer_condition",
+        "document_hash": "ccdf5da409eb8654b5f272de18b8080026ca97e088e97c7d3cbf827cfaa648b7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028093409077",
+        "start": 55,
+        "end": 107,
+        "quote": "刷台新Richart卡購買MyCard，切換「數趣刷」方案，享最高3.3%台新Point(信用卡)回饋!"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e7ca516338278b2a7f6de5cf"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fe22387b0675ba60ba9a276e"
+      }
     ]
   },
   "source_links": [

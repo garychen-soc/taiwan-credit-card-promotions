@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-09405f511918",
   "bank_id": "taipei_fubon",
   "title": "中租租車",
@@ -66,10 +66,42 @@
         "start": 257,
         "end": 306,
         "quote": "本優惠農曆春節期間(自115年2月13日至115年2月22日止)不適用，且不得與其他優惠合併使用。"
+      },
+      {
+        "id": "5dd6a5a45095fa20beab409d",
+        "field": "offer_condition",
+        "document_hash": "95813c9af2d46288e2f2342f22a2cbf05790dba42dcaf87c37ba0dfa912c6c1f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000076",
+        "start": 63,
+        "end": 71,
+        "quote": "租車享7折起優惠"
+      },
+      {
+        "id": "77efa7f15a97262cf8cf6c34",
+        "field": "offer_condition",
+        "document_hash": "95813c9af2d46288e2f2342f22a2cbf05790dba42dcaf87c37ba0dfa912c6c1f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000076",
+        "start": 94,
+        "end": 112,
+        "quote": "刷富邦卡租車享平日7折、假日8折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5dd6a5a45095fa20beab409d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "77efa7f15a97262cf8cf6c34"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-40dc791e097b",
   "bank_id": "esun",
   "title": "Klook｜優惠二：全球指定樂園88折",
@@ -139,9 +139,56 @@
         "start": 830,
         "end": 855,
         "quote": "上述優惠碼「不適用之詳細商品」請參考排除商品清單。"
+      },
+      {
+        "id": "a805508767984566abd6489f",
+        "field": "offer_condition",
+        "document_hash": "e948a17739fd8aa77f073ed46b48e615644027083cc1043be678952ae7a7a33b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 39,
+        "end": 87,
+        "quote": "於專屬網頁單筆消費綁定玉山信用卡並全額付款，結帳輸入指定優惠碼方可適用【全球指定樂園88折】優惠"
+      },
+      {
+        "id": "f55414bec52573c5ae9736b1",
+        "field": "offer_condition",
+        "document_hash": "e948a17739fd8aa77f073ed46b48e615644027083cc1043be678952ae7a7a33b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 474,
+        "end": 504,
+        "quote": "※ 持卡人必須在專屬網頁訂購並使用玉山信用卡，方才適用本優惠"
+      },
+      {
+        "id": "a8f07a9c33a398bce6d403ba",
+        "field": "offer_condition",
+        "document_hash": "e948a17739fd8aa77f073ed46b48e615644027083cc1043be678952ae7a7a33b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 642,
+        "end": 680,
+        "quote": "優惠碼限用於Klook臺灣地區用戶使用Klook預訂，並以指定信用卡全額付款"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a805508767984566abd6489f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f55414bec52573c5ae9736b1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a8f07a9c33a398bce6d403ba"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

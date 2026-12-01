@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-9aac1c2bf8e0",
   "bank_id": "taishin",
   "title": "東南旅遊，指定行程享最高5%",
@@ -48,7 +48,15 @@
       "evidence_id": "62a23116668f027b6cb889a5"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "1, 訂購「日本、韓國、東南亞」指定團體行程，享5%回饋(回饋上限1,000元)",
+        "unit": "percent",
+        "evidence_id": "c63ffc6cf2c2b29e1039d162"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -80,10 +88,88 @@
         "start": 35,
         "end": 50,
         "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "5f33ef0abc47dd2c2e735faa",
+        "field": "offer_condition",
+        "document_hash": "174470fe2e17a92f6d605c67f57433dd57528a67243cb49f1d4a8237af9ac791",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 35,
+        "end": 50,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "c63ffc6cf2c2b29e1039d162",
+        "field": "offer_condition",
+        "document_hash": "174470fe2e17a92f6d605c67f57433dd57528a67243cb49f1d4a8237af9ac791",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 90,
+        "end": 130,
+        "quote": "1, 訂購「日本、韓國、東南亞」指定團體行程，享5%回饋(回饋上限1,000元)"
+      },
+      {
+        "id": "83add87396823003eb75b1d2",
+        "field": "offer_condition",
+        "document_hash": "174470fe2e17a92f6d605c67f57433dd57528a67243cb49f1d4a8237af9ac791",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 146,
+        "end": 178,
+        "quote": "2.全球「機加酒自由配」行程，滿30,000元，現折1,000元"
+      },
+      {
+        "id": "dfc99d8c08ce4819d4e5cf28",
+        "field": "offer_condition",
+        "document_hash": "174470fe2e17a92f6d605c67f57433dd57528a67243cb49f1d4a8237af9ac791",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 231,
+        "end": 253,
+        "quote": "4.台灣訂房商品，滿6,000元現折300元"
+      },
+      {
+        "id": "d79a5f5a45cfb3c02075bc4f",
+        "field": "offer_condition",
+        "document_hash": "174470fe2e17a92f6d605c67f57433dd57528a67243cb49f1d4a8237af9ac791",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 269,
+        "end": 291,
+        "quote": "5.指定票券商品，滿2,500元現折150元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5f33ef0abc47dd2c2e735faa"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "c63ffc6cf2c2b29e1039d162"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "83add87396823003eb75b1d2"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "dfc99d8c08ce4819d4e5cf28"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d79a5f5a45cfb3c02075bc4f"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-214b15aca674",
   "bank_id": "esun",
   "title": "分期0利率優惠",
@@ -103,10 +103,27 @@
         "start": 282,
         "end": 323,
         "quote": "玉山Unicard分期消費享2%~3.5%回饋(歸戶月上限5,000點)，活動詳情"
+      },
+      {
+        "id": "719924d434b32f535045ea9f",
+        "field": "offer_condition",
+        "document_hash": "7de65272598f19566610d7cbac21fb813a98ba9ccb90d4f4177e437f770f152d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0026",
+        "start": 36,
+        "end": 73,
+        "quote": "玉山信用卡於「 Apple Store 在線商城」與「直營門市」刷卡消費享"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "719924d434b32f535045ea9f"
+      }
     ]
   },
   "source_links": [

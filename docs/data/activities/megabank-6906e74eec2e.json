@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-6906e74eec2e",
   "bank_id": "megabank",
   "title": "網路投保好划算 滿額最高10%回饋！",
@@ -45,7 +45,43 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "網路投保好划算 滿額最高10%回饋！",
+        "unit": "percent",
+        "evidence_id": "0256dad293335050c375c34b"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "📌透過下列投保連結並以兆豐信用卡繳保費滿額登錄享最高10%回饋",
+        "unit": "percent",
+        "evidence_id": "b2f15a350c0e8b1687e1c9a1"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "單筆滿NT$5,000，贈500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "514936457b02824ef5f382b0"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆滿NT$10,000，贈1,000元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "e783851380eeeba3ed5e2577"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "「保費單筆滿額登錄再享最高10%回饋」活動，正附卡消費合併計算，回饋金計算至新臺幣元為止，小數點以下金額均無條件捨去，每戶每月回饋上限NT$1,000(以正卡人身分證字號歸戶計算)，每月限量登錄200名",
+        "unit": "percent",
+        "evidence_id": "b47f1d7940f1986216f306af"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -91,12 +127,182 @@
         "start": 63,
         "end": 92,
         "quote": "(需登錄，每月限量200名，每月每戶回饋上限1,000元)"
+      },
+      {
+        "id": "0256dad293335050c375c34b",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 5,
+        "end": 23,
+        "quote": "網路投保好划算 滿額最高10%回饋！"
+      },
+      {
+        "id": "ac6104c32b210ee0f2c5db7b",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 24,
+        "end": 30,
+        "quote": "持兆豐信用卡"
+      },
+      {
+        "id": "b2f15a350c0e8b1687e1c9a1",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 31,
+        "end": 62,
+        "quote": "📌透過下列投保連結並以兆豐信用卡繳保費滿額登錄享最高10%回饋"
+      },
+      {
+        "id": "bd25ac2b7c70e4a278469105",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 63,
+        "end": 92,
+        "quote": "(需登錄，每月限量200名，每月每戶回饋上限1,000元)"
+      },
+      {
+        "id": "514936457b02824ef5f382b0",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 93,
+        "end": 113,
+        "quote": "單筆滿NT$5,000，贈500元刷卡金"
+      },
+      {
+        "id": "e783851380eeeba3ed5e2577",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 115,
+        "end": 138,
+        "quote": "單筆滿NT$10,000，贈1,000元刷卡金"
+      },
+      {
+        "id": "ddd727224c8ee3c4c785019d",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 175,
+        "end": 184,
+        "quote": "任意險最高享82折"
+      },
+      {
+        "id": "d58adbec0a49e14566281799",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 794,
+        "end": 818,
+        "quote": "保險商品之簡介及完整保單條款請至兆豐保險官網查詢"
+      },
+      {
+        "id": "177ed85f3b52f295e8218a53",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 824,
+        "end": 911,
+        "quote": "本活動需使用兆豐信用卡(不含VISA金融卡、政府網路採購卡及公司商務卡)於活動期間透過活動投保連結完成投保始符合回饋資格；於活動期間內申請批改退費後，實付保費未達門檻者不適用"
+      },
+      {
+        "id": "b47f1d7940f1986216f306af",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 913,
+        "end": 1014,
+        "quote": "「保費單筆滿額登錄再享最高10%回饋」活動，正附卡消費合併計算，回饋金計算至新臺幣元為止，小數點以下金額均無條件捨去，每戶每月回饋上限NT$1,000(以正卡人身分證字號歸戶計算)，每月限量登錄200名"
+      },
+      {
+        "id": "b360d796238928832f80f43e",
+        "field": "offer_condition",
+        "document_hash": "968e5dae6df4ea3dc0e59044d23920ddc205a7a4020b0bb919907462f7a6ad27",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+        "start": 1414,
+        "end": 1499,
+        "quote": "持卡人於刷卡金回饋時，所持之兆豐銀行信用卡需為有效卡，如遇停卡(含一般停用、強制停用、掛失不補卡、期滿不續卡等) 、延滯繳款或違反信用卡契約等情事者，即喪失本活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_recurrence_bounds_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0256dad293335050c375c34b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ac6104c32b210ee0f2c5db7b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b2f15a350c0e8b1687e1c9a1"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "bd25ac2b7c70e4a278469105"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "514936457b02824ef5f382b0"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "e783851380eeeba3ed5e2577"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ddd727224c8ee3c4c785019d"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "d58adbec0a49e14566281799"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "177ed85f3b52f295e8218a53"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b47f1d7940f1986216f306af"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b360d796238928832f80f43e"
+      }
     ]
   },
   "source_links": [

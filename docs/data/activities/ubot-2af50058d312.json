@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-2af50058d312",
   "bank_id": "ubot",
   "title": "全國加油降價",
@@ -160,10 +160,88 @@
         "start": 1085,
         "end": 1169,
         "quote": "行動支付係指Apple Pay、Samsung Pay、Google Pay…等，其他第三方支付(如LINE Pay、街口支付、歐付寶、Pi行動錢包...等)恕不適用。"
+      },
+      {
+        "id": "d7e15834748e86820a6f0fc5",
+        "field": "offer_condition",
+        "document_hash": "8ab89c8ad3ad7d65284fc1126bc435d3a15ca73d7b5284a0333bccdcb4cbd146",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607oil/index.htm",
+        "start": 35,
+        "end": 58,
+        "quote": "活動對象：聯邦銀行信用卡及Visa金融卡持卡人"
+      },
+      {
+        "id": "105a2cc6c465a670f3b3a0b1",
+        "field": "offer_condition",
+        "document_hash": "8ab89c8ad3ad7d65284fc1126bc435d3a15ca73d7b5284a0333bccdcb4cbd146",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607oil/index.htm",
+        "start": 154,
+        "end": 185,
+        "quote": "註2：單筆汽油滿1公升以上始適用本優惠活動，限加入單輛車輛油箱"
+      },
+      {
+        "id": "e243188a6e514b4d6112db75",
+        "field": "offer_condition",
+        "document_hash": "8ab89c8ad3ad7d65284fc1126bc435d3a15ca73d7b5284a0333bccdcb4cbd146",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607oil/index.htm",
+        "start": 186,
+        "end": 211,
+        "quote": "自助加油降價優惠每筆上限為2,250元或100公升"
+      },
+      {
+        "id": "38957487798605f217ec49f6",
+        "field": "offer_condition",
+        "document_hash": "8ab89c8ad3ad7d65284fc1126bc435d3a15ca73d7b5284a0333bccdcb4cbd146",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607oil/index.htm",
+        "start": 213,
+        "end": 269,
+        "quote": "註3：每週三單筆汽油加滿25公升(含)以上折15元活動不適用油券及零元發票交易，且優惠後金額需超過16元方可抵用"
+      },
+      {
+        "id": "a2d497b0b623ee93a2f789ba",
+        "field": "offer_condition",
+        "document_hash": "8ab89c8ad3ad7d65284fc1126bc435d3a15ca73d7b5284a0333bccdcb4cbd146",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607oil/index.htm",
+        "start": 358,
+        "end": 420,
+        "quote": "活動期間到全臺全國加油站汽油單筆加滿1公升以上刷卡交易即可享降價優惠，全國自助加油降價優惠每筆上限為2,250元或100公升"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d7e15834748e86820a6f0fc5"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "105a2cc6c465a670f3b3a0b1"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e243188a6e514b4d6112db75"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "38957487798605f217ec49f6"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "a2d497b0b623ee93a2f789ba"
+      }
     ]
   },
   "source_links": [],

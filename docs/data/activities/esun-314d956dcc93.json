@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-314d956dcc93",
   "bank_id": "esun",
   "title": "可樂旅遊｜【高鐵假期】玉山信用卡享9折優惠",
@@ -95,9 +95,56 @@
         "start": 22,
         "end": 42,
         "quote": "2026/6/25~2026/12/31"
+      },
+      {
+        "id": "a2e8a93f75042ac9c0a842aa",
+        "field": "offer_condition",
+        "document_hash": "510b74bec76244908f1cfbcf129c1f46e6ca4813891ef9935848ef1e8faf6dbf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
+        "start": 0,
+        "end": 16,
+        "quote": "【高鐵假期】玉山信用卡享9折優惠"
+      },
+      {
+        "id": "ae81138d5117c14e4f903c8d",
+        "field": "offer_condition",
+        "document_hash": "510b74bec76244908f1cfbcf129c1f46e6ca4813891ef9935848ef1e8faf6dbf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
+        "start": 43,
+        "end": 92,
+        "quote": "玉山信用卡購買可樂旅遊「高鐵假期」全系列商品，結帳使用專屬優惠碼「ESUN2026」，享9折優惠！"
+      },
+      {
+        "id": "ec611d9f065ed1d4a118ad86",
+        "field": "offer_condition",
+        "document_hash": "510b74bec76244908f1cfbcf129c1f46e6ca4813891ef9935848ef1e8faf6dbf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
+        "start": 508,
+        "end": 540,
+        "quote": "本優惠行程限於活動期間內以指定銀行信用卡刷付訂單全額費用方可享有"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "a2e8a93f75042ac9c0a842aa"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ae81138d5117c14e4f903c8d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ec611d9f065ed1d4a118ad86"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

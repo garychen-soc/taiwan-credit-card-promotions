@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-3e46e71c588c",
   "bank_id": "first",
   "title": "日租WiFi 、購買SIM/eSIM/流量包 享9折優惠",
@@ -69,10 +69,57 @@
         "start": 448,
         "end": 481,
         "quote": "本活動適用於單筆完成訂單，若臨時延期或續租之租金則不適用於此優惠。"
+      },
+      {
+        "id": "efb8e6d1ed256980b9cc4f4d",
+        "field": "offer_condition",
+        "document_hash": "cb4fdc027987187450eadfe2c3da419c108f199e44784fadc11eafcedcf12e96",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701747840",
+        "start": 0,
+        "end": 28,
+        "quote": "日租WiFi 、購買SIM/eSIM/流量包 享9折優惠"
+      },
+      {
+        "id": "bfb2aab5ff47e501428fd917",
+        "field": "offer_condition",
+        "document_hash": "cb4fdc027987187450eadfe2c3da419c108f199e44784fadc11eafcedcf12e96",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701747840",
+        "start": 62,
+        "end": 83,
+        "quote": "【優惠一】租用全館WiFi機享日租租金9折"
+      },
+      {
+        "id": "52eb206775d3b56179c5768c",
+        "field": "offer_condition",
+        "document_hash": "cb4fdc027987187450eadfe2c3da419c108f199e44784fadc11eafcedcf12e96",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701747840",
+        "start": 125,
+        "end": 150,
+        "quote": "【優惠二】購買全館SIM卡/eSIM/流量包享9折"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "efb8e6d1ed256980b9cc4f4d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bfb2aab5ff47e501428fd917"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "52eb206775d3b56179c5768c"
+      }
     ]
   },
   "source_links": [],

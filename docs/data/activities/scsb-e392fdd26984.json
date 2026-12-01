@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-e392fdd26984",
   "bank_id": "scsb",
   "title": "刷Visa，享Table Check精選餐廳用餐優惠！",
@@ -50,9 +50,42 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "76bdcfbf49766887ad1601b5",
+        "field": "offer_condition",
+        "document_hash": "8b75ad5d06c91e5af1499c7fdc83dbfd0c843b9d3e5190111fdbe8d5a6a4df08",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4061",
+        "start": 157,
+        "end": 185,
+        "quote": "使用上海商銀Visa卡享TableCheck精選餐廳優惠"
+      },
+      {
+        "id": "055bec84c76421c6a9053733",
+        "field": "offer_condition",
+        "document_hash": "8b75ad5d06c91e5af1499c7fdc83dbfd0c843b9d3e5190111fdbe8d5a6a4df08",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4061",
+        "start": 368,
+        "end": 401,
+        "quote": "預訂時，全額餐費必須使用非日本發行的有效海外Visa卡完成事先付款"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "76bdcfbf49766887ad1601b5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "055bec84c76421c6a9053733"
+      }
     ]
   },
   "source_links": [],

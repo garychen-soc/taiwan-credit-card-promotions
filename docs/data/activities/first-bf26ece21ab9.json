@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-bf26ece21ab9",
   "bank_id": "first",
   "title": "台灣行動支付",
@@ -36,7 +36,22 @@
       "evidence_id": "c08aa0595eae34e8b425bda9"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "感應消費2%回饋",
+        "unit": "percent",
+        "evidence_id": "57a27fac62e42adc7e76d304"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動期間以「台灣行動支付APP」信用卡一般消費(限Android具NFC功能手機使用感應支付)成功者，每筆交易享2%刷卡金回饋，活動期間每實體卡每月回饋上限100元",
+        "unit": "percent",
+        "evidence_id": "c8f1d1a87e25d30ba10b376e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -77,10 +92,118 @@
         "start": 41,
         "end": 123,
         "quote": "活動期間以「台灣行動支付APP」信用卡一般消費(限Android具NFC功能手機使用感應支付)成功者，每筆交易享2%刷卡金回饋，活動期間每實體卡每月回饋上限100元"
+      },
+      {
+        "id": "57a27fac62e42adc7e76d304",
+        "field": "offer_condition",
+        "document_hash": "3e590bacd5e97bf8b60f69f4ec0ad220af86372b8f60d6ab46cb56e18b590a3f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690696777",
+        "start": 32,
+        "end": 40,
+        "quote": "感應消費2%回饋"
+      },
+      {
+        "id": "c8f1d1a87e25d30ba10b376e",
+        "field": "offer_condition",
+        "document_hash": "3e590bacd5e97bf8b60f69f4ec0ad220af86372b8f60d6ab46cb56e18b590a3f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690696777",
+        "start": 41,
+        "end": 123,
+        "quote": "活動期間以「台灣行動支付APP」信用卡一般消費(限Android具NFC功能手機使用感應支付)成功者，每筆交易享2%刷卡金回饋，活動期間每實體卡每月回饋上限100元"
+      },
+      {
+        "id": "15a721e44a63cdcbe63c477f",
+        "field": "offer_condition",
+        "document_hash": "3e590bacd5e97bf8b60f69f4ec0ad220af86372b8f60d6ab46cb56e18b590a3f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690696777",
+        "start": 125,
+        "end": 148,
+        "quote": "每月本活動回饋金額上限60萬元，超過即停止回饋"
+      },
+      {
+        "id": "66e5e03f251729a511150622",
+        "field": "offer_condition",
+        "document_hash": "3e590bacd5e97bf8b60f69f4ec0ad220af86372b8f60d6ab46cb56e18b590a3f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690696777",
+        "start": 150,
+        "end": 234,
+        "quote": "回饋方式：每兩個月結算回饋一次(回饋週期為115年1~2月、3~4月、5~6月、7~8月、9~10月及11~12月)，並於結算結束之次兩個月回饋刷卡金至持卡人信用卡帳戶"
+      },
+      {
+        "id": "c06b80ecd5c0040b8a752201",
+        "field": "offer_condition",
+        "document_hash": "3e590bacd5e97bf8b60f69f4ec0ad220af86372b8f60d6ab46cb56e18b590a3f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690696777",
+        "start": 236,
+        "end": 317,
+        "quote": "本活動消費購物僅限國內(台、澎、金馬地區)信用卡一般消費(排除行業代碼為5542、8062、9399之交易，行業代碼由國際組織訂定，提供收單機構標明商店服務類型)"
+      },
+      {
+        "id": "2e8153953aa743820054f319",
+        "field": "offer_condition",
+        "document_hash": "3e590bacd5e97bf8b60f69f4ec0ad220af86372b8f60d6ab46cb56e18b590a3f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690696777",
+        "start": 706,
+        "end": 776,
+        "quote": "本行發放回饋刷卡金時，符合本活動回饋辦法之「HCE手機信用卡」及「台灣行動支付APP」均須為有效，若上述任一條件非為有效狀態，則取消回饋資格"
+      },
+      {
+        "id": "f1fed5119146fe22a221b26c",
+        "field": "offer_condition",
+        "document_hash": "3e590bacd5e97bf8b60f69f4ec0ad220af86372b8f60d6ab46cb56e18b590a3f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690696777",
+        "start": 778,
+        "end": 821,
+        "quote": "回饋刷卡金限折抵信用卡刷卡消費金額，無法要求領現或溢繳領回、兌換其他商品或轉讓予第三人"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "57a27fac62e42adc7e76d304"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "c8f1d1a87e25d30ba10b376e"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "15a721e44a63cdcbe63c477f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "66e5e03f251729a511150622"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c06b80ecd5c0040b8a752201"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2e8153953aa743820054f319"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f1fed5119146fe22a221b26c"
+      }
     ]
   },
   "source_links": [],

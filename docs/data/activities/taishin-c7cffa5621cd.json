@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c7cffa5621cd",
   "bank_id": "taishin",
   "title": "【出國漫遊】享現折15%優惠",
@@ -80,10 +80,42 @@
         "start": 38,
         "end": 54,
         "quote": "適用卡別：台新信用卡／簽帳金融卡"
+      },
+      {
+        "id": "ee79f6f0ee6990edb8c74fee",
+        "field": "offer_condition",
+        "document_hash": "ed89e489da70aebb45f56b0f2ee980a31ade44e2589b8ee66a2b6137da014f59",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 0,
+        "end": 14,
+        "quote": "【出國漫遊】享現折15%優惠"
+      },
+      {
+        "id": "0d102f9252f82f5e534c989c",
+        "field": "offer_condition",
+        "document_hash": "ed89e489da70aebb45f56b0f2ee980a31ade44e2589b8ee66a2b6137da014f59",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 38,
+        "end": 54,
+        "quote": "適用卡別：台新信用卡／簽帳金融卡"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ee79f6f0ee6990edb8c74fee"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0d102f9252f82f5e534c989c"
+      }
     ]
   },
   "source_links": [

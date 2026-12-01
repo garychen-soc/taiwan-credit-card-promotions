@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-90be82a4107c",
   "bank_id": "ubot",
   "title": "預訂機票",
@@ -79,10 +79,27 @@
         "start": 154,
         "end": 216,
         "quote": "需透過『JCB x Trip.com專屬網頁』預訂且須於預訂時付款。恕不適用於直接進入Trip.com網頁或Trip.com"
+      },
+      {
+        "id": "25b4170f7ac42c052f416988",
+        "field": "offer_condition",
+        "document_hash": "948143b02d164613aa5cff375ae93e8017e7c5b3ec6f43bcf8033e8608e37c04",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202605jcb_trip/index.htm",
+        "start": 309,
+        "end": 351,
+        "quote": "若活動期間達到優惠總金額上限，將提早結束並於JCB官網、Trip.com指定網頁公告"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "25b4170f7ac42c052f416988"
+      }
     ]
   },
   "source_links": [],

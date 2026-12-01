@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-967994af1293",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "KKBOX刷台新卡88折！Richart卡再享2.3%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223103327154",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-967994af1293",
     "campaign_id": "taishin-0df3b925cf55",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "KKBOX刷台新卡88折！Richart卡再享2.3%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223103327154",
@@ -47,7 +47,15 @@
       "evidence_id": "d5a1a374f4d8aee9adb2c91c"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.3,
+        "conditions": "台新Richart卡，切換『Pay著刷』，再享最高2.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "a0751aa90c72f25a315f3a39"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-02",
@@ -64,10 +72,47 @@
         "start": 5,
         "end": 31,
         "quote": "活動期間\n2026-01-02~2026-12-31"
+      },
+      {
+        "id": "a0751aa90c72f25a315f3a39",
+        "field": "offer_condition",
+        "document_hash": "74a56b40fbee9c2db98519e746ecf1957c54c09acddc945f3f73932887ed6ca4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223103327154",
+        "start": 53,
+        "end": 85,
+        "quote": "台新Richart卡，切換『Pay著刷』，再享最高2.3%回饋！"
+      },
+      {
+        "id": "f2bfa89394cb7612a9a2fda2",
+        "field": "offer_condition",
+        "document_hash": "74a56b40fbee9c2db98519e746ecf1957c54c09acddc945f3f73932887ed6ca4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223103327154",
+        "start": 96,
+        "end": 157,
+        "quote": "於KKBOX平台登入KKBOX會員，點選台新銀行優惠方案，使用台新信用卡/簽帳金融卡支付，享專屬訂閱方案（以下均為新臺幣）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "KKBOX刷台新卡88折！Richart卡再享2.3%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223103327154",
+      "content_hash": "500973bacddf3668f11e26cfce9ed96dd9fa3fe54ae00f2b9d2368e1dbcbca8c"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a0751aa90c72f25a315f3a39"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f2bfa89394cb7612a9a2fda2"
+      }
     ]
   },
   "source_links": [

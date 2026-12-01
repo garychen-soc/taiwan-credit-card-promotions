@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "bank_id": "kgi",
   "bank_name": "凱基銀行",
   "activity_count": 47,
@@ -36,11 +36,20 @@
       "reward_tiers": [],
       "registration_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-12-23T16:00:00+08:00",
+          "end": "2026-12-31T23:59:00+08:00",
+          "label": "活動登錄期間",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 116,
+      "reward_label": "(5)本活動均以新臺幣計算，刷卡金116年2月底前回饋至正卡人信用卡帳戶",
       "featured": false,
       "tags": [
         "誠品線上購物 分期滿額享最高1.6%",
@@ -60,20 +69,20 @@
       "verification": {
         "version": 2,
         "scope": "supported",
-        "registration_requirement": "unknown",
+        "registration_requirement": "required",
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/kgi-04d9a1b69369.json"
@@ -111,9 +120,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 2.0,
+      "max_reward_amount_twd": 300,
+      "reward_label": "指定平台綁定凱基卡，活動期間平均每月消費滿3,000元就享2%刷卡金",
       "featured": false,
       "tags": [
         "指定影音/外送/搭用車/遊戲平台滿額最高賺300元刷卡金",
@@ -137,8 +146,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
@@ -185,8 +194,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 1000,
+      "reward_label": "最高1,000元刷卡金",
       "featured": false,
       "tags": [
         "新機到手心機要有 指定電信通路最高1,000元刷卡金",
@@ -209,7 +218,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -219,7 +228,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/kgi-e09d8d55d237.json"
@@ -329,9 +338,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 5.0,
+      "max_reward_amount_twd": 1500,
+      "reward_label": "最高5%回饋",
       "featured": false,
       "tags": [
         "海外實體消費 最高5%回饋",
@@ -354,8 +363,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
@@ -364,7 +373,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/kgi-d9d5ff4b024d.json"
@@ -386,7 +395,7 @@
       ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
       "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/buy123-friday-rakuten",
       "registration_required": true,
       "parent_activity_id": "",
@@ -400,11 +409,20 @@
       "reward_tiers": [],
       "registration_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-12-01T00:00:00+08:00",
+          "end": "2026-12-31T23:59:00+08:00",
+          "label": "活動登錄期間",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 1.5,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
       "featured": false,
       "tags": [
         "網購年末狂歡 滿5千享1.5%刷卡金",
@@ -424,20 +442,20 @@
       "verification": {
         "version": 2,
         "scope": "supported",
-        "registration_requirement": "unknown",
+        "registration_requirement": "required",
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-1d290e59a6ca.json"
     },
@@ -467,9 +485,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 1.5,
+      "max_reward_amount_twd": 1700.0,
+      "reward_label": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積(限3/6/10期)或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
       "featured": false,
       "tags": [
         "PChome線上購物 滿額最高回饋1,700元",
@@ -492,7 +510,7 @@
         "spend_period": "unknown",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -502,7 +520,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true,
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。"
@@ -535,9 +553,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 1.5,
+      "max_reward_amount_twd": 1700.0,
+      "reward_label": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
       "featured": false,
       "tags": [
         "momo購物網 滿額最高回饋1,700元",
@@ -560,7 +578,7 @@
         "spend_period": "unknown",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -570,7 +588,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true,
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。"
@@ -672,9 +690,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 1.5,
+      "max_reward_amount_twd": 1700.0,
+      "reward_label": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
       "featured": false,
       "tags": [
         "東森購物網 滿額最高回饋1,700元",
@@ -697,7 +715,7 @@
         "spend_period": "unknown",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -707,7 +725,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true,
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。"
@@ -740,9 +758,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 1.5,
+      "max_reward_amount_twd": 1700.0,
+      "reward_label": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
       "featured": false,
       "tags": [
         "蝦皮購物 滿額最高回饋1,700元",
@@ -765,7 +783,7 @@
         "spend_period": "unknown",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -775,7 +793,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true,
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。"
@@ -799,7 +817,7 @@
       ],
       "start_date": "2026-12-04",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "PX Pay/全支付綁凱基信用卡消費最高回饋3%",
       "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pxpay",
       "registration_required": false,
       "parent_activity_id": "",
@@ -815,9 +833,9 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 3.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "PX Pay/全支付綁凱基信用卡消費最高回饋3%",
       "featured": false,
       "tags": [
         "PX Pay/全支付綁凱基信用卡消費最高回饋3%",
@@ -841,7 +859,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -871,7 +889,7 @@
       ],
       "start_date": "2026-10-30",
       "end_date": "2026-12-03",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "全聯週年慶 PX Pay/全支付綁凱基信用卡消費最高回饋6%",
       "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pxpay_a",
       "registration_required": false,
       "parent_activity_id": "",
@@ -887,9 +905,9 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 6.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "全聯週年慶 PX Pay/全支付綁凱基信用卡消費最高回饋6%",
       "featured": false,
       "tags": [
         "全聯週年慶綁凱基信用卡消費最高回饋6%",
@@ -913,7 +931,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -992,7 +1010,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-04224b35c236.json"
     },
@@ -1202,7 +1220,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-f0424442c039.json"
     },
@@ -1272,7 +1290,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-0edca81d7591.json"
     },
@@ -1342,7 +1360,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-0b280bea9535.json"
     },
@@ -1412,7 +1430,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-a5b9ff9a47a1.json"
     },
@@ -1482,7 +1500,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-be249d41d535.json"
     },
@@ -1502,7 +1520,7 @@
       ],
       "start_date": "2026-09-01",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "活動加碼4%刷卡金無上限",
       "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
       "registration_required": false,
       "parent_activity_id": "",
@@ -1518,9 +1536,9 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 4.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "活動加碼4%刷卡金無上限",
       "featured": false,
       "tags": [
         "寵愛毛孩 輕鬆守護 享最高5%回饋+3期0利率",
@@ -1543,8 +1561,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
@@ -1552,7 +1570,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-505b40d339f1.json"
     },
@@ -1622,7 +1640,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-7f9304743b63.json"
     },
@@ -1902,7 +1920,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-0db5381651c4.json"
     },
@@ -1972,7 +1990,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-4bb9c596a9fc.json"
     },
@@ -1993,7 +2011,7 @@
       ],
       "start_date": "2026-07-17",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "7-11/全家/全聯 最高10%回饋",
       "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mcnewcard",
       "registration_required": false,
       "parent_activity_id": "",
@@ -2009,9 +2027,9 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 10.0,
+      "max_reward_amount_twd": 150,
+      "reward_label": "7-11/全家/全聯 最高10%回饋",
       "featured": false,
       "tags": [
         "新辦萬事達卡 7-11/全家/全聯最高10%回饋",
@@ -2035,7 +2053,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -2254,7 +2272,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-cd8e24342cde.json"
     },
@@ -2326,7 +2344,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/kgi-6b0b5aa4e51c.json"
@@ -2611,7 +2629,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-8339894659de.json"
     },
@@ -2631,7 +2649,7 @@
       ],
       "start_date": "2026-11-01",
       "end_date": "2027-10-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "持卡人於美兆健康管理消費之10%刷卡金回饋，回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格",
       "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
       "registration_required": false,
       "parent_activity_id": "",
@@ -2647,9 +2665,9 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 10.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "持卡人於美兆健康管理消費之10%刷卡金回饋，回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格",
       "featured": false,
       "tags": [
         "專業守護 全面檢測",
@@ -2672,7 +2690,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -3099,7 +3117,7 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-3cde118fab63.json"
     },
@@ -3167,7 +3185,7 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/kgi-7393a0dd41a2.json"
     },

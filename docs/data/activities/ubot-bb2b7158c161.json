@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-bb2b7158c161",
   "bank_id": "ubot",
   "title": "台灣虎航",
@@ -133,10 +133,73 @@
         "start": 825,
         "end": 997,
         "quote": "本活動及相關注意事項之款項及細則，以JCB International Co., Ltd.及台灣虎航官網公告為準。如有疑義或爭議，JCB International Co., Ltd.與台灣虎航擁有最終解釋權及決定權；JCB International Co., Ltd.與台灣虎航亦對本活動之參加資格保留最後審核權，及修正、暫停與終止之權利。"
+      },
+      {
+        "id": "a26e839f08bf4f7b6677e46e",
+        "field": "offer_condition",
+        "document_hash": "ee044aadbd8254ed9ef7c9e925d6aac9423b7c396f7f8370fa7f6fcb329121f8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/tigerairtw/index.htm",
+        "start": 59,
+        "end": 63,
+        "quote": "活動對象"
+      },
+      {
+        "id": "c2828fbe64b78e3a080488c3",
+        "field": "offer_condition",
+        "document_hash": "ee044aadbd8254ed9ef7c9e925d6aac9423b7c396f7f8370fa7f6fcb329121f8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/tigerairtw/index.htm",
+        "start": 79,
+        "end": 194,
+        "quote": "於JCB與台灣虎航合作之專屬購票網頁，持聯邦發行之JCB晶緻等級以上信用卡購買台灣出發至日本、韓國來回機票(不含部分包機航線)，可享最高9折之票價優惠，並享免費虎快客(tigerquicker)、虎厝邊(tigerbuddy)選位"
+      },
+      {
+        "id": "6dfccf19419c730a8fe3af8c",
+        "field": "offer_condition",
+        "document_hash": "ee044aadbd8254ed9ef7c9e925d6aac9423b7c396f7f8370fa7f6fcb329121f8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/tigerairtw/index.htm",
+        "start": 242,
+        "end": 267,
+        "quote": "※搜尋時輸入指定促銷代碼方可享有最高9折之票價優惠"
+      },
+      {
+        "id": "be436e2a8a02c486742d7c4a",
+        "field": "offer_condition",
+        "document_hash": "ee044aadbd8254ed9ef7c9e925d6aac9423b7c396f7f8370fa7f6fcb329121f8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/tigerairtw/index.htm",
+        "start": 274,
+        "end": 299,
+        "quote": "本活動恕不適用於台灣虎航官網、APP或其他通路購票"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a26e839f08bf4f7b6677e46e"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "c2828fbe64b78e3a080488c3"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6dfccf19419c730a8fe3af8c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "be436e2a8a02c486742d7c4a"
+      }
     ]
   },
   "source_links": [],

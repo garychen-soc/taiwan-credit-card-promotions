@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-6d375a15b624",
   "bank_id": "first",
   "title": "全國電子12月加碼禮",
@@ -44,7 +44,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 2500,
+        "conditions": "★ 同場加映：分期滿額登錄再享最高2,500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "fc7f96be134117ee841819a3"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -90,11 +98,74 @@
         "start": 50,
         "end": 81,
         "quote": "單筆分期滿33,000元，贈500元全國電子點數，限量150份"
+      },
+      {
+        "id": "866adb638e46bdd0aa38a331",
+        "field": "offer_condition",
+        "document_hash": "223606b5d9d5dd605d28645eeb4e3818b7d67987df6b52a59064cbba7e1f2bd5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
+        "start": 50,
+        "end": 82,
+        "quote": "單筆分期滿33,000元，贈500元全國電子點數，限量150份；"
+      },
+      {
+        "id": "149d53505ff8f231a04b9914",
+        "field": "offer_condition",
+        "document_hash": "223606b5d9d5dd605d28645eeb4e3818b7d67987df6b52a59064cbba7e1f2bd5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
+        "start": 83,
+        "end": 115,
+        "quote": "單筆分期滿66,000元，贈1,200元全國電子點數，限量50份"
+      },
+      {
+        "id": "fc7f96be134117ee841819a3",
+        "field": "offer_condition",
+        "document_hash": "223606b5d9d5dd605d28645eeb4e3818b7d67987df6b52a59064cbba7e1f2bd5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
+        "start": 145,
+        "end": 171,
+        "quote": "★ 同場加映：分期滿額登錄再享最高2,500元刷卡金"
+      },
+      {
+        "id": "c8be3f23079049cd848633f1",
+        "field": "offer_condition",
+        "document_hash": "223606b5d9d5dd605d28645eeb4e3818b7d67987df6b52a59064cbba7e1f2bd5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
+        "start": 253,
+        "end": 299,
+        "quote": "本活動之活動對象以「全國電子」會員為限，詳細申請方式及規定均依「全國電子」官網及門市公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "866adb638e46bdd0aa38a331"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "149d53505ff8f231a04b9914"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "fc7f96be134117ee841819a3"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "c8be3f23079049cd848633f1"
+      }
     ]
   },
   "source_links": [],

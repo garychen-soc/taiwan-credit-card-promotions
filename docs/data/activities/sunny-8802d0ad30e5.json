@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-8802d0ad30e5",
   "bank_id": "sunny",
   "title": "115年度繳稅費選陽信 輕鬆無負擔",
@@ -133,9 +133,56 @@
         "end": 40,
         "quote": "活動期間:115/1/1-115/12/31",
         "source_document_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4"
+      },
+      {
+        "id": "ef9ba19ac5d4cbcd238a4e21",
+        "field": "offer_condition",
+        "document_hash": "59b85025e9582d9e2ceac5363905306823bf006db1e7fc2e26bcaa41f1e5ec61",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tax/web.html",
+        "start": 161,
+        "end": 193,
+        "quote": "使用陽信信用卡繳交牌照稅、房屋稅、地價稅、個人綜合所得稅、營利事"
+      },
+      {
+        "id": "8056dece09ec1b8f18cc51fa",
+        "field": "offer_condition",
+        "document_hash": "59b85025e9582d9e2ceac5363905306823bf006db1e7fc2e26bcaa41f1e5ec61",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tax/web.html",
+        "start": 303,
+        "end": 327,
+        "quote": "*單筆滿新臺幣3,000元以上,上限為200萬元"
+      },
+      {
+        "id": "68986fb2886611b3928c7e6a",
+        "field": "offer_condition",
+        "document_hash": "59b85025e9582d9e2ceac5363905306823bf006db1e7fc2e26bcaa41f1e5ec61",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tax/web.html",
+        "start": 303,
+        "end": 318,
+        "quote": "*單筆滿新臺幣3,000元以上"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ef9ba19ac5d4cbcd238a4e21"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8056dece09ec1b8f18cc51fa"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "68986fb2886611b3928c7e6a"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

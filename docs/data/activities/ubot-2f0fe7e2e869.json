@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-2f0fe7e2e869",
   "bank_id": "ubot",
   "title": "繳帳單再賺1%回饋",
@@ -48,7 +48,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "繳帳單再賺1%回饋",
+        "unit": "percent",
+        "evidence_id": "764299d3bff09ae35d9ccb6d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -71,11 +79,28 @@
         "start": 89,
         "end": 167,
         "quote": "機票訂購不限航點（需指定由台灣出發之航線，國內線及LCC廉價航空不適用），機票票價需單筆滿$10,000元(含)以上，結帳時方可享2%折扣，折扣金額無上限。"
+      },
+      {
+        "id": "764299d3bff09ae35d9ccb6d",
+        "field": "offer_condition",
+        "document_hash": "df235123a2030729f478ef784b6b43a46667ed3a10479e2c670793efd28ea859",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ubcanlead/index.htm",
+        "start": 0,
+        "end": 9,
+        "quote": "繳帳單再賺1%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "764299d3bff09ae35d9ccb6d"
+      }
     ]
   },
   "source_links": [

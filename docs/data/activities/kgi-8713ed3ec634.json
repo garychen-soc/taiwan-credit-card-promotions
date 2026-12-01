@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-8713ed3ec634",
   "bank_id": "kgi",
   "title": "指定影音/外送/搭用車/遊戲平台滿額最高賺300元刷卡金",
@@ -52,7 +52,36 @@
       "evidence_id": "7bc4e362d7ab61b5da7ecfa1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "指定影音/外送/搭用車/遊戲平台滿額最高回饋300元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "dfd2085683665d6d2b76f343"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "指定影音/外送/搭用車/遊戲平台滿額最高回饋300元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "dfd2085683665d6d2b76f343"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "指定平台綁定凱基卡，活動期間平均每月消費滿3,000元就享2%刷卡金",
+        "unit": "percent",
+        "evidence_id": "a2a143f50a1ab52a492aed27"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "本活動需正卡人於活動期間內完成登錄，並於活動指定平台每月平均刷卡消費滿3,000元（即活動期間內累積滿9,000元以上）始符合2%刷卡金回饋資格，每戶回饋上限300元，正附卡消費歸戶合併計算，回饋金額以累積金額加總計算，小數點以下採四捨五入，使用行動支付及第三方支付結帳交易不列入計算，交易日須於活動期間內，且於116/1/15前入帳",
+        "unit": "percent",
+        "evidence_id": "9cacc8f3232bd34ecfab0b38"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -78,11 +107,121 @@
         "start": 161,
         "end": 179,
         "quote": "需登錄，每戶活動期間回饋上限300元"
+      },
+      {
+        "id": "dfd2085683665d6d2b76f343",
+        "field": "offer_condition",
+        "document_hash": "16bae792122286a50f178e51be359d9d7965bedf814cce835592b6afe0192b07",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+        "start": 15,
+        "end": 44,
+        "quote": "指定影音/外送/搭用車/遊戲平台滿額最高回饋300元刷卡金"
+      },
+      {
+        "id": "a2a143f50a1ab52a492aed27",
+        "field": "offer_condition",
+        "document_hash": "16bae792122286a50f178e51be359d9d7965bedf814cce835592b6afe0192b07",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+        "start": 103,
+        "end": 137,
+        "quote": "指定平台綁定凱基卡，活動期間平均每月消費滿3,000元就享2%刷卡金"
+      },
+      {
+        "id": "3adc1ef6c2fb7a99f720cebb",
+        "field": "offer_condition",
+        "document_hash": "16bae792122286a50f178e51be359d9d7965bedf814cce835592b6afe0192b07",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+        "start": 138,
+        "end": 160,
+        "quote": "（即活動期間內累積滿9,000元以上享回饋）"
+      },
+      {
+        "id": "6b659c9a0ead4833b54cb8bb",
+        "field": "offer_condition",
+        "document_hash": "16bae792122286a50f178e51be359d9d7965bedf814cce835592b6afe0192b07",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+        "start": 161,
+        "end": 179,
+        "quote": "需登錄，每戶活動期間回饋上限300元"
+      },
+      {
+        "id": "9cacc8f3232bd34ecfab0b38",
+        "field": "offer_condition",
+        "document_hash": "16bae792122286a50f178e51be359d9d7965bedf814cce835592b6afe0192b07",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+        "start": 481,
+        "end": 648,
+        "quote": "本活動需正卡人於活動期間內完成登錄，並於活動指定平台每月平均刷卡消費滿3,000元（即活動期間內累積滿9,000元以上）始符合2%刷卡金回饋資格，每戶回饋上限300元，正附卡消費歸戶合併計算，回饋金額以累積金額加總計算，小數點以下採四捨五入，使用行動支付及第三方支付結帳交易不列入計算，交易日須於活動期間內，且於116/1/15前入帳"
+      },
+      {
+        "id": "cf3cab9fd39b5c624bb1982c",
+        "field": "offer_condition",
+        "document_hash": "16bae792122286a50f178e51be359d9d7965bedf814cce835592b6afe0192b07",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+        "start": 650,
+        "end": 692,
+        "quote": "刷卡金預計於116年3月中前回饋至正卡人信用卡帳戶，實際回饋時間將依本行作業時間為準"
+      },
+      {
+        "id": "c0b33caa86d8ec215582828d",
+        "field": "offer_condition",
+        "document_hash": "16bae792122286a50f178e51be359d9d7965bedf814cce835592b6afe0192b07",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+        "start": 782,
+        "end": 843,
+        "quote": "回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "dfd2085683665d6d2b76f343"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "a2a143f50a1ab52a492aed27"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3adc1ef6c2fb7a99f720cebb"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "6b659c9a0ead4833b54cb8bb"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "9cacc8f3232bd34ecfab0b38"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cf3cab9fd39b5c624bb1982c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c0b33caa86d8ec215582828d"
+      }
     ]
   },
   "source_links": [

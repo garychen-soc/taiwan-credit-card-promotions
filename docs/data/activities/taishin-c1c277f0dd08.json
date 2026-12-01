@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c1c277f0dd08",
   "bank_id": "taishin",
   "title": "【王品刷台新，享最高6.3%回饋】",
@@ -48,7 +48,15 @@
       "evidence_id": "745fec142b25dbd21eac03b0"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.3,
+        "conditions": "【王品刷台新，享最高6.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "3fff52aa56e4c4de6e32e206"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -80,10 +88,57 @@
         "start": 48,
         "end": 64,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "3fff52aa56e4c4de6e32e206",
+        "field": "offer_condition",
+        "document_hash": "6838eda298062a6e69ca72e494abb4e5dec9c11fcad26c61b6efecd76a428e4d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+        "start": 0,
+        "end": 17,
+        "quote": "【王品刷台新，享最高6.3%回饋】"
+      },
+      {
+        "id": "8e75a6a9f04af6e1f5354c24",
+        "field": "offer_condition",
+        "document_hash": "6838eda298062a6e69ca72e494abb4e5dec9c11fcad26c61b6efecd76a428e4d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+        "start": 48,
+        "end": 64,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "cff98e7c497897821ccbf9bf",
+        "field": "offer_condition",
+        "document_hash": "6838eda298062a6e69ca72e494abb4e5dec9c11fcad26c61b6efecd76a428e4d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+        "start": 133,
+        "end": 175,
+        "quote": "2. 台新Richart卡「好饗刷」，再享最高3.3%台新Point(信用卡)回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3fff52aa56e4c4de6e32e206"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8e75a6a9f04af6e1f5354c24"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cff98e7c497897821ccbf9bf"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-61678cf4d662",
   "bank_id": "ubot",
   "title": "活動期間：115/4/10-115/12/31",
@@ -41,18 +41,40 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-10",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "f85d6a6d34f63c2183144845"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.2,
+        "conditions": "【保險類交易 - 享1.2%刷卡金回饋】",
+        "unit": "percent",
+        "evidence_id": "0080755728e834d8b81b72a4"
+      },
+      {
+        "kind": "percent",
+        "value": 1.2,
+        "conditions": "國內保險最高1.2%回饋：自115/4/10-115/12/31止，享國內保險1.2%刷卡金回饋，活動期間之『保險類別交易』回饋上限2萬元(含)，若達回饋上限，則不再享任何回饋",
+        "unit": "percent",
+        "evidence_id": "72b19d7d5b46602f899ab809"
+      },
+      {
+        "kind": "percent",
+        "value": 1.2,
+        "conditions": "國內保險最高1.2%回饋：自115/4/10-115/12/31止，享國內保險1.2%刷卡金回饋，活動期間之『保險類別交易』回饋上限2萬元(含)，若達回饋上限，則不再享任何回饋",
+        "unit": "percent",
+        "evidence_id": "72b19d7d5b46602f899ab809"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-10",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -67,6 +89,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "f85d6a6d34f63c2183144845",
+        "field": "spend_period",
+        "document_hash": "e22a97ad1afefbc7a558186643cec93dff4ba9c3dbc963ed49d98fa14686e51f",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 5,
+        "end": 23,
+        "quote": "115/4/10-115/12/31"
+      },
       {
         "id": "939a5881878c7183ce03e07d",
         "field": "eligibility",
@@ -84,11 +115,74 @@
         "start": 680,
         "end": 713,
         "quote": "活動對象：聯邦M世界卡所有持卡人，且已於聯邦銀行信用卡網站登錄者。"
+      },
+      {
+        "id": "0080755728e834d8b81b72a4",
+        "field": "offer_condition",
+        "document_hash": "e22a97ad1afefbc7a558186643cec93dff4ba9c3dbc963ed49d98fa14686e51f",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 87,
+        "end": 107,
+        "quote": "【保險類交易 - 享1.2%刷卡金回饋】"
+      },
+      {
+        "id": "71e8c66fcaa1fd01d3521de3",
+        "field": "offer_condition",
+        "document_hash": "e22a97ad1afefbc7a558186643cec93dff4ba9c3dbc963ed49d98fa14686e51f",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 111,
+        "end": 138,
+        "quote": "活動對象：聯邦M世界卡所有持卡人且未登錄保險分期活動者"
+      },
+      {
+        "id": "72b19d7d5b46602f899ab809",
+        "field": "offer_condition",
+        "document_hash": "e22a97ad1afefbc7a558186643cec93dff4ba9c3dbc963ed49d98fa14686e51f",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 143,
+        "end": 231,
+        "quote": "國內保險最高1.2%回饋：自115/4/10-115/12/31止，享國內保險1.2%刷卡金回饋，活動期間之『保險類別交易』回饋上限2萬元(含)，若達回饋上限，則不再享任何回饋"
+      },
+      {
+        "id": "cf80aeb5d3cda010d0c72033",
+        "field": "offer_condition",
+        "document_hash": "e22a97ad1afefbc7a558186643cec93dff4ba9c3dbc963ed49d98fa14686e51f",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 680,
+        "end": 712,
+        "quote": "活動對象：聯邦M世界卡所有持卡人，且已於聯邦銀行信用卡網站登錄者"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0080755728e834d8b81b72a4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "71e8c66fcaa1fd01d3521de3"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "72b19d7d5b46602f899ab809"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cf80aeb5d3cda010d0c72033"
+      }
     ]
   },
   "source_links": [

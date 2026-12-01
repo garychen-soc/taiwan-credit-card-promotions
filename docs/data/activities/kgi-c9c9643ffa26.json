@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-c9c9643ffa26",
   "bank_id": "kgi",
   "title": "居家煥新 清爽生活",
@@ -70,10 +70,57 @@
         "start": 310,
         "end": 333,
         "quote": "活動期間：115/11/1~116/10/31"
+      },
+      {
+        "id": "2d390e38e6b3d5c72dbfad77",
+        "field": "offer_condition",
+        "document_hash": "b9386bf4598a3b0af58ab1d2fefa1e64adb8e3c3beffce0a33ff8c04e56e4fd4",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/clean",
+        "start": 339,
+        "end": 370,
+        "quote": "預約任兩項清潔服務，刷凱基卡首購享85折優惠(每人每卡限乙次)"
+      },
+      {
+        "id": "6017af218d004ffeec826e2f",
+        "field": "offer_condition",
+        "document_hash": "b9386bf4598a3b0af58ab1d2fefa1e64adb8e3c3beffce0a33ff8c04e56e4fd4",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/clean",
+        "start": 371,
+        "end": 387,
+        "quote": "非首次預約清潔刷凱基卡享9折優惠"
+      },
+      {
+        "id": "a3e0b15d3eeb2b2fa5e054ec",
+        "field": "offer_condition",
+        "document_hash": "b9386bf4598a3b0af58ab1d2fefa1e64adb8e3c3beffce0a33ff8c04e56e4fd4",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/clean",
+        "start": 511,
+        "end": 538,
+        "quote": "本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2d390e38e6b3d5c72dbfad77"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6017af218d004ffeec826e2f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a3e0b15d3eeb2b2fa5e054ec"
+      }
     ]
   },
   "source_links": [

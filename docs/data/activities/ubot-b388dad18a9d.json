@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-b388dad18a9d",
   "bank_id": "ubot",
   "title": "大全聯",
@@ -110,11 +110,88 @@
         "start": 978,
         "end": 1031,
         "quote": ")、組合促銷、汽機車工坊、美食商店街、量販賣場外餐廳及特約商店等，活動不適用商品由大全聯官方網站公告為主。"
+      },
+      {
+        "id": "ddeb882f0e192266a0192fec",
+        "field": "offer_condition",
+        "document_hash": "0a2589ddc6cefedeed75bd1fa9b6dd7fb113603b258957d1b4ea98ad30c8579e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261030megapxmart/index.htm",
+        "start": 37,
+        "end": 52,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "e56f9cb054376d5ba6e389f1",
+        "field": "offer_condition",
+        "document_hash": "0a2589ddc6cefedeed75bd1fa9b6dd7fb113603b258957d1b4ea98ad30c8579e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261030megapxmart/index.htm",
+        "start": 97,
+        "end": 108,
+        "quote": "單筆分期滿6,000元"
+      },
+      {
+        "id": "f14ebf313728e3d38149401a",
+        "field": "offer_condition",
+        "document_hash": "0a2589ddc6cefedeed75bd1fa9b6dd7fb113603b258957d1b4ea98ad30c8579e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261030megapxmart/index.htm",
+        "start": 119,
+        "end": 131,
+        "quote": "單筆分期滿12,000元"
+      },
+      {
+        "id": "8329ed7de6a60c39daab2efe",
+        "field": "offer_condition",
+        "document_hash": "0a2589ddc6cefedeed75bd1fa9b6dd7fb113603b258957d1b4ea98ad30c8579e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261030megapxmart/index.htm",
+        "start": 493,
+        "end": 519,
+        "quote": "本活動地點限大全聯實體門市(共20間，全聯門市除外)"
+      },
+      {
+        "id": "aaf75bbadc9e987a5defaa97",
+        "field": "offer_condition",
+        "document_hash": "0a2589ddc6cefedeed75bd1fa9b6dd7fb113603b258957d1b4ea98ad30c8579e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261030megapxmart/index.htm",
+        "start": 753,
+        "end": 815,
+        "quote": "刷卡金預計於115年1月底前回饋，刷卡金回饋至正卡人之信用卡帳戶，不得要求轉撥現金或轉讓他人，實際回饋時間依本行作業時程為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ddeb882f0e192266a0192fec"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "e56f9cb054376d5ba6e389f1"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f14ebf313728e3d38149401a"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8329ed7de6a60c39daab2efe"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aaf75bbadc9e987a5defaa97"
+      }
     ]
   },
   "source_links": [],

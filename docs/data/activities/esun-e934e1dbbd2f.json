@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-e934e1dbbd2f",
   "bank_id": "esun",
   "title": "玉山 Pi 拍錢包信用卡",
@@ -47,7 +47,15 @@
       "evidence_id": "4c585bddda0d8c8106653899"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "網購最高3%回饋",
+        "unit": "percent",
+        "evidence_id": "b506908e620475b0264588f2"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -64,10 +72,42 @@
         "start": 22,
         "end": 47,
         "quote": "活動期間：2026/9/1 ~ 2027/2/28"
+      },
+      {
+        "id": "b506908e620475b0264588f2",
+        "field": "offer_condition",
+        "document_hash": "b5105acf51514314fc0761566791e6208caf959deab93175edfd6ae179150686",
+        "url": "https://event.esunbank.com.tw/credit/1100225e/index.html",
+        "start": 13,
+        "end": 21,
+        "quote": "網購最高3%回饋"
+      },
+      {
+        "id": "f98eb16b5dae2a029496c670",
+        "field": "offer_condition",
+        "document_hash": "b5105acf51514314fc0761566791e6208caf959deab93175edfd6ae179150686",
+        "url": "https://event.esunbank.com.tw/credit/1100225e/index.html",
+        "start": 209,
+        "end": 233,
+        "quote": "3.網購平台的行動支付綁定信用卡算不算網購優惠？"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b506908e620475b0264588f2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f98eb16b5dae2a029496c670"
+      }
     ]
   },
   "source_links": [],

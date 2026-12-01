@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-33027f297aee",
   "bank_id": "kgi",
   "title": "遠東百貨週年慶 最高贈1,700元商品券",
@@ -60,10 +60,133 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "960a566d85ed276a3f743199",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 108,
+        "end": 129,
+        "quote": "滿6,000元送100元 (限量500份)"
+      },
+      {
+        "id": "9ae00b888834bcc4c47b0871",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 130,
+        "end": 152,
+        "quote": "滿10,000元送200元 (限量400份)"
+      },
+      {
+        "id": "babef91ebf307a7f3f8ecf56",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 165,
+        "end": 187,
+        "quote": "滿6,000元加送100元 (限量500份)"
+      },
+      {
+        "id": "7a07603aab0d2788f2092b49",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 188,
+        "end": 211,
+        "quote": "滿10,000元加送200元 (限量400份)"
+      },
+      {
+        "id": "4ddf4c6b10e493eeacfbd885",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 230,
+        "end": 254,
+        "quote": "滿80,000元送1,000元 (限量100份)"
+      },
+      {
+        "id": "a623e7aa8df905baf48b066d",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 255,
+        "end": 280,
+        "quote": "滿120,000元送1,700元 (限量100份)"
+      },
+      {
+        "id": "b9c6caf9a59d645baa5ca9db",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 391,
+        "end": 413,
+        "quote": "滿15,000元送200元 (限量150份)"
+      },
+      {
+        "id": "f72af07efc49e51e1a816d5a",
+        "field": "offer_condition",
+        "document_hash": "79c2210e7e47ea3985d1861caeb0de92823df411b73a7630e0328e5ce8d3949f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+        "start": 414,
+        "end": 436,
+        "quote": "滿30,000元送400元 (限量100份)"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "960a566d85ed276a3f743199"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "9ae00b888834bcc4c47b0871"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "babef91ebf307a7f3f8ecf56"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7a07603aab0d2788f2092b49"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "4ddf4c6b10e493eeacfbd885"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "a623e7aa8df905baf48b066d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "b9c6caf9a59d645baa5ca9db"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f72af07efc49e51e1a816d5a"
+      }
     ]
   },
   "source_links": [

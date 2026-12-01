@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-7be8e8050b97",
   "bank_id": "scsb",
   "title": "線上投保汽機車任意險最高享86折，旅遊班機延誤最高賠2.4萬",
@@ -64,10 +64,57 @@
         "start": 100,
         "end": 126,
         "quote": "活動期間：2026/10/01~2026/12/31"
+      },
+      {
+        "id": "43092f32b5cf2732cafcec8c",
+        "field": "offer_condition",
+        "document_hash": "ef1c9e0ca80a8500bd59398cef96620cb945a4c0f0760690c6b9a6605ab41d57",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5601",
+        "start": 0,
+        "end": 30,
+        "quote": "線上投保汽機車任意險最高享86折，旅遊班機延誤最高賠2.4萬"
+      },
+      {
+        "id": "81aba5d55a9b1fa6ef8c167a",
+        "field": "offer_condition",
+        "document_hash": "ef1c9e0ca80a8500bd59398cef96620cb945a4c0f0760690c6b9a6605ab41d57",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5601",
+        "start": 31,
+        "end": 66,
+        "quote": "刷上海商銀信用卡輸入專案代碼「SCSB」享折扣+投保滿額抽萬元好禮!!"
+      },
+      {
+        "id": "2e236e9974cfcdfde1c994f7",
+        "field": "offer_condition",
+        "document_hash": "ef1c9e0ca80a8500bd59398cef96620cb945a4c0f0760690c6b9a6605ab41d57",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5601",
+        "start": 67,
+        "end": 99,
+        "quote": "線上投保汽機車任意險最高享86折；旅遊險班機延誤最高理賠2.4萬"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "43092f32b5cf2732cafcec8c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "81aba5d55a9b1fa6ef8c167a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2e236e9974cfcdfde1c994f7"
+      }
     ]
   },
   "source_links": [],

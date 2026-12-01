@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-e53d77e88f23",
   "bank_id": "yuanta",
   "title": "元大旅遊精選 刷元大信用卡最高享NT$6,000折扣",
@@ -70,10 +70,28 @@
         "start": 41,
         "end": 68,
         "quote": "活動時間：\n2026/07/01~2026/12/31"
+      },
+      {
+        "id": "a861cad5aafb86301df2dc39",
+        "field": "offer_condition",
+        "document_hash": "bfdcbc0fa0a663d1d6ca734b168607cb9b0d43c3ce176a5d350451ea246fc4e4",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5c6c6bdf3b00000719de",
+        "start": 0,
+        "end": 26,
+        "quote": "元大旅遊精選 刷元大信用卡最高享NT$6,000折扣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "a861cad5aafb86301df2dc39"
+      }
     ]
   },
   "source_links": [

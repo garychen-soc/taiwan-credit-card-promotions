@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-fba480408dae",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "刷台新JCB信用卡，國內外消費享最高30%回饋!｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-fba480408dae",
     "campaign_id": "taishin-875e27ad2c06",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "刷台新JCB信用卡，國內外消費享最高30%回饋!｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
@@ -47,7 +47,15 @@
       "evidence_id": "836285c39bec002d06ee9733"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "台新Richart卡7大刷享最高3.8%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "cd7b17f00e1414252d8c606b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +72,47 @@
         "start": 0,
         "end": 26,
         "quote": "活動期間\n2026-01-01~2027-03-31"
+      },
+      {
+        "id": "0d242713248880bc7e304849",
+        "field": "offer_condition",
+        "document_hash": "6719946157379ced63c40f520d08a8486a34dc998e9e671526f15c979b037b37",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 32,
+        "end": 57,
+        "quote": "刷台新JCB信用卡暢遊日本、品味國內日系經典名店，"
+      },
+      {
+        "id": "cd7b17f00e1414252d8c606b",
+        "field": "offer_condition",
+        "document_hash": "6719946157379ced63c40f520d08a8486a34dc998e9e671526f15c979b037b37",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 58,
+        "end": 86,
+        "quote": "台新Richart卡7大刷享最高3.8%回饋!(詳官網)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "刷台新JCB信用卡，國內外消費享最高30%回饋!",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+      "content_hash": "1a0b42659fcd9ca16a50cf18e90af79d412ec2a7eb6c3947e4115458dd731ab7"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0d242713248880bc7e304849"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "cd7b17f00e1414252d8c606b"
+      }
     ]
   },
   "source_links": [

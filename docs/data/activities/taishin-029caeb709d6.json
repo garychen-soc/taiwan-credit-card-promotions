@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-029caeb709d6",
   "bank_id": "taishin",
   "title": "皇家國際運通刷賓士卡，享最高3%回饋，指定行程再折2千元",
@@ -47,7 +47,29 @@
       "evidence_id": "1f75f77d301821d51b8fa9ab"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "皇家國際運通刷賓士卡，享最高3%回饋，指定行程再折2千元 ： 台新銀行",
+        "unit": "percent",
+        "evidence_id": "c3ab91e1f3c8756d29a92144"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "皇家國際運通刷賓士卡，享最高3%回饋，指定行程再折2千元",
+        "unit": "percent",
+        "evidence_id": "b88713e7ca32e312d43296b0"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "刷賓士無限卡享最高3%回饋，指定行程再折2,000元",
+        "unit": "percent",
+        "evidence_id": "fd8c2257b3e625f626ffa7ab"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -79,10 +101,147 @@
         "start": 335,
         "end": 375,
         "quote": "適用卡別：台新Mercedes-Benz無限卡/Mercedes-Benz御璽卡"
+      },
+      {
+        "id": "c3ab91e1f3c8756d29a92144",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 0,
+        "end": 35,
+        "quote": "皇家國際運通刷賓士卡，享最高3%回饋，指定行程再折2千元 ： 台新銀行"
+      },
+      {
+        "id": "b88713e7ca32e312d43296b0",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 0,
+        "end": 28,
+        "quote": "皇家國際運通刷賓士卡，享最高3%回饋，指定行程再折2千元"
+      },
+      {
+        "id": "fd8c2257b3e625f626ffa7ab",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 294,
+        "end": 320,
+        "quote": "刷賓士無限卡享最高3%回饋，指定行程再折2,000元"
+      },
+      {
+        "id": "f3e14fa8b69e0475558b7a9a",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 335,
+        "end": 375,
+        "quote": "適用卡別：台新Mercedes-Benz無限卡/Mercedes-Benz御璽卡"
+      },
+      {
+        "id": "e908194a51a96b92b897d037",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 395,
+        "end": 438,
+        "quote": "刷台新Mercedes-Benz無限卡/Mercedes-Benz御璽卡，並支付全額，"
+      },
+      {
+        "id": "61debf0ffaa1110981e2c155",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 604,
+        "end": 617,
+        "quote": "刷指定賓士信用卡 尊享優惠"
+      },
+      {
+        "id": "12a44c973fad4c306391d355",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 686,
+        "end": 733,
+        "quote": "(適用2026/1/1~2027/1/31結帳帳單，回饋上限及權益詳情，請以台新官網公告為準)"
+      },
+      {
+        "id": "bdcffdee9edfdb6ce5032b97",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 734,
+        "end": 770,
+        "quote": "◆皇家國際運通旅行社，刷台新Mercedes-Benz御璽卡最高1.5%"
+      },
+      {
+        "id": "4bfd1d1aac07d61fa656ebfa",
+        "field": "offer_condition",
+        "document_hash": "3d29d035427dfe71f587a79c8ba553a4e4214e65b9b61ce8856888bca5efd1d8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217113035458",
+        "start": 824,
+        "end": 857,
+        "quote": "本活動限台新Mercedes-Benz無限卡/御璽卡持卡人參加適用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c3ab91e1f3c8756d29a92144"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b88713e7ca32e312d43296b0"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "fd8c2257b3e625f626ffa7ab"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f3e14fa8b69e0475558b7a9a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e908194a51a96b92b897d037"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "61debf0ffaa1110981e2c155"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "12a44c973fad4c306391d355"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bdcffdee9edfdb6ce5032b97"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4bfd1d1aac07d61fa656ebfa"
+      }
     ]
   },
   "source_links": [

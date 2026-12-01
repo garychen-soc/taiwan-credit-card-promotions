@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-0edca81d7591",
   "bank_id": "kgi",
   "title": "友善銀髮族營養餐/保健品 滿額享94折優惠",
@@ -69,10 +69,47 @@
         "start": 60,
         "end": 83,
         "quote": "活動期間：115/1/20~115/12/31"
+      },
+      {
+        "id": "5beb1e90cd1d8f6ed4bc2622",
+        "field": "offer_condition",
+        "document_hash": "95a8dec598270100189af8e13bbd98366d05261cc3242ee3c414b66aeed6b60c",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/elder",
+        "start": 28,
+        "end": 36,
+        "quote": "滿額享94折優惠"
+      },
+      {
+        "id": "4155a68a9503c4c6e00eaa56",
+        "field": "offer_condition",
+        "document_hash": "95a8dec598270100189af8e13bbd98366d05261cc3242ee3c414b66aeed6b60c",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/elder",
+        "start": 84,
+        "end": 154,
+        "quote": "銀色大門老人送餐平台官網商城全館刷凱基卡消費滿500 元(含)以上，結帳時輸入專屬優惠代碼【94KGI】可享商品 94 折優惠(不含運費)！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "友善銀髮族營養餐/保健品滿額享94折優惠",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/elder",
+      "content_hash": "60fee212edec86c5cea4491c8772aaa4fe694ea337bd7f634dd949360af6355d"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5beb1e90cd1d8f6ed4bc2622"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "4155a68a9503c4c6e00eaa56"
+      }
     ]
   },
   "source_links": [

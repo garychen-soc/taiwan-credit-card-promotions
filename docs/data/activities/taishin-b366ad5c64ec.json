@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-b366ad5c64ec",
   "bank_id": "taishin",
   "title": "Richart卡「玩旅刷」，指定通路再享最高3.3%",
@@ -48,7 +48,15 @@
       "evidence_id": "e98165c8a655b366809541cc"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡切換「玩旅刷」，指定通路再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "d0eaed939f52e07ec1bbb6b6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -65,10 +73,27 @@
         "start": 27,
         "end": 52,
         "quote": "活動期間：適用2026/7/1-2027/3/31"
+      },
+      {
+        "id": "d0eaed939f52e07ec1bbb6b6",
+        "field": "offer_condition",
+        "document_hash": "9154747a86fad482b18c725eea1d546c348f8c5d910f99d02ee0aafca39a6d03",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 56,
+        "end": 86,
+        "quote": "Richart卡切換「玩旅刷」，指定通路再享最高3.3%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d0eaed939f52e07ec1bbb6b6"
+      }
     ]
   },
   "source_links": [

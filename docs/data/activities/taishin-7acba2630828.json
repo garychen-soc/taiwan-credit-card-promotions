@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-7acba2630828",
   "bank_id": "taishin",
   "title": "【刷指定賓士卡享3%，再折最高10,000元】",
@@ -48,7 +48,15 @@
       "evidence_id": "d6c384cee50334480fcf0e95"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "👉雄獅旅遊刷台新Mercedes-Benz無限卡最高3%回饋",
+        "unit": "percent",
+        "evidence_id": "0b3f27442e78e04f1ea2ffa4"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -94,10 +102,57 @@
         "start": 180,
         "end": 199,
         "quote": "※每卡最多折抵四人，與其他優惠恕不適用"
+      },
+      {
+        "id": "a2ad3dd554859ce2e39ce12b",
+        "field": "offer_condition",
+        "document_hash": "d816acf249f0373aea628acf2732eeabf0a8ebdcd4606f4b7a59132e695dd9d5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 44,
+        "end": 84,
+        "quote": "適用卡別：台新Mercedes-Benz無限卡/Mercedes-Benz御璽卡"
+      },
+      {
+        "id": "0b3f27442e78e04f1ea2ffa4",
+        "field": "offer_condition",
+        "document_hash": "d816acf249f0373aea628acf2732eeabf0a8ebdcd4606f4b7a59132e695dd9d5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 200,
+        "end": 230,
+        "quote": "👉雄獅旅遊刷台新Mercedes-Benz無限卡最高3%回饋"
+      },
+      {
+        "id": "d748860e324fbe5e023a97ba",
+        "field": "offer_condition",
+        "document_hash": "d816acf249f0373aea628acf2732eeabf0a8ebdcd4606f4b7a59132e695dd9d5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 231,
+        "end": 278,
+        "quote": "(適用2026/1/1~2027/1/31結帳帳單，回饋上限及權益詳情，請以台新官網公告為準)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a2ad3dd554859ce2e39ce12b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0b3f27442e78e04f1ea2ffa4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "d748860e324fbe5e023a97ba"
+      }
     ]
   },
   "source_links": [

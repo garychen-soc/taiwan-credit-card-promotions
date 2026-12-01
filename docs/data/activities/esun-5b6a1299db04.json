@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-5b6a1299db04",
   "bank_id": "esun",
   "title": "Agoda飯店｜【Agoda】玉山銀行Visa卡專屬網頁，預訂全球飯店最高享7%折扣",
@@ -137,9 +137,26 @@
         "start": 450,
         "end": 501,
         "quote": "本優惠適用住宿期限及活動注意事項請依專屬活動頁面說明為準。到店付款之飯店 / 房型恕不適用此促銷優惠。"
+      },
+      {
+        "id": "3fb2f7cb9f0d08cf846a98e5",
+        "field": "offer_condition",
+        "document_hash": "e03a7c4d3361c2a4f2fdb01866c94e430f5e657c1b4207cb83a6bccef5b631e2",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3300",
+        "start": 86,
+        "end": 112,
+        "quote": "※ 使用優惠時，請選擇手動【輸入信用卡】作為付款選項"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3fb2f7cb9f0d08cf846a98e5"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

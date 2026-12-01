@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-5eb04ef127b7",
   "bank_id": "esun",
   "title": "Agoda飯店｜【Agoda】玉山Mastercard商務卡專屬網頁，預訂全球飯店享最高9折",
@@ -165,9 +165,86 @@
         "start": 1022,
         "end": 1045,
         "quote": "本優惠可能不適用於累積Agoda會員獎勵計畫。"
+      },
+      {
+        "id": "1255d2c48dbc28ef34bfde2d",
+        "field": "offer_condition",
+        "document_hash": "7c71a8ce3fcd65d939085cc5da2f861945e797c1eb132a01e937f8ba8a600c33",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3300",
+        "start": 0,
+        "end": 38,
+        "quote": "【Agoda】玉山Mastercard商務卡專屬網頁，預訂全球飯店享最高9折"
+      },
+      {
+        "id": "cf88bc5930ea03cbe8810455",
+        "field": "offer_condition",
+        "document_hash": "7c71a8ce3fcd65d939085cc5da2f861945e797c1eb132a01e937f8ba8a600c33",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3300",
+        "start": 39,
+        "end": 79,
+        "quote": "玉山Mastercard鈦金商務卡：享最高10%折扣 (單筆折扣上限25元美金)"
+      },
+      {
+        "id": "15a020d9c78743a93a5800ec",
+        "field": "offer_condition",
+        "document_hash": "7c71a8ce3fcd65d939085cc5da2f861945e797c1eb132a01e937f8ba8a600c33",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3300",
+        "start": 175,
+        "end": 201,
+        "quote": "※ 使用優惠時，請選擇手動【輸入信用卡】作為付款選項"
+      },
+      {
+        "id": "dec692eef24012462f44f648",
+        "field": "offer_condition",
+        "document_hash": "7c71a8ce3fcd65d939085cc5da2f861945e797c1eb132a01e937f8ba8a600c33",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3300",
+        "start": 1046,
+        "end": 1188,
+        "quote": "凡透過【Agoda】玉山銀行Mastercard商務卡專屬網頁訂房，於訂單成立結帳時，需選擇「線上刷卡」且為「信用卡付款」的選項，同時確認付款幣別為「新臺幣」，在輸入玉山銀行適用之信用卡卡號後，付款之總金額處會顯示負項折扣金額，若無顯示折扣金額而進行交易，交易後不得要求退還其折扣金額"
+      },
+      {
+        "id": "81649fadf336990eb3767ca6",
+        "field": "offer_condition",
+        "document_hash": "7c71a8ce3fcd65d939085cc5da2f861945e797c1eb132a01e937f8ba8a600c33",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3300",
+        "start": 1190,
+        "end": 1223,
+        "quote": "本網站為國外授權網站，使用信用卡消費將依消費金額收取國外交易服務費"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "1255d2c48dbc28ef34bfde2d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "cf88bc5930ea03cbe8810455"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "15a020d9c78743a93a5800ec"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dec692eef24012462f44f648"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "81649fadf336990eb3767ca6"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

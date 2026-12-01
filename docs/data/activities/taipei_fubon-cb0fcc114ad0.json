@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-cb0fcc114ad0",
   "bank_id": "taipei_fubon",
   "title": "肯驛 叫⾞吧8 折起",
@@ -52,10 +52,58 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "fdd98ccfb0c5b446d741d1c1",
+        "field": "offer_condition",
+        "document_hash": "31b173ce47ea6df62189cba4055e383c20146e17b3ee7dba08ee851cd7346d48",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000281",
+        "start": 337,
+        "end": 360,
+        "quote": "購買⾼鐵假期輸入【TFBC26TH】享9折優惠"
+      },
+      {
+        "id": "b5720791d55efa6e9f954948",
+        "field": "offer_condition",
+        "document_hash": "31b173ce47ea6df62189cba4055e383c20146e17b3ee7dba08ee851cd7346d48",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000281",
+        "start": 361,
+        "end": 383,
+        "quote": "購買機票輸入【TFBC26FT】享98折優惠"
+      },
+      {
+        "id": "a67c1d1b3d5467c5914daeaf",
+        "field": "offer_condition",
+        "document_hash": "31b173ce47ea6df62189cba4055e383c20146e17b3ee7dba08ee851cd7346d48",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000281",
+        "start": 394,
+        "end": 420,
+        "quote": "1.卡友須於叫⾞吧官網進入「會員中⼼」註冊會員並登錄"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "fdd98ccfb0c5b446d741d1c1"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b5720791d55efa6e9f954948"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "a67c1d1b3d5467c5914daeaf"
+      }
     ]
   },
   "source_links": [],

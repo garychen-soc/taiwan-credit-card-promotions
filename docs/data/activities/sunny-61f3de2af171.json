@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-61f3de2af171",
   "bank_id": "sunny",
   "title": "115年光禾市集 天天卡友 單筆滿388元 最高享5%回饋",
@@ -130,9 +130,117 @@
         "extraction_hash": "cbdecdaeb136726af16dd51b3ab5003c824968ec49aba4b5e81a708618a339d5",
         "image_sha256": "8196d591322b52337de6fedc5e54b01d0d4d4cc6f2f7481813efbcee9c2d281e",
         "ocr_sha256": "97d55dbc2e6515323072621c7589e82c043f8a6dbfbdb171b7a4d410d6f92623"
+      },
+      {
+        "id": "47792f9af90c377932c07882",
+        "field": "offer_condition",
+        "document_hash": "e824913c2ef45fea9a4820ac2ddd05df433569ddf0d92b35c34fd5ef6ce59ac5",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1940",
+        "start": 0,
+        "end": 29,
+        "quote": "115年光禾市集 天天卡友 單筆滿388元 最高享5%回饋"
+      },
+      {
+        "id": "d0fb1f235ef99582fcb718d1",
+        "field": "offer_condition",
+        "document_hash": "e824913c2ef45fea9a4820ac2ddd05df433569ddf0d92b35c34fd5ef6ce59ac5",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1940",
+        "start": 14,
+        "end": 21,
+        "quote": "單筆滿388元"
+      },
+      {
+        "id": "c8dee196e255803eb49dfbb8",
+        "field": "offer_condition",
+        "document_hash": "e824913c2ef45fea9a4820ac2ddd05df433569ddf0d92b35c34fd5ef6ce59ac5",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1940",
+        "start": 114,
+        "end": 128,
+        "quote": "刷陽信信用卡或Visa金融卡"
+      },
+      {
+        "id": "8067e233b5ea27d0e52e0351",
+        "field": "offer_condition",
+        "document_hash": "e824913c2ef45fea9a4820ac2ddd05df433569ddf0d92b35c34fd5ef6ce59ac5",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1940",
+        "start": 129,
+        "end": 141,
+        "quote": "單筆滿388元(含)以上"
+      },
+      {
+        "id": "2114a963052136c022911a81",
+        "field": "offer_condition",
+        "document_hash": "e824913c2ef45fea9a4820ac2ddd05df433569ddf0d92b35c34fd5ef6ce59ac5",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1940",
+        "start": 146,
+        "end": 156,
+        "quote": "最高享5%刷卡金回饋"
+      },
+      {
+        "id": "20381e03ccae16e3810d8123",
+        "field": "offer_condition",
+        "document_hash": "e824913c2ef45fea9a4820ac2ddd05df433569ddf0d92b35c34fd5ef6ce59ac5",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1940",
+        "start": 226,
+        "end": 248,
+        "quote": "信用卡及VISA金融卡每月各回饋上限200元"
+      },
+      {
+        "id": "f75f9ff9110e9426fa7cfb81",
+        "field": "offer_condition",
+        "document_hash": "e824913c2ef45fea9a4820ac2ddd05df433569ddf0d92b35c34fd5ef6ce59ac5",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1940",
+        "start": 376,
+        "end": 408,
+        "quote": "5.若持卡人終止信用卡、掛失不補發、到期不續卡或遭銀行停止使用信"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "47792f9af90c377932c07882"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d0fb1f235ef99582fcb718d1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c8dee196e255803eb49dfbb8"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8067e233b5ea27d0e52e0351"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2114a963052136c022911a81"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "20381e03ccae16e3810d8123"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f75f9ff9110e9426fa7cfb81"
+      }
+    ]
   },
   "source_links": [
     {

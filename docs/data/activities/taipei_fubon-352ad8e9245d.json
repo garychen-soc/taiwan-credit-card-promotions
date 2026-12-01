@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-352ad8e9245d",
   "bank_id": "taipei_fubon",
   "title": "鑽保卡新戶享保費分期優惠",
@@ -70,7 +70,15 @@
         "calendar_uid": "b8d0d84898a7643a51b10b8f@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "登錄分期活動且關帳分期成功之保費將不再提供卡片原有之0.5%現金回饋，亦不適用其他優惠專案活動",
+        "unit": "percent",
+        "evidence_id": "c894e1d9cbc5996c27ee6f0d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -116,10 +124,57 @@
         "start": 753,
         "end": 801,
         "quote": "登錄分期活動且關帳分期成功之保費將不再提供卡片原有之0.5%現金回饋，亦不適用其他優惠專案活動。"
+      },
+      {
+        "id": "59a81eadf1fc259cd36ed89a",
+        "field": "offer_condition",
+        "document_hash": "50b46e3cbe009ecbc9c267e3f7f22055e68fcd99677d024f588b1bf80e0998bd",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000219",
+        "start": 201,
+        "end": 280,
+        "quote": "本活動須於2026/12/31前透過線上數位通路(不含本行實體紙本申請書)申辦，且於2027/1/15(含)前核卡，進件及核卡日期皆以本行系統註記之建檔日為準"
+      },
+      {
+        "id": "eb50573a32050644d4978114",
+        "field": "offer_condition",
+        "document_hash": "50b46e3cbe009ecbc9c267e3f7f22055e68fcd99677d024f588b1bf80e0998bd",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000219",
+        "start": 282,
+        "end": 333,
+        "quote": "新戶定義：自申辦日起前6個月，未曾持有任何一張富邦信用卡正卡者；本活動恕無法與本行其他卡新戶禮活動併用"
+      },
+      {
+        "id": "c894e1d9cbc5996c27ee6f0d",
+        "field": "offer_condition",
+        "document_hash": "50b46e3cbe009ecbc9c267e3f7f22055e68fcd99677d024f588b1bf80e0998bd",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000219",
+        "start": 753,
+        "end": 800,
+        "quote": "登錄分期活動且關帳分期成功之保費將不再提供卡片原有之0.5%現金回饋，亦不適用其他優惠專案活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "59a81eadf1fc259cd36ed89a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "eb50573a32050644d4978114"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c894e1d9cbc5996c27ee6f0d"
+      }
     ]
   },
   "source_links": [

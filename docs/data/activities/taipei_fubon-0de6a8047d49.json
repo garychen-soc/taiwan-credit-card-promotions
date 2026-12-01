@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-0de6a8047d49",
   "bank_id": "taipei_fubon",
   "title": "日本三越伊勢丹百貨",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "75ffd65904fc42604c83f525"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -74,6 +74,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "75ffd65904fc42604c83f525",
+        "field": "spend_period",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 90,
+        "end": 111,
+        "quote": "2026/07/01~2026/12/31"
+      },
       {
         "id": "65e68a1ff577cac7eab5aad2",
         "field": "eligibility",
@@ -109,10 +118,133 @@
         "start": 1424,
         "end": 1548,
         "quote": "14.本活動及相關注意事項之款項及細則，如有未盡事宜以與臺北富邦銀行官方網站說明為主，如有疑義或爭議，三越伊勢丹與臺北富邦銀行擁有最終解釋權及決定權；三越伊勢丹與臺北富邦銀行亦對本活動之參加資格、兌換資格等，保留最後審核權及修正、暫停與終止之權利。"
+      },
+      {
+        "id": "2afd38957ff368bec0f847a7",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 73,
+        "end": 89,
+        "quote": "指定門市刷富邦J卡最高享3萬日圓"
+      },
+      {
+        "id": "c81e6663a3a21d599a1e6388",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 119,
+        "end": 178,
+        "quote": "至日本指定三越伊勢丹門市（伊勢丹新宿店、日本橋三越總店、銀座三越），刷富邦信用J卡消費達以下門檻最高享3萬日圓，免登錄"
+      },
+      {
+        "id": "a992e0ae59cf069f13198726",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 187,
+        "end": 207,
+        "quote": "✓消費滿20萬日圓以上享1萬日圓現金回饋"
+      },
+      {
+        "id": "bd08faf9e72c18f50b2d3b50",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 208,
+        "end": 228,
+        "quote": "✓消費滿40萬日圓以上享2萬日圓現金回饋"
+      },
+      {
+        "id": "03354b5566e51c1b30656595",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 229,
+        "end": 249,
+        "quote": "✓消費滿60萬日圓以上享3萬日圓現金回饋"
+      },
+      {
+        "id": "f6f30740fcf4384c2b171daf",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 601,
+        "end": 668,
+        "quote": "7.本活動透過持卡人所使用之JCB卡的發卡銀行進行事後回饋，實際回饋至持卡人信用卡帳單明細之日期依各發卡銀行海外消費清算之作業時程為準"
+      },
+      {
+        "id": "1797dbd38970ba8cfddb52be",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 922,
+        "end": 991,
+        "quote": "10.本活動即便交易日發生於活動期間內，任何JCB International Co., Ltd.於以下日期之後清算之交易皆不列為活動對象"
+      },
+      {
+        "id": "6148555652e9d460453477cb",
+        "field": "offer_condition",
+        "document_hash": "c4c43149f9c56bfd37a1d056bb133446d61fc397474d3e03ad259055e360d54c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000290",
+        "start": 1154,
+        "end": 1201,
+        "quote": "11. 如活動期間回饋金額達活動預算上限即終止回饋；亦有可能延長活動時間；並於本活動官網公告之"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2afd38957ff368bec0f847a7"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "c81e6663a3a21d599a1e6388"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "a992e0ae59cf069f13198726"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "bd08faf9e72c18f50b2d3b50"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "03354b5566e51c1b30656595"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f6f30740fcf4384c2b171daf"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1797dbd38970ba8cfddb52be"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6148555652e9d460453477cb"
+      }
     ]
   },
   "source_links": [],

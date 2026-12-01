@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-534e8fc65a4f",
   "bank_id": "taishin",
   "title": "成田機場佐川急便行李配送 刷JCB卡享10%OFF",
@@ -64,10 +64,27 @@
         "start": 28,
         "end": 52,
         "quote": "活動期間：2026/9/14-2027/9/13"
+      },
+      {
+        "id": "53053d69f803062246fee9af",
+        "field": "offer_condition",
+        "document_hash": "efd5caa070098577d37eae05e414d863fd539613753f245cc38d6dd1ca44d469",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 53,
+        "end": 101,
+        "quote": "於成田機場佐川急便專屬網頁申請，並在成田機場指定合作配送櫃檯寄送行李，即可享受行李配送費9折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "53053d69f803062246fee9af"
+      }
     ]
   },
   "source_links": [

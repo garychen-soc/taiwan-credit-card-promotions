@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-ee09402ef7ca",
   "bank_id": "first",
   "title": "來摩曼頓升級運動Pay備",
@@ -93,10 +93,59 @@
         "start": 89,
         "end": 259,
         "quote": "活動內容：用於活動期間至活動地點消費，出示「台灣Pay」付款條碼（金融卡 /帳戶/信用卡）進行支付，單筆交易金額滿新臺幣(以下同)2,000元(含)，即享結帳金額現折200元，滿4,000元(含)，即享現折400元，以此類推，每筆交易折扣上限600元，且單筆交易金額不得拆付，本活動回饋總金額上限共110萬元，額滿為止，並公告於合作金庫官網"
+      },
+      {
+        "id": "460567c0cc7bf013bbbfb3e3",
+        "field": "offer_condition",
+        "document_hash": "a02e11876fa5e91fde24ad08ce998c4d83158a6a24213879b383a37b8fb56536",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714436674",
+        "start": 46,
+        "end": 87,
+        "quote": "活動地點：摩曼頓全臺指定門市【僅限街邊店，不適用百貨公司及賣場門市(詳活動詳情)】"
+      },
+      {
+        "id": "ed1a542d1469234de2ab2d25",
+        "field": "offer_condition",
+        "document_hash": "a02e11876fa5e91fde24ad08ce998c4d83158a6a24213879b383a37b8fb56536",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714436674",
+        "start": 89,
+        "end": 259,
+        "quote": "活動內容：用於活動期間至活動地點消費，出示「台灣Pay」付款條碼（金融卡 /帳戶/信用卡）進行支付，單筆交易金額滿新臺幣(以下同)2,000元(含)，即享結帳金額現折200元，滿4,000元(含)，即享現折400元，以此類推，每筆交易折扣上限600元，且單筆交易金額不得拆付，本活動回饋總金額上限共110萬元，額滿為止，並公告於合作金庫官網"
+      },
+      {
+        "id": "a50be9913ed9cd352d65569d",
+        "field": "offer_condition",
+        "document_hash": "a02e11876fa5e91fde24ad08ce998c4d83158a6a24213879b383a37b8fb56536",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714436674",
+        "start": 380,
+        "end": 423,
+        "quote": "如經主辦單位確認已達本活動回饋總金額上限，即停止回饋，並公告於合作金庫官網，不另行通知"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "460567c0cc7bf013bbbfb3e3"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "ed1a542d1469234de2ab2d25"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "a50be9913ed9cd352d65569d"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-675d58242078",
   "bank_id": "first",
   "title": "曼黛瑪璉廠慶嘉年華",
@@ -38,7 +38,22 @@
       "evidence_id": "c3aec907b3e0c55e658e0e71"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "單筆分期滿6,000元(含)以上\n贈200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "7ef83217546f5885aec0c37b"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "碼贈300元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "af967d80654209e4a365acb0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-10",
@@ -98,10 +113,73 @@
         "start": 694,
         "end": 753,
         "quote": "第一銀行擁有本活動最終解釋權及決定權，並對本活動之參加資格、回饋資格等，保留最後審核權及修正、暫停與終止本活動之權利。"
+      },
+      {
+        "id": "105243f81e4115268399d2e6",
+        "field": "offer_condition",
+        "document_hash": "eae7ec61c22f5e8e56ad4eba35e94968cf4e49d525671385e61261e587a6a0ad",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714327534",
+        "start": 37,
+        "end": 49,
+        "quote": "刷一銀信用卡滿額贈刷卡金"
+      },
+      {
+        "id": "7ef83217546f5885aec0c37b",
+        "field": "offer_condition",
+        "document_hash": "eae7ec61c22f5e8e56ad4eba35e94968cf4e49d525671385e61261e587a6a0ad",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714327534",
+        "start": 112,
+        "end": 137,
+        "quote": "單筆分期滿6,000元(含)以上\n贈200元刷卡金"
+      },
+      {
+        "id": "d4753db4fd8401f3a3aa6c29",
+        "field": "offer_condition",
+        "document_hash": "eae7ec61c22f5e8e56ad4eba35e94968cf4e49d525671385e61261e587a6a0ad",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714327534",
+        "start": 138,
+        "end": 155,
+        "quote": "單筆分期滿10,000元(含)以上"
+      },
+      {
+        "id": "af967d80654209e4a365acb0",
+        "field": "offer_condition",
+        "document_hash": "eae7ec61c22f5e8e56ad4eba35e94968cf4e49d525671385e61261e587a6a0ad",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714327534",
+        "start": 156,
+        "end": 165,
+        "quote": "碼贈300元刷卡金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "105243f81e4115268399d2e6"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "7ef83217546f5885aec0c37b"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d4753db4fd8401f3a3aa6c29"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "af967d80654209e4a365acb0"
+      }
     ]
   },
   "source_links": [],

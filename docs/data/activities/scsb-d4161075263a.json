@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-d4161075263a",
   "bank_id": "scsb",
   "title": "小小兵看電影 六大國內指定影城，購票最高享12%",
@@ -45,7 +45,22 @@
       "evidence_id": "04d2377cb7bd4d4fd56f5fbc"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 12.0,
+        "conditions": "，最高享12%現金回饋 (每期帳單每歸戶回饋上限NT$200)",
+        "unit": "percent",
+        "evidence_id": "b2737b3c9d55086b35693c1d"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "，最高享12%現金回饋 (每期帳單每歸戶回饋上限NT$200)",
+        "unit": "TWD",
+        "evidence_id": "b2737b3c9d55086b35693c1d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -71,10 +86,89 @@
         "start": 793,
         "end": 891,
         "quote": "回饋上限以單筆消費計算，單筆交易超出回饋上限不給回饋(例：吳小姐於2026/7/20消費威秀影城3,000元(影城回饋計算3,000*12%=360，但回饋上限為200，故此筆交易僅回饋200元)"
+      },
+      {
+        "id": "b2737b3c9d55086b35693c1d",
+        "field": "offer_condition",
+        "document_hash": "ff6d4e5d859f931f28bea7c6c5b221dff254f11fbc8dcb94cde88c8ef4eca7cf",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5046",
+        "start": 221,
+        "end": 252,
+        "quote": "，最高享12%現金回饋 (每期帳單每歸戶回饋上限NT$200)"
+      },
+      {
+        "id": "f21d285f05cd4e7a2cb72f91",
+        "field": "offer_condition",
+        "document_hash": "ff6d4e5d859f931f28bea7c6c5b221dff254f11fbc8dcb94cde88c8ef4eca7cf",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5046",
+        "start": 672,
+        "end": 916,
+        "quote": "3.小小兵信用卡(回饋卡+分期卡)次期現金回饋至信用卡帳單，每期帳單每歸戶合計回饋上限NT$1,000；回饋將計入正卡持卡人次期帳單中折抵小小兵信用卡一般消費款；國內指定影城之回饋率內含原小小兵回饋卡之回饋，每期帳單每戶回饋上限NT$200；回饋上限以單筆消費計算，單筆交易超出回饋上限不給回饋(例：吳小姐於2026/7/20消費威秀影城3,000元(影城回饋計算3,000*12%=360，但回饋上限為200，故此筆交易僅回饋200元)；回饋金之回饋主要是以「入帳日（商店清款日）」為準"
+      },
+      {
+        "id": "d4709e7685ad5b7b542907c1",
+        "field": "offer_condition",
+        "document_hash": "ff6d4e5d859f931f28bea7c6c5b221dff254f11fbc8dcb94cde88c8ef4eca7cf",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5046",
+        "start": 917,
+        "end": 967,
+        "quote": "回饋之回饋金僅限折抵小小兵信用卡刷卡一般消費，不得要求折換現金、其他利益、轉讓他人或以溢繳款方式領回"
+      },
+      {
+        "id": "5718139eb7c1104c4a97a7ef",
+        "field": "offer_condition",
+        "document_hash": "ff6d4e5d859f931f28bea7c6c5b221dff254f11fbc8dcb94cde88c8ef4eca7cf",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5046",
+        "start": 1089,
+        "end": 1119,
+        "quote": "4.回饋金入帳時，持卡人須持有任一正常有效之小小兵信用卡正卡"
+      },
+      {
+        "id": "7c8491ad1b2a00646870dff4",
+        "field": "offer_condition",
+        "document_hash": "ff6d4e5d859f931f28bea7c6c5b221dff254f11fbc8dcb94cde88c8ef4eca7cf",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5046",
+        "start": 1120,
+        "end": 1281,
+        "quote": "本行有權檢視各交易行為，持卡人如有違反本行信用卡約定條款、本活動注意事項及相關規定、以惡意、虛偽交易或其他顯失公平之方法參與本活動、持卡人如因任何原因致其持有之本行任一正卡卡片遭限制或停卡(含信用卡強制停用、申請停用、掛失不補發)、延滯繳款、到期不續卡、取消交易致未達活動要求之金額或違反信用卡契約等情事者，將取消回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b2737b3c9d55086b35693c1d"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "f21d285f05cd4e7a2cb72f91"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d4709e7685ad5b7b542907c1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5718139eb7c1104c4a97a7ef"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7c8491ad1b2a00646870dff4"
+      }
     ]
   },
   "source_links": [],

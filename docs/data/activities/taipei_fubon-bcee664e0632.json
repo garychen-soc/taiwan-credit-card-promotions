@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-bcee664e0632",
   "bank_id": "taipei_fubon",
   "title": "君品酒店",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "f6e5d9a45e571a3bf1441322"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -73,6 +73,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "f6e5d9a45e571a3bf1441322",
+        "field": "spend_period",
+        "document_hash": "d68f2cc52e6a15f4cab6bc79f5edd8cb67b32545b27e988a85f60a345309a62f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000122",
+        "start": 72,
+        "end": 93,
+        "quote": "2026/01/01~2026/12/31"
+      },
       {
         "id": "586969c3f7de264082246376",
         "field": "eligibility",
@@ -108,10 +117,58 @@
         "start": 571,
         "end": 820,
         "quote": "不適用期間：早餐不適用；2026不適用日期：元旦連假(1/1)、春節(2/14~2/22)、西洋情人節(2/14)、228假假(2/27-3/1)、清明(4/3-4/6)、勞動節(5/1-5/3)、母親節(5/9~5/10)、端午節(6/19-6/21)、七夕情人節(8/19)、父親節(8/8)、中秋節及教師節(9/25-9/28)、國慶日(10/9-10/11)、聖誕節(12/24~12/25)、跨年(12/31)。特殊節慶及主題美食節，日期以餐廳公告為準。相關使用條件及限制以餐廳公告為準。"
+      },
+      {
+        "id": "176c7c247878ef26d170bc45",
+        "field": "offer_condition",
+        "document_hash": "d68f2cc52e6a15f4cab6bc79f5edd8cb67b32545b27e988a85f60a345309a62f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000122",
+        "start": 63,
+        "end": 71,
+        "quote": "平假日85折優惠"
+      },
+      {
+        "id": "ff99b6b75f63a71f339a755c",
+        "field": "offer_condition",
+        "document_hash": "d68f2cc52e6a15f4cab6bc79f5edd8cb67b32545b27e988a85f60a345309a62f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000122",
+        "start": 94,
+        "end": 130,
+        "quote": "刷富邦Costco世界卡、尊御世界卡享茶苑、Ciao餐廳平假日85折優惠"
+      },
+      {
+        "id": "6eddb767e7f8120f4fbfc022",
+        "field": "offer_condition",
+        "document_hash": "d68f2cc52e6a15f4cab6bc79f5edd8cb67b32545b27e988a85f60a345309a62f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000122",
+        "start": 136,
+        "end": 167,
+        "quote": "優惠限刷富邦指定信用卡方得享有，請於結帳前告知使用富邦銀行優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "176c7c247878ef26d170bc45"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "ff99b6b75f63a71f339a755c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6eddb767e7f8120f4fbfc022"
+      }
     ]
   },
   "source_links": [],

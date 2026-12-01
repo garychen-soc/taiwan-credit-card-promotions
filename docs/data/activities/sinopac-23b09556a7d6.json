@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-23b09556a7d6",
   "bank_id": "sinopac",
   "title": "活動三｜好朋友限定!繳納指定稅款享回饋金",
@@ -51,7 +51,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "正附卡合併計算，每卡戶每月總回饋上限100元刷卡金，並於代繳成功之次次月陸續回饋(例: 7月繳納將於9月回饋、8月繳納將於10月回饋，依此類推)，將回饋至有效正卡人之信用卡帳單",
+        "unit": "TWD",
+        "evidence_id": "95cfb73166f998b0627d6546"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "本活動回饋採「單筆每滿500元」為一級距計算，並以各筆金額分段計算後加總，每卡戶每月總回饋上限100元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "fc893003dbcb9111950d1489"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -111,11 +126,91 @@
         "start": 88,
         "end": 176,
         "quote": "正附卡合併計算，每卡戶每月總回饋上限100元刷卡金，並於代繳成功之次次月陸續回饋(例: 7月繳納將於9月回饋、8月繳納將於10月回饋，依此類推)，將回饋至有效正卡人之信用卡帳單"
+      },
+      {
+        "id": "95cfb73166f998b0627d6546",
+        "field": "offer_condition",
+        "document_hash": "5162ad150cc8ec9efa162bde12c3505a18c53e4c9de872b6f034c0f4b906b375",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 88,
+        "end": 176,
+        "quote": "正附卡合併計算，每卡戶每月總回饋上限100元刷卡金，並於代繳成功之次次月陸續回饋(例: 7月繳納將於9月回饋、8月繳納將於10月回饋，依此類推)，將回饋至有效正卡人之信用卡帳單"
+      },
+      {
+        "id": "865249d620e74679cdcb82ed",
+        "field": "offer_condition",
+        "document_hash": "5162ad150cc8ec9efa162bde12c3505a18c53e4c9de872b6f034c0f4b906b375",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 178,
+        "end": 231,
+        "quote": "2024/2025任一年曾使用永豐信用卡代繳牌照稅、房屋稅、 養管費(原汽燃費) 、地價稅，皆可參與本活動"
+      },
+      {
+        "id": "092a06952edb1d7b65fa70aa",
+        "field": "offer_condition",
+        "document_hash": "5162ad150cc8ec9efa162bde12c3505a18c53e4c9de872b6f034c0f4b906b375",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 233,
+        "end": 268,
+        "quote": "本活動不適用卡別 : 公司卡、配銷卡、八通卡、儲值卡、簽帳金融卡不適用"
+      },
+      {
+        "id": "fc893003dbcb9111950d1489",
+        "field": "offer_condition",
+        "document_hash": "5162ad150cc8ec9efa162bde12c3505a18c53e4c9de872b6f034c0f4b906b375",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 270,
+        "end": 324,
+        "quote": "本活動回饋採「單筆每滿500元」為一級距計算，並以各筆金額分段計算後加總，每卡戶每月總回饋上限100元刷卡金"
+      },
+      {
+        "id": "d218c2133040caf55dae56a8",
+        "field": "offer_condition",
+        "document_hash": "5162ad150cc8ec9efa162bde12c3505a18c53e4c9de872b6f034c0f4b906b375",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 912,
+        "end": 946,
+        "quote": "持卡人若於活動回饋前有停卡、延滯繳款或違反信用卡契約，將喪失回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "95cfb73166f998b0627d6546"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "865249d620e74679cdcb82ed"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "092a06952edb1d7b65fa70aa"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "fc893003dbcb9111950d1489"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d218c2133040caf55dae56a8"
+      }
     ]
   },
   "source_links": [

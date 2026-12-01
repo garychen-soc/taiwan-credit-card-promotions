@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f13d25e12841",
   "bank_id": "taishin",
   "title": "「大全聯」超級週年慶，大全聯信用卡最高享5%",
@@ -92,10 +92,73 @@
         "start": 517,
         "end": 735,
         "quote": "消費滿額不適用於購買菸品、藥品、一歲以下嬰兒奶粉、台灣菸酒公司酒類商品、金門高粱酒、大宗採購、大全聯禮券、安裝運費、門號預繳費用、虛擬加值(如電話儲值卡、線上遊戲點數卡等)、其他專櫃販售商品、美食商店街、汽機車工坊等，適用品項依大全聯店內規範為準。活動期間現金抵用券每人每卡限領乙份，正、附卡分開計算，可跨門檻重複領取滿額贈，範例：刷大全聯信用卡單筆消費滿8,000元，最高可得滿額贈100元+300元，共計最高可拿400元現金抵用券。"
+      },
+      {
+        "id": "dc81aa1bb09f1bfe58982c11",
+        "field": "offer_condition",
+        "document_hash": "2f9818b2d8b24ac39f98a55c3954303da4ea275ad63dafaf02bb253dde93f393",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261016182416504",
+        "start": 271,
+        "end": 306,
+        "quote": "單筆消費滿3,000元，送大全聯現金抵用券100元(每週限量600份)"
+      },
+      {
+        "id": "3cb77f23604b6ba2d56ac399",
+        "field": "offer_condition",
+        "document_hash": "2f9818b2d8b24ac39f98a55c3954303da4ea275ad63dafaf02bb253dde93f393",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261016182416504",
+        "start": 307,
+        "end": 342,
+        "quote": "單筆消費滿8,000元，送大全聯現金抵用券300元(每週限量200份)"
+      },
+      {
+        "id": "82b204e1795da589207a49a0",
+        "field": "offer_condition",
+        "document_hash": "2f9818b2d8b24ac39f98a55c3954303da4ea275ad63dafaf02bb253dde93f393",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261016182416504",
+        "start": 426,
+        "end": 515,
+        "quote": "滿額贈限福利卡友於店內刷大全聯信用卡消費，一次付清(含全支付綁定大全聯信用卡消費)及分期付款皆適用、分期以單筆分期消費總金額計算，行動支付(如PX Pay/台新Pay等)恕不適用"
+      },
+      {
+        "id": "0f66a75b59504494bf185084",
+        "field": "offer_condition",
+        "document_hash": "2f9818b2d8b24ac39f98a55c3954303da4ea275ad63dafaf02bb253dde93f393",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261016182416504",
+        "start": 794,
+        "end": 850,
+        "quote": "於大全聯實體門市結帳前請優先出示票券及使用大全聯信用卡折抵消費，若於結帳後出示則無法享有折抵，須於下次消費再使用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "dc81aa1bb09f1bfe58982c11"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3cb77f23604b6ba2d56ac399"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "82b204e1795da589207a49a0"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "0f66a75b59504494bf185084"
+      }
     ]
   },
   "source_links": [

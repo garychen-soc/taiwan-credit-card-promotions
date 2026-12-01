@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-10927ed08b8e",
   "bank_id": "taishin",
   "title": "台鋁影城刷台新，天天全票最優230元",
@@ -46,7 +46,29 @@
       "evidence_id": "cc24eae9d1d8c9f604fc8fe8"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "台新Richart卡，切換「假日刷」，再享最高2%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "8628594259884c312fd55b14"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "搭配Richart卡「假日刷」，享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "7d5a085a20df5e8327467de0"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "刷台新Richart卡，切換「假日刷」國內節假日，享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "a6f8895ca072864c7ac99bd0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -92,10 +114,102 @@
         "start": 599,
         "end": 690,
         "quote": "本活動限以實體台新信用卡/簽帳金融卡，於現場刷卡購票，恕不適用行動支付、第三方支付或電子錢包(如： LINE Pay、APPLE Pay、Samsung Pay、Google錢包。)"
+      },
+      {
+        "id": "8a9d323c4239312a24988a09",
+        "field": "offer_condition",
+        "document_hash": "bed01db7e7b70500fb0090ec279f601a0f7854734526c2578adb435ea5f8ecd2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260813152508043",
+        "start": 235,
+        "end": 262,
+        "quote": "刷台新信用卡/簽帳金融卡，台鋁影城購票享最優230元!"
+      },
+      {
+        "id": "8628594259884c312fd55b14",
+        "field": "offer_condition",
+        "document_hash": "bed01db7e7b70500fb0090ec279f601a0f7854734526c2578adb435ea5f8ecd2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260813152508043",
+        "start": 263,
+        "end": 296,
+        "quote": "台新Richart卡，切換「假日刷」，再享最高2%回饋!(詳官網)"
+      },
+      {
+        "id": "7d5a085a20df5e8327467de0",
+        "field": "offer_condition",
+        "document_hash": "bed01db7e7b70500fb0090ec279f601a0f7854734526c2578adb435ea5f8ecd2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260813152508043",
+        "start": 376,
+        "end": 399,
+        "quote": "搭配Richart卡「假日刷」，享最高2%回饋"
+      },
+      {
+        "id": "a6f8895ca072864c7ac99bd0",
+        "field": "offer_condition",
+        "document_hash": "bed01db7e7b70500fb0090ec279f601a0f7854734526c2578adb435ea5f8ecd2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260813152508043",
+        "start": 400,
+        "end": 432,
+        "quote": "刷台新Richart卡，切換「假日刷」國內節假日，享最高2%回饋"
+      },
+      {
+        "id": "73d24da0e437fbfde54e8811",
+        "field": "offer_condition",
+        "document_hash": "bed01db7e7b70500fb0090ec279f601a0f7854734526c2578adb435ea5f8ecd2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260813152508043",
+        "start": 542,
+        "end": 597,
+        "quote": "本活動僅限「高雄台鋁影城」實體門市使用，恕不適用於線上訂位，且需至現場售票處購票及劃位，票券售出後恕不接受退換"
+      },
+      {
+        "id": "35b7d2ef182f45d8dd7812db",
+        "field": "offer_condition",
+        "document_hash": "bed01db7e7b70500fb0090ec279f601a0f7854734526c2578adb435ea5f8ecd2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260813152508043",
+        "start": 599,
+        "end": 688,
+        "quote": "本活動限以實體台新信用卡/簽帳金融卡，於現場刷卡購票，恕不適用行動支付、第三方支付或電子錢包(如： LINE Pay、APPLE Pay、Samsung Pay、Google錢包"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8a9d323c4239312a24988a09"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8628594259884c312fd55b14"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "7d5a085a20df5e8327467de0"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a6f8895ca072864c7ac99bd0"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "73d24da0e437fbfde54e8811"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "35b7d2ef182f45d8dd7812db"
+      }
     ]
   },
   "source_links": [

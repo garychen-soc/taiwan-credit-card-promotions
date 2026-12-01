@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-ac4df7878051",
   "bank_id": "chb",
   "title": "【交通/加油】搭高鐵刷彰銀Visa無限卡，享最高10%回饋！",
@@ -54,7 +54,22 @@
       "evidence_id": "92dbb8f620f010fb99d36eb6"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "【交通/加油】搭高鐵刷彰銀Visa無限卡，享最高10%回饋！",
+        "unit": "percent",
+        "evidence_id": "eb73412b178f3af7db791ae1"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "持Visa無限卡於每月新增一筆一般消費，並於彰銀官網完成登錄，即可享【當月高鐵購票最高10%刷卡金回饋】，每月每戶回饋上限200元，每月限量500名",
+        "unit": "percent",
+        "evidence_id": "ae8ad6a20fac3a1717d06f99"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-05-12",
@@ -123,11 +138,107 @@
         "start": 76,
         "end": 150,
         "quote": "持Visa無限卡於每月新增一筆一般消費，並於彰銀官網完成登錄，即可享【當月高鐵購票最高10%刷卡金回饋】，每月每戶回饋上限200元，每月限量500名"
+      },
+      {
+        "id": "eb73412b178f3af7db791ae1",
+        "field": "offer_condition",
+        "document_hash": "3e4c4210d9bd3c613236a7bf702889d6c9a9c6984a7c4236a2c8334b96fc0994",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3529",
+        "start": 0,
+        "end": 30,
+        "quote": "【交通/加油】搭高鐵刷彰銀Visa無限卡，享最高10%回饋！"
+      },
+      {
+        "id": "cd438d8a639b06734b9de074",
+        "field": "offer_condition",
+        "document_hash": "3e4c4210d9bd3c613236a7bf702889d6c9a9c6984a7c4236a2c8334b96fc0994",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3529",
+        "start": 57,
+        "end": 69,
+        "quote": "適用卡別：Visa無限卡"
+      },
+      {
+        "id": "ae8ad6a20fac3a1717d06f99",
+        "field": "offer_condition",
+        "document_hash": "3e4c4210d9bd3c613236a7bf702889d6c9a9c6984a7c4236a2c8334b96fc0994",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3529",
+        "start": 76,
+        "end": 150,
+        "quote": "持Visa無限卡於每月新增一筆一般消費，並於彰銀官網完成登錄，即可享【當月高鐵購票最高10%刷卡金回饋】，每月每戶回饋上限200元，每月限量500名"
+      },
+      {
+        "id": "ed832a9fe1031cd7f2c294ca",
+        "field": "offer_condition",
+        "document_hash": "3e4c4210d9bd3c613236a7bf702889d6c9a9c6984a7c4236a2c8334b96fc0994",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3529",
+        "start": 167,
+        "end": 275,
+        "quote": "1. 本活動限正卡持卡人於活動登錄期間至彰化銀行 (彰銀官網--信用卡--優惠訊息/登錄--活動登錄)成功完成登錄，當月刷彰銀信用卡新增單筆一般消費，並於指定通路之消費方得享有刷卡金回饋資格，且不得與其他優惠合併使用"
+      },
+      {
+        "id": "03f2451b48d47292b20bd31d",
+        "field": "offer_condition",
+        "document_hash": "3e4c4210d9bd3c613236a7bf702889d6c9a9c6984a7c4236a2c8334b96fc0994",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3529",
+        "start": 388,
+        "end": 478,
+        "quote": "3. 刷卡金回饋每月限量500名，贈完為止，每月每ㄧ歸戶(正附卡合計)回饋上限為200元，符合活動之消費回饋將於次月回饋，限抵扣持卡人信用卡消費款，不得要求轉發現金或申請溢繳款領回"
+      },
+      {
+        "id": "50c3907e1c77040957a8c4ba",
+        "field": "offer_condition",
+        "document_hash": "3e4c4210d9bd3c613236a7bf702889d6c9a9c6984a7c4236a2c8334b96fc0994",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3529",
+        "start": 1236,
+        "end": 1323,
+        "quote": "11. 持卡人未折抵完畢之回饋金，如持卡人之信用卡契約終止，不論終止原因(如卡片遭強制停用、卡片有效期限屆滿或持卡人主動註銷等)為何，持卡人已取得但尚未折抵之回饋金將全數失效"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "eb73412b178f3af7db791ae1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cd438d8a639b06734b9de074"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "ae8ad6a20fac3a1717d06f99"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "ed832a9fe1031cd7f2c294ca"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "03f2451b48d47292b20bd31d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "50c3907e1c77040957a8c4ba"
+      }
     ]
   },
   "source_links": [

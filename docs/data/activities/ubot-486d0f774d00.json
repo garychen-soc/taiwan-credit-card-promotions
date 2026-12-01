@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-486d0f774d00",
   "bank_id": "ubot",
   "title": "推薦好禮",
@@ -49,7 +49,15 @@
       "evidence_id": "2d100457f3c47797a182db29"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "享300元刷卡金無上限",
+        "unit": "TWD",
+        "evidence_id": "7d6ee7c16caa021fd7331b3f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-04-22",
@@ -66,11 +74,28 @@
         "start": 7,
         "end": 29,
         "quote": "活動期間：115/4/22-116/4/30"
+      },
+      {
+        "id": "7d6ee7c16caa021fd7331b3f",
+        "field": "offer_condition",
+        "document_hash": "c207892ce681e7168b09509292ce7e7f41ee7ee5da7fdcd960011159ce5a1e65",
+        "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+        "start": 53,
+        "end": 64,
+        "quote": "享300元刷卡金無上限"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "7d6ee7c16caa021fd7331b3f"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-ae77128ed286",
   "bank_id": "sinopac",
   "title": "可樂旅遊 Club Med精緻全包式假期系列商品享95折優惠",
@@ -127,10 +127,74 @@
         "start": 859,
         "end": 902,
         "quote": "(6) 本活動適用或不適用之詳細優惠商品悉依可樂旅遊官網說明與本活動服務專員回答為準。"
+      },
+      {
+        "id": "f9352aa4d67e095850370ae5",
+        "field": "offer_condition",
+        "document_hash": "a843e6879db53a17391ca908af0abc5a29809250fbddd773207711a6e302c8b9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 0,
+        "end": 30,
+        "quote": "可樂旅遊 Club Med精緻全包式假期系列商品享95折優惠"
+      },
+      {
+        "id": "8318657c1431458a048d781f",
+        "field": "offer_condition",
+        "document_hash": "a843e6879db53a17391ca908af0abc5a29809250fbddd773207711a6e302c8b9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 85,
+        "end": 100,
+        "quote": "三、活動對象：永豐信用卡持卡人"
+      },
+      {
+        "id": "cbbb98e6e30355f58a138563",
+        "field": "offer_condition",
+        "document_hash": "a843e6879db53a17391ca908af0abc5a29809250fbddd773207711a6e302c8b9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 101,
+        "end": 187,
+        "quote": "四、活動內容：活動期間，於可樂旅遊官網刷永豐信用卡全額支付「Club Med精緻全包式假期系列商品」，下單輸入指定優惠代碼「SINOPACCM2026」，享限時95折優惠！"
+      },
+      {
+        "id": "232ece5e2a276fb38282b6be",
+        "field": "offer_condition",
+        "document_hash": "a843e6879db53a17391ca908af0abc5a29809250fbddd773207711a6e302c8b9",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 323,
+        "end": 377,
+        "quote": "本優惠行程限永豐銀行信用卡持卡人(包含正、附卡持卡人)適用，須以信用卡刷付本人及同行者之訂單全額費用方可享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f9352aa4d67e095850370ae5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8318657c1431458a048d781f"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "cbbb98e6e30355f58a138563"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "232ece5e2a276fb38282b6be"
+      }
     ]
   },
   "source_links": [

@@ -1,12 +1,25 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-31547846c9d2",
   "bank_id": "taishin",
   "title": "10-12月活動：滿額贈茶籽堂旅行組、Moomin姆明行李箱",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
   "registration_text": "登錄期間：2026/10/1 (10:00) – 12/31 (23:59) 活動需登錄，採正、附卡分開計算，每卡限回饋乙次。依活動期間最高「單日消費達檻」時間先後排序認列，非登錄順序；限量回饋排序至名額額滿為止。符合回饋資格者，台新銀行預計於2027/4/30前寄出至正卡人信用卡帳單地址。 活動登錄",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-10-01T10:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "登錄期間：2026/10/1 (10:00) – 12/31 (23:59)",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "faf00811d1849d4538e3235f",
+      "action_id": "4163ca64a963f91744a034cf"
+    }
+  ],
   "terms_raw": "10-12月活動：滿額贈茶籽堂旅行組、Moomin姆明行李箱\n活動期間：2026/10/1-12/31\n登錄期間：2026/10/1 (10:00) – 12/31 (23:59)\n於昇恆昌指定營業據點/金坊/澎坊，刷昇恆昌聯名卡單日消費：\n•滿2.2萬元，現場贈「茶籽堂旅行3件組」乙組(價值500元、每月限量300份，共900份)。\n•滿6萬元，登錄贈「Moomin 姆明20吋雙開式行李箱」乙份(價值2,000元、每月限量150份，共450份)。\n※【茶籽堂旅行3件組】兌換地點：昇恆昌實體營業據點/金坊/澎坊客服櫃台。\n本活動贈品限消費當日現場領取，活動期間每卡限換乙份，不累贈。贈品以實品為準。依各營業據點配送數量為準，送完為止，恕不補發。\n※【Moomin 姆明20吋雙開式行李箱】\n活動需登錄，採正、附卡分開計算，每卡限回饋乙次。依活動期間最高「單日消費達檻」時間先後排序認列，非登錄順序；限量回饋排序至名額額滿為止。符合回饋資格者，台新銀行預計於2027/4/30前寄出至正卡人信用卡帳單地址。\n活動登錄",
   "terms_sections": {
     "period": "活動期間：2026/10/1-12/31",
@@ -47,7 +60,20 @@
       "verification": "supported",
       "evidence_id": "6d6fe3bd73a52246c30d45a3"
     },
-    "registration_actions": [],
+    "registration_actions": [
+      {
+        "id": "4163ca64a963f91744a034cf",
+        "offer_id": "taishin-31547846c9d2",
+        "kind": "open",
+        "opens_at": "2026-10-01T10:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "faf00811d1849d4538e3235f",
+        "calendar_uid": "4163ca64a963f91744a034cf@card-promotion-radar"
+      }
+    ],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
@@ -65,11 +91,51 @@
         "start": 31,
         "end": 51,
         "quote": "活動期間：2026/10/1-12/31"
+      },
+      {
+        "id": "faf00811d1849d4538e3235f",
+        "field": "registration",
+        "document_hash": "4ab2bb26ced7fc5a128a0b6287b203a8f315a028ab9661e0c117a79db1c0bfbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
+        "start": 52,
+        "end": 90,
+        "quote": "登錄期間：2026/10/1 (10:00) – 12/31 (23:59)"
+      },
+      {
+        "id": "7dd24e8ad376fff1095e34b8",
+        "field": "offer_condition",
+        "document_hash": "4ab2bb26ced7fc5a128a0b6287b203a8f315a028ab9661e0c117a79db1c0bfbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
+        "start": 169,
+        "end": 225,
+        "quote": "•滿6萬元，登錄贈「Moomin 姆明20吋雙開式行李箱」乙份(價值2,000元、每月限量150份，共450份)"
+      },
+      {
+        "id": "feaec129e848c24d8707b418",
+        "field": "offer_condition",
+        "document_hash": "4ab2bb26ced7fc5a128a0b6287b203a8f315a028ab9661e0c117a79db1c0bfbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
+        "start": 348,
+        "end": 371,
+        "quote": "活動需登錄，採正、附卡分開計算，每卡限回饋乙次"
       }
     ],
     "issues": [
-      "offer_conditions_unconfirmed",
-      "registration_time_unknown"
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7dd24e8ad376fff1095e34b8"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "feaec129e848c24d8707b418"
+      }
     ]
   },
   "source_links": [

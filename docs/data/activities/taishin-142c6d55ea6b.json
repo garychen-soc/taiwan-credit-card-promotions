@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-142c6d55ea6b",
   "bank_id": "taishin",
   "title": "國泰航空聯名卡指定航線88折起、生日購票5折起",
@@ -80,10 +80,59 @@
         "start": 49,
         "end": 71,
         "quote": "適用卡別：國泰航空世界卡/翱翔鈦金卡/鈦金卡"
+      },
+      {
+        "id": "e8892afcfc9edfa428342b75",
+        "field": "offer_condition",
+        "document_hash": "effe7fcfe3a27ee4365da3ff093ec779fccbac8aade04b43c567ec91425a890d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 49,
+        "end": 71,
+        "quote": "適用卡別：國泰航空世界卡/翱翔鈦金卡/鈦金卡"
+      },
+      {
+        "id": "63156a38e6d39a469555f0e4",
+        "field": "offer_condition",
+        "document_hash": "effe7fcfe3a27ee4365da3ff093ec779fccbac8aade04b43c567ec91425a890d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 134,
+        "end": 185,
+        "quote": "國泰航空聯名卡持卡人，於國泰航空官網聯名卡優惠專區購買國泰航空機票，輸入優惠編號享指定航線88折起優惠"
+      },
+      {
+        "id": "50d217aae1057b09cf7727aa",
+        "field": "offer_condition",
+        "document_hash": "effe7fcfe3a27ee4365da3ff093ec779fccbac8aade04b43c567ec91425a890d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 230,
+        "end": 267,
+        "quote": "*於國泰航空臺灣官網購票、「越飛越有哩」指定類別享消費最優NT$5＝1里數"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e8892afcfc9edfa428342b75"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "63156a38e6d39a469555f0e4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "50d217aae1057b09cf7727aa"
+      }
     ]
   },
   "source_links": [

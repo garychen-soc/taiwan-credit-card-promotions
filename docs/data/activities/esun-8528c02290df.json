@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-8528c02290df",
   "bank_id": "esun",
   "title": "台灣歐德傢俱、優渥實木",
@@ -91,10 +91,27 @@
         "start": 1424,
         "end": 1484,
         "quote": "使用第三方支付，如 Pi 拍錢包、街口支付、LINE Pay、歐付寶…等，及便利商店貨到付款刷卡方式，恕不適用分期活動。"
+      },
+      {
+        "id": "5ac9482e42bb291061e56320",
+        "field": "offer_condition",
+        "document_hash": "ab31fa3e2576b34ef710a0f30d69eb2d7b88f705e1466def24ab510a73f53105",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5009",
+        "start": 1286,
+        "end": 1310,
+        "quote": "※ 分期期數及條件限制請洽歐德傢俱、優渥實木門市"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5ac9482e42bb291061e56320"
+      }
     ]
   },
   "source_links": [

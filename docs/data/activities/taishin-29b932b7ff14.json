@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-29b932b7ff14",
   "bank_id": "taishin",
   "title": "台北大安伊普索酒店台新卡友85折，壽星入住5,000元起!",
@@ -46,7 +46,22 @@
       "evidence_id": "cb3f74ab030346781940582a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "台新Richart卡切換「假日刷」節假日享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "f2ea39a574e65aea9bcf762e"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "刷台新Richart卡切換「假日刷」，節假日消費再享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "1c8a35675a2227c4e4bd112d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -106,10 +121,72 @@
         "start": 1006,
         "end": 1201,
         "quote": "本優惠專案平假日皆適用，惟不適用於：跨年夜（2026/12/31）、元旦：（2027/1/1）、台北國際電腦展COMPUTEX（2027/6/2–6/5）、國際半導體展SEMICON（2027/8/17–8/20）、台灣同志遊行Taiwan Pride（2027/10/29–10/31）、世界棒球 12 強賽（2027/11/08–11/15）、跨年（2027/12/30–12/31）。"
+      },
+      {
+        "id": "b842554f05451f9f1aaee625",
+        "field": "offer_condition",
+        "document_hash": "19d65008a067427fe7dc5aa27fc24ce0831e2f82be3877a2b23b89d81d779c1f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261030183603638",
+        "start": 249,
+        "end": 272,
+        "quote": "入住台北大安伊普索酒店，刷台新卡享85折優惠，"
+      },
+      {
+        "id": "f2ea39a574e65aea9bcf762e",
+        "field": "offer_condition",
+        "document_hash": "19d65008a067427fe7dc5aa27fc24ce0831e2f82be3877a2b23b89d81d779c1f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261030183603638",
+        "start": 310,
+        "end": 337,
+        "quote": "台新Richart卡切換「假日刷」節假日享最高2%回饋"
+      },
+      {
+        "id": "1c8a35675a2227c4e4bd112d",
+        "field": "offer_condition",
+        "document_hash": "19d65008a067427fe7dc5aa27fc24ce0831e2f82be3877a2b23b89d81d779c1f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261030183603638",
+        "start": 565,
+        "end": 597,
+        "quote": "刷台新Richart卡切換「假日刷」，節假日消費再享最高2%回饋"
+      },
+      {
+        "id": "5c1d87267ad619015785f5c4",
+        "field": "offer_condition",
+        "document_hash": "19d65008a067427fe7dc5aa27fc24ce0831e2f82be3877a2b23b89d81d779c1f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261030183603638",
+        "start": 677,
+        "end": 741,
+        "quote": "本活動限正、附卡持卡人，以台新信用卡/簽帳金融卡，支付全額款項始得享有，折扣不得與館內其他優惠同時併用，亦不得要求折抵現金、退款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b842554f05451f9f1aaee625"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f2ea39a574e65aea9bcf762e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1c8a35675a2227c4e4bd112d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5c1d87267ad619015785f5c4"
+      }
     ]
   },
   "source_links": [

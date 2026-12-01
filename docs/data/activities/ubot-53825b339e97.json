@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-53825b339e97",
   "bank_id": "ubot",
   "title": "Booking.com",
@@ -77,10 +77,57 @@
         "start": 82,
         "end": 86,
         "quote": "活動對象"
+      },
+      {
+        "id": "7a912c29ab10fb8c65ae01b4",
+        "field": "offer_condition",
+        "document_hash": "0d7904df7fa9cef408f6e928d4b20138214f8984154887b2db035811aa0a8db7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/bookingcom/index.htm",
+        "start": 82,
+        "end": 86,
+        "quote": "活動對象"
+      },
+      {
+        "id": "77e7c0482894626c152d4280",
+        "field": "offer_condition",
+        "document_hash": "0d7904df7fa9cef408f6e928d4b20138214f8984154887b2db035811aa0a8db7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/bookingcom/index.htm",
+        "start": 105,
+        "end": 150,
+        "quote": "於Booking.com x Visa專屬網頁刷聯邦Visa卡訂房，享最高7%旅遊點數回饋"
+      },
+      {
+        "id": "dc276198582e86935296bffd",
+        "field": "offer_condition",
+        "document_hash": "0d7904df7fa9cef408f6e928d4b20138214f8984154887b2db035811aa0a8db7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/bookingcom/index.htm",
+        "start": 221,
+        "end": 246,
+        "quote": "請確保使用有效的 Visa 信用卡或簽帳卡進行訂房"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7a912c29ab10fb8c65ae01b4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "77e7c0482894626c152d4280"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dc276198582e86935296bffd"
+      }
     ]
   },
   "source_links": [],

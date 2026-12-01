@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-84249cb7c1ec",
   "bank_id": "taipei_fubon",
   "title": "momo悠遊卡加值回饋",
@@ -71,7 +71,22 @@
         "calendar_uid": "e1efc9ee992454a6bf3974ea@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
+        "unit": "percent",
+        "evidence_id": "575c60bc279025c892d8875e"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
+        "unit": "TWD",
+        "evidence_id": "575c60bc279025c892d8875e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -112,10 +127,103 @@
         "start": 108,
         "end": 161,
         "quote": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）"
+      },
+      {
+        "id": "575c60bc279025c892d8875e",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 108,
+        "end": 161,
+        "quote": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）"
+      },
+      {
+        "id": "a98a3eb6f96f6952886a1d9c",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 173,
+        "end": 195,
+        "quote": "每戶限回饋 1 次（回饋上限最高100 元）"
+      },
+      {
+        "id": "7de811abd0a841ccee7b8e36",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 197,
+        "end": 286,
+        "quote": "本活動需於活動期間內完成登錄即符合活動參加資格，登錄名額上限6萬名，若登錄戶數達上限，將提前關閉並於本活動頁面公告，登錄時間以本行系統為準，恕無法補登享回饋資格，登錄未成功者亦同"
+      },
+      {
+        "id": "34d62a89d7cd405383c1e21d",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 311,
+        "end": 442,
+        "quote": "回饋入帳時需為有效卡，若於活動期間回饋前後，信用卡正附卡持卡人遭強制停用、申請停用（含一卡通退卡）、結清銷戶、掛失不補發、逾期繳款、參加債務協商、聲請更生清算或破產、到期不續卡、取消交易或依信用卡約定條款停止持卡人使用信用卡情形者，得撤銷其回饋資格，恕不另行通知"
+      },
+      {
+        "id": "cfbd0b15faa98dbbd1b754fc",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 683,
+        "end": 810,
+        "quote": "回饋規則：2026/7/1~2026/9/30完成登錄且符合活動回饋辦法者，將於2026/10月底起陸續回饋至正卡持卡人信用卡帳戶；2026/10/1~2026/12/31完成登錄且符合活動回饋辦法者，將於2027/1月底起陸續回饋至正卡持卡人信用卡帳戶"
+      },
+      {
+        "id": "90289f00902dd033a6ec82fc",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 858,
+        "end": 949,
+        "quote": "持卡人於計算回饋時需持有所回饋類別之有效卡，且上一期無逾期未繳款之紀錄；若持卡人終止信用卡或遭本行停止使用信用卡權利、延滯繳款或其他違反本行信用卡約定條款等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "575c60bc279025c892d8875e"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a98a3eb6f96f6952886a1d9c"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7de811abd0a841ccee7b8e36"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "34d62a89d7cd405383c1e21d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cfbd0b15faa98dbbd1b754fc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "90289f00902dd033a6ec82fc"
+      }
     ]
   },
   "source_links": [

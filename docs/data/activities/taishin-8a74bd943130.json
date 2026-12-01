@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-8a74bd943130",
   "bank_id": "taishin",
   "title": "【新新券】新光三越加贈最高10%，週年慶刷台新新光三越聯名卡",
@@ -48,7 +48,22 @@
       "evidence_id": "a1b1ef59d7c7beafcf54de20"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "‧ 單筆滿5,000元，贈500點台新Point(信用卡)加碼回饋(上限500點，不累贈)",
+        "unit": "points",
+        "evidence_id": "ae7987e5ee806edb238ffa0e"
+      },
+      {
+        "kind": "percent",
+        "value": 21.0,
+        "conditions": "👉搭配新光三越週年慶活動，合計最高回饋21%(詳官網)！",
+        "unit": "percent",
+        "evidence_id": "17e5b24c18c473d0e59c1754"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-17",
@@ -89,10 +104,89 @@
         "start": 130,
         "end": 175,
         "quote": "‧ 單筆滿5,000元，贈500點台新Point(信用卡)加碼回饋(上限500點，不累贈)"
+      },
+      {
+        "id": "7517f028e9b8854d21136949",
+        "field": "offer_condition",
+        "document_hash": "f7a41d3c2fa685ff7c60c8e0671ca6cdecd6a3344fd882b1771e540d010f6613",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
+        "start": 0,
+        "end": 30,
+        "quote": "【新新券】新光三越加贈最高10%，週年慶刷台新新光三越聯名卡"
+      },
+      {
+        "id": "89b7f15669f4bf434bcddc36",
+        "field": "offer_condition",
+        "document_hash": "f7a41d3c2fa685ff7c60c8e0671ca6cdecd6a3344fd882b1771e540d010f6613",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
+        "start": 77,
+        "end": 98,
+        "quote": "適用卡別：台新新光三越聯名卡（含正、附卡）"
+      },
+      {
+        "id": "c9cf5ee9e7f046320d942826",
+        "field": "offer_condition",
+        "document_hash": "f7a41d3c2fa685ff7c60c8e0671ca6cdecd6a3344fd882b1771e540d010f6613",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
+        "start": 99,
+        "end": 129,
+        "quote": "持台新新光三越聯名卡於新光三越消費，達以下門檻加贈最高10%"
+      },
+      {
+        "id": "ae7987e5ee806edb238ffa0e",
+        "field": "offer_condition",
+        "document_hash": "f7a41d3c2fa685ff7c60c8e0671ca6cdecd6a3344fd882b1771e540d010f6613",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
+        "start": 130,
+        "end": 175,
+        "quote": "‧ 單筆滿5,000元，贈500點台新Point(信用卡)加碼回饋(上限500點，不累贈)"
+      },
+      {
+        "id": "17e5b24c18c473d0e59c1754",
+        "field": "offer_condition",
+        "document_hash": "f7a41d3c2fa685ff7c60c8e0671ca6cdecd6a3344fd882b1771e540d010f6613",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
+        "start": 176,
+        "end": 204,
+        "quote": "👉搭配新光三越週年慶活動，合計最高回饋21%(詳官網)！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7517f028e9b8854d21136949"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "89b7f15669f4bf434bcddc36"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c9cf5ee9e7f046320d942826"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "ae7987e5ee806edb238ffa0e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "17e5b24c18c473d0e59c1754"
+      }
     ]
   },
   "source_links": [

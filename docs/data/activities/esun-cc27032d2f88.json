@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-cc27032d2f88",
   "bank_id": "esun",
   "title": "Klook｜優惠二：全站商品單筆滿2,000元享95折",
@@ -169,9 +169,91 @@
         "start": 1172,
         "end": 1244,
         "quote": "上述優惠碼數量有限換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。"
+      },
+      {
+        "id": "8458c1b34e0705f655d57b66",
+        "field": "offer_condition",
+        "document_hash": "9f0e1ab6aadd9d52a13f71f63c54a8bc12c436e7c853e654fbc1d6819db850a6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 0,
+        "end": 21,
+        "quote": "優惠二：全站商品單筆滿2,000元享95折"
+      },
+      {
+        "id": "f281ab3b0f7c77e43119893e",
+        "field": "offer_condition",
+        "document_hash": "9f0e1ab6aadd9d52a13f71f63c54a8bc12c436e7c853e654fbc1d6819db850a6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 47,
+        "end": 102,
+        "quote": "玉山公務人員國民旅遊卡成功使用上述優惠一消費結帳後，另加碼贈Klook全站商品單筆滿2,000元享95折優惠碼"
+      },
+      {
+        "id": "24bfacd80e511fb1bd02594b",
+        "field": "offer_condition",
+        "document_hash": "9f0e1ab6aadd9d52a13f71f63c54a8bc12c436e7c853e654fbc1d6819db850a6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 323,
+        "end": 344,
+        "quote": "優惠一：全站商品單筆滿3,000元享94折"
+      },
+      {
+        "id": "b2bf4650eca209425053739a",
+        "field": "offer_condition",
+        "document_hash": "9f0e1ab6aadd9d52a13f71f63c54a8bc12c436e7c853e654fbc1d6819db850a6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 370,
+        "end": 432,
+        "quote": "於專屬網頁單筆消費綁定玉山公務人員國民旅遊卡並全額付款，結帳輸入指定優惠碼方可適用【全站商品單筆滿3,000元享94折】優惠"
+      },
+      {
+        "id": "12e5e534627e4cac59374296",
+        "field": "offer_condition",
+        "document_hash": "9f0e1ab6aadd9d52a13f71f63c54a8bc12c436e7c853e654fbc1d6819db850a6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 467,
+        "end": 481,
+        "quote": "單筆滿3,000元\n享94折"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "8458c1b34e0705f655d57b66"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "f281ab3b0f7c77e43119893e"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "24bfacd80e511fb1bd02594b"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "b2bf4650eca209425053739a"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "12e5e534627e4cac59374296"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

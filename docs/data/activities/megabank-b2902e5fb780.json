@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-b2902e5fb780",
   "bank_id": "megabank",
   "title": "保費刷兆豐 0利率分期輕鬆繳",
@@ -96,11 +96,28 @@
         "start": 494,
         "end": 555,
         "quote": "VISA金融卡、商務卡、政府網路採購卡及已開啟自動分期功能之卡片(如：ｅ秒刷鈦金卡、Mega One卡…等)不適用本活動。"
+      },
+      {
+        "id": "88802e3a94584d81c4e92b96",
+        "field": "offer_condition",
+        "document_hash": "cca5c0c43e8856b2dd29505dcf59747aa89489564e87c4fc6bef0652c30c4623",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/premium-installment",
+        "start": 904,
+        "end": 957,
+        "quote": "持卡人信用卡帳款如有溢繳情形時，溢繳之金額將列入下期信用卡帳單抵付下期帳單之應繳款項，不會提前清償分期本金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "88802e3a94584d81c4e92b96"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-199e3fee02ff",
   "bank_id": "first",
   "title": "寶雅天天滿額贈活動",
@@ -36,7 +36,15 @@
       "evidence_id": "e9a51529627b2926d1014134"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 10000,
+        "conditions": "每月最高回饋10,000點",
+        "unit": "points",
+        "evidence_id": "f881db9036e6a02e1b28919e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -82,10 +90,88 @@
         "start": 250,
         "end": 368,
         "quote": "本活動適用於全台寶雅實體門市及寶雅線上買；不適用於寶雅中壢崇光店、寶雅桃園大江店、寶雅高雄大遠百店、寶雅遠百成功店、寶雅新竹大遠百店、寶雅高島屋天母店、寶雅台北北車店、寶雅義享天地店、寶雅台南三井店(門市若有變動將依寶雅官網公告為主)。"
+      },
+      {
+        "id": "f881db9036e6a02e1b28919e",
+        "field": "offer_condition",
+        "document_hash": "aa3763f81177276816be09fd034ca03387a047acc8b26fd64aa5aac657ea07b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696367995",
+        "start": 37,
+        "end": 50,
+        "quote": "每月最高回饋10,000點"
+      },
+      {
+        "id": "98d079c2d2e6c36119fd5f1b",
+        "field": "offer_condition",
+        "document_hash": "aa3763f81177276816be09fd034ca03387a047acc8b26fd64aa5aac657ea07b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696367995",
+        "start": 79,
+        "end": 91,
+        "quote": "單筆消費或儲值滿888元"
+      },
+      {
+        "id": "cf549fd1a6d67c5b71fd06f5",
+        "field": "offer_condition",
+        "document_hash": "aa3763f81177276816be09fd034ca03387a047acc8b26fd64aa5aac657ea07b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696367995",
+        "start": 134,
+        "end": 164,
+        "quote": "※每人每月限兌換乙次，每月最高回饋10,000點(約33元)"
+      },
+      {
+        "id": "743267cf1dc659b52242bb96",
+        "field": "offer_condition",
+        "document_hash": "aa3763f81177276816be09fd034ca03387a047acc8b26fd64aa5aac657ea07b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696367995",
+        "start": 250,
+        "end": 367,
+        "quote": "本活動適用於全台寶雅實體門市及寶雅線上買；不適用於寶雅中壢崇光店、寶雅桃園大江店、寶雅高雄大遠百店、寶雅遠百成功店、寶雅新竹大遠百店、寶雅高島屋天母店、寶雅台北北車店、寶雅義享天地店、寶雅台南三井店(門市若有變動將依寶雅官網公告為主)"
+      },
+      {
+        "id": "7be5b86e52d4953341f4e7b1",
+        "field": "offer_condition",
+        "document_hash": "aa3763f81177276816be09fd034ca03387a047acc8b26fd64aa5aac657ea07b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696367995",
+        "start": 593,
+        "end": 691,
+        "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "f881db9036e6a02e1b28919e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "98d079c2d2e6c36119fd5f1b"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "cf549fd1a6d67c5b71fd06f5"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "743267cf1dc659b52242bb96"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7be5b86e52d4953341f4e7b1"
+      }
     ]
   },
   "source_links": [],

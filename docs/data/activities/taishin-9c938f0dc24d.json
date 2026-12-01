@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-9c938f0dc24d",
   "bank_id": "taishin",
   "title": "阿蘇熊本機場免稅店，享現折1,000日圓",
@@ -64,10 +64,42 @@
         "start": 23,
         "end": 46,
         "quote": "活動期間：2026/3/1-2027/2/28"
+      },
+      {
+        "id": "e572d2ef398250c7b5a36bd8",
+        "field": "offer_condition",
+        "document_hash": "ac4b1954ab91608bb4af23c465f703a65725797f651d5a24eaba608a732f9c46",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 47,
+        "end": 111,
+        "quote": "於阿蘇熊本機場免稅店單筆消費金額滿10,000日圓，於結帳前出示JCB活動頁面，並刷台新JCB卡結帳，可享現折1,000日圓優惠"
+      },
+      {
+        "id": "c1807bc927ce0d398faca821",
+        "field": "offer_condition",
+        "document_hash": "ac4b1954ab91608bb4af23c465f703a65725797f651d5a24eaba608a732f9c46",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 113,
+        "end": 135,
+        "quote": "※單筆消費金額須滿10,000日圓方能享優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "e572d2ef398250c7b5a36bd8"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c1807bc927ce0d398faca821"
+      }
     ]
   },
   "source_links": [

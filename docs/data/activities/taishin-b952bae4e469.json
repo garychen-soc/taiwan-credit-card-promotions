@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-b952bae4e469",
   "bank_id": "taishin",
   "title": "假日刷Richart卡，最高享2%回饋",
@@ -50,7 +50,29 @@
       "evidence_id": "7f5a25d42776bb6f98099c92"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "假日刷Richart卡，最高享2%回饋",
+        "unit": "percent",
+        "evidence_id": "e69b109c8e25e14a0b77fa55"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※任務內容：需完成設定「台新帳戶自動扣繳信用卡帳單」始享最高2%回饋；",
+        "unit": "percent",
+        "evidence_id": "3ad9ce93b07dcea6583518e8"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "節假日刷Richart卡，享單件商品72折(28%折扣)+Richart卡「假日刷」最高2%回饋合併計算",
+        "unit": "percent",
+        "evidence_id": "8883b5952bbb03c8b74e84f2"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -96,10 +118,88 @@
         "start": 322,
         "end": 377,
         "quote": "活動僅適用於LAC全臺實體門市，網路商店不適用；特定商品及促銷商品恕不享優惠，亦不得與其他優惠及會員折扣併用。"
+      },
+      {
+        "id": "e69b109c8e25e14a0b77fa55",
+        "field": "offer_condition",
+        "document_hash": "303a24bdd044746b3f926c5fda9c060fbb0ae9d84f1d96a847fbe0080e2e49a5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 0,
+        "end": 19,
+        "quote": "假日刷Richart卡，最高享2%回饋"
+      },
+      {
+        "id": "fe78fd8ec81f369a92a8d1b2",
+        "field": "offer_condition",
+        "document_hash": "303a24bdd044746b3f926c5fda9c060fbb0ae9d84f1d96a847fbe0080e2e49a5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 52,
+        "end": 67,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "7edcd4d1e03ecf00e6768a09",
+        "field": "offer_condition",
+        "document_hash": "303a24bdd044746b3f926c5fda9c060fbb0ae9d84f1d96a847fbe0080e2e49a5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 68,
+        "end": 116,
+        "quote": "活動內容：節假日刷台新Richart卡，並切換「假日刷」，最高享2%台新Point(信用卡)回饋"
+      },
+      {
+        "id": "3ad9ce93b07dcea6583518e8",
+        "field": "offer_condition",
+        "document_hash": "303a24bdd044746b3f926c5fda9c060fbb0ae9d84f1d96a847fbe0080e2e49a5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 118,
+        "end": 153,
+        "quote": "※任務內容：需完成設定「台新帳戶自動扣繳信用卡帳單」始享最高2%回饋；"
+      },
+      {
+        "id": "8883b5952bbb03c8b74e84f2",
+        "field": "offer_condition",
+        "document_hash": "303a24bdd044746b3f926c5fda9c060fbb0ae9d84f1d96a847fbe0080e2e49a5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 236,
+        "end": 288,
+        "quote": "節假日刷Richart卡，享單件商品72折(28%折扣)+Richart卡「假日刷」最高2%回饋合併計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e69b109c8e25e14a0b77fa55"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fe78fd8ec81f369a92a8d1b2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7edcd4d1e03ecf00e6768a09"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3ad9ce93b07dcea6583518e8"
+      },
+      {
+        "fields": [
+          "discount",
+          "reward"
+        ],
+        "evidence_id": "8883b5952bbb03c8b74e84f2"
+      }
     ]
   },
   "source_links": [

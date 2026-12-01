@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-d63da0236853",
   "bank_id": "taipei_fubon",
   "title": "新竹國賓大飯店",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "8a2f7c3492adf2e3abee916f"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -73,6 +73,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "8a2f7c3492adf2e3abee916f",
+        "field": "spend_period",
+        "document_hash": "9e8b177dd342395f9936bd2ff133b4ea42032ecca84bc16f28c0e2ce33418828",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000124",
+        "start": 77,
+        "end": 98,
+        "quote": "2026/01/01~2026/12/31"
+      },
       {
         "id": "a2dd83b1118057b12abb0918",
         "field": "eligibility",
@@ -108,10 +117,72 @@
         "start": 586,
         "end": 666,
         "quote": "不適用115年期間：農曆新春期間(2026/2/14-2/22)、母親節周末假期(5/9-5/10)及新 竹國賓公告之特定活動日期或餐廳特殊主題活動等均不適用。"
+      },
+      {
+        "id": "f26cd0ebb96acf5fb6707eb3",
+        "field": "offer_condition",
+        "document_hash": "9e8b177dd342395f9936bd2ff133b4ea42032ecca84bc16f28c0e2ce33418828",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000124",
+        "start": 69,
+        "end": 76,
+        "quote": "平假日8折優惠"
+      },
+      {
+        "id": "624971055096aca92646e60d",
+        "field": "offer_condition",
+        "document_hash": "9e8b177dd342395f9936bd2ff133b4ea42032ecca84bc16f28c0e2ce33418828",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000124",
+        "start": 120,
+        "end": 137,
+        "quote": "A SHABU：平假日套餐8折優惠"
+      },
+      {
+        "id": "9aa695631c3015e8f2d917d5",
+        "field": "offer_condition",
+        "document_hash": "9e8b177dd342395f9936bd2ff133b4ea42032ecca84bc16f28c0e2ce33418828",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000124",
+        "start": 138,
+        "end": 157,
+        "quote": "玖樓中餐廳：平假日午/晚餐單點8折優惠"
+      },
+      {
+        "id": "c7685ff2266ce979f9ed6b49",
+        "field": "offer_condition",
+        "document_hash": "9e8b177dd342395f9936bd2ff133b4ea42032ecca84bc16f28c0e2ce33418828",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000124",
+        "start": 163,
+        "end": 194,
+        "quote": "優惠限刷富邦指定信用卡方得享有，請於結帳前告知使用富邦銀行優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f26cd0ebb96acf5fb6707eb3"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "624971055096aca92646e60d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9aa695631c3015e8f2d917d5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c7685ff2266ce979f9ed6b49"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-6a7547fc39d4",
   "bank_id": "taipei_fubon",
   "title": "J卡獨家!熱門設施搶先玩",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-08-17",
+      "end": "2027-07-31",
+      "verification": "supported",
+      "evidence_id": "2bddd06ccde32eeffaa1ba4a"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-08-17",
+      "end": "2027-07-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "2bddd06ccde32eeffaa1ba4a",
+        "field": "spend_period",
+        "document_hash": "18b6c64bf17cb3a86755eece59c2be42d69b59de0418e2bba978f9703d7a4ace",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000327",
+        "start": 93,
+        "end": 114,
+        "quote": "2026/08/17~2027/07/31"
+      },
+      {
         "id": "3413ee4c5098f374ec6c6412",
         "field": "eligibility",
         "document_hash": "18b6c64bf17cb3a86755eece59c2be42d69b59de0418e2bba978f9703d7a4ace",
@@ -67,10 +76,27 @@
         "start": 450,
         "end": 552,
         "quote": "本活動僅限富邦J卡正卡人本人兌換及使用，若因各項因素未符合兌換門檻(含退貨、退稅)，恕不得享有該項此次瑪利歐賽車～庫巴的挑戰書～™優先體驗券（超級任天堂世界™保證入場）兌換資格，虛擬J卡並不適用於此活動。"
+      },
+      {
+        "id": "2632766b4dd350535c9802ac",
+        "field": "offer_condition",
+        "document_hash": "18b6c64bf17cb3a86755eece59c2be42d69b59de0418e2bba978f9703d7a4ace",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000327",
+        "start": 450,
+        "end": 551,
+        "quote": "本活動僅限富邦J卡正卡人本人兌換及使用，若因各項因素未符合兌換門檻(含退貨、退稅)，恕不得享有該項此次瑪利歐賽車～庫巴的挑戰書～™優先體驗券（超級任天堂世界™保證入場）兌換資格，虛擬J卡並不適用於此活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2632766b4dd350535c9802ac"
+      }
     ]
   },
   "source_links": [],

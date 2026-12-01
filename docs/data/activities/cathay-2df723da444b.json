@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-2df723da444b",
   "bank_id": "cathay",
   "title": "活動二：蝦皮購物刷CUBE信用卡並切換至『玩數位』權益享最高3.3%回饋",
@@ -23,7 +23,14 @@
       "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
       "text_hash": "13ea69af9969ced9287708875d9ca7259b2655209e4675c5d70fec04c44120a1",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2",
+        "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "71d524d272c6a161964d79063ffc6afabc11c7a6b720780d22d43a19ab271b0c",
+        "fetched_at": "2026-11-30T16:35:09.222874+00:00"
+      },
       "listing": {},
       "extraction": {
         "method": "text_context",
@@ -39,7 +46,64 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【活動二：蝦皮購物刷CUBE信用卡並切換至『玩數位』權益享最高3.3%回饋】 2026/01/01~2026/12/31刷CUBE信用卡並切換至『玩數位』權益方案，筆筆消費最高享3.3%小樹點(信用卡)",
+        "unit": "percent",
+        "evidence_id": "7365f62a2fe2c5b20e7865d4"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【活動二：蝦皮購物刷CUBE信用卡並切換至『玩數位』權益享最高3.3%回饋】 2026/01/01~2026/12/31刷CUBE信用卡並切換至『玩數位』權益方案，筆筆消費最高享3.3%小樹點(信用卡)",
+        "unit": "percent",
+        "evidence_id": "7365f62a2fe2c5b20e7865d4"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "*特約商店分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋",
+        "unit": "percent",
+        "evidence_id": "60ec708e349f8316e442cb7c"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費僅適用一般消費0.3%回饋",
+        "unit": "percent",
+        "evidence_id": "f6f9cad7d69db7ea60d1a37d"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "*本活動敘明之CUBE信用卡「玩數位」權益方案回饋率3.3%係以Level 3權益等級計算，若為Level 1享2%回饋、Level 2享3%回饋，上述回饋皆已包含一般消費回饋0.3%",
+        "unit": "percent",
+        "evidence_id": "a6202b23324a0efecde28056"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "*本活動敘明之CUBE信用卡「玩數位」權益方案回饋率3.3%係以Level 3權益等級計算，若為Level 1享2%回饋、Level 2享3%回饋，上述回饋皆已包含一般消費回饋0.3%",
+        "unit": "percent",
+        "evidence_id": "a6202b23324a0efecde28056"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "*本活動敘明之CUBE信用卡「玩數位」權益方案回饋率3.3%係以Level 3權益等級計算，若為Level 1享2%回饋、Level 2享3%回饋，上述回饋皆已包含一般消費回饋0.3%",
+        "unit": "percent",
+        "evidence_id": "a6202b23324a0efecde28056"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "*本活動敘明之CUBE信用卡「玩數位」權益方案回饋率3.3%係以Level 3權益等級計算，若為Level 1享2%回饋、Level 2享3%回饋，上述回饋皆已包含一般消費回饋0.3%",
+        "unit": "percent",
+        "evidence_id": "a6202b23324a0efecde28056"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -76,15 +140,88 @@
         "start": 0,
         "end": 488,
         "quote": "【活動二：蝦皮購物刷CUBE信用卡並切換至『玩數位』權益享最高3.3%回饋】 2026/01/01~2026/12/31刷CUBE信用卡並切換至『玩數位』權益方案，筆筆消費最高享3.3%小樹點(信用卡)。 *特約商店分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋。 *自2026/1/1起，CUBE信用卡每月指定消費之累計消費金額以「消費日當日信用額度」加計新臺幣50萬元為限。持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費僅適用一般消費0.3%回饋。 *本活動敘明之CUBE信用卡「玩數位」權益方案回饋率3.3%係以Level 3權益等級計算，若為Level 1享2%回饋、Level 2享3%回饋，上述回饋皆已包含一般消費回饋0.3%。各級別之對應回饋率和分級相關資格條件認定，以CUBE信用卡權益手冊與本行官網說明為準，活動條件限制詳情請參CUBE權益方案說明網頁。 *詳細活動辦法及注意事項詳『CUBE玩數位』活動網頁。"
+      },
+      {
+        "id": "7365f62a2fe2c5b20e7865d4",
+        "field": "offer_condition",
+        "document_hash": "13ea69af9969ced9287708875d9ca7259b2655209e4675c5d70fec04c44120a1",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
+        "start": 0,
+        "end": 101,
+        "quote": "【活動二：蝦皮購物刷CUBE信用卡並切換至『玩數位』權益享最高3.3%回饋】 2026/01/01~2026/12/31刷CUBE信用卡並切換至『玩數位』權益方案，筆筆消費最高享3.3%小樹點(信用卡)"
+      },
+      {
+        "id": "60ec708e349f8316e442cb7c",
+        "field": "offer_condition",
+        "document_hash": "13ea69af9969ced9287708875d9ca7259b2655209e4675c5d70fec04c44120a1",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
+        "start": 103,
+        "end": 158,
+        "quote": "*特約商店分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋"
+      },
+      {
+        "id": "f6f9cad7d69db7ea60d1a37d",
+        "field": "offer_condition",
+        "document_hash": "13ea69af9969ced9287708875d9ca7259b2655209e4675c5d70fec04c44120a1",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
+        "start": 216,
+        "end": 299,
+        "quote": "持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費僅適用一般消費0.3%回饋"
+      },
+      {
+        "id": "a6202b23324a0efecde28056",
+        "field": "offer_condition",
+        "document_hash": "13ea69af9969ced9287708875d9ca7259b2655209e4675c5d70fec04c44120a1",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
+        "start": 301,
+        "end": 393,
+        "quote": "*本活動敘明之CUBE信用卡「玩數位」權益方案回饋率3.3%係以Level 3權益等級計算，若為Level 1享2%回饋、Level 2享3%回饋，上述回饋皆已包含一般消費回饋0.3%"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "7365f62a2fe2c5b20e7865d4"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "60ec708e349f8316e442cb7c"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "f6f9cad7d69db7ea60d1a37d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a6202b23324a0efecde28056"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "蝦皮購物2026/12_狂購盛典"
+  ],
+  "source_document": {
+    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2",
+    "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "71d524d272c6a161964d79063ffc6afabc11c7a6b720780d22d43a19ab271b0c",
+    "fetched_at": "2026-11-30T16:35:09.222874+00:00"
+  },
   "source_listing": {},
   "source_extraction": {
     "method": "text_context",

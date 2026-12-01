@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2d203e84ba55",
   "bank_id": "taishin",
   "title": "活動一、台新Richart卡「Pay著刷」，最高3.8%回饋",
@@ -49,7 +49,15 @@
       "evidence_id": "5f642698ecd96f057ad62660"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "活動一、台新Richart卡「Pay著刷」，最高3.8%回饋",
+        "unit": "percent",
+        "evidence_id": "c490386a3592ec666c766715"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -81,10 +89,72 @@
         "start": 576,
         "end": 608,
         "quote": "本指定折扣碼僅限生活市集商品使用，不適用於有「商城」標籤的商品。"
+      },
+      {
+        "id": "c490386a3592ec666c766715",
+        "field": "offer_condition",
+        "document_hash": "2fdc5ce5e755513159c83e20afa420822879b4fb34e6f1897d50a5e052c0920f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165221101",
+        "start": 0,
+        "end": 30,
+        "quote": "活動一、台新Richart卡「Pay著刷」，最高3.8%回饋"
+      },
+      {
+        "id": "b549cb916f9d34888a76623b",
+        "field": "offer_condition",
+        "document_hash": "2fdc5ce5e755513159c83e20afa420822879b4fb34e6f1897d50a5e052c0920f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165221101",
+        "start": 61,
+        "end": 132,
+        "quote": "活動內容：LINE Pay綁定Richart卡於生活市集消費，並切換「Pay著刷」方案，享最高3.8%台新Point(信用卡)回饋，詳卡片介紹"
+      },
+      {
+        "id": "d65c71617ce8f7e8a5ca9f32",
+        "field": "offer_condition",
+        "document_hash": "2fdc5ce5e755513159c83e20afa420822879b4fb34e6f1897d50a5e052c0920f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165221101",
+        "start": 168,
+        "end": 236,
+        "quote": "※LINE Pay券1.5%加碼：每戶每月上限500點，需完成台新銀行LINE官方帳號個人化服務綁定，始符合加碼回饋資格，綁定說明詳官網"
+      },
+      {
+        "id": "b9f7132baa16708c69505a9c",
+        "field": "offer_condition",
+        "document_hash": "2fdc5ce5e755513159c83e20afa420822879b4fb34e6f1897d50a5e052c0920f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165221101",
+        "start": 238,
+        "end": 287,
+        "quote": "👉️2026/10/31前，新戶申辦且核卡30天內，累積消費滿2,000元，贈20吋前開式行李箱！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c490386a3592ec666c766715"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b549cb916f9d34888a76623b"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "d65c71617ce8f7e8a5ca9f32"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "b9f7132baa16708c69505a9c"
+      }
     ]
   },
   "source_links": [

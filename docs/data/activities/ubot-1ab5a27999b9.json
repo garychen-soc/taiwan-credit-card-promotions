@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-1ab5a27999b9",
   "bank_id": "ubot",
   "title": "聯邦萬事達卡",
@@ -64,10 +64,27 @@
         "start": 7,
         "end": 28,
         "quote": "活動期間：115/4/1-116/3/31"
+      },
+      {
+        "id": "0f70776390f9069a6aed4530",
+        "field": "offer_condition",
+        "document_hash": "cabe20e21b628bd4d0f14edb4199703802b89e97989155924467b115d6bc30ba",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026agoda/index.htm",
+        "start": 80,
+        "end": 90,
+        "quote": "享稅前房價最高92折"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0f70776390f9069a6aed4530"
+      }
     ]
   },
   "source_links": [],

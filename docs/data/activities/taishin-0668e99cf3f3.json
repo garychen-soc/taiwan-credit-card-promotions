@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-0668e99cf3f3",
   "bank_id": "taishin",
   "title": "推薦好友申辦台新卡，達檻每卡回饋300，最高加碼送iPhone 17！",
@@ -64,10 +64,28 @@
         "start": 131,
         "end": 156,
         "quote": "活動期間：2026/10/1-2026/12/31"
+      },
+      {
+        "id": "fa9d69b219a822f5da40b157",
+        "field": "offer_condition",
+        "document_hash": "c217dd45445e8b7767062cd7d378b42f176320c059bc6dfe5d9eb56a1051befd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260916152419066",
+        "start": 165,
+        "end": 285,
+        "quote": "台新卡友推薦親友(限新戶)透過推薦人專屬連結申辦任一台新信用卡，推薦人(需為卡友)凡推薦一卡(需核卡)，於活動期間累積消費滿100元，推薦人可獲得推薦好禮每卡300點台新Points(信用卡)，達成2卡並期間內累積消費滿200元(依此類推)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "fa9d69b219a822f5da40b157"
+      }
     ]
   },
   "source_links": [

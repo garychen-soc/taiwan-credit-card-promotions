@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-7e418c846566",
   "bank_id": "esun",
   "title": "玉山Unicard",
@@ -47,7 +47,15 @@
       "evidence_id": "ea50bfd3cb31d5846496cf7b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.1,
+        "conditions": "登錄最高享1.1%回饋",
+        "unit": "percent",
+        "evidence_id": "53854ec59f3e063c43354080"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +72,27 @@
         "start": 75,
         "end": 99,
         "quote": "活動期間：2026/1/1~2026/12/31"
+      },
+      {
+        "id": "53854ec59f3e063c43354080",
+        "field": "offer_condition",
+        "document_hash": "783beb52bea59d597f4b5317d6c099cae1d858a1291dbcdbaf8e240f5d1bd3a8",
+        "url": "https://event.esunbank.com.tw/credit/1090918insurance/index.html",
+        "start": 17,
+        "end": 28,
+        "quote": "登錄最高享1.1%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "53854ec59f3e063c43354080"
+      }
     ]
   },
   "source_links": [],

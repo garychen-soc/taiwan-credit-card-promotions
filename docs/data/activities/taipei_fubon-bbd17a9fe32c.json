@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-bbd17a9fe32c",
   "bank_id": "taipei_fubon",
   "title": "可樂旅遊",
@@ -51,9 +51,42 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "5d921e0d3539608655a6f71a",
+        "field": "offer_condition",
+        "document_hash": "05c55cc88ca9894bac30ff941336d24d95003213a63933ba0842fb26737a66c8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000126",
+        "start": 92,
+        "end": 139,
+        "quote": "1.刷卡購買可樂旅遊高鐵假期全系列商品，下單輸入指定優惠碼「FUBON2026」，立享9折優惠"
+      },
+      {
+        "id": "901232e23e7c83bedaa2be50",
+        "field": "offer_condition",
+        "document_hash": "05c55cc88ca9894bac30ff941336d24d95003213a63933ba0842fb26737a66c8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000126",
+        "start": 298,
+        "end": 332,
+        "quote": "2.本優惠行程限於活動期間內以指定銀行信用卡刷付訂單全額費用方可享有"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5d921e0d3539608655a6f71a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "901232e23e7c83bedaa2be50"
+      }
     ]
   },
   "source_links": [],

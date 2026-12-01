@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-2aa76d1b00ac",
   "bank_id": "taipei_fubon",
   "title": "鑽保卡新戶享保費分期優惠",
@@ -45,7 +45,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "登錄分期活動且關帳分期成功之保費將不再提供卡片原有之0.5%現金回饋，亦不適用其他優惠專案活動",
+        "unit": "percent",
+        "evidence_id": "26aba1d8fcf635792d129f0a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -82,11 +90,73 @@
         "start": 1919,
         "end": 1967,
         "quote": "登錄分期活動且關帳分期成功之保費將不再提供卡片原有之0.5%現金回饋，亦不適用其他優惠專案活動。"
+      },
+      {
+        "id": "7016eee34007b21c7e014477",
+        "field": "offer_condition",
+        "document_hash": "a84369bdf1fe559c0238b52c56c9fcd4c9ff8d4e49f94c295a4e7d63b115e78c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000273",
+        "start": 455,
+        "end": 486,
+        "quote": "新戶定義：自申辦日起前6個月，未曾持有任何一張富邦信用卡正卡者"
+      },
+      {
+        "id": "323a1adcbf66dafd8687b94a",
+        "field": "offer_condition",
+        "document_hash": "a84369bdf1fe559c0238b52c56c9fcd4c9ff8d4e49f94c295a4e7d63b115e78c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000273",
+        "start": 1378,
+        "end": 1457,
+        "quote": "本活動須於2026/12/31前透過線上數位通路(不含本行實體紙本申請書)申辦，且於2027/1/15(含)前核卡，進件及核卡日期皆以本行系統註記之建檔日為準"
+      },
+      {
+        "id": "78a555b23c53889f0547c176",
+        "field": "offer_condition",
+        "document_hash": "a84369bdf1fe559c0238b52c56c9fcd4c9ff8d4e49f94c295a4e7d63b115e78c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000273",
+        "start": 1459,
+        "end": 1510,
+        "quote": "新戶定義：自申辦日起前6個月，未曾持有任何一張富邦信用卡正卡者；本活動恕無法與本行其他卡新戶禮活動併用"
+      },
+      {
+        "id": "26aba1d8fcf635792d129f0a",
+        "field": "offer_condition",
+        "document_hash": "a84369bdf1fe559c0238b52c56c9fcd4c9ff8d4e49f94c295a4e7d63b115e78c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000273",
+        "start": 1919,
+        "end": 1966,
+        "quote": "登錄分期活動且關帳分期成功之保費將不再提供卡片原有之0.5%現金回饋，亦不適用其他優惠專案活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7016eee34007b21c7e014477"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "323a1adcbf66dafd8687b94a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "78a555b23c53889f0547c176"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "26aba1d8fcf635792d129f0a"
+      }
     ]
   },
   "source_links": [],

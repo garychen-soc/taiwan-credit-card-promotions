@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "hncb-13797d99cd89",
   "bank_id": "hncb",
   "title": "全支付首綁消費皆贈全點",
@@ -43,7 +43,15 @@
       "evidence_id": "b892069c6fdbe8595fc87f9f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "✨ 【筆筆回饋3%】✨ 以全支付系統判定為準，額滿提前結束本活動，詳情依全支付APP公告準",
+        "unit": "percent",
+        "evidence_id": "412814a12ad819fdbe72777e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-06-29",
@@ -201,10 +209,103 @@
         "start": 4144,
         "end": 4169,
         "quote": "0800-487888(市話)(不適用手機/國外)"
+      },
+      {
+        "id": "732e30b192f10dae98f09356",
+        "field": "offer_condition",
+        "document_hash": "a3de02679fef218972ae1fdd7bf82fd88e289fd582d6749172d71f0a33c98194",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/pxpay-2025Q1-Q2",
+        "start": 1189,
+        "end": 1283,
+        "quote": "✨【首綁贈50全點】✨ 限未曾使用任何一張華南銀行信用卡於全支付綁定之卡友參與，並以全支付系統判定為準，且依用戶符合回饋條件之時序核算回饋資格，額滿提前結束本活動，詳情依全支付APP公告準"
+      },
+      {
+        "id": "7f65ee817c32e349360479a9",
+        "field": "offer_condition",
+        "document_hash": "a3de02679fef218972ae1fdd7bf82fd88e289fd582d6749172d71f0a33c98194",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/pxpay-2025Q1-Q2",
+        "start": 1285,
+        "end": 1327,
+        "quote": "於活動期間，首次以全支付綁定華南銀行信用卡付款，單筆消費滿250元，加碼回饋50全點"
+      },
+      {
+        "id": "d448fefda1482ef51af607b1",
+        "field": "offer_condition",
+        "document_hash": "a3de02679fef218972ae1fdd7bf82fd88e289fd582d6749172d71f0a33c98194",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/pxpay-2025Q1-Q2",
+        "start": 1430,
+        "end": 1477,
+        "quote": "首次綁定定義：從未於全支付綁定任一張華南銀行信用卡之紀錄，於活動期間首次綁定會員本人華南卡消費"
+      },
+      {
+        "id": "412814a12ad819fdbe72777e",
+        "field": "offer_condition",
+        "document_hash": "a3de02679fef218972ae1fdd7bf82fd88e289fd582d6749172d71f0a33c98194",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/pxpay-2025Q1-Q2",
+        "start": 1537,
+        "end": 1582,
+        "quote": "✨ 【筆筆回饋3%】✨ 以全支付系統判定為準，額滿提前結束本活動，詳情依全支付APP公告準"
+      },
+      {
+        "id": "1d5a529768582071d22a3a87",
+        "field": "offer_condition",
+        "document_hash": "a3de02679fef218972ae1fdd7bf82fd88e289fd582d6749172d71f0a33c98194",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/pxpay-2025Q1-Q2",
+        "start": 1584,
+        "end": 1629,
+        "quote": "於活動期間，消費使用全支付綁定華南銀行信用卡付款，消費不限金額，筆筆消費最高享3%全點回饋"
+      },
+      {
+        "id": "b58d84438f07e6fd18451fab",
+        "field": "offer_condition",
+        "document_hash": "a3de02679fef218972ae1fdd7bf82fd88e289fd582d6749172d71f0a33c98194",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/pxpay-2025Q1-Q2",
+        "start": 1631,
+        "end": 1781,
+        "quote": "活動範圍：全支付合作店家(不適用於全聯場域(包括但不限於全聯福利中心實體門市、Px Pay儲值或全聯線上購購物等)、大全聯場域(大全聯實體門市)、電支雞服務（由全支付及好好證券提供）、繳費及使用全支付儲值(包含現金儲值、銀行帳戶儲值) 、AFTEE先享後付、日本及韓國跨境支付、元大基金授權扣款服務)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "732e30b192f10dae98f09356"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "7f65ee817c32e349360479a9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d448fefda1482ef51af607b1"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "412814a12ad819fdbe72777e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1d5a529768582071d22a3a87"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "b58d84438f07e6fd18451fab"
+      }
     ]
   },
   "source_links": [],

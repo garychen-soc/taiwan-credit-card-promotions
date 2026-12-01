@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-7d471b4a34d9",
   "bank_id": "sinopac",
   "title": "海外消費隨你刷，回饋升級一路拿",
@@ -223,10 +223,59 @@
         "start": 93,
         "end": 160,
         "quote": "三、活動內容：於海外實體商店刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)符合下表條件，最高享4%回饋(回饋上限新台幣600元)"
+      },
+      {
+        "id": "768a0d158f9786de6a4c141a",
+        "field": "offer_condition",
+        "document_hash": "08448d8708dc9e8c6eb5794b97e046a89a9aa0a888740f20af0227b1f6585b66",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 71,
+        "end": 92,
+        "quote": "二、活動對象：永豐信用卡持卡人且完成登錄者"
+      },
+      {
+        "id": "8768b28dfcae6787143c6b52",
+        "field": "offer_condition",
+        "document_hash": "08448d8708dc9e8c6eb5794b97e046a89a9aa0a888740f20af0227b1f6585b66",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 93,
+        "end": 160,
+        "quote": "三、活動內容：於海外實體商店刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)符合下表條件，最高享4%回饋(回饋上限新台幣600元)"
+      },
+      {
+        "id": "8991b290ef63a7f2b7d124ea",
+        "field": "offer_condition",
+        "document_hash": "08448d8708dc9e8c6eb5794b97e046a89a9aa0a888740f20af0227b1f6585b66",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 477,
+        "end": 564,
+        "quote": "活動消費以正附卡合併計算，外幣加碼每戶回饋上限總計新臺幣600元，以外幣消費金額換算新臺幣等值40,000元，其中海外實體商店消費超過四萬元之部分回饋刷卡金，並非整筆金額加碼"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "768a0d158f9786de6a4c141a"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "8768b28dfcae6787143c6b52"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "8991b290ef63a7f2b7d124ea"
+      }
     ]
   },
   "source_links": [

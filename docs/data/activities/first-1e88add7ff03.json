@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-1e88add7ff03",
   "bank_id": "first",
   "title": "肉次方 燒肉放題",
@@ -91,10 +91,42 @@
         "start": 43,
         "end": 73,
         "quote": "於肉次方 燒肉放題 單筆消費滿2,500元，享現折200元！"
+      },
+      {
+        "id": "f25d602f0cb36cda53002c4d",
+        "field": "offer_condition",
+        "document_hash": "3cf022efb584a2a1ae81f1c54f2744f712cc6e2a1ff0c978d8706f2a2dd2605e",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712258680",
+        "start": 43,
+        "end": 73,
+        "quote": "於肉次方 燒肉放題 單筆消費滿2,500元，享現折200元！"
+      },
+      {
+        "id": "35608beb8e0d2a0f1aaab976",
+        "field": "offer_condition",
+        "document_hash": "3cf022efb584a2a1ae81f1c54f2744f712cc6e2a1ff0c978d8706f2a2dd2605e",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712258680",
+        "start": 74,
+        "end": 111,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f25d602f0cb36cda53002c4d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "35608beb8e0d2a0f1aaab976"
+      }
     ]
   },
   "source_links": [],

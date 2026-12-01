@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-openpoint-2026q4-cube",
   "bank_id": "cathay",
   "title": "7-ELEVEN｜刷CUBE信用卡筆筆再享2%小樹點(信用卡)回饋",
@@ -175,9 +175,92 @@
         "start": 170,
         "end": 201,
         "quote": "※高速公路服務區、醫院美食街及企業辦公大樓等場域之門市不適用。"
+      },
+      {
+        "id": "13b30311e2c14d51487d0e57",
+        "field": "offer_condition",
+        "document_hash": "21cd2c2a851c6a20729b4971b625b894aa04a223590e2e402add0148a7dfbfcb",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 29,
+        "end": 55,
+        "quote": "【刷CUBE信用卡筆筆再享2%小樹點(信用卡)回饋】"
+      },
+      {
+        "id": "94b9997761313f3c57b975a1",
+        "field": "offer_condition",
+        "document_hash": "21cd2c2a851c6a20729b4971b625b894aa04a223590e2e402add0148a7dfbfcb",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 56,
+        "end": 139,
+        "quote": "於CUBE App 選定「集精選」權益方案，刷國泰世華CUBE信用卡於「7-ELEVEN實體門市」(含OPEN錢包於店內支付、行動隨時取) 享2%小樹點(信用卡)回饋"
+      },
+      {
+        "id": "13fc9c88fa714d58209685a0",
+        "field": "offer_condition",
+        "document_hash": "21cd2c2a851c6a20729b4971b625b894aa04a223590e2e402add0148a7dfbfcb",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 202,
+        "end": 304,
+        "quote": "需於CUBE App選定「集精選」權益方案，並使用國泰世華CUBE信用卡於「7-ELEVEN實體門市」(含OPEN錢包於店內支付、行動隨時取) 排除菸品、隨取卡、代收代售消費，即享2%小樹點(信用卡)回饋"
+      },
+      {
+        "id": "3a292b55326085990c137962",
+        "field": "offer_condition",
+        "document_hash": "21cd2c2a851c6a20729b4971b625b894aa04a223590e2e402add0148a7dfbfcb",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 306,
+        "end": 384,
+        "quote": "方案設定自當日零時起之消費即依當次變更後之方案計算回饋，方案設定依本行系統紀錄之日期為準；正附卡消費合併計算，小樹點(信用卡)回饋歸戶至正卡持卡人信用卡帳戶"
+      },
+      {
+        "id": "0a199347bcb6a458a49c91b7",
+        "field": "offer_condition",
+        "document_hash": "21cd2c2a851c6a20729b4971b625b894aa04a223590e2e402add0148a7dfbfcb",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 565,
+        "end": 648,
+        "quote": "持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費僅適用一般消費0.3%回饋"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "13b30311e2c14d51487d0e57"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "94b9997761313f3c57b975a1"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "13fc9c88fa714d58209685a0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3a292b55326085990c137962"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "0a199347bcb6a458a49c91b7"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

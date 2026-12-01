@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-d5f42e79c6c7",
   "bank_id": "megabank",
   "title": "(好評加碼)「利多御璽卡」刷遍世界拿利多・回饋最高6%",
@@ -48,7 +48,22 @@
       "evidence_id": "a0b06c79568440b96802f958"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "(好評加碼)「利多御璽卡」刷遍世界拿利多・回饋最高6%",
+        "unit": "percent",
+        "evidence_id": "69125658111483b3c46b70db"
+      },
+      {
+        "kind": "percent",
+        "value": 9.1,
+        "conditions": "搭配利多御璽卡國外回饋權益，享最高9.1%回饋!!",
+        "unit": "percent",
+        "evidence_id": "6b7092e636daa38f9e908052"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-23",
@@ -65,11 +80,58 @@
         "start": 28,
         "end": 48,
         "quote": "活動期間：115/10/23~12/31"
+      },
+      {
+        "id": "69125658111483b3c46b70db",
+        "field": "offer_condition",
+        "document_hash": "fe59868180887e592987e45e3ddee2b7f5ffe9340bf37d8f7b8a3680ff84e391",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 0,
+        "end": 27,
+        "quote": "(好評加碼)「利多御璽卡」刷遍世界拿利多・回饋最高6%"
+      },
+      {
+        "id": "ff45dcbc4dc2ae38d1597036",
+        "field": "offer_condition",
+        "document_hash": "fe59868180887e592987e45e3ddee2b7f5ffe9340bf37d8f7b8a3680ff84e391",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 134,
+        "end": 181,
+        "quote": "持利多御璽卡新增國外一般消費累積達指定金額門檻，並且成功登錄，享「好禮16選1多選即享券」最高"
+      },
+      {
+        "id": "6b7092e636daa38f9e908052",
+        "field": "offer_condition",
+        "document_hash": "fe59868180887e592987e45e3ddee2b7f5ffe9340bf37d8f7b8a3680ff84e391",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 362,
+        "end": 387,
+        "quote": "搭配利多御璽卡國外回饋權益，享最高9.1%回饋!!"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "69125658111483b3c46b70db"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ff45dcbc4dc2ae38d1597036"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6b7092e636daa38f9e908052"
+      }
     ]
   },
   "source_links": [

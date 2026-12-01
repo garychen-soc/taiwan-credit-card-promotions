@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-754c3c22fec2",
   "bank_id": "scsb",
   "title": "活動三：新朋友抽",
@@ -48,7 +48,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.234,
+        "conditions": "★小小兵回饋卡/簡單卡，最高享1.234%回饋★",
+        "unit": "percent",
+        "evidence_id": "324cd9d1929fbd838b090595"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -56,10 +64,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "324cd9d1929fbd838b090595",
+        "field": "offer_condition",
+        "document_hash": "971a7d64e60f2a1484bbed8b2e87bde0b35ced63e5613e2538cea2df9dcf581d",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5601",
+        "start": 154,
+        "end": 178,
+        "quote": "★小小兵回饋卡/簡單卡，最高享1.234%回饋★"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "324cd9d1929fbd838b090595"
+      }
     ]
   },
   "source_links": [],

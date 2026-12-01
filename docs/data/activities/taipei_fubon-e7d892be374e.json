@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-e7d892be374e",
   "bank_id": "taipei_fubon",
   "title": "KKday",
@@ -81,10 +81,87 @@
         "start": 807,
         "end": 913,
         "quote": "2.本活動優惠不適用於Xpark、香港迪士尼、東京迪士尼、環球影城、JR PASS系列及部分票券等商品，於結帳時輸入指定折扣碼後，若該筆交易非為排除商品，即可立即折抵訂單金額，以KKday商品頁顯示是否適用為準。"
+      },
+      {
+        "id": "a5862650991473f97380f6ac",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 302,
+        "end": 411,
+        "quote": "優惠3.日本JR鐵路93折（無低消，上限200元）折扣碼：「FUBON26JR93」每會員限用 3次 ，折扣碼訂購期限 2026/7/1 至 2026/12/31，行程出發期限 2026/7/1 至 2027/3/31"
+      },
+      {
+        "id": "19edc2c8714f0ed33949ef52",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 413,
+        "end": 562,
+        "quote": "優惠4.行程/體驗 86 折（上限300）折扣碼：「FUBON2688」；ＷiFi /SIM 85 折（上限 100）折扣碼：「FUBON2685」，折扣碼每會員限用2次 ，折扣碼訂購期限 2026/11/12 至 2026/12/31，行程出發期限 2026/11/12 至 2027/06/30"
+      },
+      {
+        "id": "ea04bce851b9dd8641ab9705",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 564,
+        "end": 602,
+        "quote": "※本活動不適用:LINE Pay、街口支付等第三方支付綁定富邦信用卡方式結帳"
+      },
+      {
+        "id": "237573c39be7ada7649f3e70",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 914,
+        "end": 935,
+        "quote": "3. 本優惠限以富邦信用卡線上完成付款適用"
+      },
+      {
+        "id": "3f92b600588749a1331d973e",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 1093,
+        "end": 1140,
+        "quote": "5.若以LINE Pay、街口支付等第三方支付綁定富邦信用卡方式結帳，不符合本次活動的支付方式"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a5862650991473f97380f6ac"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "19edc2c8714f0ed33949ef52"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ea04bce851b9dd8641ab9705"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "237573c39be7ada7649f3e70"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3f92b600588749a1331d973e"
+      }
     ]
   },
   "source_links": [],

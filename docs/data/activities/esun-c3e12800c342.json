@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-c3e12800c342",
   "bank_id": "esun",
   "title": "Yahoo購物中心12月網購活動｜活動三 年末特別加碼活動，最高享2,100元回饋",
@@ -38,24 +38,68 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-14",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "e0a08a42b9ca1db0318f2d1f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "持玉山U Bear信用卡分期消費享2%刷卡金回饋 (上限150元)",
+        "unit": "percent",
+        "evidence_id": "89e4f6201ba87e7427000b81"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-14",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
       {
+        "id": "e0a08a42b9ca1db0318f2d1f",
+        "field": "spend_period",
+        "document_hash": "5d9cc40ea0c9bfc8f6b8d6f7210f3afebf06879210bcc9ac90695da276f3bc8a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_12",
+        "start": 31,
+        "end": 52,
+        "quote": "2026/12/14~2026/12/31"
+      },
+      {
         "id": "75202009702722db5ef18164",
         "field": "reward_condition",
+        "document_hash": "5d9cc40ea0c9bfc8f6b8d6f7210f3afebf06879210bcc9ac90695da276f3bc8a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_12",
+        "start": 112,
+        "end": 145,
+        "quote": "持玉山U Bear信用卡分期消費享2%刷卡金回饋 (上限150元)"
+      },
+      {
+        "id": "3e64cfa806b7953a073695a7",
+        "field": "offer_condition",
+        "document_hash": "5d9cc40ea0c9bfc8f6b8d6f7210f3afebf06879210bcc9ac90695da276f3bc8a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_12",
+        "start": 53,
+        "end": 70,
+        "quote": "適用通路：Yahoo購物中心、拍賣"
+      },
+      {
+        "id": "cc23b526d1beae78f30230d7",
+        "field": "offer_condition",
+        "document_hash": "5d9cc40ea0c9bfc8f6b8d6f7210f3afebf06879210bcc9ac90695da276f3bc8a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_12",
+        "start": 71,
+        "end": 110,
+        "quote": "單筆分期滿25,000元以上，享加碼1,100點玉山e point，1點＝1元"
+      },
+      {
+        "id": "89e4f6201ba87e7427000b81",
+        "field": "offer_condition",
         "document_hash": "5d9cc40ea0c9bfc8f6b8d6f7210f3afebf06879210bcc9ac90695da276f3bc8a",
         "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_12",
         "start": 112,
@@ -65,6 +109,28 @@
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3e64cfa806b7953a073695a7"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "cc23b526d1beae78f30230d7"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "89e4f6201ba87e7427000b81"
+      }
     ]
   },
   "source_links": [

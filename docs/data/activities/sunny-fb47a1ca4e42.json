@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-fb47a1ca4e42",
   "bank_id": "sunny",
   "title": "Sunny Life賞利點卡 回饋無上限",
@@ -137,9 +137,86 @@
         "extraction_hash": "513f3fe3f13880b8a119c2fff301835c308970d891a78c54bb7bdb5f2215342e",
         "image_sha256": "84a59a58493a0153d13861f7c775f45b54bc32f73ced6e5c5ae7a88b953d06cd",
         "ocr_sha256": "9c8e88ff780fb41214b7cc7892ffd792167fd4bd9fdbd7e2f6611538344ef5d8"
+      },
+      {
+        "id": "acf75e7f9dcb4ca948dc81e1",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 167,
+        "end": 178,
+        "quote": "(含國內基本1%回饋)"
+      },
+      {
+        "id": "7dafaecfe468bb574db80e46",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 859,
+        "end": 910,
+        "quote": "3 部分國內網路商店但其收單行為外國銀行,當持陽信商店街聯名卡消費時,不論交易金額為新臺幣或外幣,皆應"
+      },
+      {
+        "id": "311733d2eacc3876abb7dc46",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 977,
+        "end": 1027,
+        "quote": "●賞利點說明:「賞利點」為陽信商店街發行之點數,可折抵於陽信商店街電商之淌費款或是其合作通路之淌費,"
+      },
+      {
+        "id": "c0464b0528d4146243963e4a",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 1192,
+        "end": 1223,
+        "quote": "另若欲查詢賞利點之回饋數據,可於陽信商店街官網或APP登錄會員"
+      },
+      {
+        "id": "93df670656f5188787b6fd2a",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 1241,
+        "end": 1280,
+        "quote": "• 持卡人於回饋前有停卡、延滯繳款或其他達反信用卡契約之情事者,將喪失回饋資格"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "acf75e7f9dcb4ca948dc81e1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7dafaecfe468bb574db80e46"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "311733d2eacc3876abb7dc46"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c0464b0528d4146243963e4a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "93df670656f5188787b6fd2a"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

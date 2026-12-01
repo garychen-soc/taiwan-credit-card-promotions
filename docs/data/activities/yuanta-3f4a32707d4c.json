@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-3f4a32707d4c",
   "bank_id": "yuanta",
   "title": "【已額滿】Apple Pay綁定元大指定Visa信用卡 消費滿額享200元超商購物金",
@@ -90,11 +90,107 @@
         "start": 493,
         "end": 539,
         "quote": "2.活動不適用之Visa卡號前六碼為402750(舊卡已停發)及463212(簽帳金融卡)。"
+      },
+      {
+        "id": "d7d7ccf8cd7908e3d807ffcc",
+        "field": "offer_condition",
+        "document_hash": "12e6d70aa4bf01fd42a3b1093ae6676e0b8461fac7109c60ce736c098dc27a37",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+        "start": 0,
+        "end": 42,
+        "quote": "【已額滿】Apple Pay綁定元大指定Visa信用卡 消費滿額享200元超商購物金"
+      },
+      {
+        "id": "475224d673dd21473a1b5759",
+        "field": "offer_condition",
+        "document_hash": "12e6d70aa4bf01fd42a3b1093ae6676e0b8461fac7109c60ce736c098dc27a37",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+        "start": 135,
+        "end": 215,
+        "quote": "活動期間內Apple Pay綁定元大指定Visa信用卡，新增一般消費累計達新臺幣3,000元，並於指定時間內完成官網登錄，可獲得『200元超商購物金即享券』乙份"
+      },
+      {
+        "id": "f1842965c1907f3f8175c4a6",
+        "field": "offer_condition",
+        "document_hash": "12e6d70aa4bf01fd42a3b1093ae6676e0b8461fac7109c60ce736c098dc27a37",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+        "start": 243,
+        "end": 276,
+        "quote": "*本活動不限信用卡新/舊戶、正/附卡，每戶（正、附卡併計）限贈乙份"
+      },
+      {
+        "id": "42150c8099fca9949bdae046",
+        "field": "offer_condition",
+        "document_hash": "12e6d70aa4bf01fd42a3b1093ae6676e0b8461fac7109c60ce736c098dc27a37",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+        "start": 334,
+        "end": 421,
+        "quote": "1.活動期間為2026/8/18–2026/12/31，Apple Pay綁定元大指定Visa信用卡並新增一般消費累計達新臺幣3,000元，可獲得200元超商購物金即享券乙份"
+      },
+      {
+        "id": "1f9d92cde07dce572b8c651a",
+        "field": "offer_condition",
+        "document_hash": "12e6d70aa4bf01fd42a3b1093ae6676e0b8461fac7109c60ce736c098dc27a37",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+        "start": 1458,
+        "end": 1685,
+        "quote": "10.本活動係以登錄成功且同時符合活動條件之成功交易為回饋依據，正卡持卡人持有符合本活動之信用卡應為有效卡且維持Apple Pay綁定狀態，若於回饋時經檢核不符合回饋資格，或正卡持卡人持有之符合本活動之「元大信用卡」非有效卡、或有遲繳、已遭停用、申請停用、停卡、凍結、掛失不補發、到期不續卡、因簽帳爭議而暫停付款或因其他原因以致須退還消費款項、已解除綁定Apple Pay、或其他違反元大銀行信用卡約定條款及本活動注意事項之情形時，即喪失參與本活動之資格"
+      },
+      {
+        "id": "2e4d8a0ac1246cbeb07bb261",
+        "field": "offer_condition",
+        "document_hash": "12e6d70aa4bf01fd42a3b1093ae6676e0b8461fac7109c60ce736c098dc27a37",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+        "start": 1686,
+        "end": 1796,
+        "quote": "元大銀行有權檢視是否涉嫌人為操作、違反元大銀行信用卡約定條款、詐欺、以任何其他不正當的方式進行交易，且元大銀行保有取消贈禮資格之權利，持卡人並同意元大銀行得逕行以持卡人所有之信用卡收取相當於元大銀行已回饋之贈禮等額之金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_closed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d7d7ccf8cd7908e3d807ffcc"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "475224d673dd21473a1b5759"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f1842965c1907f3f8175c4a6"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "42150c8099fca9949bdae046"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "1f9d92cde07dce572b8c651a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2e4d8a0ac1246cbeb07bb261"
+      }
     ]
   },
   "source_links": [

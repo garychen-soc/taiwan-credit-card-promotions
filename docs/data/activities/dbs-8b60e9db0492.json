@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "dbs-8b60e9db0492",
   "bank_id": "dbs",
   "title": "綠界科技 信用卡優惠",
@@ -45,7 +45,36 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 400,
+        "conditions": "單筆分期滿NT$6,000\n送NT$400刷卡金",
+        "unit": "TWD",
+        "evidence_id": "b376fe0b4046e6164ec1a593"
+      },
+      {
+        "kind": "amount",
+        "value": 1100,
+        "conditions": "單筆分期滿NT$16,000\n送NT$1,100刷卡金",
+        "unit": "TWD",
+        "evidence_id": "ce070106be5099814ef665e0"
+      },
+      {
+        "kind": "amount",
+        "value": 2600,
+        "conditions": "單筆分期滿NT$32,000\n送NT$2,600刷卡金",
+        "unit": "TWD",
+        "evidence_id": "5239008108046a37b803f462"
+      },
+      {
+        "kind": "amount",
+        "value": 5000,
+        "conditions": "單筆分期滿NT$50,000\n送NT$5,000刷卡金",
+        "unit": "TWD",
+        "evidence_id": "d88c9f2f04d8dd254acc4636"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -110,10 +139,183 @@
         "start": 2155,
         "end": 2260,
         "quote": "相關活動辦法、未盡事宜或變更，依本行網站或特約商店公告為準。持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，本行得取消其參加資格，並對於任何破壞本活動之行為保留相關權利。"
+      },
+      {
+        "id": "c423b909da3ad51347652bd1",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 0,
+        "end": 19,
+        "quote": "綠界科技 信用卡優惠 | 台灣星展銀行"
+      },
+      {
+        "id": "68910e2408b4a427db5b90e4",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 376,
+        "end": 403,
+        "quote": "於綠界科技合作商店網站刷星展信用卡分期達消費指定門檻，"
+      },
+      {
+        "id": "b376fe0b4046e6164ec1a593",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 436,
+        "end": 460,
+        "quote": "單筆分期滿NT$6,000\n送NT$400刷卡金"
+      },
+      {
+        "id": "ce070106be5099814ef665e0",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 474,
+        "end": 501,
+        "quote": "單筆分期滿NT$16,000\n送NT$1,100刷卡金"
+      },
+      {
+        "id": "5239008108046a37b803f462",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 513,
+        "end": 540,
+        "quote": "單筆分期滿NT$32,000\n送NT$2,600刷卡金"
+      },
+      {
+        "id": "d88c9f2f04d8dd254acc4636",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 552,
+        "end": 579,
+        "quote": "單筆分期滿NT$50,000\n送NT$5,000刷卡金"
+      },
+      {
+        "id": "d0876a31d69abe51dd179573",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 757,
+        "end": 814,
+        "quote": "* 需於結帳頁選擇有出現星展活動之付款方式（包含手持信用卡刷卡及下載綠界Pay綁定信用卡付款），始符合活動參加資格"
+      },
+      {
+        "id": "9634c2868319570282d98e18",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 821,
+        "end": 869,
+        "quote": "限於綠界科技合作商店網站，刷星展信用卡分期消費達指定門檻並於指定期間內完成登錄，即可享刷卡金回饋"
+      },
+      {
+        "id": "f8a8a9f6f97a43a8693e26c2",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 914,
+        "end": 966,
+        "quote": "本活動限星展銀行（台灣）發行之星展信用卡正卡持卡人參加，星展信用卡持卡人，其正卡名下附卡交易金額亦可計入"
+      },
+      {
+        "id": "184eefc0749aac558201b03a",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 1131,
+        "end": 1166,
+        "quote": "星展銀行將於當月活動結束後次次月底前將刷卡金回饋至正卡持卡人信用卡帳戶"
+      },
+      {
+        "id": "2c33b8d7076c1ff442a2f42d",
+        "field": "offer_condition",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 1600,
+        "end": 1644,
+        "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行得取消其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c423b909da3ad51347652bd1"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "68910e2408b4a427db5b90e4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "b376fe0b4046e6164ec1a593"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "ce070106be5099814ef665e0"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5239008108046a37b803f462"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "d88c9f2f04d8dd254acc4636"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d0876a31d69abe51dd179573"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "9634c2868319570282d98e18"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f8a8a9f6f97a43a8693e26c2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "184eefc0749aac558201b03a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2c33b8d7076c1ff442a2f42d"
+      }
     ]
   },
   "source_links": [],

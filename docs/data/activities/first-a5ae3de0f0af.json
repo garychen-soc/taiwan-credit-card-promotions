@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-a5ae3de0f0af",
   "bank_id": "first",
   "title": "屈臣氏天天滿額贈",
@@ -43,7 +43,22 @@
       "evidence_id": "08f4f6de2ee99eb5402cd672"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "單筆滿888元且登錄，享100元刷卡金回饋",
+        "unit": "TWD",
+        "evidence_id": "cd16d00d7138d19b32258849"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間至屈臣氏全台實體門市(百貨商場門市不參加)、官方網路商店及屈臣氏APP刷第一銀行信用卡，單筆結帳金額滿888元(含)以上且登錄，享100元刷卡金回饋",
+        "unit": "TWD",
+        "evidence_id": "c7563c786908fdbc5450b86d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -98,11 +113,123 @@
         "start": 166,
         "end": 217,
         "quote": "※2026/10/1~2026/12/31官網全站消費折扣後滿1,200元現折110元，折扣碼PMYC"
+      },
+      {
+        "id": "cd16d00d7138d19b32258849",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 36,
+        "end": 57,
+        "quote": "單筆滿888元且登錄，享100元刷卡金回饋"
+      },
+      {
+        "id": "c7563c786908fdbc5450b86d",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 58,
+        "end": 136,
+        "quote": "活動期間至屈臣氏全台實體門市(百貨商場門市不參加)、官方網路商店及屈臣氏APP刷第一銀行信用卡，單筆結帳金額滿888元(含)以上且登錄，享100元刷卡金回饋"
+      },
+      {
+        "id": "3f23184984ba709e9b2815d4",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 166,
+        "end": 217,
+        "quote": "※2026/10/1~2026/12/31官網全站消費折扣後滿1,200元現折110元，折扣碼PMYC"
+      },
+      {
+        "id": "335a941f9266acc3016973ca",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 229,
+        "end": 254,
+        "quote": "活動對象：一銀信用卡及簽帳金融卡卡友（不含公司卡）"
+      },
+      {
+        "id": "f660616d4fb5f930012a907a",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 450,
+        "end": 562,
+        "quote": "正、附卡合併計算，限正卡持卡人登錄參加，每月每戶回饋上限100元，回饋刷卡金於每月活動結束後次月底前統一撥入正卡持卡人之信用卡帳戶中，持卡人不得要求將刷卡金折換現金或轉讓予他人，逾期6個月未折抵刷卡消費則本行有權將刷卡金收回"
+      },
+      {
+        "id": "40ad32288708818721032328",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 564,
+        "end": 634,
+        "quote": "本活動優惠僅適用於台灣地區屈臣氏實體門市(百貨商場門市不參加)、官方網路商店及屈臣氏App，活動以消費日為準，分期交易金額以該筆分期總額計算"
+      },
+      {
+        "id": "593750e8fb2d4c316654efa1",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 705,
+        "end": 803,
+        "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "cd16d00d7138d19b32258849"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "c7563c786908fdbc5450b86d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3f23184984ba709e9b2815d4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "335a941f9266acc3016973ca"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "f660616d4fb5f930012a907a"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "40ad32288708818721032328"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "593750e8fb2d4c316654efa1"
+      }
     ]
   },
   "source_links": [

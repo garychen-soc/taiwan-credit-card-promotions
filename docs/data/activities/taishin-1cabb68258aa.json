@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-1cabb68258aa",
   "bank_id": "taishin",
   "title": "單筆滿額5倍贈！ HAPPYGO Pay綁定台新信用卡",
@@ -46,7 +46,78 @@
       "evidence_id": "70d82e5bfe6b2d827506e80b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 150,
+        "conditions": "單筆消費金額滿3,000元(含)以上贈150點",
+        "unit": "points",
+        "evidence_id": "e7a946c92b25828d680110d5"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "單筆消費金額滿6,000元(含)以上贈300點",
+        "unit": "points",
+        "evidence_id": "0168f4dc76c714bbdd3faea9"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆消費金額滿36,000元(含)以上贈1,000點",
+        "unit": "points",
+        "evidence_id": "64ef502507a711e01ed275c9"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "單筆消費金額滿80,000元(含)以上贈2,000點",
+        "unit": "points",
+        "evidence_id": "50cb272632bd25225f964fed"
+      },
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "單筆消費金額滿1,000元(含)以上贈50點",
+        "unit": "points",
+        "evidence_id": "a22147296d141d2d41349d2b"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "單筆消費金額滿36,000元(含)以上贈2,000點",
+        "unit": "points",
+        "evidence_id": "d2fd99a4c74de98aee3ea54a"
+      },
+      {
+        "kind": "amount",
+        "value": 4000,
+        "conditions": "單筆消費金額滿80,000元(含)以上贈4,000點",
+        "unit": "points",
+        "evidence_id": "4ef9c4e4e006269aa4945239"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆消費金額滿10,000元(含)以上贈1,000點",
+        "unit": "points",
+        "evidence_id": "232a4da0c960a3bade5445e4"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "單筆消費金額滿20,000元(含)以上贈2,000點",
+        "unit": "points",
+        "evidence_id": "235cd0b52e408ccbe9c61b60"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "單筆分期滿 10,000元(含)以上加贈100點",
+        "unit": "points",
+        "evidence_id": "474802de566846d12c05722a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -101,10 +172,308 @@
         "start": 320,
         "end": 343,
         "quote": "單筆消費金額滿3,000元(含)以上贈150點"
+      },
+      {
+        "id": "16359ab4fade5813dc9bf700",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 0,
+        "end": 34,
+        "quote": "單筆滿額5倍贈！ HAPPYGO Pay綁定台新信用卡 ： 台新銀行"
+      },
+      {
+        "id": "6d6e21ec327ef0f2f3b5c622",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 0,
+        "end": 27,
+        "quote": "單筆滿額5倍贈！ HAPPYGO Pay綁定台新信用卡"
+      },
+      {
+        "id": "299ebb400fa0750e7d28d906",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 243,
+        "end": 298,
+        "quote": "活動期間使用HAPPY GO Pay綁定台新信用卡，於指定通路單筆消費滿額可獲限量加碼HAPPY GO點數回饋"
+      },
+      {
+        "id": "e7a946c92b25828d680110d5",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 320,
+        "end": 343,
+        "quote": "單筆消費金額滿3,000元(含)以上贈150點"
+      },
+      {
+        "id": "0168f4dc76c714bbdd3faea9",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 344,
+        "end": 367,
+        "quote": "單筆消費金額滿6,000元(含)以上贈300點"
+      },
+      {
+        "id": "64ef502507a711e01ed275c9",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 368,
+        "end": 394,
+        "quote": "單筆消費金額滿36,000元(含)以上贈1,000點"
+      },
+      {
+        "id": "50cb272632bd25225f964fed",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 395,
+        "end": 421,
+        "quote": "單筆消費金額滿80,000元(含)以上贈2,000點"
+      },
+      {
+        "id": "a22147296d141d2d41349d2b",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 529,
+        "end": 551,
+        "quote": "單筆消費金額滿1,000元(含)以上贈50點"
+      },
+      {
+        "id": "7da21cdf9ef267e2cc58141f",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 673,
+        "end": 704,
+        "quote": "👉依照各通路檔期為準，與5倍贈活動擇優回饋，每卡每日限回饋乙次"
+      },
+      {
+        "id": "d2fd99a4c74de98aee3ea54a",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 713,
+        "end": 739,
+        "quote": "單筆消費金額滿36,000元(含)以上贈2,000點"
+      },
+      {
+        "id": "4ef9c4e4e006269aa4945239",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 740,
+        "end": 766,
+        "quote": "單筆消費金額滿80,000元(含)以上贈4,000點"
+      },
+      {
+        "id": "232a4da0c960a3bade5445e4",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 867,
+        "end": 893,
+        "quote": "單筆消費金額滿10,000元(含)以上贈1,000點"
+      },
+      {
+        "id": "235cd0b52e408ccbe9c61b60",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 894,
+        "end": 920,
+        "quote": "單筆消費金額滿20,000元(含)以上贈2,000點"
+      },
+      {
+        "id": "474802de566846d12c05722a",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 927,
+        "end": 951,
+        "quote": "單筆分期滿 10,000元(含)以上加贈100點"
+      },
+      {
+        "id": "7f1bc48ec0bca4068e1b984e",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 997,
+        "end": 1014,
+        "quote": "*分期禮每卡每日限回饋乙次，不累贈"
+      },
+      {
+        "id": "b29e40cf191b1a1bab08fa31",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 1096,
+        "end": 1128,
+        "quote": "本活動需於HAPPY GO Pay綁定台新信用卡消費方可符合資格"
+      },
+      {
+        "id": "37631661af51765bbad6045c",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 1130,
+        "end": 1167,
+        "quote": "各通路週年慶首四日日期以各通路官網公告為準，每卡每日每通路每分店限回饋乙次"
+      },
+      {
+        "id": "eae2026e66d5c0c865763fdf",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 1169,
+        "end": 1311,
+        "quote": "HAPPY GO Pay適用於遠東集團通路，包含全臺遠東百貨、遠東SOGO百貨、遠東巨城購物中心、愛買、TheMall遠企購物中心、c!ty'super、遠傳電信直營門市、friDay購物、SOGOplus線上購物、香格里拉台北遠東國際大飯店、香格里拉台南遠東國際大飯店、Mega50"
+      },
+      {
+        "id": "60f9a66bc10ecadcaf52da09",
+        "field": "offer_condition",
+        "document_hash": "8d10ce31fdfdfe3943bbb8c4e5a398b6c8464abe6a0657feead62c22e47afd8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260904135821958",
+        "start": 2109,
+        "end": 2239,
+        "quote": "台新銀行與主辦單位鼎鼎聯合行銷（股）有限公司保有活動之解釋、修改、調整、終止等相關權利，其餘詳細辦法、變更事項或未盡事宜則以鼎鼎聯合行銷（股）有限公司網站公告及各適用通路店內公告為準，詳見快樂購卡網站https://www.happygocard.com.tw"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "16359ab4fade5813dc9bf700"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6d6e21ec327ef0f2f3b5c622"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "299ebb400fa0750e7d28d906"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "e7a946c92b25828d680110d5"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "0168f4dc76c714bbdd3faea9"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "64ef502507a711e01ed275c9"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "50cb272632bd25225f964fed"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "a22147296d141d2d41349d2b"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7da21cdf9ef267e2cc58141f"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "d2fd99a4c74de98aee3ea54a"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "4ef9c4e4e006269aa4945239"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "232a4da0c960a3bade5445e4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "235cd0b52e408ccbe9c61b60"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "474802de566846d12c05722a"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7f1bc48ec0bca4068e1b984e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b29e40cf191b1a1bab08fa31"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "37631661af51765bbad6045c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "eae2026e66d5c0c865763fdf"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "60f9a66bc10ecadcaf52da09"
+      }
     ]
   },
   "source_links": [

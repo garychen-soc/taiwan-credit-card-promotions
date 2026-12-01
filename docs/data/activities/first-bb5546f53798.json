@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-bb5546f53798",
   "bank_id": "first",
   "title": "【一銀 x KKday】專屬折扣碼",
@@ -69,10 +69,59 @@
         "start": 488,
         "end": 611,
         "quote": "本活動優惠不適用於Xpark、香港迪士尼、東京迪士尼、環球影城、JR PASS系列、國內餐券/票券、機票、部分票券商品，於結帳時輸入指定折扣碼後，若該筆交易符合優惠資格，即可立即折抵訂單金額，以KKday商品頁顯示是否適用本折價券為準，敬請見諒。"
+      },
+      {
+        "id": "b12eb5f2a725332e2bd5a2c0",
+        "field": "offer_condition",
+        "document_hash": "1b4bfeae105784d3e20857bf19f3c83a807cde80cf37359e1032f2f044682643",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711032347",
+        "start": 75,
+        "end": 114,
+        "quote": "活動期間內使用第一銀行信用卡輸入指定折扣碼，KKday全站達到以下門檻享優惠！"
+      },
+      {
+        "id": "479dfc8558a7a7cbea8fbf11",
+        "field": "offer_condition",
+        "document_hash": "1b4bfeae105784d3e20857bf19f3c83a807cde80cf37359e1032f2f044682643",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711032347",
+        "start": 148,
+        "end": 187,
+        "quote": "『Wifi/eSIM輸入【FIRST2026Q41】享85折(上限$100)』"
+      },
+      {
+        "id": "f1f5ccda2dfd020744f9eb64",
+        "field": "offer_condition",
+        "document_hash": "1b4bfeae105784d3e20857bf19f3c83a807cde80cf37359e1032f2f044682643",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711032347",
+        "start": 188,
+        "end": 231,
+        "quote": "『全站滿$1,000輸入【FIRST2026Q43】享93折(上限$150)』了解更多"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b12eb5f2a725332e2bd5a2c0"
+      },
+      {
+        "fields": [
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "479dfc8558a7a7cbea8fbf11"
+      },
+      {
+        "fields": [
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "f1f5ccda2dfd020744f9eb64"
+      }
     ]
   },
   "source_links": [],

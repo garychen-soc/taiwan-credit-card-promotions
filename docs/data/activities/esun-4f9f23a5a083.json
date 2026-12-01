@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-4f9f23a5a083",
   "bank_id": "esun",
   "title": "GLOBAL WiFi無限全球通",
@@ -53,10 +53,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "ad5b1932f80296a7de053505",
+        "field": "offer_condition",
+        "document_hash": "e27a371d07048cb48c3256c26248e4fc631e85114d8ccf8010adde902bb354eb",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3117",
+        "start": 1463,
+        "end": 1487,
+        "quote": "於指定專屬網頁線上預訂eSIM，享全站75折優惠"
+      },
+      {
+        "id": "037f9e4e1de16322912f7998",
+        "field": "offer_condition",
+        "document_hash": "e27a371d07048cb48c3256c26248e4fc631e85114d8ccf8010adde902bb354eb",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3117",
+        "start": 1599,
+        "end": 1626,
+        "quote": "STEP 3.線上刷卡：請持玉山信用卡完成交易即享優惠"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ad5b1932f80296a7de053505"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "037f9e4e1de16322912f7998"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-7fe8696792ae",
   "bank_id": "taipei_fubon",
   "title": "限時辦mo卡享店內最高10%",
@@ -50,7 +50,71 @@
       "evidence_id": "0187d5a278b428ffe241de6d"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動辦法：活動期間註冊momo購物網新會員，並於活動期間首次申辦momo卡，登記享核卡後90天內於momo店內消費筆筆加碼5%（每戶回饋上限300元刷卡金）",
+        "unit": "percent",
+        "evidence_id": "47c689e68d4badcb8ae470a3"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "活動辦法：活動期間註冊momo購物網新會員，並於活動期間首次申辦momo卡，登記享核卡後90天內於momo店內消費筆筆加碼5%（每戶回饋上限300元刷卡金）",
+        "unit": "TWD",
+        "evidence_id": "47c689e68d4badcb8ae470a3"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "若您為富邦信用卡新戶｜享momo消費最高10% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金+mo卡新戶大禮包加碼2%mo幣)及免運券",
+        "unit": "percent",
+        "evidence_id": "c0c87579e682537a3aed5e3e"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "若您為富邦信用卡新戶｜享momo消費最高10% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金+mo卡新戶大禮包加碼2%mo幣)及免運券",
+        "unit": "percent",
+        "evidence_id": "c0c87579e682537a3aed5e3e"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "若您為富邦信用卡新戶｜享momo消費最高10% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金+mo卡新戶大禮包加碼2%mo幣)及免運券",
+        "unit": "percent",
+        "evidence_id": "c0c87579e682537a3aed5e3e"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "若您為富邦信用卡新戶｜享momo消費最高10% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金+mo卡新戶大禮包加碼2%mo幣)及免運券",
+        "unit": "percent",
+        "evidence_id": "c0c87579e682537a3aed5e3e"
+      },
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "若您為富邦信用卡舊戶｜享momo消費最高8% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金)",
+        "unit": "percent",
+        "evidence_id": "b24821faeba2f3c7a856fe79"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "若您為富邦信用卡舊戶｜享momo消費最高8% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金)",
+        "unit": "percent",
+        "evidence_id": "b24821faeba2f3c7a856fe79"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "若您為富邦信用卡舊戶｜享momo消費最高8% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金)",
+        "unit": "percent",
+        "evidence_id": "b24821faeba2f3c7a856fe79"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-17",
@@ -76,11 +140,74 @@
         "start": 121,
         "end": 199,
         "quote": "活動辦法：活動期間註冊momo購物網新會員，並於活動期間首次申辦momo卡，登記享核卡後90天內於momo店內消費筆筆加碼5%（每戶回饋上限300元刷卡金）"
+      },
+      {
+        "id": "47c689e68d4badcb8ae470a3",
+        "field": "offer_condition",
+        "document_hash": "39200b3caf98614f371e7139201563d322ff2e3ad3e63d20d5110767f0557f89",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
+        "start": 121,
+        "end": 199,
+        "quote": "活動辦法：活動期間註冊momo購物網新會員，並於活動期間首次申辦momo卡，登記享核卡後90天內於momo店內消費筆筆加碼5%（每戶回饋上限300元刷卡金）"
+      },
+      {
+        "id": "c0c87579e682537a3aed5e3e",
+        "field": "offer_condition",
+        "document_hash": "39200b3caf98614f371e7139201563d322ff2e3ad3e63d20d5110767f0557f89",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
+        "start": 400,
+        "end": 470,
+        "quote": "若您為富邦信用卡新戶｜享momo消費最高10% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金+mo卡新戶大禮包加碼2%mo幣)及免運券"
+      },
+      {
+        "id": "b24821faeba2f3c7a856fe79",
+        "field": "offer_condition",
+        "document_hash": "39200b3caf98614f371e7139201563d322ff2e3ad3e63d20d5110767f0557f89",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
+        "start": 485,
+        "end": 534,
+        "quote": "若您為富邦信用卡舊戶｜享momo消費最高8% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金)"
+      },
+      {
+        "id": "2681c914ba13525099705b14",
+        "field": "offer_condition",
+        "document_hash": "39200b3caf98614f371e7139201563d322ff2e3ad3e63d20d5110767f0557f89",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
+        "start": 535,
+        "end": 575,
+        "quote": "※ 富邦信用卡新戶定義係指自申辦日起前6個月內，未曾持有任何一張富邦信用卡正卡者"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "47c689e68d4badcb8ae470a3"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c0c87579e682537a3aed5e3e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b24821faeba2f3c7a856fe79"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2681c914ba13525099705b14"
+      }
     ]
   },
   "source_links": [],

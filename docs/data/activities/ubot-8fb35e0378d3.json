@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-8fb35e0378d3",
   "bank_id": "ubot",
   "title": "ＫＫｄａｙ趣亞太",
@@ -92,10 +92,87 @@
         "start": 1030,
         "end": 1123,
         "quote": "於活動期間內消費指定日本、韓國、泰國、越南、香港、澳門玩樂商品，單筆訂單滿新台幣(下同) 2,000 元或以上，使用聯邦JCB卡付款，並輸入該月份指定之優惠碼，即享該筆訂單現折抵200元"
+      },
+      {
+        "id": "ba2eb060c1198e6e2349a36a",
+        "field": "offer_condition",
+        "document_hash": "db39e56222fcd1e546d41d3a3f910c3399a26501d7a419c47da3bea0952d7ce7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+        "start": 71,
+        "end": 75,
+        "quote": "活動對象"
+      },
+      {
+        "id": "6fde5dd7b1abfcdcbb03c23d",
+        "field": "offer_condition",
+        "document_hash": "db39e56222fcd1e546d41d3a3f910c3399a26501d7a419c47da3bea0952d7ce7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+        "start": 185,
+        "end": 208,
+        "quote": "指定日韓泰越港澳玩樂商品單筆滿NT$2,000"
+      },
+      {
+        "id": "605abba583326cadd3e3c0e7",
+        "field": "offer_condition",
+        "document_hash": "db39e56222fcd1e546d41d3a3f910c3399a26501d7a419c47da3bea0952d7ce7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+        "start": 964,
+        "end": 1028,
+        "quote": "活動適用對象：本活動僅限台灣地區發行之JCB晶緻等級以上信用卡暨簽帳卡持卡人參加，結帳達指定門檻且輸入指定優惠碼享優惠，先搶先贏"
+      },
+      {
+        "id": "2a65423fa9c5fc110db4dc15",
+        "field": "offer_condition",
+        "document_hash": "db39e56222fcd1e546d41d3a3f910c3399a26501d7a419c47da3bea0952d7ce7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+        "start": 1347,
+        "end": 1437,
+        "quote": "購買相同商品、相同出發日期，不限訂購數量視為單筆商品訂單，單筆商品訂單需滿2,000元或以上，使用聯邦JCB卡付款，並輸入該月份指定之優惠碼，即享該筆訂單現折抵200元(每月限量)"
+      },
+      {
+        "id": "eee9ccefed5e870031bc0909",
+        "field": "offer_condition",
+        "document_hash": "db39e56222fcd1e546d41d3a3f910c3399a26501d7a419c47da3bea0952d7ce7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+        "start": 2222,
+        "end": 2330,
+        "quote": "其他第三方支付、手機支付、電子支付方式，如 Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付、全支付等第三方支付綁定JCB信用卡及簽帳金融卡方式結帳不符合本次活動的支付方式"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ba2eb060c1198e6e2349a36a"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "6fde5dd7b1abfcdcbb03c23d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "605abba583326cadd3e3c0e7"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "2a65423fa9c5fc110db4dc15"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "eee9ccefed5e870031bc0909"
+      }
     ]
   },
   "source_links": [],

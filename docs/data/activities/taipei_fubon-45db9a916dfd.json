@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-45db9a916dfd",
   "bank_id": "taipei_fubon",
   "title": "台北新板希爾頓酒店",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "40215c58a45d09197b08a0b9"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -63,6 +63,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "40215c58a45d09197b08a0b9",
+        "field": "spend_period",
+        "document_hash": "85263a0b4b86c77cacd25f463aac2de8ce48c9725983e4d0160c3492d861b1e3",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000126",
+        "start": 82,
+        "end": 103,
+        "quote": "2026/01/01~2026/12/31"
+      },
       {
         "id": "eb006db35c424be07e4102c5",
         "field": "eligibility",
@@ -80,10 +89,73 @@
         "start": 540,
         "end": 592,
         "quote": "本優惠不適用特殊節慶及餐廳另外指定之特殊優惠活動，詳細定義及條件依飯店餐廳公告為準，請事先致電洽詢餐廳。"
+      },
+      {
+        "id": "ab1cea48e4f686c89d3c2149",
+        "field": "offer_condition",
+        "document_hash": "85263a0b4b86c77cacd25f463aac2de8ce48c9725983e4d0160c3492d861b1e3",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000126",
+        "start": 73,
+        "end": 81,
+        "quote": "平假日85折優惠"
+      },
+      {
+        "id": "6b6f840c0034ae9f4231591d",
+        "field": "offer_condition",
+        "document_hash": "85263a0b4b86c77cacd25f463aac2de8ce48c9725983e4d0160c3492d861b1e3",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000126",
+        "start": 104,
+        "end": 153,
+        "quote": "刷富邦Costco聯名卡、尊御世界卡享悅市集全日餐廳、青雅中餐廳、逸廊大廳酒吧平假日用餐85折優惠"
+      },
+      {
+        "id": "7642c70b13091be4d4c5765b",
+        "field": "offer_condition",
+        "document_hash": "85263a0b4b86c77cacd25f463aac2de8ce48c9725983e4d0160c3492d861b1e3",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000126",
+        "start": 159,
+        "end": 187,
+        "quote": "優惠限刷指定卡別方可享有，請於結帳前告知使用富邦銀行優惠"
+      },
+      {
+        "id": "2041c9a92affdcb915d122f8",
+        "field": "offer_condition",
+        "document_hash": "85263a0b4b86c77cacd25f463aac2de8ce48c9725983e4d0160c3492d861b1e3",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000126",
+        "start": 430,
+        "end": 538,
+        "quote": "持卡人須同桌用餐且點用餐點始列入用餐人數折扣計算，每次每桌僅限使用一張信用卡， 又同一持卡人之二張以上正卡或主卡/附卡不可同一餐期使用，例二張主卡或主卡及附卡在「同一餐廳、同一餐期」恕無法拆桌、拆單之結帳方式享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ab1cea48e4f686c89d3c2149"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "6b6f840c0034ae9f4231591d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7642c70b13091be4d4c5765b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2041c9a92affdcb915d122f8"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-d02dab297bc7",
   "bank_id": "esun",
   "title": "玉山Unicard｜U-POWER專屬活動｜玉山Unicard領取專屬優惠 充電消費最高享4%回饋",
@@ -48,7 +48,50 @@
       "evidence_id": "89cf0ed08802b96044daf3ad"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "【玉山Unicard領取專屬優惠】充電消費最高享4%回饋",
+        "unit": "percent",
+        "evidence_id": "6ad7f9d00796e78bf36bfe02"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "(領取優惠加碼3%活動每月每歸戶回饋上限300點)",
+        "unit": "percent",
+        "evidence_id": "743e5a7c1525f26012db20c1"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "(領取優惠加碼3%活動每月每歸戶回饋上限300點)",
+        "unit": "points",
+        "evidence_id": "743e5a7c1525f26012db20c1"
+      },
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "※ 最高4%玉山e point回饋包含玉山Unicard一般消費1%回饋 (需同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費)+領取優惠加碼3%回饋",
+        "unit": "percent",
+        "evidence_id": "1fe40b5648c39e7cd3f9e047"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※ 最高4%玉山e point回饋包含玉山Unicard一般消費1%回饋 (需同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費)+領取優惠加碼3%回饋",
+        "unit": "percent",
+        "evidence_id": "1fe40b5648c39e7cd3f9e047"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※ 最高4%玉山e point回饋包含玉山Unicard一般消費1%回饋 (需同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費)+領取優惠加碼3%回饋",
+        "unit": "percent",
+        "evidence_id": "1fe40b5648c39e7cd3f9e047"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -74,10 +117,73 @@
         "start": 159,
         "end": 184,
         "quote": "(領取優惠加碼3%活動每月每歸戶回饋上限300點)"
+      },
+      {
+        "id": "6ad7f9d00796e78bf36bfe02",
+        "field": "offer_condition",
+        "document_hash": "6a0d8d114c9f8c25f006c50612525ca82513ca6619923e13c2d772e8dbfde7cd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7007",
+        "start": 0,
+        "end": 28,
+        "quote": "【玉山Unicard領取專屬優惠】充電消費最高享4%回饋"
+      },
+      {
+        "id": "77a2138c8cb510c581ef1a6a",
+        "field": "offer_condition",
+        "document_hash": "6a0d8d114c9f8c25f006c50612525ca82513ca6619923e13c2d772e8dbfde7cd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7007",
+        "start": 55,
+        "end": 158,
+        "quote": "活動期間內至玉山Wallet App「我的 > 玉山 Unicard – 我的方案」領取專屬優惠，並使用玉山Unicard綁定U-POWER App當月支付充電消費滿3筆，最高享4%玉山 e point回饋"
+      },
+      {
+        "id": "743e5a7c1525f26012db20c1",
+        "field": "offer_condition",
+        "document_hash": "6a0d8d114c9f8c25f006c50612525ca82513ca6619923e13c2d772e8dbfde7cd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7007",
+        "start": 159,
+        "end": 184,
+        "quote": "(領取優惠加碼3%活動每月每歸戶回饋上限300點)"
+      },
+      {
+        "id": "1fe40b5648c39e7cd3f9e047",
+        "field": "offer_condition",
+        "document_hash": "6a0d8d114c9f8c25f006c50612525ca82513ca6619923e13c2d772e8dbfde7cd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7007",
+        "start": 185,
+        "end": 259,
+        "quote": "※ 最高4%玉山e point回饋包含玉山Unicard一般消費1%回饋 (需同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費)+領取優惠加碼3%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6ad7f9d00796e78bf36bfe02"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "77a2138c8cb510c581ef1a6a"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "743e5a7c1525f26012db20c1"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1fe40b5648c39e7cd3f9e047"
+      }
     ]
   },
   "source_links": [

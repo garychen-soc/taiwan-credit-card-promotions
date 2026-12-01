@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-f1a44d172c73",
   "bank_id": "taipei_fubon",
   "title": "台中福華大飯店",
@@ -109,10 +109,73 @@
         "start": 545,
         "end": 753,
         "quote": "不適用日期: 國定假日、連續假期及特殊節慶或檔期(元旦1/1、農曆春節2/14-2/22、二二八和平紀念日連假2/27-3/1、清明連假4/3-4/6、勞動節5/1-5/3、端午節6/19-6/21、中秋節和教師節9/25-9/28、雙十節10/9-10/11、臺灣光復節10/24-10/26、行憲紀念日12/24-12/27、跨年12/31)、飯店週年慶及美食節等促銷活動恕不適用。未標示之國定假日以假日為定義。"
+      },
+      {
+        "id": "42f013aefe2ae95c38742e57",
+        "field": "offer_condition",
+        "document_hash": "4c96470de87ebc0e8ae6a08522d615cbc2df9dfbb21b3eff698c5ba10276a823",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000144",
+        "start": 164,
+        "end": 172,
+        "quote": "平日定價3.5折"
+      },
+      {
+        "id": "7de518c86c41a0f56cc406ed",
+        "field": "offer_condition",
+        "document_hash": "4c96470de87ebc0e8ae6a08522d615cbc2df9dfbb21b3eff698c5ba10276a823",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000144",
+        "start": 173,
+        "end": 179,
+        "quote": "假日定價6折"
+      },
+      {
+        "id": "5036a758ca13f83ea5d1d360",
+        "field": "offer_condition",
+        "document_hash": "4c96470de87ebc0e8ae6a08522d615cbc2df9dfbb21b3eff698c5ba10276a823",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000144",
+        "start": 194,
+        "end": 200,
+        "quote": "平日定價4折"
+      },
+      {
+        "id": "5608be415bd41c5c3373fcab",
+        "field": "offer_condition",
+        "document_hash": "4c96470de87ebc0e8ae6a08522d615cbc2df9dfbb21b3eff698c5ba10276a823",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000144",
+        "start": 404,
+        "end": 449,
+        "quote": "本優惠僅限透過福華電話訂房之指定銀行信用卡卡友使用，不適用於網路訂房及透過其他通路訂房者，"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "42f013aefe2ae95c38742e57"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7de518c86c41a0f56cc406ed"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5036a758ca13f83ea5d1d360"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "5608be415bd41c5c3373fcab"
+      }
     ]
   },
   "source_links": [],

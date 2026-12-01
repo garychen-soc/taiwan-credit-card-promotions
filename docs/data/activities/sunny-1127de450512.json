@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-1127de450512",
   "bank_id": "sunny",
   "title": "陽信一卡通聯名卡、逢甲人認同卡 暢遊中國精彩、細品香港好味",
@@ -97,11 +97,74 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "04ef5a075c5accc259de9e79",
+        "field": "offer_condition",
+        "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
+        "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+        "start": 193,
+        "end": 220,
+        "quote": "透過Agoda萬事達卡專屬頁面預訂飯店尊享9 2折優惠"
+      },
+      {
+        "id": "6435876abd45c5bca40f3403",
+        "field": "offer_condition",
+        "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
+        "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+        "start": 282,
+        "end": 311,
+        "quote": "1.輸入優惠代碼 MCTW10 預訂指定飯店享9折(限量)"
+      },
+      {
+        "id": "cd0f15bb92dfa6231a5b314e",
+        "field": "offer_condition",
+        "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
+        "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+        "start": 312,
+        "end": 337,
+        "quote": "2.輸入優惠代碼 MCTW8 預訂指定飯店享92折"
+      },
+      {
+        "id": "78361cf53d8cb28347d09706",
+        "field": "offer_condition",
+        "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
+        "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+        "start": 640,
+        "end": 665,
+        "quote": "最高可享100%票價回饋,單筆最高回饋人民幣20元"
+      }
+    ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "04ef5a075c5accc259de9e79"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6435876abd45c5bca40f3403"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "cd0f15bb92dfa6231a5b314e"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "78361cf53d8cb28347d09706"
+      }
     ]
   },
   "source_links": [],

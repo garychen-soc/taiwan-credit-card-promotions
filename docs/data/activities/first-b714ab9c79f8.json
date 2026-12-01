@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-b714ab9c79f8",
   "bank_id": "first",
   "title": "傑昇愛用台灣Pay",
@@ -38,7 +38,15 @@
       "evidence_id": "6e031e15d48da84e483b1893"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "傑昇愛用台灣Pay 獨享10%回饋",
+        "unit": "percent",
+        "evidence_id": "1c7688b9dda2008056c6217a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-09",
@@ -79,10 +87,74 @@
         "start": 126,
         "end": 270,
         "quote": "活動內容：用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆交易結帳金額滿新臺幣(下同)1,000元(含)以上，即享現折100元優惠，滿2,000元(含)以上，即享現折200元優惠，以此類推（單筆現折最高以1,000元為限，消費金額不得拆付）"
+      },
+      {
+        "id": "1c7688b9dda2008056c6217a",
+        "field": "offer_condition",
+        "document_hash": "6e796ecc430cfef0ae52b039ca98f66f71fe51fe99df1647a97a8e027f209c88",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713573982",
+        "start": 35,
+        "end": 52,
+        "quote": "傑昇愛用台灣Pay 獨享10%回饋"
+      },
+      {
+        "id": "9038574a85e1bb0dd5d3557b",
+        "field": "offer_condition",
+        "document_hash": "6e796ecc430cfef0ae52b039ca98f66f71fe51fe99df1647a97a8e027f209c88",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713573982",
+        "start": 126,
+        "end": 270,
+        "quote": "活動內容：用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆交易結帳金額滿新臺幣(下同)1,000元(含)以上，即享現折100元優惠，滿2,000元(含)以上，即享現折200元優惠，以此類推（單筆現折最高以1,000元為限，消費金額不得拆付）"
+      },
+      {
+        "id": "2fe00650a0e6797207ea71bc",
+        "field": "offer_condition",
+        "document_hash": "6e796ecc430cfef0ae52b039ca98f66f71fe51fe99df1647a97a8e027f209c88",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713573982",
+        "start": 271,
+        "end": 325,
+        "quote": "本活動回饋總金額上限125萬元整，如達該總金額上限即停止回饋，並公告於第一銀行官網、傑昇通信官網，不另行通知"
+      },
+      {
+        "id": "2f82772d2b7d23b40754ebb4",
+        "field": "offer_condition",
+        "document_hash": "6e796ecc430cfef0ae52b039ca98f66f71fe51fe99df1647a97a8e027f209c88",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713573982",
+        "start": 383,
+        "end": 469,
+        "quote": "本活動將依用戶交易時序核算回饋資格，回饋總金額上限125萬元，額滿為止，如經第一銀行確認已達本活動回饋總金額上限，即停止回饋，並公告於第一銀行官網、傑昇通信官網，不另行通知"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1c7688b9dda2008056c6217a"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "9038574a85e1bb0dd5d3557b"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "2fe00650a0e6797207ea71bc"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "2f82772d2b7d23b40754ebb4"
+      }
     ]
   },
   "source_links": [],

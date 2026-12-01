@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-166cb2fed787",
   "bank_id": "megabank",
   "title": "刷兆豐換手機真輕鬆，分期滿額享1500元",
@@ -43,7 +43,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1500,
+        "conditions": "最高回饋1,500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "80f6f7935269e84b49e5379f"
+      },
+      {
+        "kind": "amount",
+        "value": 1500,
+        "conditions": "最高回饋1,500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "80f6f7935269e84b49e5379f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -117,12 +132,95 @@
         "start": 482,
         "end": 540,
         "quote": "本活動正附卡消費合併計算，正、附卡合併每戶(依正卡人身分證字號歸戶計算)限擇優回饋乙次，回饋上限為1,500元刷卡金"
+      },
+      {
+        "id": "6403acc8522123e32d73be21",
+        "field": "offer_condition",
+        "document_hash": "93152f6dbe2950e035c340ba67a176ff0f61dc49ceee482252f9a08c106c0111",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+        "start": 16,
+        "end": 36,
+        "quote": "指定通路刷兆豐信用卡單筆分期達指定門檻，"
+      },
+      {
+        "id": "5e78170047833ffcba846592",
+        "field": "offer_condition",
+        "document_hash": "93152f6dbe2950e035c340ba67a176ff0f61dc49ceee482252f9a08c106c0111",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+        "start": 155,
+        "end": 166,
+        "quote": "開放於兆豐銀行官網登錄"
+      },
+      {
+        "id": "80f6f7935269e84b49e5379f",
+        "field": "offer_condition",
+        "document_hash": "93152f6dbe2950e035c340ba67a176ff0f61dc49ceee482252f9a08c106c0111",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+        "start": 189,
+        "end": 202,
+        "quote": "最高回饋1,500元刷卡金"
+      },
+      {
+        "id": "d22c351d1c642967a615638f",
+        "field": "offer_condition",
+        "document_hash": "93152f6dbe2950e035c340ba67a176ff0f61dc49ceee482252f9a08c106c0111",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+        "start": 269,
+        "end": 290,
+        "quote": "不適用指定卡片自動分期、帳單分期及電子支付"
+      },
+      {
+        "id": "872dcdd345f91e5fa06a1559",
+        "field": "offer_condition",
+        "document_hash": "93152f6dbe2950e035c340ba67a176ff0f61dc49ceee482252f9a08c106c0111",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+        "start": 482,
+        "end": 746,
+        "quote": "本活動正附卡消費合併計算，正、附卡合併每戶(依正卡人身分證字號歸戶計算)限擇優回饋乙次，回饋上限為1,500元刷卡金；本活動持卡人最晚須於115/12/31前至本行網站完成登錄(恕不受理人工登錄申請)，以符合活動門檻且同時成功登錄時間先後依序回饋；活動登錄後即視同同意本注意事項；本活動獲贈之刷卡金將於116/2/28前匯入正卡持卡人信用卡帳戶，實際回饋時間皆依本行作業時間為準，自刷卡金入帳後連續抵用三期帳單之新增消費款及消費 帳款分期之每期應付分期本 金(不含帳單分期帳款)，未抵扣完則歸零，恕不得要求折現或以溢繳款方式領回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "刷兆豐換手機真輕鬆，分期滿額享1500元",
+      "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+      "content_hash": "c496b7e1bb13f3ef9d3418ca54ddb8526e263e3d6c947f20aa75a7a752a8df34"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6403acc8522123e32d73be21"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5e78170047833ffcba846592"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "80f6f7935269e84b49e5379f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d22c351d1c642967a615638f"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "872dcdd345f91e5fa06a1559"
+      }
     ]
   },
   "source_links": [

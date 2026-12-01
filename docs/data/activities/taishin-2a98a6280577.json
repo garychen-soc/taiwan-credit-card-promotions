@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2a98a6280577",
   "bank_id": "taishin",
   "title": "台新信用卡代扣繳生活費 申辦好輕鬆繳費好省力",
@@ -62,10 +62,42 @@
         "start": 219,
         "end": 245,
         "quote": "活動期間\n2026-01-01~2026-12-31"
+      },
+      {
+        "id": "b806308b674faf77972048a9",
+        "field": "offer_condition",
+        "document_hash": "9a8ea847955cf98b57397c193776919842b24a08b32cdc6d56f8f986eb5f89b5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241218145133730",
+        "start": 379,
+        "end": 398,
+        "quote": "*限台新銀行信用卡正卡人申請代扣繳服務"
+      },
+      {
+        "id": "0b6b198a43a3aad545392b18",
+        "field": "offer_condition",
+        "document_hash": "9a8ea847955cf98b57397c193776919842b24a08b32cdc6d56f8f986eb5f89b5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241218145133730",
+        "start": 400,
+        "end": 433,
+        "quote": "*委託人須完成信用卡實體開卡作業，方得使用信用卡代扣繳各項事業費用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b806308b674faf77972048a9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0b6b198a43a3aad545392b18"
+      }
     ]
   },
   "source_links": [

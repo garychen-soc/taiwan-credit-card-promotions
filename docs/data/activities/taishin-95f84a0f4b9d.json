@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-95f84a0f4b9d",
   "bank_id": "taishin",
   "title": "台新Richart卡 最高再享3.8%回饋",
@@ -50,7 +50,15 @@
       "evidence_id": "95d0ce1d2a9c1bfabbab8d4b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "台新Richart卡 最高再享3.8%回饋",
+        "unit": "percent",
+        "evidence_id": "68d62e0da34b5b186faa7b9e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -82,10 +90,42 @@
         "start": 248,
         "end": 256,
         "quote": "*分期消費不適用"
+      },
+      {
+        "id": "68d62e0da34b5b186faa7b9e",
+        "field": "offer_condition",
+        "document_hash": "871631d73d930077b082ce7d170f9383011979fe7de307a118adcc6aa139b56f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223103327154",
+        "start": 0,
+        "end": 21,
+        "quote": "台新Richart卡 最高再享3.8%回饋"
+      },
+      {
+        "id": "f9a1a42cff81f6658e79277e",
+        "field": "offer_condition",
+        "document_hash": "871631d73d930077b082ce7d170f9383011979fe7de307a118adcc6aa139b56f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223103327154",
+        "start": 188,
+        "end": 246,
+        "quote": "刷台新Richart卡，於節假日切換「假日刷」方案(含綁定LINE Pay)，享最高2%台新Point(信用卡)回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "68d62e0da34b5b186faa7b9e"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "f9a1a42cff81f6658e79277e"
+      }
     ]
   },
   "source_links": [

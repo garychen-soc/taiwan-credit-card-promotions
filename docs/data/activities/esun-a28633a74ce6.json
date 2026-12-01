@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-a28633a74ce6",
   "bank_id": "esun",
   "title": "北妍City Space",
@@ -104,10 +104,42 @@
         "start": 1663,
         "end": 1696,
         "quote": "簽帳金融卡、公司卡及採購卡等僅適用其原卡片之回饋，恕不適用本活動。"
+      },
+      {
+        "id": "3ee4145a2ab25266d5e19211",
+        "field": "offer_condition",
+        "document_hash": "d2ac573053783ed75c047e7f46b9b42b6547114b0529e9140316bcb2c09c6613",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9041",
+        "start": 1415,
+        "end": 1463,
+        "quote": "【優惠3】單筆刷卡消費滿3,000元 (含) 以上，贈「深海活泉保濕面膜 (原價600元)」1片"
+      },
+      {
+        "id": "6040f747d8f72dfaf6934304",
+        "field": "offer_condition",
+        "document_hash": "d2ac573053783ed75c047e7f46b9b42b6547114b0529e9140316bcb2c09c6613",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9041",
+        "start": 1470,
+        "end": 1531,
+        "quote": "請提前一週電話預約並主動告知使用玉山信用卡優惠，限持卡本人使用該卡支付始能享有，未經預約恕不適用，且不得與其他優惠合併使用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3ee4145a2ab25266d5e19211"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6040f747d8f72dfaf6934304"
+      }
     ]
   },
   "source_links": [

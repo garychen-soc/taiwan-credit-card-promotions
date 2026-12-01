@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-be7d99ee7614",
   "bank_id": "first",
   "title": "學費滿額贈｜活動二 於登錄當月起，計算登錄當月至",
@@ -54,10 +54,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "03d625b3b16b5ba778f8925c",
+        "field": "offer_condition",
+        "document_hash": "616310fbff308e14310a4f25405012ee63c47014fc050169737db936ccc7e458",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+        "start": 120,
+        "end": 209,
+        "quote": "被回饋客戶所持之第一銀行信用卡於回饋時需為有效卡，且於回饋前無逾期繳款、強制停用、申請停用、掛失不補發、到期不續卡或其他違反信用卡約定條款之情況，如有上述情況一銀得取消其回饋資格"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "03d625b3b16b5ba778f8925c"
+      }
     ]
   },
   "source_links": [

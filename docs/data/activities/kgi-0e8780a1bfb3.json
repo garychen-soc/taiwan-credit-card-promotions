@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-0e8780a1bfb3",
   "bank_id": "kgi",
   "title": "繳學費免手續費",
@@ -99,10 +99,27 @@
         "start": 674,
         "end": 710,
         "quote": "分期活動限以凱基銀行信用卡刷卡繳交學雜費，以行動支付等方式扣繳將不適用。"
+      },
+      {
+        "id": "725fb771bbed6c62f1357be3",
+        "field": "offer_condition",
+        "document_hash": "d64c30520ae730422ca675bcb20cd48f3b0d707f588c486f73dea4a7ae034212",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tuition",
+        "start": 674,
+        "end": 709,
+        "quote": "分期活動限以凱基銀行信用卡刷卡繳交學雜費，以行動支付等方式扣繳將不適用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "725fb771bbed6c62f1357be3"
+      }
     ]
   },
   "source_links": [

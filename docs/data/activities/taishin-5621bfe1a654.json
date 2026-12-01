@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-5621bfe1a654",
   "bank_id": "taishin",
   "title": "海外/航空、旅行社消費分期享3.88%起優惠利率",
@@ -62,11 +62,74 @@
         "start": 202,
         "end": 228,
         "quote": "活動期間\n2026-10-01~2027-03-31"
+      },
+      {
+        "id": "09bb5929f0204063af24684b",
+        "field": "offer_condition",
+        "document_hash": "98ca83b77d01a5bd856daefd0eee60dc0873372da910d878ac67ca4c9eee56ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
+        "start": 239,
+        "end": 297,
+        "quote": "2026/10/1-2027/3/31於海外、航空公司、全臺旅行社使用台新信用卡消費，單筆滿1,000元(含)以上，"
+      },
+      {
+        "id": "4fa4e08f6ededd9eb21e30dd",
+        "field": "offer_condition",
+        "document_hash": "98ca83b77d01a5bd856daefd0eee60dc0873372da910d878ac67ca4c9eee56ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
+        "start": 496,
+        "end": 512,
+        "quote": "※ 分期限於信用卡永久額度內辦理"
+      },
+      {
+        "id": "66032aa4cfcecbc20fec9c96",
+        "field": "offer_condition",
+        "document_hash": "98ca83b77d01a5bd856daefd0eee60dc0873372da910d878ac67ca4c9eee56ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
+        "start": 1477,
+        "end": 1623,
+        "quote": "持卡人若因故終止本分期契約，且未持有其他台新銀行信用卡得供單筆分期帳款入帳者，台新銀行將給予最多六期之緩衝期，原有之分期期付金仍維持原約定金額按月下帳，並自終止契約後第七期起，將剩餘之分期帳款納入該期帳單之總應繳金額；終止本分期契約後，持卡人應繳金額未全額繳清前，信用卡會員約定條款仍維持有效"
+      },
+      {
+        "id": "fd263a0ee454eecb9a0fc5fe",
+        "field": "offer_condition",
+        "document_hash": "98ca83b77d01a5bd856daefd0eee60dc0873372da910d878ac67ca4c9eee56ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
+        "start": 1624,
+        "end": 1677,
+        "quote": "若持卡人有違反信用卡會員約定條款之情事，即不得享有台新銀行提供之信用卡分期付款，應一次付清剩餘未到期之帳款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "09bb5929f0204063af24684b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4fa4e08f6ededd9eb21e30dd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "66032aa4cfcecbc20fec9c96"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fd263a0ee454eecb9a0fc5fe"
+      }
     ]
   },
   "source_links": [

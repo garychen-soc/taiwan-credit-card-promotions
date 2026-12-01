@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-1dde7eb920a9",
   "bank_id": "first",
   "title": "一風堂",
@@ -91,10 +91,57 @@
         "start": 37,
         "end": 68,
         "quote": "於一風堂單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "feb6db6bb80ce0186f47f697",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 37,
+        "end": 68,
+        "quote": "於一風堂單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "3d5a7d18b099066fe22362b8",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 70,
+        "end": 107,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "f53a77e5a1fd9e84ac820310",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 235,
+        "end": 293,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "feb6db6bb80ce0186f47f697"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3d5a7d18b099066fe22362b8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f53a77e5a1fd9e84ac820310"
+      }
     ]
   },
   "source_links": [],

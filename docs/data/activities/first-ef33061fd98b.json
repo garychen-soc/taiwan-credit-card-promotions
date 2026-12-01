@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-ef33061fd98b",
   "bank_id": "first",
   "title": "中油直營站",
@@ -44,7 +44,22 @@
       "evidence_id": "7971f85e1c8672bc01e3a8ff"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "享5%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "61a15b6a68549c9aed46f02a"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "7cfc262825d5c72cebaec808"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -113,11 +128,90 @@
         "start": 73,
         "end": 102,
         "quote": "每月限量1,250名，每戶每月回饋上限100元，須完成登錄"
+      },
+      {
+        "id": "61a15b6a68549c9aed46f02a",
+        "field": "offer_condition",
+        "document_hash": "612cf5be3e1e2c9331f541a9e8cd9303a8ef7ca755dfe95fb2fcaea8c4e0bede",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+        "start": 31,
+        "end": 39,
+        "quote": "享5%刷卡金回饋"
+      },
+      {
+        "id": "7cfc262825d5c72cebaec808",
+        "field": "offer_condition",
+        "document_hash": "612cf5be3e1e2c9331f541a9e8cd9303a8ef7ca755dfe95fb2fcaea8c4e0bede",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+        "start": 40,
+        "end": 72,
+        "quote": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋"
+      },
+      {
+        "id": "dcc5796f01c0d1798ec51e6a",
+        "field": "offer_condition",
+        "document_hash": "612cf5be3e1e2c9331f541a9e8cd9303a8ef7ca755dfe95fb2fcaea8c4e0bede",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+        "start": 73,
+        "end": 102,
+        "quote": "每月限量1,250名，每戶每月回饋上限100元，須完成登錄"
+      },
+      {
+        "id": "c76d958a15b33d01994f09c4",
+        "field": "offer_condition",
+        "document_hash": "612cf5be3e1e2c9331f541a9e8cd9303a8ef7ca755dfe95fb2fcaea8c4e0bede",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+        "start": 129,
+        "end": 197,
+        "quote": "本行信用卡持卡人(不適用公司卡及簽帳金融卡)持實體卡片當月至中油直營站刷卡消費並於活動期間每月透過本行活動網頁完成登錄，方享當月回饋資格"
+      },
+      {
+        "id": "a15e980424ffac8202d90778",
+        "field": "offer_condition",
+        "document_hash": "612cf5be3e1e2c9331f541a9e8cd9303a8ef7ca755dfe95fb2fcaea8c4e0bede",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+        "start": 240,
+        "end": 305,
+        "quote": "活動回饋之刷卡金將於消費月之次月回饋，回饋當時需為有效卡，若遭限制或停止使用、延遲繳款或其他違反信用卡契約之情事，將喪失本活動資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "61a15b6a68549c9aed46f02a"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "7cfc262825d5c72cebaec808"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "dcc5796f01c0d1798ec51e6a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c76d958a15b33d01994f09c4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a15e980424ffac8202d90778"
+      }
     ]
   },
   "source_links": [

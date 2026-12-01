@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-231bc39774d3",
   "bank_id": "esun",
   "title": "玉山信用卡∣台塑石油PAY｜加油享優惠 綁定台塑石油PAY天天加油享回饋",
@@ -48,7 +48,15 @@
       "evidence_id": "cc878cb393059b90120f9481"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.5,
+        "conditions": "※玉山Unicard百大指定消費加碼最高3.5%回饋，活動請詳見玉山Unicard官網",
+        "unit": "percent",
+        "evidence_id": "02badc84973039c8fb126fcc"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -94,10 +102,57 @@
         "start": 793,
         "end": 853,
         "quote": "簽帳金融卡、第三方支付及電子支付錢包交易 (例如：Pi 拍錢包、LINE Pay、街口支付、悠遊付等) 恕不適用本活動。"
+      },
+      {
+        "id": "51c700216d077f4b37c2b75d",
+        "field": "offer_condition",
+        "document_hash": "8d0100fa5c64eb44a5b54fe2910ce18e7144077809ef7120305eec58b75d933b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7034",
+        "start": 49,
+        "end": 92,
+        "quote": "持玉山信用卡綁定台塑石油PAY於台亞、福懋、台塑石油加油站支付加油消費，享以下優惠回饋"
+      },
+      {
+        "id": "ccd0153c7f038583fb3c7987",
+        "field": "offer_condition",
+        "document_hash": "8d0100fa5c64eb44a5b54fe2910ce18e7144077809ef7120305eec58b75d933b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7034",
+        "start": 302,
+        "end": 319,
+        "quote": "汽油單筆加滿25公升 (含) 以上"
+      },
+      {
+        "id": "02badc84973039c8fb126fcc",
+        "field": "offer_condition",
+        "document_hash": "8d0100fa5c64eb44a5b54fe2910ce18e7144077809ef7120305eec58b75d933b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7034",
+        "start": 341,
+        "end": 384,
+        "quote": "※玉山Unicard百大指定消費加碼最高3.5%回饋，活動請詳見玉山Unicard官網"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "51c700216d077f4b37c2b75d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ccd0153c7f038583fb3c7987"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "02badc84973039c8fb126fcc"
+      }
     ]
   },
   "source_links": [

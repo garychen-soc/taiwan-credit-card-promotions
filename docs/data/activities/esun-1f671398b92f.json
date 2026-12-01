@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-1f671398b92f",
   "bank_id": "esun",
   "title": "玉山悠遊聯名卡於「統一超商」首次自動加值 贈50元悠遊付現金回饋券",
@@ -65,10 +65,28 @@
         "start": 36,
         "end": 61,
         "quote": "活動期間：2026/10/1~2026/12/31"
+      },
+      {
+        "id": "a335bbc60856000a75b9f03d",
+        "field": "offer_condition",
+        "document_hash": "46e02f77f3676eb8f34dab1a772e48a648dcb5ec79422681b99ceb1e1b9a74da",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 62,
+        "end": 161,
+        "quote": "活動期間內持已記名之玉山悠遊聯名卡 (不含悠遊Debit卡 / 悠遊金融卡) 於「統一超商」完成該卡之「首次自動加值」交易，贈50元悠遊付現金回饋券組1份！(每卡限回饋1份，每月限量2萬份，贈完為止"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "a335bbc60856000a75b9f03d"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-f67fd5a73faf",
   "bank_id": "taipei_fubon",
   "title": "驫舞20《大群舞》",
@@ -52,9 +52,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "5d4dd2db480efa912bd42fcc",
+        "field": "offer_condition",
+        "document_hash": "1ce19c2258b1715c7b996679e14e49973641397ae2e8b7e268c310411e596680",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000182",
+        "start": 164,
+        "end": 184,
+        "quote": "優惠內容： 富邦信用卡友購票享95折優惠"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5d4dd2db480efa912bd42fcc"
+      }
     ]
   },
   "source_links": [],

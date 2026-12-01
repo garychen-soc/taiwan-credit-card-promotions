@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-7393a0dd41a2",
   "bank_id": "kgi",
   "title": "凱基萬事達卡在手 讓每一次的假期都完美升級",
@@ -60,11 +60,49 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "3d5081c873cc933deedd0ca7",
+        "field": "offer_condition",
+        "document_hash": "b63105b9e5868fc58f7fb16048858c6e01507a18da09aed0c51d11b45c9d492a",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mctravel",
+        "start": 392,
+        "end": 429,
+        "quote": "凱基萬事達卡友享漫遊吧ESIM優惠68折起及SIM卡優惠85折起專屬優惠價"
+      },
+      {
+        "id": "a152c2e1a2ede3339033f456",
+        "field": "offer_condition",
+        "document_hash": "b63105b9e5868fc58f7fb16048858c6e01507a18da09aed0c51d11b45c9d492a",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mctravel",
+        "start": 807,
+        "end": 857,
+        "quote": "凱基銀行與萬事達保留詮釋、裁決與終止本活動辦法之權利，其他未盡事宜將於凱基銀行及萬事達官網公告後實施"
+      }
+    ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "凱基萬事達卡在手讓每一次的假期都完美升級",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mctravel",
+      "content_hash": "25015dd19424eaad702b9edc87142e0cd08075ab721e4fca6aff2c709353d3f2"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3d5081c873cc933deedd0ca7"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "a152c2e1a2ede3339033f456"
+      }
     ]
   },
   "source_links": [

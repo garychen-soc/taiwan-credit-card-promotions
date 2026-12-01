@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-3f3367ff2590",
   "bank_id": "yuanta",
   "title": "新申辦Mastercard信用卡綁定LINE Pay支付享10%回饋",
@@ -53,7 +53,43 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "新申辦Mastercard信用卡綁定LINE Pay支付享10%回饋",
+        "unit": "percent",
+        "evidence_id": "6c22323d982b35b23b1011b4"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "申辦Mastercard信用卡綁定LINE Pay支付享10%回饋",
+        "unit": "percent",
+        "evidence_id": "4f975cb75b800112e31ff151"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動期間內新申辦元大銀行任一Mastercard信用卡正卡(不限新/舊戶、不含補/換發卡)，自核卡日起算45天內，以申辦核發之信用卡綁定LINE Pay支付，享國內一般消費筆筆加碼「10%刷卡金回饋」，活動期間每位正卡持卡人回饋上限新臺幣600元刷卡金",
+        "unit": "percent",
+        "evidence_id": "d768de55504e641750591cd4"
+      },
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "活動期間內新申辦元大銀行任一Mastercard信用卡正卡(不限新/舊戶、不含補/換發卡)，自核卡日起算45天內，以申辦核發之信用卡綁定LINE Pay支付，享國內一般消費筆筆加碼「10%刷卡金回饋」，活動期間每位正卡持卡人回饋上限新臺幣600元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "d768de55504e641750591cd4"
+      },
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "2.活動期間每位正卡持卡人回饋上限新臺幣600元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "fa3537b551701fc32395e11c"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -70,10 +106,153 @@
         "start": 163,
         "end": 289,
         "quote": "活動期間內新申辦元大銀行任一Mastercard信用卡正卡(不限新/舊戶、不含補/換發卡)，自核卡日起算45天內，以申辦核發之信用卡綁定LINE Pay支付，享國內一般消費筆筆加碼「10%刷卡金回饋」，活動期間每位正卡持卡人回饋上限新臺幣600元刷卡金"
+      },
+      {
+        "id": "6c22323d982b35b23b1011b4",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 0,
+        "end": 34,
+        "quote": "新申辦Mastercard信用卡綁定LINE Pay支付享10%回饋"
+      },
+      {
+        "id": "4f975cb75b800112e31ff151",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 1,
+        "end": 34,
+        "quote": "申辦Mastercard信用卡綁定LINE Pay支付享10%回饋"
+      },
+      {
+        "id": "d768de55504e641750591cd4",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 163,
+        "end": 289,
+        "quote": "活動期間內新申辦元大銀行任一Mastercard信用卡正卡(不限新/舊戶、不含補/換發卡)，自核卡日起算45天內，以申辦核發之信用卡綁定LINE Pay支付，享國內一般消費筆筆加碼「10%刷卡金回饋」，活動期間每位正卡持卡人回饋上限新臺幣600元刷卡金"
+      },
+      {
+        "id": "386df58af0b8f2a12ea5a4a0",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 301,
+        "end": 358,
+        "quote": "*本活動限國內一般消費，不含綁定LINE Pay之海外消費；海外消費係指交易地點於國外或交易幣別為非屬新臺幣之消費"
+      },
+      {
+        "id": "88e37e73c4bfa67e7d863ad7",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 408,
+        "end": 563,
+        "quote": "1.參加人於本活動期間(2026/7/1~2026/12/31)不限通路進件申辦元大銀行任一Mastercard信用卡正卡，且須於2027/1/31前完成核卡(核卡日以元大銀行系統資料為準)，並自核卡日起算45天內，以申辦核發之信用卡綁定LINE Pay支付國內一般消費，方符合回饋條件，條件不符者恕不認列回饋"
+      },
+      {
+        "id": "fa3537b551701fc32395e11c",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 565,
+        "end": 592,
+        "quote": "2.活動期間每位正卡持卡人回饋上限新臺幣600元刷卡金"
+      },
+      {
+        "id": "ccac9ea40e47a5cf3d4c3b11",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 899,
+        "end": 1020,
+        "quote": "6.回饋之刷卡金將入帳至信用卡正卡持卡人帳單，且將自動折抵帳單消費，如持卡人有停卡、遭停用、凍結、掛失不補發、到期不續卡等事由致已回饋之刷卡金無法折抵完畢者，持卡人不得以未獲通知已發送、或未獲通知屆期等為理由要求本行補發或以現金等任何形式退還"
+      },
+      {
+        "id": "134561801cfe01951f0c9a1c",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 1022,
+        "end": 1147,
+        "quote": "7.若於回饋時，正卡持卡人持有之Mastercard信用卡非有效卡、或有遲繳、已遭停用、凍結、掛失不補發、到期不續卡、因簽帳爭議而暫停付款或因其他原因以致須退還消費款項、或其他違反元大銀行信用卡約定條款及本活動注意事項之情形時，即喪失參與本活動之資格"
+      },
+      {
+        "id": "4a5b342c17a1a8444b5fccef",
+        "field": "offer_condition",
+        "document_hash": "0a3a38a2ca03a55ebc06db4c4f7a94ae72adb533375e6913508796f1a3a2825e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91",
+        "start": 1194,
+        "end": 1321,
+        "quote": "9.元大銀行有權檢視是否涉嫌人為操作、違反元大銀行信用卡約定條款、詐欺、以任何其他不正當的方式進行交易，且元大銀行保有取消回饋資格之權利，持卡人並同意元大銀行得逕行以持卡人所有之信用卡收取相當於元大銀行已回饋之金額，並得依法對該持卡人提起相關法律訴訟程序"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "6c22323d982b35b23b1011b4"
+      },
+      {
+        "fields": [
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "4f975cb75b800112e31ff151"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "d768de55504e641750591cd4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "386df58af0b8f2a12ea5a4a0"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "88e37e73c4bfa67e7d863ad7"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "fa3537b551701fc32395e11c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ccac9ea40e47a5cf3d4c3b11"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "134561801cfe01951f0c9a1c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4a5b342c17a1a8444b5fccef"
+      }
     ]
   },
   "source_links": [

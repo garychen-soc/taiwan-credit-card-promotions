@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-7bdd820d5a6b",
   "bank_id": "ubot",
   "title": "可樂旅遊Club Med",
@@ -77,10 +77,58 @@
         "start": 163,
         "end": 234,
         "quote": "活動限大人、小孩旅客適用折扣優惠，若旅客符合優待身分者(如：嬰兒)，或透過旅行社同業報名、Join tour(定點跟團)等恕不適用此優惠方案。"
+      },
+      {
+        "id": "2e5858a5ad351c14fcc29abd",
+        "field": "offer_condition",
+        "document_hash": "95d63d68856992b9ff5ff3fad0e35ec5e2f5577fa842ed37daf6e82620d55668",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202601colatour_clubmed/index.htm",
+        "start": 83,
+        "end": 114,
+        "quote": "活動期間於可樂旅遊官網訂購『Club Med自由行全系列商品』"
+      },
+      {
+        "id": "c8e0e9dc369666be59c788ea",
+        "field": "offer_condition",
+        "document_hash": "95d63d68856992b9ff5ff3fad0e35ec5e2f5577fa842ed37daf6e82620d55668",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202601colatour_clubmed/index.htm",
+        "start": 115,
+        "end": 160,
+        "quote": "訂單輸入指定優惠代碼『UBOTCM2026』並刷聯邦銀行信用卡全額付款，享限時95折優惠！"
+      },
+      {
+        "id": "5bc03c20dd80bb06da642e89",
+        "field": "offer_condition",
+        "document_hash": "95d63d68856992b9ff5ff3fad0e35ec5e2f5577fa842ed37daf6e82620d55668",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202601colatour_clubmed/index.htm",
+        "start": 346,
+        "end": 401,
+        "quote": "優惠行程限聯邦銀行信用卡持卡人(包含正、附卡持卡人)適用，須以指定信用卡刷付本人及同行者之訂單全額費用方可享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2e5858a5ad351c14fcc29abd"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "c8e0e9dc369666be59c788ea"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5bc03c20dd80bb06da642e89"
+      }
     ]
   },
   "source_links": [],

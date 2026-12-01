@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-fb2c70aa53cf",
   "bank_id": "esun",
   "title": "中油加油｜玉山Unicard",
@@ -93,9 +93,26 @@
         "start": 42,
         "end": 61,
         "quote": "2026/7/1~2026/12/31"
+      },
+      {
+        "id": "a4d1228ffaac0d95f3d51b7c",
+        "field": "offer_condition",
+        "document_hash": "cdc2f91663918e2cf6f87a759b3fcb524a15bb8971cb02ad88ffcf5842190f87",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7013",
+        "start": 8,
+        "end": 24,
+        "quote": "於台灣中油加油站刷指定玉山信用卡"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a4d1228ffaac0d95f3d51b7c"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

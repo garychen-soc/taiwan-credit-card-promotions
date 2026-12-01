@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-0372ebe5ce7b",
   "bank_id": "megabank",
   "title": "Mega One自動分期滿萬送百",
@@ -45,7 +45,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "以Mega One卡扣繳保費自動分期且完成登錄，即享單筆滿NT$10,000送NT$100刷卡金，滿NT$20,000送NT$200刷卡金…依此類推，回饋無上限",
+        "unit": "TWD",
+        "evidence_id": "daaba623e7562bd110fc681f"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "以Mega One卡扣繳保費自動分期且完成登錄，即享單筆滿NT$10,000送NT$100刷卡金，滿NT$20,000送NT$200刷卡金…依此類推，回饋無上限",
+        "unit": "TWD",
+        "evidence_id": "daaba623e7562bd110fc681f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -53,11 +68,60 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "daaba623e7562bd110fc681f",
+        "field": "offer_condition",
+        "document_hash": "4a40c4ce7c8d1c6487eed8ed8341f14d4d4b2cf0b43b17822e4a456fb8e444a3",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megaone2025ins",
+        "start": 319,
+        "end": 399,
+        "quote": "以Mega One卡扣繳保費自動分期且完成登錄，即享單筆滿NT$10,000送NT$100刷卡金，滿NT$20,000送NT$200刷卡金…依此類推，回饋無上限"
+      },
+      {
+        "id": "34993184b67c5576bc6b68eb",
+        "field": "offer_condition",
+        "document_hash": "4a40c4ce7c8d1c6487eed8ed8341f14d4d4b2cf0b43b17822e4a456fb8e444a3",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megaone2025ins",
+        "start": 724,
+        "end": 832,
+        "quote": "獲贈之刷卡金將於交易日次月底前匯入正卡持卡人信用卡帳戶，惟實際回饋時間皆依本行作業時間為準，並自刷卡金入帳後連續抵用3期帳單之新增消費帳款及分期交易之首期應付分期本金，未抵扣完則歸零，恕不得要求折現或以溢繳款方式領回"
+      },
+      {
+        "id": "003aa16175db964e8a961f9a",
+        "field": "offer_condition",
+        "document_hash": "4a40c4ce7c8d1c6487eed8ed8341f14d4d4b2cf0b43b17822e4a456fb8e444a3",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megaone2025ins",
+        "start": 1803,
+        "end": 1829,
+        "quote": "持卡人倘有本行信用卡約定條款所列喪失期限利益等情事者"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "daaba623e7562bd110fc681f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "34993184b67c5576bc6b68eb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "003aa16175db964e8a961f9a"
+      }
     ]
   },
   "source_links": [

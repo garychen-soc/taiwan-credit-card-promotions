@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-6dbcd458ad85",
   "bank_id": "chb",
   "title": "【藥妝/藥局】康是美刷馬偕卡滿888元送COSMED抽取式衛生紙",
@@ -54,7 +54,22 @@
       "evidence_id": "f0553fcbf76517888f91cd39"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "好康一：115年12月31日前，於康是美(含實體門市、康是美eShop)刷馬偕認同卡，不限金額筆筆均享5%回饋",
+        "unit": "percent",
+        "evidence_id": "353b4fdc128816cdf0fff243"
+      },
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "(須登錄，含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)",
+        "unit": "percent",
+        "evidence_id": "cbd71175aca1642bd456285b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -95,11 +110,122 @@
         "start": 134,
         "end": 175,
         "quote": "(須登錄，含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)"
+      },
+      {
+        "id": "e1c4479da2c5b1dd8328028a",
+        "field": "offer_condition",
+        "document_hash": "25bd0087a4bf8583368d7a35a41906323fe1ab9cd6cc892a397251be621ff2bb",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+        "start": 58,
+        "end": 68,
+        "quote": "適用卡別：馬偕認同卡"
+      },
+      {
+        "id": "353b4fdc128816cdf0fff243",
+        "field": "offer_condition",
+        "document_hash": "25bd0087a4bf8583368d7a35a41906323fe1ab9cd6cc892a397251be621ff2bb",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+        "start": 78,
+        "end": 133,
+        "quote": "好康一：115年12月31日前，於康是美(含實體門市、康是美eShop)刷馬偕認同卡，不限金額筆筆均享5%回饋"
+      },
+      {
+        "id": "cbd71175aca1642bd456285b",
+        "field": "offer_condition",
+        "document_hash": "25bd0087a4bf8583368d7a35a41906323fe1ab9cd6cc892a397251be621ff2bb",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+        "start": 134,
+        "end": 175,
+        "quote": "(須登錄，含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)"
+      },
+      {
+        "id": "5f8d54f13e9cd2de71f409e5",
+        "field": "offer_condition",
+        "document_hash": "25bd0087a4bf8583368d7a35a41906323fe1ab9cd6cc892a397251be621ff2bb",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+        "start": 176,
+        "end": 267,
+        "quote": "好康二： 115年1月1日至115年12月31日持馬偕認同卡於『康是美實體門市』單筆刷卡消費滿888元，即贈『COSMED抽取式衛生紙』乙份(市價約159元)！(數量有限，贈完為止)"
+      },
+      {
+        "id": "a14553986dfad65dc80a0519",
+        "field": "offer_condition",
+        "document_hash": "25bd0087a4bf8583368d7a35a41906323fe1ab9cd6cc892a397251be621ff2bb",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+        "start": 318,
+        "end": 389,
+        "quote": "1. 本活動僅適用於『康是美實體門市』，且限以馬偕認同卡支付單筆金額達888元(含)以上，始可獲贈『COSMED抽取式衛生紙110抽8包』乙份"
+      },
+      {
+        "id": "0b9d02189232ae3c1ff84589",
+        "field": "offer_condition",
+        "document_hash": "25bd0087a4bf8583368d7a35a41906323fe1ab9cd6cc892a397251be621ff2bb",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+        "start": 470,
+        "end": 513,
+        "quote": "3. 贈品限量贈送，每月限量贈送3,000份，贈品送完將於彰銀活動官網公告，不另行通知"
+      },
+      {
+        "id": "19189010245753cc70aac1c1",
+        "field": "offer_condition",
+        "document_hash": "25bd0087a4bf8583368d7a35a41906323fe1ab9cd6cc892a397251be621ff2bb",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+        "start": 892,
+        "end": 979,
+        "quote": "（六） 持卡人未折抵完畢之回饋金，如持卡人之信用卡契約終止，不論終止原因(如卡片遭強制停用、卡片有效期限屆滿或持卡人主動註銷等)為何，持卡人已取得但尚未折抵之回饋金將全數失效"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e1c4479da2c5b1dd8328028a"
+      },
+      {
+        "fields": [
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "353b4fdc128816cdf0fff243"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "cbd71175aca1642bd456285b"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "5f8d54f13e9cd2de71f409e5"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "a14553986dfad65dc80a0519"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "0b9d02189232ae3c1ff84589"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "19189010245753cc70aac1c1"
+      }
     ]
   },
   "source_links": [

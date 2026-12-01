@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-9e6e1d5badba",
   "bank_id": "taipei_fubon",
   "title": "優食好市多專區享2%回饋",
@@ -37,18 +37,61 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "ece19cb5bba7d76eb0b1d811"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "富邦信用卡 - 優食好市多專區享2%回饋",
+        "unit": "percent",
+        "evidence_id": "77188fb3c55279ec43a82132"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "優食好市多專區享2%回饋",
+        "unit": "percent",
+        "evidence_id": "44abae6e0b34bd216aa5cae8"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※2%回饋=原權益1%無上限+本活動加碼1%無上限",
+        "unit": "percent",
+        "evidence_id": "8d37982e66b483db96966ef9"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※2%回饋=原權益1%無上限+本活動加碼1%無上限",
+        "unit": "percent",
+        "evidence_id": "8d37982e66b483db96966ef9"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※2%回饋=原權益1%無上限+本活動加碼1%無上限",
+        "unit": "percent",
+        "evidence_id": "8d37982e66b483db96966ef9"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "1.加碼回饋1%採正附卡合併計算，每月符合回饋資格之刷卡消費金額合計採四捨五入法計算加碼1%好多金",
+        "unit": "percent",
+        "evidence_id": "783a21d65f5f943fb6e5ccd6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -59,6 +102,15 @@
     ],
     "evidence": [
       {
+        "id": "ece19cb5bba7d76eb0b1d811",
+        "field": "spend_period",
+        "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000127",
+        "start": 94,
+        "end": 115,
+        "quote": "2026/07/01~2026/12/31"
+      },
+      {
         "id": "0f14d86c9cc10c49db64ef92",
         "field": "eligibility",
         "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
@@ -66,10 +118,103 @@
         "start": 490,
         "end": 513,
         "quote": "4.使用第三方支付之交易不適用本加碼活動回饋。"
+      },
+      {
+        "id": "77188fb3c55279ec43a82132",
+        "field": "offer_condition",
+        "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000127",
+        "start": 0,
+        "end": 20,
+        "quote": "富邦信用卡 - 優食好市多專區享2%回饋"
+      },
+      {
+        "id": "44abae6e0b34bd216aa5cae8",
+        "field": "offer_condition",
+        "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000127",
+        "start": 8,
+        "end": 20,
+        "quote": "優食好市多專區享2%回饋"
+      },
+      {
+        "id": "2e1751c7156260f73f8fb5b6",
+        "field": "offer_condition",
+        "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000127",
+        "start": 116,
+        "end": 153,
+        "quote": "持Costco聯名卡於UberEats好市多專區消費享2%好多金回饋無上限"
+      },
+      {
+        "id": "8d37982e66b483db96966ef9",
+        "field": "offer_condition",
+        "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000127",
+        "start": 154,
+        "end": 179,
+        "quote": "※2%回饋=原權益1%無上限+本活動加碼1%無上限"
+      },
+      {
+        "id": "783a21d65f5f943fb6e5ccd6",
+        "field": "offer_condition",
+        "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000127",
+        "start": 185,
+        "end": 234,
+        "quote": "1.加碼回饋1%採正附卡合併計算，每月符合回饋資格之刷卡消費金額合計採四捨五入法計算加碼1%好多金"
+      },
+      {
+        "id": "bd328e289d2e47b3e3e32f8c",
+        "field": "offer_condition",
+        "document_hash": "20e2368edfc1fca9501750937784a09da4700be7129fc51cce9cb9917a3fc26d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000127",
+        "start": 587,
+        "end": 647,
+        "quote": "6.回饋時須持富邦Costco聯名卡有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，本行得取消回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "77188fb3c55279ec43a82132"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "44abae6e0b34bd216aa5cae8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2e1751c7156260f73f8fb5b6"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "8d37982e66b483db96966ef9"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "783a21d65f5f943fb6e5ccd6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bd328e289d2e47b3e3e32f8c"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-a0c02b177617",
   "bank_id": "esun",
   "title": "週三玉山日",
@@ -94,10 +94,29 @@
         "start": 876,
         "end": 979,
         "quote": "本活動僅適用於全臺屈臣氏實體門市(百貨商場門市不適用)、屈臣氏官網或APP(不包含網路商店以Facebook登入方式會員)，且不與其他優惠活動合併使用。詳細活動辦法及優惠內容，請洽屈臣氏門市人員及現場公告。"
+      },
+      {
+        "id": "3af54720a19bc8498165155c",
+        "field": "offer_condition",
+        "document_hash": "7a7dd327be1c89eb0302011094b0b7df043ff840e698d60dda688776e9c37861",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4010",
+        "start": 33,
+        "end": 104,
+        "quote": "每週三至全臺屈臣氏實體門市、屈臣氏官方網路商店及官方APP，刷玉山信用卡折扣後單筆滿888元(含)以上，贈「3萬點寵i會員點數」(單筆不累贈)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "3af54720a19bc8498165155c"
+      }
     ]
   },
   "source_links": [

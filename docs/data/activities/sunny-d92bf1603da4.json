@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-d92bf1603da4",
   "bank_id": "sunny",
   "title": "鑫世界卡新卡首刷禮-陽信領航‧禮遇起航",
@@ -127,9 +127,58 @@
         "start": 319,
         "end": 343,
         "quote": "即贈現金紅利點數 2,000點(一點等同於一元)"
+      },
+      {
+        "id": "29136005f534d855c75944e3",
+        "field": "offer_condition",
+        "document_hash": "f2fc254a800b5153926531a4c42023c13b2ab2d2eb4a5687c759fb51b890e59a",
+        "url": "https://www.sunnybank.com.tw/creditcard/wcardinfo/#first",
+        "start": 83,
+        "end": 139,
+        "quote": "活動內容：首次申辦鑫世界卡之客戶，於核卡後60天內一般消費累積達8萬元(含)以上，即贈現金紅利點數 2,000點"
+      },
+      {
+        "id": "5f9acd5a2f2f1a0419e703c7",
+        "field": "offer_condition",
+        "document_hash": "f2fc254a800b5153926531a4c42023c13b2ab2d2eb4a5687c759fb51b890e59a",
+        "url": "https://www.sunnybank.com.tw/creditcard/wcardinfo/#first",
+        "start": 267,
+        "end": 343,
+        "quote": "活動內容:活動期間申辦本行『鑫世界商務卡』之新卡戶，核卡後60天內一般消費累積達新臺幣8萬元(含)以上，即贈現金紅利點數 2,000點(一點等同於一元)"
+      },
+      {
+        "id": "0ad38d91475c0c542d957ab3",
+        "field": "offer_condition",
+        "document_hash": "f2fc254a800b5153926531a4c42023c13b2ab2d2eb4a5687c759fb51b890e59a",
+        "url": "https://www.sunnybank.com.tw/creditcard/wcardinfo/#first",
+        "start": 1168,
+        "end": 1199,
+        "quote": "本行保留解釋、變更、終止本活動之權利，如有變動將公告於本行官網"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "29136005f534d855c75944e3"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5f9acd5a2f2f1a0419e703c7"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "0ad38d91475c0c542d957ab3"
+      }
+    ]
   },
   "source_links": [
     {

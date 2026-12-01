@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-bcc03cec02b0",
   "bank_id": "ubot",
   "title": "新戶申辦聯邦綠卡核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮二選一。",
@@ -48,7 +48,15 @@
       "evidence_id": "a96c6d68228dbb5412b6a7fd"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "刷卡金300元",
+        "unit": "TWD",
+        "evidence_id": "9d558912c3e8c5e37342b9c8"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -74,10 +82,42 @@
         "start": 319,
         "end": 385,
         "quote": "符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：聯邦租車一日體驗券或刷卡金300元二選一"
+      },
+      {
+        "id": "9d4cce434e1b855886567f82",
+        "field": "offer_condition",
+        "document_hash": "da3bc870b63ac4d75a96934b6bfc6469715bb51c244f6fc95736a0d918531db8",
+        "url": "https://activity.ubot.com.tw/2026GreenCard/index.htm",
+        "start": 0,
+        "end": 43,
+        "quote": "新戶申辦聯邦綠卡核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮二選一"
+      },
+      {
+        "id": "9d558912c3e8c5e37342b9c8",
+        "field": "offer_condition",
+        "document_hash": "da3bc870b63ac4d75a96934b6bfc6469715bb51c244f6fc95736a0d918531db8",
+        "url": "https://activity.ubot.com.tw/2026GreenCard/index.htm",
+        "start": 49,
+        "end": 56,
+        "quote": "刷卡金300元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "9d4cce434e1b855886567f82"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9d558912c3e8c5e37342b9c8"
+      }
     ]
   },
   "source_links": [],

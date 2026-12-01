@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-f1fa39d99a97",
   "bank_id": "ubot",
   "title": "順發３Ｃ首刷禮",
@@ -45,7 +45,43 @@
       "evidence_id": "43d6106ca5a782303fec1b97"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "刷卡金300元",
+        "unit": "TWD",
+        "evidence_id": "317869782f5b9910d69dbb0b"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "店外消費每筆回饋0.3%回饋金(銀行點)",
+        "unit": "percent",
+        "evidence_id": "4c60465135cf2d3b31f5782c"
+      },
+      {
+        "kind": "percent",
+        "value": 0.6,
+        "conditions": "每筆回饋0.6%回饋金(銀行點)，再加0.2%順發會員迴轉金",
+        "unit": "percent",
+        "evidence_id": "2e7138d51347ac3cd1d4aaba"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一",
+        "unit": "TWD",
+        "evidence_id": "335b79d64419340bc413a8f6"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "刷卡金300元：於核卡後次次月底前確認回饋資格，於確認符合回饋資格之次月1號將刷卡金回饋至正卡人信用卡帳戶",
+        "unit": "TWD",
+        "evidence_id": "26d8eae6db2b9dec61decd03"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -71,10 +107,134 @@
         "start": 655,
         "end": 721,
         "quote": "符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一"
+      },
+      {
+        "id": "35f7641c05464ec0044c144e",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 54,
+        "end": 95,
+        "quote": "新戶核卡後30日內消費累積滿1,288元(含)以上，享新戶首刷好禮(歸戶限領乙份)"
+      },
+      {
+        "id": "317869782f5b9910d69dbb0b",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 100,
+        "end": 107,
+        "quote": "刷卡金300元"
+      },
+      {
+        "id": "4c60465135cf2d3b31f5782c",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 250,
+        "end": 270,
+        "quote": "店外消費每筆回饋0.3%回饋金(銀行點)"
+      },
+      {
+        "id": "2e7138d51347ac3cd1d4aaba",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 281,
+        "end": 311,
+        "quote": "每筆回饋0.6%回饋金(銀行點)，再加0.2%順發會員迴轉金"
+      },
+      {
+        "id": "bc705e86f1954e9d07feadd4",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 467,
+        "end": 491,
+        "quote": "新戶定義：核卡前6個月內未曾持有任一聯邦信用卡者"
+      },
+      {
+        "id": "335b79d64419340bc413a8f6",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 655,
+        "end": 721,
+        "quote": "符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一"
+      },
+      {
+        "id": "26d8eae6db2b9dec61decd03",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 734,
+        "end": 787,
+        "quote": "刷卡金300元：於核卡後次次月底前確認回饋資格，於確認符合回饋資格之次月1號將刷卡金回饋至正卡人信用卡帳戶"
+      },
+      {
+        "id": "571429187665ba4d81ce7980",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 1096,
+        "end": 1154,
+        "quote": "申請人於活動期間同時參與本行其它卡別新戶首刷優惠活動，則以本行優先核發信用卡所適用之回饋活動為準(依本行核卡日為準)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "35f7641c05464ec0044c144e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "317869782f5b9910d69dbb0b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "4c60465135cf2d3b31f5782c"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2e7138d51347ac3cd1d4aaba"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bc705e86f1954e9d07feadd4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "335b79d64419340bc413a8f6"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "26d8eae6db2b9dec61decd03"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "571429187665ba4d81ce7980"
+      }
     ]
   },
   "source_links": [],

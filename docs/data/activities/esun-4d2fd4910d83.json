@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-4d2fd4910d83",
   "bank_id": "esun",
   "title": "南山人壽聯名卡",
@@ -47,7 +47,22 @@
       "evidence_id": "bf50216f84d5b5e80e65bdc9"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "登錄最高享2%回饋",
+        "unit": "percent",
+        "evidence_id": "b15c1a083aff6b138cf444df"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "一次付清最高2%回饋或",
+        "unit": "percent",
+        "evidence_id": "c032abffb4a6ae586bc2d296"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +79,42 @@
         "start": 51,
         "end": 75,
         "quote": "活動期間：2026/1/1~2026/12/31"
+      },
+      {
+        "id": "b15c1a083aff6b138cf444df",
+        "field": "offer_condition",
+        "document_hash": "01642122ef16af91ea688ae662776978da74c5170e48e390e854fbc9f368f942",
+        "url": "https://event.esunbank.com.tw/credit/1090918insurance/index.html",
+        "start": 17,
+        "end": 26,
+        "quote": "登錄最高享2%回饋"
+      },
+      {
+        "id": "c032abffb4a6ae586bc2d296",
+        "field": "offer_condition",
+        "document_hash": "01642122ef16af91ea688ae662776978da74c5170e48e390e854fbc9f368f942",
+        "url": "https://event.esunbank.com.tw/credit/1090918insurance/index.html",
+        "start": 27,
+        "end": 38,
+        "quote": "一次付清最高2%回饋或"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b15c1a083aff6b138cf444df"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c032abffb4a6ae586bc2d296"
+      }
     ]
   },
   "source_links": [],

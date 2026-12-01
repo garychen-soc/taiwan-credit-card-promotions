@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-f04bf19a4b9e",
   "bank_id": "sinopac",
   "title": "雄獅旅遊 買機票也可以分期，滿額享現折最高850元",
@@ -141,10 +141,87 @@
         "start": 565,
         "end": 694,
         "quote": "本活動注意事項載明於活動網頁中，持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，本行得取消其參加資格，並對於任何破壞本活動之行為保留相關權利(包含但不限於使用惡意程式登錄本行活動，將可能涉及《刑法》妨害電腦使用罪責)。"
+      },
+      {
+        "id": "d4ce1115d3ce0603f908229d",
+        "field": "offer_condition",
+        "document_hash": "5191ed490f796d2299bc9d60a782e7837dc0b5ea06a3edbd71722ee516875484",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 67,
+        "end": 82,
+        "quote": "二、活動對象：永豐信用卡持卡人"
+      },
+      {
+        "id": "bd954ae743affa65f6f9b110",
+        "field": "offer_condition",
+        "document_hash": "5191ed490f796d2299bc9d60a782e7837dc0b5ea06a3edbd71722ee516875484",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 83,
+        "end": 118,
+        "quote": "三、活動內容：雄獅旅遊機票消費刷永豐信用卡且分期滿額享最高850元折扣"
+      },
+      {
+        "id": "88a9026b5aec1b8747d4113d",
+        "field": "offer_condition",
+        "document_hash": "5191ed490f796d2299bc9d60a782e7837dc0b5ea06a3edbd71722ee516875484",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 119,
+        "end": 157,
+        "quote": "單筆滿2.5萬且輸入折扣碼sinopac400享折扣400元(限量120份)"
+      },
+      {
+        "id": "beedac8c5ca763ddf6ba431c",
+        "field": "offer_condition",
+        "document_hash": "5191ed490f796d2299bc9d60a782e7837dc0b5ea06a3edbd71722ee516875484",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 158,
+        "end": 194,
+        "quote": "單筆滿5萬且輸入折扣碼sinopac850享折扣850元(限量180份)"
+      },
+      {
+        "id": "9557058ff5ac33a7980260a3",
+        "field": "offer_condition",
+        "document_hash": "5191ed490f796d2299bc9d60a782e7837dc0b5ea06a3edbd71722ee516875484",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 379,
+        "end": 430,
+        "quote": "本活動限使用永豐信用卡於雄獅旅遊訂購機票分期消費滿額即可享活動折扣，實際販售商品依雄獅活動網頁公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d4ce1115d3ce0603f908229d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bd954ae743affa65f6f9b110"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "88a9026b5aec1b8747d4113d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "beedac8c5ca763ddf6ba431c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9557058ff5ac33a7980260a3"
+      }
     ]
   },
   "source_links": [

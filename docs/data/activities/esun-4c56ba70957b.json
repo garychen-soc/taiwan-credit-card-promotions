@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-4c56ba70957b",
   "bank_id": "esun",
   "title": "中租租車",
@@ -76,10 +76,45 @@
         "start": 1434,
         "end": 1483,
         "quote": "本優惠農曆春節期間 (2026/2/13~2026/2/22) 不適用，且不得與其他優惠合併使用。"
+      },
+      {
+        "id": "7e31347a8e520bfe6cb29735",
+        "field": "offer_condition",
+        "document_hash": "a92e1bb6c748e60882312426b3eb0abdab6ca06cbcb629945d8239d619f97b5d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7020",
+        "start": 1234,
+        "end": 1290,
+        "quote": "持玉山信用卡至中租租車全國門市站點、電話或官方網站預約短期自駕租車，刷卡支付享平日定價7折優惠、假日定價8折優惠"
+      },
+      {
+        "id": "b32096781212e26c8903091f",
+        "field": "offer_condition",
+        "document_hash": "a92e1bb6c748e60882312426b3eb0abdab6ca06cbcb629945d8239d619f97b5d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7020",
+        "start": 1553,
+        "end": 1634,
+        "quote": "優惠須主動告知使用玉山信用卡 (不含簽帳金融卡)，限持卡人本人使用該卡支付 (含中租租車官網線上刷付、洽門市站點以傳真方式刷付或臨櫃刷付) 租車費用，始能享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "7e31347a8e520bfe6cb29735"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "b32096781212e26c8903091f"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-dd72765624ff",
   "bank_id": "taipei_fubon",
   "title": "富邦信用卡單筆自動分期服務",
@@ -80,10 +80,27 @@
         "start": 1499,
         "end": 1539,
         "quote": "單筆消費分期僅用於一般簽帳消費交易，不適用線上紅利折抵交易(含好多金折抵交易)。"
+      },
+      {
+        "id": "d84906a078d9f5a3d7f85b9e",
+        "field": "offer_condition",
+        "document_hash": "7540a1edb5f763d03765407d1819b9445fffab9076cc839b916dafdfc5b979c8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000210",
+        "start": 217,
+        "end": 262,
+        "quote": "「單筆自動分期」服務（下稱本服務）僅限台北富邦銀行信用卡正卡持卡人申請，惟正、附卡均可設定"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d84906a078d9f5a3d7f85b9e"
+      }
     ]
   },
   "source_links": [],

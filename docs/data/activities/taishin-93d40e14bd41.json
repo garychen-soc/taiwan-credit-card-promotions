@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-93d40e14bd41",
   "bank_id": "taishin",
   "title": "指定通路消費，最高5%回饋",
@@ -47,7 +47,15 @@
       "evidence_id": "c9684a3e14d8423bff1f6642"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "【指定通路消費，最高5%回饋】",
+        "unit": "percent",
+        "evidence_id": "55f69c04030027c9d49d4976"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -64,10 +72,58 @@
         "start": 16,
         "end": 40,
         "quote": "活動期間：2026/7/1~2026/12/31"
+      },
+      {
+        "id": "55f69c04030027c9d49d4976",
+        "field": "offer_condition",
+        "document_hash": "2397141576d666ae085ad97fdf76dbc3284956a26ef9ce48c8cbdbca0a8b4ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+        "start": 0,
+        "end": 15,
+        "quote": "【指定通路消費，最高5%回饋】"
+      },
+      {
+        "id": "72006fbde63545ee38627021",
+        "field": "offer_condition",
+        "document_hash": "2397141576d666ae085ad97fdf76dbc3284956a26ef9ce48c8cbdbca0a8b4ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+        "start": 41,
+        "end": 70,
+        "quote": "活動期間持燦坤聯名卡於指定通路消費，最高加碼5%燦坤K幣！"
+      },
+      {
+        "id": "e516d48f231958216ea94f7f",
+        "field": "offer_condition",
+        "document_hash": "2397141576d666ae085ad97fdf76dbc3284956a26ef9ce48c8cbdbca0a8b4ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+        "start": 155,
+        "end": 200,
+        "quote": "*每正卡人每月回饋上限200燦坤K幣，每月限量5,000名，將以「登錄先後排序」至額滿為止"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "55f69c04030027c9d49d4976"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "72006fbde63545ee38627021"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e516d48f231958216ea94f7f"
+      }
     ]
   },
   "source_links": [

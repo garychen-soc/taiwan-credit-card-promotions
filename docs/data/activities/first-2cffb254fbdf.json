@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-2cffb254fbdf",
   "bank_id": "first",
   "title": "人氣蔬食名店",
@@ -43,7 +43,22 @@
       "evidence_id": "0915d600c8ee41a09a56207e"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "登錄享最高3%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "c6946df63d3f0d2b485d46e1"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "16家人氣蔬食名店，滿千登錄享3%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "d9160de7065f6e1836f43584"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -75,11 +90,58 @@
         "start": 225,
         "end": 320,
         "quote": "本活動限指定精選蔬食餐廳列示之指定商店交易，且該筆交易於信用卡帳單明細有明確顯示該商店名稱者；位於百貨公司/商場內或透過第三方平台串接之商店交易，若因帳單明細未顯示該商店名稱恕不適用本活動。"
+      },
+      {
+        "id": "c6946df63d3f0d2b485d46e1",
+        "field": "offer_condition",
+        "document_hash": "530c0dd343131fc8921754e95fa2fcb2990268d25318330bf333c848202580aa",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713932586",
+        "start": 33,
+        "end": 45,
+        "quote": "登錄享最高3%刷卡金回饋"
+      },
+      {
+        "id": "d9160de7065f6e1836f43584",
+        "field": "offer_condition",
+        "document_hash": "530c0dd343131fc8921754e95fa2fcb2990268d25318330bf333c848202580aa",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713932586",
+        "start": 46,
+        "end": 68,
+        "quote": "16家人氣蔬食名店，滿千登錄享3%刷卡金回饋"
+      },
+      {
+        "id": "695a7f7a7141c38968e5b69c",
+        "field": "offer_condition",
+        "document_hash": "530c0dd343131fc8921754e95fa2fcb2990268d25318330bf333c848202580aa",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713932586",
+        "start": 476,
+        "end": 530,
+        "quote": "回饋之刷卡金僅限扣抵信用卡之一般消費，不能兌換現金及其他商品；逾期6個月未折抵刷卡消費則本行有權將刷卡金收回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c6946df63d3f0d2b485d46e1"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d9160de7065f6e1836f43584"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "695a7f7a7141c38968e5b69c"
+      }
     ]
   },
   "source_links": [

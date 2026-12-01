@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-590ab49326ef",
   "bank_id": "first",
   "title": "coupang酷澎｜單筆分期滿10,000元，回饋2%（上限1,500元）",
@@ -515,9 +515,86 @@
         "start": 416,
         "end": 689,
         "quote": "本活動之交易金額係正附卡合併計算，限正卡持卡人登錄參加。各筆符合回饋資格之交易金額再乘以現金回饋比例，現金回饋係計算至新臺幣元為止，小數點第一位無條件捨去後，再加總各筆回饋金額。若為分期付款交易，以該筆分期付款交易之授權總金額計算。限量刷卡金贈送，以成功登錄先後順序為準，如額滿關閉登錄功能。一銀統一於每月活動結束後45天內前回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金。逾期6個月未折抵刷卡消費則本行有權將刷卡金收回。若於獲得本行回饋之刷卡金後辦理退貨退款，本行得不需通知逕行取消持卡人之回饋資格，並於信用卡帳單扣除已回饋之刷卡金。"
+      },
+      {
+        "id": "3c53750f6738d850481af7c2",
+        "field": "offer_condition",
+        "document_hash": "81dc229ad3ec3337bff5cb2564ca9fe48dd0a23d527af1326446a3a322537f14",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699647731",
+        "start": 10,
+        "end": 14,
+        "quote": "活動對象"
+      },
+      {
+        "id": "8bf6c7ff850d0d0b48c64efc",
+        "field": "offer_condition",
+        "document_hash": "81dc229ad3ec3337bff5cb2564ca9fe48dd0a23d527af1326446a3a322537f14",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699647731",
+        "start": 15,
+        "end": 36,
+        "quote": "適用信用卡持卡人(排除公司卡與簽帳金融卡)"
+      },
+      {
+        "id": "2e075096d312545ecfea54a5",
+        "field": "offer_condition",
+        "document_hash": "81dc229ad3ec3337bff5cb2564ca9fe48dd0a23d527af1326446a3a322537f14",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699647731",
+        "start": 244,
+        "end": 274,
+        "quote": "各門檻擇優回饋乙次，正附卡合併計算，每戶最高回饋6,666元"
+      },
+      {
+        "id": "4af0e7c9f492ab1da26d66fe",
+        "field": "offer_condition",
+        "document_hash": "81dc229ad3ec3337bff5cb2564ca9fe48dd0a23d527af1326446a3a322537f14",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699647731",
+        "start": 562,
+        "end": 607,
+        "quote": "一銀統一於每月活動結束後45天內前回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
+      },
+      {
+        "id": "3f243db2c42f379dcafbb174",
+        "field": "offer_condition",
+        "document_hash": "81dc229ad3ec3337bff5cb2564ca9fe48dd0a23d527af1326446a3a322537f14",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699647731",
+        "start": 632,
+        "end": 688,
+        "quote": "若於獲得本行回饋之刷卡金後辦理退貨退款，本行得不需通知逕行取消持卡人之回饋資格，並於信用卡帳單扣除已回饋之刷卡金"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3c53750f6738d850481af7c2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8bf6c7ff850d0d0b48c64efc"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "2e075096d312545ecfea54a5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4af0e7c9f492ab1da26d66fe"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3f243db2c42f379dcafbb174"
+      }
+    ]
   },
   "source_links": [
     {

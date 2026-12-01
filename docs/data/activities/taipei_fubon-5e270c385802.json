@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-5e270c385802",
   "bank_id": "taipei_fubon",
   "title": "日本上新電機 最高享18%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2025-12-01",
+      "end": "2027-10-31",
+      "verification": "supported",
+      "evidence_id": "e7becf8ea3878942c0f6de23"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2025-12-01",
+      "end": "2027-10-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "e7becf8ea3878942c0f6de23",
+        "field": "spend_period",
+        "document_hash": "cc08e9d3f542815072609afc8cb3e2e4fe36972fd9d80f774bb2d926f4413d47",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000205",
+        "start": 99,
+        "end": 120,
+        "quote": "2025/12/01~2027/10/31"
+      },
+      {
         "id": "4c62c552e753cc12293ddfc1",
         "field": "eligibility",
         "document_hash": "cc08e9d3f542815072609afc8cb3e2e4fe36972fd9d80f774bb2d926f4413d47",
@@ -67,10 +76,42 @@
         "start": 584,
         "end": 623,
         "quote": "優惠辦法或不適用商品請依各品牌規定辦理，活動商家保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "c91d4e584b02220ec4d4d434",
+        "field": "offer_condition",
+        "document_hash": "cc08e9d3f542815072609afc8cb3e2e4fe36972fd9d80f774bb2d926f4413d47",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000205",
+        "start": 121,
+        "end": 202,
+        "quote": "【活動內容】活動期間到上新電器大阪/京都/神戶指定分店，刷富邦信用卡結帳同時出示優惠券(手機畫面或列印出)享，最高8%指定商品優惠，及事後退稅(需出示非日本護照)"
+      },
+      {
+        "id": "62911ae63342891b1023a764",
+        "field": "offer_condition",
+        "document_hash": "cc08e9d3f542815072609afc8cb3e2e4fe36972fd9d80f774bb2d926f4413d47",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000205",
+        "start": 383,
+        "end": 423,
+        "quote": "優惠僅限各品牌指定門市使用，本優惠不可與店內其他優惠併用，詳細以現場店員公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c91d4e584b02220ec4d4d434"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "62911ae63342891b1023a764"
+      }
     ]
   },
   "source_links": [],

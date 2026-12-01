@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-be862f6fb5d5",
   "bank_id": "first",
   "title": "咖哩樹",
@@ -91,10 +91,57 @@
         "start": 37,
         "end": 68,
         "quote": "於咖哩樹單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "8d9ab3eb312127419b49d035",
+        "field": "offer_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 37,
+        "end": 68,
+        "quote": "於咖哩樹單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "0610218c133807cc780942d8",
+        "field": "offer_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 70,
+        "end": 107,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "c64ac9561d92b7e0a93da9ff",
+        "field": "offer_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 222,
+        "end": 280,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8d9ab3eb312127419b49d035"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0610218c133807cc780942d8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c64ac9561d92b7e0a93da9ff"
+      }
     ]
   },
   "source_links": [],

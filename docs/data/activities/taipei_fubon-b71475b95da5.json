@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-b71475b95da5",
   "bank_id": "taipei_fubon",
   "title": "養鍋石頭涮涮鍋",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "15fa212c414b1820eda20cc2"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "15fa212c414b1820eda20cc2",
+        "field": "spend_period",
+        "document_hash": "eb4de40aaf0b452f3c0f1546c717b86e93049ded59c1af73b738af8afdd54342",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000165",
+        "start": 79,
+        "end": 100,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
         "id": "b19954c4dad5ad7b6c207ce8",
         "field": "eligibility",
         "document_hash": "eb4de40aaf0b452f3c0f1546c717b86e93049ded59c1af73b738af8afdd54342",
@@ -67,10 +76,57 @@
         "start": 290,
         "end": 369,
         "quote": "需使用富邦信用卡消費結帳方得享有本優惠。不得與其他優惠合併使用。需另加原價10%服務費。優惠不得折抵現金或退款。特殊節日不適用，相關不適用日期依店家公告為主。"
+      },
+      {
+        "id": "3ae84b9fe7578dbb3b076d96",
+        "field": "offer_condition",
+        "document_hash": "eb4de40aaf0b452f3c0f1546c717b86e93049ded59c1af73b738af8afdd54342",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000165",
+        "start": 148,
+        "end": 165,
+        "quote": "1.週一、二、三、五，享95折優惠"
+      },
+      {
+        "id": "4843035d7acfe185171679c0",
+        "field": "offer_condition",
+        "document_hash": "eb4de40aaf0b452f3c0f1546c717b86e93049ded59c1af73b738af8afdd54342",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000165",
+        "start": 166,
+        "end": 175,
+        "quote": "2.週四享9折優惠"
+      },
+      {
+        "id": "ca9e1f192961fbf3dd1d7b11",
+        "field": "offer_condition",
+        "document_hash": "eb4de40aaf0b452f3c0f1546c717b86e93049ded59c1af73b738af8afdd54342",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000165",
+        "start": 290,
+        "end": 309,
+        "quote": "需使用富邦信用卡消費結帳方得享有本優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3ae84b9fe7578dbb3b076d96"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4843035d7acfe185171679c0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ca9e1f192961fbf3dd1d7b11"
+      }
     ]
   },
   "source_links": [],

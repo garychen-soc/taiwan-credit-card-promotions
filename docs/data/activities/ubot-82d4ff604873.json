@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-82d4ff604873",
   "bank_id": "ubot",
   "title": "Trip.com",
@@ -77,10 +77,42 @@
         "start": 79,
         "end": 83,
         "quote": "活動對象"
+      },
+      {
+        "id": "8f3021d35acdb27c23b9f6af",
+        "field": "offer_condition",
+        "document_hash": "48e682fd6141d7ae7190b785763eb9dc812b39edc7ba07800ac7f06c0289e779",
+        "url": "https://activity.ubot.com.tw/aws_act/2025/2025visa_offers/tripcom07/index.htm",
+        "start": 79,
+        "end": 83,
+        "quote": "活動對象"
+      },
+      {
+        "id": "3750ab1b9e6655ef57c82a72",
+        "field": "offer_condition",
+        "document_hash": "48e682fd6141d7ae7190b785763eb9dc812b39edc7ba07800ac7f06c0289e779",
+        "url": "https://activity.ubot.com.tw/aws_act/2025/2025visa_offers/tripcom07/index.htm",
+        "start": 102,
+        "end": 170,
+        "quote": "活動期間於Visa x Trip.com專屬網頁使用聯邦Visa卡結帳並輸入優惠代碼，訂購飯店可享最高8% 折扣、機票可享最高3% 折扣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8f3021d35acdb27c23b9f6af"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3750ab1b9e6655ef57c82a72"
+      }
     ]
   },
   "source_links": [],

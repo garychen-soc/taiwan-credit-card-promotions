@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-6cedcb51826e",
   "bank_id": "esun",
   "title": "享得道Hotel",
@@ -76,10 +76,42 @@
         "start": 1570,
         "end": 1633,
         "quote": "優惠不適用時間：特殊節慶及例假日不適用本優惠，另平、假日之定義、相關使用條件 / 限制需提前洽詢店家並以其公告或現場說明為準。"
+      },
+      {
+        "id": "c041018a20eba76362ceb6b4",
+        "field": "offer_condition",
+        "document_hash": "0eabed645c07279af71e92b40561b67a66bd9830a1414272bc92de88ea479ec4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3298",
+        "start": 1384,
+        "end": 1414,
+        "quote": "「沐青」平日 (週一至週五) 享95折優惠 (不含寄賣商品)"
+      },
+      {
+        "id": "25c098cd10887363100fae7b",
+        "field": "offer_condition",
+        "document_hash": "0eabed645c07279af71e92b40561b67a66bd9830a1414272bc92de88ea479ec4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3298",
+        "start": 1495,
+        "end": 1528,
+        "quote": "持卡人須提前訂房，訂房時告知使用信用卡優惠，並刷卡支付全額始得享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "c041018a20eba76362ceb6b4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "25c098cd10887363100fae7b"
+      }
     ]
   },
   "source_links": [

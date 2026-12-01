@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-16bd99df571a",
   "bank_id": "sinopac",
   "title": "有機商品",
@@ -53,7 +53,15 @@
       "evidence_id": "615efdee7f0851b1ae6527f3"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "二、活動內容：活動期間，於以下精選綠色飲食商店之實體門市或網路商店，刷永豐信用卡，單筆消費滿2,000元享100元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "e330c7752a8bce4b849c8b4b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -122,10 +130,107 @@
         "start": 227,
         "end": 315,
         "quote": "四、「GREEN & SAFE」加碼活動：「GREEN & SAFE」真食物專賣店、官網、客服訂購專線單筆消費滿2,000元現折100元(此加碼活動含信用卡及簽帳Debit卡)"
+      },
+      {
+        "id": "e330c7752a8bce4b849c8b4b",
+        "field": "offer_condition",
+        "document_hash": "83ffe3af6f10c3de1976ef7cc6f6da2afc84c652b9a8e9b111280807aaa298ec",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 96,
+        "end": 156,
+        "quote": "二、活動內容：活動期間，於以下精選綠色飲食商店之實體門市或網路商店，刷永豐信用卡，單筆消費滿2,000元享100元刷卡金"
+      },
+      {
+        "id": "2c149720e22a426b9db80d1c",
+        "field": "offer_condition",
+        "document_hash": "83ffe3af6f10c3de1976ef7cc6f6da2afc84c652b9a8e9b111280807aaa298ec",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 157,
+        "end": 189,
+        "quote": "(登錄限量12,000名，每戶每月限回饋一次，本活動僅限信用卡)"
+      },
+      {
+        "id": "ea15fab820f9806c9f80e29f",
+        "field": "offer_condition",
+        "document_hash": "83ffe3af6f10c3de1976ef7cc6f6da2afc84c652b9a8e9b111280807aaa298ec",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 227,
+        "end": 315,
+        "quote": "四、「GREEN & SAFE」加碼活動：「GREEN & SAFE」真食物專賣店、官網、客服訂購專線單筆消費滿2,000元現折100元(此加碼活動含信用卡及簽帳Debit卡)"
+      },
+      {
+        "id": "605126821129d8c008ae3bce",
+        "field": "offer_condition",
+        "document_hash": "83ffe3af6f10c3de1976ef7cc6f6da2afc84c652b9a8e9b111280807aaa298ec",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 357,
+        "end": 412,
+        "quote": "使用此加碼活動且欲參加本活動100元刷卡金時，實際消費金額應滿2,100元現折100元後為2,000元方可參加"
+      },
+      {
+        "id": "188041209c8ad68e35f1d9bc",
+        "field": "offer_condition",
+        "document_hash": "83ffe3af6f10c3de1976ef7cc6f6da2afc84c652b9a8e9b111280807aaa298ec",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 740,
+        "end": 910,
+        "quote": "本優惠活動回饋限適用活動列示特選通路之商店交易，且該筆消費於信用卡帳單明細有明確顯示該商店名稱，位於百貨公司或商場內商店交易若因帳單明細未顯示該商店名稱恕不適用本優惠活動，又如透過綁定其他型態支付工具(包含但不限於：LINE Pay、街口支付、Pi錢包、歐付寶、悠遊付、OPEN錢包等)消費交易，若因帳單明細未顯示該商店名稱亦恕不適用本活動"
+      },
+      {
+        "id": "48571bef7206ec7f569d1263",
+        "field": "offer_condition",
+        "document_hash": "83ffe3af6f10c3de1976ef7cc6f6da2afc84c652b9a8e9b111280807aaa298ec",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 1033,
+        "end": 1088,
+        "quote": "本活動贈送之「刷卡金」僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現，亦不得要求替換為其他物品或任何其他費用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "e330c7752a8bce4b849c8b4b"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "2c149720e22a426b9db80d1c"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ea15fab820f9806c9f80e29f"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "605126821129d8c008ae3bce"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "188041209c8ad68e35f1d9bc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "48571bef7206ec7f569d1263"
+      }
     ]
   },
   "source_links": [

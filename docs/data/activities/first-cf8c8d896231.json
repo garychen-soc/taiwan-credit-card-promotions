@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-cf8c8d896231",
   "bank_id": "first",
   "title": "薪福好康多",
@@ -36,7 +36,36 @@
       "evidence_id": "5cbc0200152192e95d90f0a4"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "最高可獲得600元刷卡金！",
+        "unit": "TWD",
+        "evidence_id": "c5ec1888019d14101edc0b90"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "於活動期間申辦第一銀行信用卡正卡，核卡後6個月(180天)內，凡當月帳單新增一筆一般消費1,000元以上者，次月即享100元刷卡金回饋(歸戶計算)，每月最高回饋100元，活動期間每戶最高可獲得600元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "241fabcf690c419f98e6ea16"
+      },
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "於活動期間申辦第一銀行信用卡正卡，核卡後6個月(180天)內，凡當月帳單新增一筆一般消費1,000元以上者，次月即享100元刷卡金回饋(歸戶計算)，每月最高回饋100元，活動期間每戶最高可獲得600元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "241fabcf690c419f98e6ea16"
+      },
+      {
+        "kind": "amount",
+        "value": 1100,
+        "conditions": "薪轉新戶最高可獲得1,100元刷卡金！",
+        "unit": "TWD",
+        "evidence_id": "d0a13b37a8773ea5e91221a8"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -91,10 +120,118 @@
         "start": 381,
         "end": 404,
         "quote": "正附卡消費合併計算，本活動每戶回饋上限600元"
+      },
+      {
+        "id": "c5ec1888019d14101edc0b90",
+        "field": "offer_condition",
+        "document_hash": "522b0d24f0149444cadfa650c3ec331a6af1b501a17be3213ac2c4b7a52f8c35",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708118791",
+        "start": 31,
+        "end": 44,
+        "quote": "最高可獲得600元刷卡金！"
+      },
+      {
+        "id": "241fabcf690c419f98e6ea16",
+        "field": "offer_condition",
+        "document_hash": "522b0d24f0149444cadfa650c3ec331a6af1b501a17be3213ac2c4b7a52f8c35",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708118791",
+        "start": 45,
+        "end": 148,
+        "quote": "於活動期間申辦第一銀行信用卡正卡，核卡後6個月(180天)內，凡當月帳單新增一筆一般消費1,000元以上者，次月即享100元刷卡金回饋(歸戶計算)，每月最高回饋100元，活動期間每戶最高可獲得600元刷卡金"
+      },
+      {
+        "id": "d0a13b37a8773ea5e91221a8",
+        "field": "offer_condition",
+        "document_hash": "522b0d24f0149444cadfa650c3ec331a6af1b501a17be3213ac2c4b7a52f8c35",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708118791",
+        "start": 157,
+        "end": 176,
+        "quote": "薪轉新戶最高可獲得1,100元刷卡金！"
+      },
+      {
+        "id": "d96f981efb295d06f16c2cfd",
+        "field": "offer_condition",
+        "document_hash": "522b0d24f0149444cadfa650c3ec331a6af1b501a17be3213ac2c4b7a52f8c35",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708118791",
+        "start": 227,
+        "end": 264,
+        "quote": "攻略：薪福好康多最高600元 + 指定卡別首刷禮500元 = 1,100元"
+      },
+      {
+        "id": "251877f6254b04898e431a2d",
+        "field": "offer_condition",
+        "document_hash": "522b0d24f0149444cadfa650c3ec331a6af1b501a17be3213ac2c4b7a52f8c35",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708118791",
+        "start": 265,
+        "end": 334,
+        "quote": "信用卡新戶定義：為核卡日前一年內未曾持有第一銀行任一信用卡正卡者(不含公司卡、VISA金融卡、悠遊Debit卡、iLEO VISA金融卡)"
+      },
+      {
+        "id": "03e74e5290daf9406edfc621",
+        "field": "offer_condition",
+        "document_hash": "522b0d24f0149444cadfa650c3ec331a6af1b501a17be3213ac2c4b7a52f8c35",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708118791",
+        "start": 381,
+        "end": 404,
+        "quote": "正附卡消費合併計算，本活動每戶回饋上限600元"
+      },
+      {
+        "id": "f45b8f06974dc457d7b36e7f",
+        "field": "offer_condition",
+        "document_hash": "522b0d24f0149444cadfa650c3ec331a6af1b501a17be3213ac2c4b7a52f8c35",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708118791",
+        "start": 406,
+        "end": 490,
+        "quote": "刷卡金將於符合回饋資格後之次月底前入帳至正卡人信用卡帳戶(回饋資格計算週期為每月1日至月底)；刷卡金僅適用折抵刷卡消費，不適用溢繳款範圍及兌換現金、其他商品或轉讓予他人"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c5ec1888019d14101edc0b90"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "241fabcf690c419f98e6ea16"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d0a13b37a8773ea5e91221a8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d96f981efb295d06f16c2cfd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "251877f6254b04898e431a2d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "03e74e5290daf9406edfc621"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f45b8f06974dc457d7b36e7f"
+      }
     ]
   },
   "source_links": [],

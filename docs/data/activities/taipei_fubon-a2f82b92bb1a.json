@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-a2f82b92bb1a",
   "bank_id": "taipei_fubon",
   "title": "LAOX電器最高享18%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "5dbcf185d7bb9b39172538b1"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "5dbcf185d7bb9b39172538b1",
+        "field": "spend_period",
+        "document_hash": "b1645ba2456889e2e0f83fd45eb6e18f45ad99dcdcf940c2e2bd88d10f9aaa32",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000204",
+        "start": 98,
+        "end": 119,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
         "id": "b2d467d2176e797baeda1ed3",
         "field": "eligibility",
         "document_hash": "b1645ba2456889e2e0f83fd45eb6e18f45ad99dcdcf940c2e2bd88d10f9aaa32",
@@ -67,10 +76,42 @@
         "start": 616,
         "end": 655,
         "quote": "優惠辦法或不適用商品請依各品牌規定辦理，活動商家保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "1110ab400b6af5b1bdce94be",
+        "field": "offer_condition",
+        "document_hash": "b1645ba2456889e2e0f83fd45eb6e18f45ad99dcdcf940c2e2bd88d10f9aaa32",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000204",
+        "start": 120,
+        "end": 207,
+        "quote": "【活動內容】活動期間到LAOX東京/北海道/大阪指定6家分店，刷富邦信用卡結帳同時出示優惠券(手機畫面或列印出)，享最高8%指定商品優惠，及10%現場退稅(需出示非日本護照)"
+      },
+      {
+        "id": "3e2465723a7efc44ddd9c7ef",
+        "field": "offer_condition",
+        "document_hash": "b1645ba2456889e2e0f83fd45eb6e18f45ad99dcdcf940c2e2bd88d10f9aaa32",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000204",
+        "start": 413,
+        "end": 453,
+        "quote": "優惠僅限各品牌指定門市使用，本優惠不可與店內其他優惠併用，詳細以現場店員公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1110ab400b6af5b1bdce94be"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3e2465723a7efc44ddd9c7ef"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-d3c69de04e21",
   "bank_id": "taishin",
   "title": "🎄聖誕/新春限定63折套餐",
@@ -108,10 +108,57 @@
         "start": 274,
         "end": 331,
         "quote": "＊本優惠不適用外送、優惠不得併用、亦不適用於新竹湖口餐廳／台北復興南餐廳，限正餐時段(10:30AM起供應)使用。"
+      },
+      {
+        "id": "b9ba63cb2494d0d9ae9a7648",
+        "field": "offer_condition",
+        "document_hash": "2fce06e10c768fb44b3ab9db608d4799207624387f512a95ffb5eef092c1cc22",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260624164446289",
+        "start": 39,
+        "end": 55,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "1d31392a71ef1cf12685e00f",
+        "field": "offer_condition",
+        "document_hash": "2fce06e10c768fb44b3ab9db608d4799207624387f512a95ffb5eef092c1cc22",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260624164446289",
+        "start": 56,
+        "end": 96,
+        "quote": "於肯德基刷台新卡消費，輸入指定優惠代碼，享「聖誕/新春繽紛享樂餐」～天天63折！"
+      },
+      {
+        "id": "5242a2bc0ad5368c41428043",
+        "field": "offer_condition",
+        "document_hash": "2fce06e10c768fb44b3ab9db608d4799207624387f512a95ffb5eef092c1cc22",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260624164446289",
+        "start": 225,
+        "end": 272,
+        "quote": "＊本優惠可於 肯德基官網＞優惠券專區 輸入優惠代碼/至門市點餐告知代碼，並刷台新卡結帳即享優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b9ba63cb2494d0d9ae9a7648"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "1d31392a71ef1cf12685e00f"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5242a2bc0ad5368c41428043"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-c9e3db1ced9f",
   "bank_id": "scsb",
   "title": "【綁定全支付】 首綁滿額送50全點，筆筆消費最高5%全點回饋",
@@ -95,10 +95,57 @@
         "start": 333,
         "end": 396,
         "quote": "1.本活動需以指定支付綁定上海商銀（下稱本行）個人信用卡（下稱本行信用卡）；法人卡、公司商務卡、悠遊Debit卡不適用本活動。"
+      },
+      {
+        "id": "0dd60eb35280b98c1a2f457a",
+        "field": "offer_condition",
+        "document_hash": "97f805874deb5340ed1ac4928148beb27a1fd1c836b698fd939358aec61a7bd1",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+        "start": 118,
+        "end": 161,
+        "quote": "以上海商銀信用卡首次綁定全支付，享活動期間不限通路，單筆消費滿NT$299元贈50全點"
+      },
+      {
+        "id": "fcbabec25250bbd2faac91cb",
+        "field": "offer_condition",
+        "document_hash": "97f805874deb5340ed1ac4928148beb27a1fd1c836b698fd939358aec61a7bd1",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+        "start": 333,
+        "end": 395,
+        "quote": "1.本活動需以指定支付綁定上海商銀（下稱本行）個人信用卡（下稱本行信用卡）；法人卡、公司商務卡、悠遊Debit卡不適用本活動"
+      },
+      {
+        "id": "791c57aa8cce9577155aacae",
+        "field": "offer_condition",
+        "document_hash": "97f805874deb5340ed1ac4928148beb27a1fd1c836b698fd939358aec61a7bd1",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+        "start": 397,
+        "end": 504,
+        "quote": "2.除本行另行公告外，以「全支付」綁定本行信用卡之所有消費交易，均不列入本行一般消費回饋（含紅利點數/現金回饋/小小兵分期卡項目），一般消費定義悉依本行官網公告之「紅利點數/現金回饋/小小兵分期卡消費排除項目」為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0dd60eb35280b98c1a2f457a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fcbabec25250bbd2faac91cb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "791c57aa8cce9577155aacae"
+      }
     ]
   },
   "source_links": [],

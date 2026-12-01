@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-bccc43b6167a",
   "bank_id": "taishin",
   "title": "日系品牌線上購物，最高領100元優惠券",
@@ -64,10 +64,27 @@
         "start": 22,
         "end": 46,
         "quote": "活動期間：2026/1/1~2026/12/31"
+      },
+      {
+        "id": "6f836825abe7e16b5e2fde15",
+        "field": "offer_condition",
+        "document_hash": "1c8bc8d99a4d17e9d940064e8c3e1a8b1ab02e358c93c27dd065045e8a40d921",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 47,
+        "end": 137,
+        "quote": "刷台新 JCB 卡單筆消費滿 NT$2,000（含）以上，於次月10–15日至該品牌購物網活動專屬頁完成登記，即可於當月底獲得該品牌購物網 NT$100 優惠券（每人每月限得一次）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "6f836825abe7e16b5e2fde15"
+      }
     ]
   },
   "source_links": [

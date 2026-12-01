@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c59bb734467b",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "就饗鐵板燒享獨家贈菜，台新Richart卡再享最高6.3%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-c59bb734467b",
     "campaign_id": "taishin-7ca07c0aedd2",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "就饗鐵板燒享獨家贈菜，台新Richart卡再享最高6.3%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
@@ -47,7 +47,15 @@
       "evidence_id": "6815f738d05113e9c7d9ddbb"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.3,
+        "conditions": "就饗鐵板燒用餐刷台新卡💳️天天享最高6.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "909702c8d0ef5fbe7fc56f53"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -64,10 +72,47 @@
         "start": 0,
         "end": 26,
         "quote": "活動期間\n2026-12-01~2027-03-31"
+      },
+      {
+        "id": "909702c8d0ef5fbe7fc56f53",
+        "field": "offer_condition",
+        "document_hash": "9b1c30ba38caf4839b27eb728f5954810bc5c46523baea6b060b6ad742576541",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+        "start": 32,
+        "end": 57,
+        "quote": "就饗鐵板燒用餐刷台新卡💳️天天享最高6.3%回饋！"
+      },
+      {
+        "id": "901849bd53547b9daa4f4548",
+        "field": "offer_condition",
+        "document_hash": "9b1c30ba38caf4839b27eb728f5954810bc5c46523baea6b060b6ad742576541",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+        "start": 133,
+        "end": 174,
+        "quote": "3. 台新Richart卡「好饗刷」，再享最高3.3%台新Point(信用卡)回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "就饗鐵板燒享獨家贈菜，台新Richart卡再享最高6.3%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+      "content_hash": "80c269702a25936050d4f9f471b0f5c80f725dff9f52ee3f053ebc325d616e7b"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "909702c8d0ef5fbe7fc56f53"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "901849bd53547b9daa4f4548"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-f9df4a54b8bb",
   "bank_id": "esun",
   "title": "指定卡片推薦活動",
@@ -64,10 +64,57 @@
         "start": 11,
         "end": 34,
         "quote": "活動期間：2026/9/1~2027/2/28"
+      },
+      {
+        "id": "4aa0a5f64b4de94f64e96334",
+        "field": "offer_condition",
+        "document_hash": "481de7c40b9214a70b80a24837a02bca7255a7eecd31902657444b44efd00bdd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0020",
+        "start": 0,
+        "end": 10,
+        "quote": "【指定卡片推薦活動】"
+      },
+      {
+        "id": "dcf69a2e14541f683981c41a",
+        "field": "offer_condition",
+        "document_hash": "481de7c40b9214a70b80a24837a02bca7255a7eecd31902657444b44efd00bdd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0020",
+        "start": 35,
+        "end": 68,
+        "quote": "網路門市刷玉山U Bear信用卡，最高享3%現金回饋 (活動詳情)"
+      },
+      {
+        "id": "8dd5e0983d0bd2fe27988b77",
+        "field": "offer_condition",
+        "document_hash": "481de7c40b9214a70b80a24837a02bca7255a7eecd31902657444b44efd00bdd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0020",
+        "start": 70,
+        "end": 100,
+        "quote": "刷玉山Pi拍錢包信用卡消費，最高享3% P幣回饋(活動詳情)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4aa0a5f64b4de94f64e96334"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dcf69a2e14541f683981c41a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8dd5e0983d0bd2fe27988b77"
+      }
     ]
   },
   "source_links": [

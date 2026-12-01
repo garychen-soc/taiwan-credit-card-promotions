@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-92ad2bed2922",
   "bank_id": "ubot",
   "title": "活動期間使用全支付綁定聯邦信用卡消費",
@@ -54,10 +54,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "5f9feb05674c64c473ac8840",
+        "field": "offer_condition",
+        "document_hash": "d56d9e1fab7c28cb6f4038dcc93537e36769c27b961dd7eec85e5f3e4c61ac21",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607pxpayplus/index.htm",
+        "start": 0,
+        "end": 18,
+        "quote": "活動期間使用全支付綁定聯邦信用卡消費"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5f9feb05674c64c473ac8840"
+      }
     ]
   },
   "source_links": [],

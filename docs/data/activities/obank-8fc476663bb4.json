@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "obank-8fc476663bb4",
   "bank_id": "obank",
   "title": "王道財富無限卡 國內精選住宿、美食、高鐵禮遇",
@@ -24,7 +24,14 @@
       "url": "https://www.o-bank.com/retail/event/event-announce/2026031605",
       "text_hash": "050e3be32cfec253a1a16ceec4e2cf998b3510a25d553eaf2311a34104dae58e",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026031605",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026031605",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "f0530c5c9de7021fac0efacdfc008dacdf5eb5e6c0f2980ceab45b27303e3bd6",
+        "fetched_at": "2026-11-30T16:35:17.578914+00:00"
+      },
       "listing": {},
       "extraction": {},
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
@@ -68,15 +75,52 @@
         "start": 0,
         "end": 134,
         "quote": "活動期間：2026/01/01~2026/12/31 活動對象：王道財富無限卡持卡人 活動內容： 國內精選飯店住宿禮遇 享平日入住優惠價 頂級饗宴 享平日兩人同行一人免費 高鐵假期(高鐵+住宿)最低7折 高鐵自由配(高鐵+接送)最低８折 再享一趟免費接送 活動詳情>>"
+      },
+      {
+        "id": "adad99ba8bdfaacf1e66b8a4",
+        "field": "offer_condition",
+        "document_hash": "050e3be32cfec253a1a16ceec4e2cf998b3510a25d553eaf2311a34104dae58e",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026031605",
+        "start": 0,
+        "end": 134,
+        "quote": "活動期間：2026/01/01~2026/12/31 活動對象：王道財富無限卡持卡人 活動內容： 國內精選飯店住宿禮遇 享平日入住優惠價 頂級饗宴 享平日兩人同行一人免費 高鐵假期(高鐵+住宿)最低7折 高鐵自由配(高鐵+接送)最低８折 再享一趟免費接送 活動詳情>>"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "王道財富無限卡 國內精選住宿、美食、高鐵禮遇",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026031605",
+      "content_hash": "f0530c5c9de7021fac0efacdfc008dacdf5eb5e6c0f2980ceab45b27303e3bd6"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "adad99ba8bdfaacf1e66b8a4"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "王道財富無限卡 國內精選住宿、美食、高鐵禮遇",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026031605",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026031605",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "f0530c5c9de7021fac0efacdfc008dacdf5eb5e6c0f2980ceab45b27303e3bd6",
+    "fetched_at": "2026-11-30T16:35:17.578914+00:00"
+  },
   "source_listing": {},
   "source_extraction": {},
   "source_aliases": [],

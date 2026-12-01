@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-5d4987369358",
   "bank_id": "yuanta",
   "title": "綁定 Apple Pay 筆筆20%回饋，最高享200元刷卡金",
@@ -105,7 +105,64 @@
         "calendar_uid": "0bf67182131d8a8415f45342@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "綁定 Apple Pay 筆筆20%回饋，最高享200元刷卡金",
+        "unit": "percent",
+        "evidence_id": "ade30093b963b329c25c0f22"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "綁定 Apple Pay 筆筆20%回饋，最高享200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "ade30093b963b329c25c0f22"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "綁定 Apple Pay 筆筆20%回饋，最高享200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "ade30093b963b329c25c0f22"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "活動期間內持元大銀行發行之Visa / MasterCard信用卡綁定 Apple Pay ，並於指定登錄期限內完成官網登錄，每筆一般消費之交易可享20%刷卡金回饋，每戶活動期間回饋上限200元刷卡金",
+        "unit": "percent",
+        "evidence_id": "0cbbf31e7e1351e5054604e9"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "活動期間內持元大銀行發行之Visa / MasterCard信用卡綁定 Apple Pay ，並於指定登錄期限內完成官網登錄，每筆一般消費之交易可享20%刷卡金回饋，每戶活動期間回饋上限200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "0cbbf31e7e1351e5054604e9"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "*本活動不限信用卡新/舊戶、正/附卡，每戶（正、附卡併計）活動期間回饋上限200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "5bd416a3d8dc176f06b659b4"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "1. 活動期間為2026/8/18–2026/12/31，參加人於本活動期間以元大銀行發行之任一Visa/Mastercard信用卡首次綁定Apple Pay，並於指定登錄期限內完成官網登錄，每筆一般消費之交易可享20%刷卡金回饋，正附卡交易合併計算，每戶活動期間回饋上限200元刷卡金",
+        "unit": "percent",
+        "evidence_id": "c87b3792d36ad2ffc25a7f3d"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "1. 活動期間為2026/8/18–2026/12/31，參加人於本活動期間以元大銀行發行之任一Visa/Mastercard信用卡首次綁定Apple Pay，並於指定登錄期限內完成官網登錄，每筆一般消費之交易可享20%刷卡金回饋，正附卡交易合併計算，每戶活動期間回饋上限200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "c87b3792d36ad2ffc25a7f3d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-08-18",
@@ -178,10 +235,124 @@
         "start": 102,
         "end": 202,
         "quote": "活動期間內持元大銀行發行之Visa / MasterCard信用卡綁定 Apple Pay ，並於指定登錄期限內完成官網登錄，每筆一般消費之交易可享20%刷卡金回饋，每戶活動期間回饋上限200元刷卡金"
+      },
+      {
+        "id": "ade30093b963b329c25c0f22",
+        "field": "offer_condition",
+        "document_hash": "e96fc471560ac7a761a35b31452ee053abda9e8be9c95ea69060cbe9335a81dd",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
+        "start": 0,
+        "end": 31,
+        "quote": "綁定 Apple Pay 筆筆20%回饋，最高享200元刷卡金"
+      },
+      {
+        "id": "0cbbf31e7e1351e5054604e9",
+        "field": "offer_condition",
+        "document_hash": "e96fc471560ac7a761a35b31452ee053abda9e8be9c95ea69060cbe9335a81dd",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
+        "start": 102,
+        "end": 202,
+        "quote": "活動期間內持元大銀行發行之Visa / MasterCard信用卡綁定 Apple Pay ，並於指定登錄期限內完成官網登錄，每筆一般消費之交易可享20%刷卡金回饋，每戶活動期間回饋上限200元刷卡金"
+      },
+      {
+        "id": "5bd416a3d8dc176f06b659b4",
+        "field": "offer_condition",
+        "document_hash": "e96fc471560ac7a761a35b31452ee053abda9e8be9c95ea69060cbe9335a81dd",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
+        "start": 263,
+        "end": 307,
+        "quote": "*本活動不限信用卡新/舊戶、正/附卡，每戶（正、附卡併計）活動期間回饋上限200元刷卡金"
+      },
+      {
+        "id": "c87b3792d36ad2ffc25a7f3d",
+        "field": "offer_condition",
+        "document_hash": "e96fc471560ac7a761a35b31452ee053abda9e8be9c95ea69060cbe9335a81dd",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
+        "start": 364,
+        "end": 507,
+        "quote": "1. 活動期間為2026/8/18–2026/12/31，參加人於本活動期間以元大銀行發行之任一Visa/Mastercard信用卡首次綁定Apple Pay，並於指定登錄期限內完成官網登錄，每筆一般消費之交易可享20%刷卡金回饋，正附卡交易合併計算，每戶活動期間回饋上限200元刷卡金"
+      },
+      {
+        "id": "543d03ed5646ee3683602128",
+        "field": "offer_condition",
+        "document_hash": "e96fc471560ac7a761a35b31452ee053abda9e8be9c95ea69060cbe9335a81dd",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
+        "start": 894,
+        "end": 1090,
+        "quote": "5. 刷卡金預計於2027年2月底前統一回饋至正卡持卡人信用卡帳單，將自動折抵當期帳單之一般消費金額，未折抵完之刷卡金，將會於次期繼續抵扣，恕不得要求轉讓、提領或兌現；回饋之刷卡金倘未於2028/3/31前全額折抵完畢，將於次月信用卡帳單以負項回收未抵用之餘額，持卡人不得要求元大銀行以任何方式補貼、發還、折現或延長刷卡金使用期限，亦不得要求元大銀行轉為現金或以溢繳款等名義退回或變更回饋內容"
+      },
+      {
+        "id": "66a6f3e376b11708e6095810",
+        "field": "offer_condition",
+        "document_hash": "e96fc471560ac7a761a35b31452ee053abda9e8be9c95ea69060cbe9335a81dd",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
+        "start": 1155,
+        "end": 1350,
+        "quote": "6. 本活動係以登錄成功且同時符合活動條件之成功交易為回饋依據，若於回饋時經檢核不符合回饋資格，或持卡人（含正卡持卡人）持有之符合本活動之「元大信用卡」非有效卡、或有遲繳、已遭停用、申請停用、停卡、凍結、掛失不補發、到期不續卡、因簽帳爭議而暫停付款或因其他原因以致須退還消費款項、已解除綁定Apple Pay、或其他違反元大銀行信用卡約定條款及本活動注意事項之情形時，即喪失參與本活動之資格"
+      },
+      {
+        "id": "518917cf2350128f9c893268",
+        "field": "offer_condition",
+        "document_hash": "e96fc471560ac7a761a35b31452ee053abda9e8be9c95ea69060cbe9335a81dd",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09",
+        "start": 1351,
+        "end": 1461,
+        "quote": "元大銀行有權檢視是否涉嫌人為操作、違反元大銀行信用卡約定條款、詐欺、以任何其他不正當的方式進行交易，且元大銀行保有取消贈禮資格之權利，持卡人並同意元大銀行得逕行以持卡人所有之信用卡收取相當於元大銀行已回饋之贈禮等額之金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ade30093b963b329c25c0f22"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "0cbbf31e7e1351e5054604e9"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "5bd416a3d8dc176f06b659b4"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "c87b3792d36ad2ffc25a7f3d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "543d03ed5646ee3683602128"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "66a6f3e376b11708e6095810"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "518917cf2350128f9c893268"
+      }
     ]
   },
   "source_links": [

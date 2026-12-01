@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-982f28f3f63a",
   "bank_id": "taishin",
   "title": "松屋銀座享5%OFF",
@@ -64,10 +64,28 @@
         "start": 13,
         "end": 36,
         "quote": "活動期間：2026/4/1-2027/3/31"
+      },
+      {
+        "id": "07322cb3fa7d2da2f259fefc",
+        "field": "offer_condition",
+        "document_hash": "ecace613c31cf45a544543ab520a6c7ea90719c737c20c0c14348d2977be2409",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 37,
+        "end": 88,
+        "quote": "於松屋銀座出示專屬活動頁面上的折扣券（需帶有條形碼），並使用台新JCB信用卡消費，享受95折的購物優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "07322cb3fa7d2da2f259fefc"
+      }
     ]
   },
   "source_links": [

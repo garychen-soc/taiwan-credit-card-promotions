@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-1665ef291b73",
   "bank_id": "ubot",
   "title": "Klook",
@@ -195,6 +195,33 @@
         "start": 1428,
         "end": 1505,
         "quote": "全站商品96折優惠碼不適用於「美食品嚐」類別，每個Klook帳戶限使用1次，最高折抵金額為新台幣100元，優惠碼須於活動期間內使用完畢，逾期則優惠碼失效。"
+      },
+      {
+        "id": "a3b28b6f725b1c8b2c6920d1",
+        "field": "offer_condition",
+        "document_hash": "54aaa8e80156c846a774a6934682138bbcec0f5e5b7388993ffe19a32d4a47a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607klook/index.htm",
+        "start": 41,
+        "end": 54,
+        "quote": "活動對象：聯邦信用卡持卡人"
+      },
+      {
+        "id": "9b9f11977de47b8afddf13b2",
+        "field": "offer_condition",
+        "document_hash": "54aaa8e80156c846a774a6934682138bbcec0f5e5b7388993ffe19a32d4a47a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607klook/index.htm",
+        "start": 1058,
+        "end": 1164,
+        "quote": "優惠碼限用於Klook台灣地區用戶使用Klook預訂，綁定聯邦銀行信用卡結帳(行動支付、第三方支付、Visa金融卡、商務卡(個人商務卡仍得參加本活動)、採購卡所為之交易恕不適用)，並輸入指定活動優惠碼成功完成付款"
+      },
+      {
+        "id": "eaa511252693488c41fe8aeb",
+        "field": "offer_condition",
+        "document_hash": "54aaa8e80156c846a774a6934682138bbcec0f5e5b7388993ffe19a32d4a47a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607klook/index.htm",
+        "start": 457,
+        "end": 518,
+        "quote": "聯邦銀行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商家提供之商品或服務內容有任何爭議，請逕與各指定通路尋求協助"
       }
     ],
     "issues": [
@@ -202,6 +229,26 @@
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a3b28b6f725b1c8b2c6920d1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9b9f11977de47b8afddf13b2"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "eaa511252693488c41fe8aeb"
+      }
     ]
   },
   "source_links": [

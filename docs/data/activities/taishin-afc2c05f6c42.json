@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-afc2c05f6c42",
   "bank_id": "taishin",
   "title": "【寶雅最高回饋3.3%，天天刷台新Richart卡】",
@@ -48,7 +48,15 @@
       "evidence_id": "f25da0ff600658a54cbd132b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【寶雅最高回饋3.3%，天天刷台新Richart卡】",
+        "unit": "percent",
+        "evidence_id": "e13c4416542c46e99c6d6a1a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -65,10 +73,58 @@
         "start": 29,
         "end": 55,
         "quote": "活動期間：適用2026/7/1-2027/12/31"
+      },
+      {
+        "id": "e13c4416542c46e99c6d6a1a",
+        "field": "offer_condition",
+        "document_hash": "bbb4ab6b2e726109e2ce93d0dd8cf4617a9e97973637956fa78a8f7e9ec38a78",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+        "start": 0,
+        "end": 26,
+        "quote": "【寶雅最高回饋3.3%，天天刷台新Richart卡】"
+      },
+      {
+        "id": "0e3fd1d98e8e34e79a0d5fed",
+        "field": "offer_condition",
+        "document_hash": "bbb4ab6b2e726109e2ce93d0dd8cf4617a9e97973637956fa78a8f7e9ec38a78",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+        "start": 59,
+        "end": 124,
+        "quote": "👉️活動內容：台新Richart卡於寶雅實體門市/寶雅線上買消費，並切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋"
+      },
+      {
+        "id": "6e3becb8db80c23a639f8006",
+        "field": "offer_condition",
+        "document_hash": "bbb4ab6b2e726109e2ce93d0dd8cf4617a9e97973637956fa78a8f7e9ec38a78",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+        "start": 126,
+        "end": 182,
+        "quote": "🔸限使用實體信用卡、Apple Pay、Google錢包或Samsung Pay綁定消費(不含POYA Pay)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e13c4416542c46e99c6d6a1a"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "0e3fd1d98e8e34e79a0d5fed"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6e3becb8db80c23a639f8006"
+      }
     ]
   },
   "source_links": [

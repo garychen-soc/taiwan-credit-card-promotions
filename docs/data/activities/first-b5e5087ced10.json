@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-b5e5087ced10",
   "bank_id": "first",
   "title": "福容大飯店度假絕Pay",
@@ -37,7 +37,22 @@
       "evidence_id": "433c640c61cdca535c2c84ff"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "不限金額享20%回饋",
+        "unit": "percent",
+        "evidence_id": "301192a1377f512b4ab0de60"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "活動期間至活動地點使用「台灣 Pay」(金融卡/帳戶/信用卡) 消費，並以 QR Code 掃碼進行支付，消費不限金額享20%現金回饋(非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付)，於活動期間內每一信用卡/金融卡/帳戶回饋金上限新臺幣1,500元為限",
+        "unit": "percent",
+        "evidence_id": "b57f8a4fdaba39e522ff5e88"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-06-18",
@@ -63,10 +78,59 @@
         "start": 117,
         "end": 253,
         "quote": "活動期間至活動地點使用「台灣 Pay」(金融卡/帳戶/信用卡) 消費，並以 QR Code 掃碼進行支付，消費不限金額享20%現金回饋(非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付)，於活動期間內每一信用卡/金融卡/帳戶回饋金上限新臺幣1,500元為限"
+      },
+      {
+        "id": "301192a1377f512b4ab0de60",
+        "field": "offer_condition",
+        "document_hash": "a39299ad92d6d67d98a9c8b7a3c43ae5c613e3de5a04c3e87c2f20bd3ae01436",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713224488",
+        "start": 38,
+        "end": 48,
+        "quote": "不限金額享20%回饋"
+      },
+      {
+        "id": "b57f8a4fdaba39e522ff5e88",
+        "field": "offer_condition",
+        "document_hash": "a39299ad92d6d67d98a9c8b7a3c43ae5c613e3de5a04c3e87c2f20bd3ae01436",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713224488",
+        "start": 117,
+        "end": 253,
+        "quote": "活動期間至活動地點使用「台灣 Pay」(金融卡/帳戶/信用卡) 消費，並以 QR Code 掃碼進行支付，消費不限金額享20%現金回饋(非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付)，於活動期間內每一信用卡/金融卡/帳戶回饋金上限新臺幣1,500元為限"
+      },
+      {
+        "id": "1873bfb05a09d2282f9ca90c",
+        "field": "offer_condition",
+        "document_hash": "a39299ad92d6d67d98a9c8b7a3c43ae5c613e3de5a04c3e87c2f20bd3ae01436",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713224488",
+        "start": 254,
+        "end": 290,
+        "quote": "本活動回饋總金額上限55萬元整，如達回饋總金額上限，活動即終止且停止回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "301192a1377f512b4ab0de60"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b57f8a4fdaba39e522ff5e88"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "1873bfb05a09d2282f9ca90c"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-1488ce3718f3",
   "bank_id": "taipei_fubon",
   "title": "OPEN錢包消費享10%",
@@ -38,18 +38,40 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "f80b6122752aa920a74383e4"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "統一集團指定通路消費享10%回饋",
+        "unit": "percent",
+        "evidence_id": "2be9762f851e5bb47af33403"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋",
+        "unit": "percent",
+        "evidence_id": "94be16c41ff1a12f928c1109"
+      },
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準",
+        "unit": "points",
+        "evidence_id": "8cbce14fb5c2bea054ccd9c2"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -64,6 +86,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "f80b6122752aa920a74383e4",
+        "field": "spend_period",
+        "document_hash": "0ff97009919e88012799fdcb7fdc5a58427d02708d7c2437da3c65e9f0c189a6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
+        "start": 96,
+        "end": 117,
+        "quote": "2026/07/01~2026/12/31"
+      },
       {
         "id": "16c30755f5bd2d43dac85188",
         "field": "eligibility",
@@ -90,10 +121,91 @@
         "start": 228,
         "end": 317,
         "quote": "每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準"
+      },
+      {
+        "id": "2be9762f851e5bb47af33403",
+        "field": "offer_condition",
+        "document_hash": "0ff97009919e88012799fdcb7fdc5a58427d02708d7c2437da3c65e9f0c189a6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
+        "start": 79,
+        "end": 95,
+        "quote": "統一集團指定通路消費享10%回饋"
+      },
+      {
+        "id": "94be16c41ff1a12f928c1109",
+        "field": "offer_condition",
+        "document_hash": "0ff97009919e88012799fdcb7fdc5a58427d02708d7c2437da3c65e9f0c189a6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
+        "start": 118,
+        "end": 156,
+        "quote": "OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋"
+      },
+      {
+        "id": "8cbce14fb5c2bea054ccd9c2",
+        "field": "offer_condition",
+        "document_hash": "0ff97009919e88012799fdcb7fdc5a58427d02708d7c2437da3c65e9f0c189a6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
+        "start": 188,
+        "end": 317,
+        "quote": "1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準"
+      },
+      {
+        "id": "ef9e1eb8121945eebfd93507",
+        "field": "offer_condition",
+        "document_hash": "0ff97009919e88012799fdcb7fdc5a58427d02708d7c2437da3c65e9f0c189a6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
+        "start": 319,
+        "end": 410,
+        "quote": "2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費"
+      },
+      {
+        "id": "128e6e63130f2fbc57803ded",
+        "field": "offer_condition",
+        "document_hash": "0ff97009919e88012799fdcb7fdc5a58427d02708d7c2437da3c65e9f0c189a6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
+        "start": 412,
+        "end": 473,
+        "quote": "3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2be9762f851e5bb47af33403"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "94be16c41ff1a12f928c1109"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "8cbce14fb5c2bea054ccd9c2"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "ef9e1eb8121945eebfd93507"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "128e6e63130f2fbc57803ded"
+      }
     ]
   },
   "source_links": [],

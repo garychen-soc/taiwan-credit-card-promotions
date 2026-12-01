@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-b5207d373e9a",
   "bank_id": "first",
   "title": "EZTABLE預付餐費最高享20%優惠",
@@ -36,7 +36,15 @@
       "evidence_id": "abc8496558d0c7c1a14f2b30"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 15.0,
+        "conditions": "本活動僅限2026/1/1~2026/12/31透過EZTABLE APP 或網站於「第一銀行指定卡專屬優惠」合作餐廳預訂座位，並使用第一銀行世界卡刷卡消費且線上完成指定付款金額之持卡人，可享最高15%現金現折與結帳金額回饋之優惠，各餐廳優惠/座位限量依餐廳實際公告為主，此優惠僅適用於訂單所購之日期及該餐期使用，不得任意更換日期與餐期",
+        "unit": "percent",
+        "evidence_id": "bc75ee2fbd3244b871523c3e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -53,10 +61,73 @@
         "start": 20,
         "end": 44,
         "quote": "活動期間：2026.1.1~2026.12.31"
+      },
+      {
+        "id": "4c2602f9e6804a13fccc4235",
+        "field": "offer_condition",
+        "document_hash": "fe7f8458364eb83b3c5519bb98ad7d869b0fe1536aca0c7a75134af834ae5957",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690692054",
+        "start": 45,
+        "end": 60,
+        "quote": "GLORY+世界卡享現折15%"
+      },
+      {
+        "id": "bc75ee2fbd3244b871523c3e",
+        "field": "offer_condition",
+        "document_hash": "fe7f8458364eb83b3c5519bb98ad7d869b0fe1536aca0c7a75134af834ae5957",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690692054",
+        "start": 1180,
+        "end": 1348,
+        "quote": "本活動僅限2026/1/1~2026/12/31透過EZTABLE APP 或網站於「第一銀行指定卡專屬優惠」合作餐廳預訂座位，並使用第一銀行世界卡刷卡消費且線上完成指定付款金額之持卡人，可享最高15%現金現折與結帳金額回饋之優惠，各餐廳優惠/座位限量依餐廳實際公告為主，此優惠僅適用於訂單所購之日期及該餐期使用，不得任意更換日期與餐期"
+      },
+      {
+        "id": "a391c3fc85b2e6470f2f33e5",
+        "field": "offer_condition",
+        "document_hash": "fe7f8458364eb83b3c5519bb98ad7d869b0fe1536aca0c7a75134af834ae5957",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690692054",
+        "start": 1684,
+        "end": 1757,
+        "quote": "增加人數需依新增人數加買優惠方案，若該時段名額已滿，恕無法再增加人數；減少人數最低可減少至餐廳規範之最小訂位人數，將依減少人數餐費退刷至您的信用卡"
+      },
+      {
+        "id": "6f92377ad55ffd7096773898",
+        "field": "offer_condition",
+        "document_hash": "fe7f8458364eb83b3c5519bb98ad7d869b0fe1536aca0c7a75134af834ae5957",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690692054",
+        "start": 1966,
+        "end": 2052,
+        "quote": "例：若您預訂的 EZTABLE 獨家方案的最後取消時限為用餐前 6 小時，則用餐 6 小時之前您可取消整筆訂位，預付餐費將全額退刷至您的信用卡 (無法僅取消部分人數或方案)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4c2602f9e6804a13fccc4235"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "bc75ee2fbd3244b871523c3e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a391c3fc85b2e6470f2f33e5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6f92377ad55ffd7096773898"
+      }
     ]
   },
   "source_links": [],

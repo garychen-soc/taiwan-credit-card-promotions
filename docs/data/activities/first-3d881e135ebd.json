@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-3d881e135ebd",
   "bank_id": "first",
   "title": "CITYLINK消費購划算",
@@ -38,7 +38,22 @@
       "evidence_id": "3b93b5f9bb0d7b85815ff26b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "台灣Pay享20%回饋",
+        "unit": "percent",
+        "evidence_id": "470e368920fa302386dd7fb8"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "活動期間至活動地點消費出示「台灣Pay」付款碼(信用卡/金融卡/帳戶)進行支付(即被掃交易)，單筆消費不限金額享20%現金回饋（非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付）",
+        "unit": "percent",
+        "evidence_id": "8dbc31dd925fcd73931845a5"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -70,10 +85,88 @@
         "start": 863,
         "end": 944,
         "quote": "主、協辦單位就用戶之資格、交易成功與否等，保有審查之權利，經查核若有不符本活動之規定者，主、協辦單位得取消其參加資格，並得追回回饋金，若有損害，並得請求損害賠償。"
+      },
+      {
+        "id": "470e368920fa302386dd7fb8",
+        "field": "offer_condition",
+        "document_hash": "c84232b25237fe7693be131ebddd1f730a1dc3e083903f0270e6845e064d7313",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713776886",
+        "start": 38,
+        "end": 49,
+        "quote": "台灣Pay享20%回饋"
+      },
+      {
+        "id": "8dbc31dd925fcd73931845a5",
+        "field": "offer_condition",
+        "document_hash": "c84232b25237fe7693be131ebddd1f730a1dc3e083903f0270e6845e064d7313",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713776886",
+        "start": 136,
+        "end": 233,
+        "quote": "活動期間至活動地點消費出示「台灣Pay」付款碼(信用卡/金融卡/帳戶)進行支付(即被掃交易)，單筆消費不限金額享20%現金回饋（非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付）"
+      },
+      {
+        "id": "d4a2b8ea43e1bb401407dc26",
+        "field": "offer_condition",
+        "document_hash": "c84232b25237fe7693be131ebddd1f730a1dc3e083903f0270e6845e064d7313",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713776886",
+        "start": 234,
+        "end": 305,
+        "quote": "每一信用卡/金融卡/帳戶於活動期間最高回饋新臺幣(以下同) 1,000元為限，本活動回饋總金額上限57.5萬元，額滿為止，並公告於兆豐銀行官網"
+      },
+      {
+        "id": "8f2b567e97067906bc623907",
+        "field": "offer_condition",
+        "document_hash": "c84232b25237fe7693be131ebddd1f730a1dc3e083903f0270e6845e064d7313",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713776886",
+        "start": 398,
+        "end": 441,
+        "quote": "如經主辦單位確認已達本活動回饋總金額上限，即停止回饋，並公告於兆豐銀行官網，不另行通知"
+      },
+      {
+        "id": "e51bb77169f0679abaf6644c",
+        "field": "offer_condition",
+        "document_hash": "c84232b25237fe7693be131ebddd1f730a1dc3e083903f0270e6845e064d7313",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713776886",
+        "start": 637,
+        "end": 756,
+        "quote": "回饋金撥入用戶之金融卡/帳戶/信用卡前，倘持卡人有停卡（含信用卡強制停用、申請停用、掛失不補發）、無效卡、延滯繳款、到期不續卡、取消交易、帳戶已結清銷戶、警示戶、違反與參與金融機構間契約或其他因素致無法撥入等情事者，視同用戶放棄其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "470e368920fa302386dd7fb8"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8dbc31dd925fcd73931845a5"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "d4a2b8ea43e1bb401407dc26"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8f2b567e97067906bc623907"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e51bb77169f0679abaf6644c"
+      }
     ]
   },
   "source_links": [],

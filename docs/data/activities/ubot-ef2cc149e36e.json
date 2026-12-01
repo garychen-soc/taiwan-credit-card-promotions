@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-ef2cc149e36e",
   "bank_id": "ubot",
   "title": "週四聯邦日",
@@ -50,7 +50,15 @@
       "evidence_id": "c19a92ccf0a9abdd1b3ac0e6"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "搭配聯邦賴點卡再享海外3%回饋無上限",
+        "unit": "percent",
+        "evidence_id": "bc6aa5ca3b987bc4c9373444"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-12",
@@ -110,10 +118,102 @@
         "start": 420,
         "end": 457,
         "quote": "註4：活動不包含機加酒產品，另不適用之航空公司依Trip.com公告為準。"
+      },
+      {
+        "id": "a0198a6beb7e37f3e2ba1ebd",
+        "field": "offer_condition",
+        "document_hash": "89c5b3cb3f503b3c01506ae3ff41985f53b85b734067910359c5729e9ca6a7a6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611tripcom/index.htm",
+        "start": 29,
+        "end": 57,
+        "quote": "活動對象：聯邦Visa信用卡持卡人(不含Visa金融卡)"
+      },
+      {
+        "id": "f69d6d80a6fd32dd02d22f44",
+        "field": "offer_condition",
+        "document_hash": "89c5b3cb3f503b3c01506ae3ff41985f53b85b734067910359c5729e9ca6a7a6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611tripcom/index.htm",
+        "start": 58,
+        "end": 112,
+        "quote": "每週四至聯邦銀行 x Trip.com專屬活動網頁領取限量優惠代碼，並刷聯邦Visa信用卡結帳，享現折優惠，"
+      },
+      {
+        "id": "bc6aa5ca3b987bc4c9373444",
+        "field": "offer_condition",
+        "document_hash": "89c5b3cb3f503b3c01506ae3ff41985f53b85b734067910359c5729e9ca6a7a6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611tripcom/index.htm",
+        "start": 113,
+        "end": 131,
+        "quote": "搭配聯邦賴點卡再享海外3%回饋無上限"
+      },
+      {
+        "id": "70fe89c74f6579f3b5ab2060",
+        "field": "offer_condition",
+        "document_hash": "89c5b3cb3f503b3c01506ae3ff41985f53b85b734067910359c5729e9ca6a7a6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611tripcom/index.htm",
+        "start": 151,
+        "end": 178,
+        "quote": "稅前消費單筆滿NT$20,000 現折NT$2,000"
+      },
+      {
+        "id": "690378a9db2897344f7e92b7",
+        "field": "offer_condition",
+        "document_hash": "89c5b3cb3f503b3c01506ae3ff41985f53b85b734067910359c5729e9ca6a7a6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611tripcom/index.htm",
+        "start": 201,
+        "end": 226,
+        "quote": "稅前消費單筆滿NT$10,000 現折NT$800"
+      },
+      {
+        "id": "741c239f136dc2d2a4dbe8ae",
+        "field": "offer_condition",
+        "document_hash": "89c5b3cb3f503b3c01506ae3ff41985f53b85b734067910359c5729e9ca6a7a6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611tripcom/index.htm",
+        "start": 458,
+        "end": 522,
+        "quote": "註5：聯邦銀行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商家提供之商品或服務內容有任何爭議，請逕與各指定通路尋求協助"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a0198a6beb7e37f3e2ba1ebd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f69d6d80a6fd32dd02d22f44"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "bc6aa5ca3b987bc4c9373444"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "70fe89c74f6579f3b5ab2060"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "690378a9db2897344f7e92b7"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "741c239f136dc2d2a4dbe8ae"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-a080e1bd3f46",
   "bank_id": "sunny",
   "title": "開箱囉!網購刷陽信卡 天天都是購物節｜週四 Coupang酷澎",
@@ -391,9 +391,86 @@
         "extraction_hash": "6ce32fa6aba28c794d6efbfc68fbdbd958c4944ebee48dd763d8a916e06ed9b0",
         "image_sha256": "862f48e76832db89b894d162cd357b0050ba05c01c05d39301b2662514a931a6",
         "ocr_sha256": "f8553a42c0ff09d61da871c852375d4a8351decf9864a9abc7518be2e189edef"
+      },
+      {
+        "id": "8ba547c1db1cd5fed2564f07",
+        "field": "offer_condition",
+        "document_hash": "8a003d0df3d554636aa1956778419277044d292a63f3ada3ff5d32c4657712f4",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 45,
+        "end": 59,
+        "quote": "單筆消費滿3,000元以上,"
+      },
+      {
+        "id": "d133b844e903bdd3713ff37a",
+        "field": "offer_condition",
+        "document_hash": "8a003d0df3d554636aa1956778419277044d292a63f3ada3ff5d32c4657712f4",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 71,
+        "end": 79,
+        "quote": "送150元刷卡金"
+      },
+      {
+        "id": "cf052e0fb79431b5021c02a3",
+        "field": "offer_condition",
+        "document_hash": "8a003d0df3d554636aa1956778419277044d292a63f3ada3ff5d32c4657712f4",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 118,
+        "end": 154,
+        "quote": "※上述活動皆不限一次付清或分期,VISA金融卡及信用卡正卡持卡人皆可登錄"
+      },
+      {
+        "id": "bf6be61c2e0d1633cfa4c6fb",
+        "field": "offer_condition",
+        "document_hash": "8a003d0df3d554636aa1956778419277044d292a63f3ada3ff5d32c4657712f4",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 942,
+        "end": 981,
+        "quote": "6.贈送之刷卡金將於次次月底前回饋,本活動贈送之「刷卡金」僅限折抵信用卡消費款"
+      },
+      {
+        "id": "b1a03c13c363646a803c8f60",
+        "field": "offer_condition",
+        "document_hash": "8a003d0df3d554636aa1956778419277044d292a63f3ada3ff5d32c4657712f4",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 1155,
+        "end": 1201,
+        "quote": "8.本活動之消費係以消費日為準,限於指定通路之刷卡交易,消費金額以實際刷卡金額計算,分期付款"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8ba547c1db1cd5fed2564f07"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d133b844e903bdd3713ff37a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cf052e0fb79431b5021c02a3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bf6be61c2e0d1633cfa4c6fb"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "b1a03c13c363646a803c8f60"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

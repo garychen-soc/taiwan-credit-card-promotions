@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-3bb09dab65e6",
   "bank_id": "ubot",
   "title": "聯邦紅利換高鐵TGo",
@@ -76,10 +76,27 @@
         "start": 37,
         "end": 52,
         "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "a92356d15cc4867ca31c57c2",
+        "field": "offer_condition",
+        "document_hash": "ef7e74c787d8ee5dc151b3360ec69c343e9d0e0e5669433ff4b806b722955f8d",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026tgo/index.htm",
+        "start": 37,
+        "end": 52,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a92356d15cc4867ca31c57c2"
+      }
     ]
   },
   "source_links": [],

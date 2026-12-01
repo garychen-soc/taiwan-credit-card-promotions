@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-8754a06a76e6",
   "bank_id": "sinopac",
   "title": "可樂旅遊高鐵假期．永豐卡友專享9折優惠",
@@ -70,10 +70,58 @@
         "start": 22,
         "end": 46,
         "quote": "活動期間：2026/1/1-2026/12/31"
+      },
+      {
+        "id": "725bbcf8677b389439c76f8b",
+        "field": "offer_condition",
+        "document_hash": "f1992b9f2aadc56d01ae1efe569682e04a3a0f2b0d4e0de105c9e5121357e043",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 0,
+        "end": 19,
+        "quote": "可樂旅遊高鐵假期．永豐卡友專享9折優惠"
+      },
+      {
+        "id": "4e5ff5c808bf425e31bcdf83",
+        "field": "offer_condition",
+        "document_hash": "f1992b9f2aadc56d01ae1efe569682e04a3a0f2b0d4e0de105c9e5121357e043",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 120,
+        "end": 163,
+        "quote": "可樂旅遊高鐵假期全系列商品，下單輸入指定優惠碼「SINOPAC2026」，立享9折優惠"
+      },
+      {
+        "id": "c7e4f79f488b41a15359c3e2",
+        "field": "offer_condition",
+        "document_hash": "f1992b9f2aadc56d01ae1efe569682e04a3a0f2b0d4e0de105c9e5121357e043",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 316,
+        "end": 367,
+        "quote": "高鐵假期系列商品優惠行程限於活動期間內輸入指定優惠碼並以永豐銀行信用卡刷付訂單全額費用方可享有9折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "725bbcf8677b389439c76f8b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4e5ff5c808bf425e31bcdf83"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "c7e4f79f488b41a15359c3e2"
+      }
     ]
   },
   "source_links": [

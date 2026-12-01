@@ -1,15 +1,30 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "tcbbank-7e2834acf6c1",
   "bank_id": "tcbbank",
   "title": "指定行動支付享8%",
   "source_url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
-  "registration_text": "",
-  "registration_windows": [],
-  "terms_raw": "﻿\n台中銀行\n公布欄\n優惠訊息\n優惠訊息",
+  "registration_text": "登錄時間：2026/12/10 10:00~2026/12/31 23:59。 國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名。",
+  "registration_windows": [
+    {
+      "start": "2026-12-10T10:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "登錄時間：2026/12/10 10:00~2026/12/31 23:59。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "30c2bed11c31d0f7ab30259f",
+      "action_id": "0ad8e0ce1c3c6981c77fe5d5"
+    }
+  ],
+  "terms_raw": "活動期間：2026/12/5~2027/1/5\n適用卡別：本行信用卡（不含MySense悠遊御璽卡）。\n指定支付：LINE Pay、街口支付、悠遊付、icash Pay、橘子支付。\n國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名。\n登錄時間：2026/12/10 10:00~2026/12/31 23:59。",
   "terms_sections": {
-    "overview": "﻿\n台中銀行\n公布欄\n優惠訊息"
+    "period": "活動期間：2026/12/5~2027/1/5",
+    "eligibility": "適用卡別：本行信用卡（不含MySense悠遊御璽卡）。\n指定支付：LINE Pay、街口支付、悠遊付、icash Pay、橘子支付。\n國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名。",
+    "registration": "登錄時間：2026/12/10 10:00~2026/12/31 23:59。"
   },
   "offer_v2": {
     "schema_version": 2,
@@ -21,40 +36,169 @@
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
-      "text_hash": "a15011f44f9d8aaf30510568adb41457dfc06d1391804dc739e826a640c62f7c",
+      "text_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
       "listing_aliases": [],
       "document": {
-        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
-        "requested_url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+        "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
         "status_code": 200,
-        "content_type": "text/html",
-        "content_hash": "c8face7200f20ee182e2cb63a6f9979b1af694d750461aa5ad4b73a88343b952",
-        "fetched_at": "2026-11-30T16:22:26.617342+00:00"
+        "content_type": "application/json",
+        "content_hash": "ca3e4fd87249dfd533491538acf61949e25e8e6d015fa7ae8e31595ea05f4c3e",
+        "fetched_at": "2026-11-30T22:31:41.369050+00:00"
       },
       "listing": {},
-      "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "extraction": {
+        "method": "api_image_ocr",
+        "text": "活動期間：2026/12/5~2027/1/5\n適用卡別：本行信用卡（不含MySense悠遊御璽卡）。\n指定支付：LINE Pay、街口支付、悠遊付、icash Pay、橘子支付。\n國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名。\n登錄時間：2026/12/10 10:00~2026/12/31 23:59。",
+        "text_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+        "api_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+        "image_sha256": "85059d55a348be4310a6947ca2b03d2b863cafb9cbd28f37bf2a8953df8a8b07",
+        "ocr_sha256": "2bed7ce5258417c5bbde28d7ba3470d893a320326591d70b55db1aa6c7bed6e2",
+        "document": {
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+          "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+          "status_code": 200,
+          "content_type": "application/json",
+          "content_hash": "ca3e4fd87249dfd533491538acf61949e25e8e6d015fa7ae8e31595ea05f4c3e",
+          "fetched_at": "2026-11-30T22:31:41.369050+00:00"
+        },
+        "documents": [
+          {
+            "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+            "image_sha256": "85059d55a348be4310a6947ca2b03d2b863cafb9cbd28f37bf2a8953df8a8b07",
+            "ocr_sha256": "2bed7ce5258417c5bbde28d7ba3470d893a320326591d70b55db1aa6c7bed6e2",
+            "text": "1 台中銀行\n活動日期115/12/5~116/1/5\n5,000元\n綁卡消費滿\n貨動\n享8%現金回饋\n2支付\n限量登錄/回饋上限400元\n参加活動須啟用本行 LINE 個人化信用卡消費通知服務 /\nお行動支付綁卡消費,享8%現金回饋\n(活動期間\n115年12月5日~116年1月5日止(交易須於活動期間入帳)。\n8 活動對象\n啟用本行LINE個人化信用卡消費通知服務之持卡人。\n日 適用卡別|本行信用卡(不含MySense悠遊御璽卡)\n活動登錄 溈\n|活動內容\n活動期間內,持卡人使用下列指定支付工具綁定本行信用卡進行國內\n消費,累積消費金額達新臺幣5,000元,並於指定登錄期間内完成活\n動登錄,即可享8%現金回饋新臺幣400元,每戶限回饋乙次,限量登\n錄1,200名。\n指定支付,\n• LINE Pay g司 街口支付\nc 悠遊付\n日 icash Pay\n(5 橘子支付\n登錄時間115年12月10日10:00:00起至115年12月31日23:59:59止。\n1指定行動支付交易認列\n本活動指定行動支付交易,係指持卡人使用道用卡別綁定上述指定支\n付工具進行付款之交易,並以信用卡帳單明細所載之特店名稱或交易\n說明資訊作為認列依據。\n以LINE Pay交易為例,帳單明細如顯示「連加*」、「LINE Pay」、\n「LINEPAY」、「LINE PA*」、「LPEPI」或「連支」等名稱,得作為\nLINEPAY」、「LINE PA*」、「LPEPI」或「連支」等名稱,得作為\n交易辨識參考;買際認列之交易顏型及金額,仍以本行系統紀錄為準。\n如因交易資料未能辨識或其他因素,致無法確認為指定行動支付交易者,\n恕不列入回饋計算。\n1 LINE 個人化信用卡消費通知服務—\n● 本活動回饋資格以116年1月5日23:59:59本行系統所載之LINE個人\n化綁定及「信用卡消費通知」服務啟用狀態為認定基準。\n● 活動開始前已完成LINE個人化綁定並啟用「信用卡消費通知」服務\n者,無須重新辦理;僅加入本行LINE官方帳號,未啟用「信用卡消\n費通知」服務者,不符合本活動回饋資格。\n● 另持卡人須持續維持LINE個人化綁定及「信用卡消費通知」服務啟\n用狀態至刷卡金回饋入帳前,如於回饋入帳前取消綁定或停止啟用\n服務者,本行得取消其回饋資格。\nLINE官方帳號加入及信用卡消費通知個人化綁定方式\n加入本行LINE官方帳號\n完成個人化綁定\n啟用消費通知\n搭描QR Code,\n>\n進入「個人化設定」\nへ\n進入「訊息通知設定」,\n或搜尋「台中銀行」\n或點選「立即綁定」,\n點選「信用卡通知」,\n口:\n加入本行LINE官方帳號。\n完成身分驗證。\n勾選「信用卡消費通知」。\n掃描加入好友\n- | 活動注意事項---\n1.本活動需登錄,正卡持卡人須於指定登錄期間進入本活動專屬網頁\n,依指示輸入相關資料完成登錄,並以活動登錄頁面顯示「登錄成\n功」為認定依據。本活動採限量登錄,名額依完成登錄並顯示「登\n錄成功」之時間順序認定,額滿即停止受理,恕不另行通知。逾期\n未登錄、未輸入持卡人身分證字號、資料輸入錯誤,或因電腦、網\n路、電話、技術及其他不可歸責於本行之事由致未登錄成功者,均\n視同未完成登錄,喪失活動回饋資格,恕不接受補登或異議。\n2.正、附卡消費金額合併歸戶計算,刷卡金統一於116年2月底前回饋\n至正卡持卡人帳戶,限折抵本行信用卡消費帳款,不得折換現金、\n兌換其他商品或轉讓予第三人。如持卡人於刷卡金回饋入帳後,發\n生退貨、退款、取消交易情形,致扣除該筆交易金額後未達活動消\n費門檻者,本行得取消回饋資格或追回已回饋之刷卡金。\n3.本活動消費須於活動期間內完成,且交易須於115年12月5日至116\n年1月5日期間完成請款並入帳,始得列入累積消費金額計算。交易\n如有退貨、退款、取消或其他負向交易情形,該筆交易金額不予計\n入活動累積消費金額。本行信用卡結帳日固定為每月5日,遇假日\n則提前至前一營業日結帳。倘因商店請款時間較早或較晚,或交易\n尚未完成請款,致該筆交易未納入上述期間之帳單結帳週期,則該\n筆交易不予計入本活動累積消費金額。\n4.持卡人持有之本行信用卡於活動期間及刷卡金回饋時,須為有效卡\n,且無逾期繳款或未繳款情形。如有信用卡遭限制使用、停卡、延\n滯繳款或其他違反本活動規定之情事,本行得取消其回饋資格。持\n卡人不得以虚偽交易、異常交易或其他不正當方式取得活動回饋,\n如經本行查證屬實,本行得取消其活動參加及回饋資格,並追回已\n回饋之刷卡金。\n5.登錄參加本活動即視為同意本行辦理本活動之特定目的範圍內,蒐\n集、處理及利用參加之個人資料,並同意遵守本活動注意事項。本\n活動相關之最新注意事項條款及細則皆以本行官網公告為準,參加\n者於參加本活動之同時,即同意接受本活動注意事項之規範,如有\n未盡事宜、疑義或爭議,本行擁有活動最終解釋權及決定權;其他\n活動詳情請洽詢24小時客戶服務專線,全國市話直撥4499888(行動\n電話請加04)或本行網站www.tcbbank.com.tw查詢。\n信用卡循環息年利率2.88%~14.98%(循環利率基準日113/10/1)\n謹慎理財 信用無價\n預借現金手續費:每筆預借現金金額X3.5%+NT$100\n客服專線:0809-096888/4499888(行動電話請加04)\n活動詳情及其他費用詳参本行網站www.tcbbank.com.tw"
+          }
+        ],
+        "review": {
+          "scope": "single",
+          "no_expand": true,
+          "reward_excerpts": [
+            "國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名。"
+          ],
+          "summary": "指定行動支付綁卡於國內累積滿5,000元，登錄且啟用LINE個人化信用卡消費通知，享8%現金回饋，每戶限400元。MySense悠遊御璽卡除外。",
+          "period_excerpt": "活動期間：2026/12/5~2027/1/5",
+          "registration_excerpts": [
+            "登錄時間：2026/12/10 10:00~2026/12/31 23:59。"
+          ]
+        }
+      },
+      "detail_fetched_at": "2026-11-30T22:31:41.369050+00:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-05",
+      "end": "2027-01-05",
+      "verification": "supported",
+      "evidence_id": "35e9df689b9f1532d78d7b37"
     },
-    "registration_actions": [],
-    "reward_rules": [],
+    "registration_actions": [
+      {
+        "id": "0ad8e0ce1c3c6981c77fe5d5",
+        "offer_id": "tcbbank-7e2834acf6c1",
+        "kind": "open",
+        "opens_at": "2026-12-10T10:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "30c2bed11c31d0f7ab30259f",
+        "calendar_uid": "0ad8e0ce1c3c6981c77fe5d5@card-promotion-radar"
+      }
+    ],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "享8%現金回饋新臺幣400元",
+        "evidence_id": "540e5b54e7c2d5fdcba1f8b9",
+        "unit": "percent"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-05",
+      "end": "2027-01-05",
+      "verification": "supported"
     },
-    "eligibility": [],
-    "evidence": [],
-    "issues": [
-      "incomplete_terms_text",
-      "offer_conditions_unconfirmed",
-      "spend_period_unknown"
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "適用卡別：本行信用卡（不含MySense悠遊御璽卡）。",
+        "evidence_id": "878320ef95db29170ba627cf"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "35e9df689b9f1532d78d7b37",
+        "field": "spend_period",
+        "document_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "start": 5,
+        "end": 23,
+        "quote": "2026/12/5~2027/1/5"
+      },
+      {
+        "id": "540e5b54e7c2d5fdcba1f8b9",
+        "field": "reward",
+        "document_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "start": 133,
+        "end": 147,
+        "quote": "享8%現金回饋新臺幣400元"
+      },
+      {
+        "id": "30c2bed11c31d0f7ab30259f",
+        "field": "registration",
+        "document_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "start": 168,
+        "end": 207,
+        "quote": "登錄時間：2026/12/10 10:00~2026/12/31 23:59。"
+      },
+      {
+        "id": "878320ef95db29170ba627cf",
+        "field": "eligibility",
+        "document_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "start": 24,
+        "end": 51,
+        "quote": "適用卡別：本行信用卡（不含MySense悠遊御璽卡）。"
+      },
+      {
+        "id": "ff7bdd34f7b4ba53876bc570",
+        "field": "offer_condition",
+        "document_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "start": 24,
+        "end": 50,
+        "quote": "適用卡別：本行信用卡（不含MySense悠遊御璽卡）"
+      },
+      {
+        "id": "929604fb87963644422635cb",
+        "field": "offer_condition",
+        "document_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "start": 91,
+        "end": 166,
+        "quote": "國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ff7bdd34f7b4ba53876bc570"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "929604fb87963644422635cb"
+      }
     ]
   },
   "source_links": [],
@@ -62,15 +206,50 @@
     "優惠訊息"
   ],
   "source_document": {
-    "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
-    "requested_url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+    "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+    "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
     "status_code": 200,
-    "content_type": "text/html",
-    "content_hash": "c8face7200f20ee182e2cb63a6f9979b1af694d750461aa5ad4b73a88343b952",
-    "fetched_at": "2026-11-30T16:22:26.617342+00:00"
+    "content_type": "application/json",
+    "content_hash": "ca3e4fd87249dfd533491538acf61949e25e8e6d015fa7ae8e31595ea05f4c3e",
+    "fetched_at": "2026-11-30T22:31:41.369050+00:00"
   },
   "source_listing": {},
-  "source_extraction": {},
+  "source_extraction": {
+    "method": "api_image_ocr",
+    "text": "活動期間：2026/12/5~2027/1/5\n適用卡別：本行信用卡（不含MySense悠遊御璽卡）。\n指定支付：LINE Pay、街口支付、悠遊付、icash Pay、橘子支付。\n國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名。\n登錄時間：2026/12/10 10:00~2026/12/31 23:59。",
+    "text_hash": "08eb9cfa773bf234f0d15331345e370c7ce183390c11765f298615ccd5ede9c5",
+    "api_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+    "image_sha256": "85059d55a348be4310a6947ca2b03d2b863cafb9cbd28f37bf2a8953df8a8b07",
+    "ocr_sha256": "2bed7ce5258417c5bbde28d7ba3470d893a320326591d70b55db1aa6c7bed6e2",
+    "document": {
+      "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+      "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=839",
+      "status_code": 200,
+      "content_type": "application/json",
+      "content_hash": "ca3e4fd87249dfd533491538acf61949e25e8e6d015fa7ae8e31595ea05f4c3e",
+      "fetched_at": "2026-11-30T22:31:41.369050+00:00"
+    },
+    "documents": [
+      {
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=839",
+        "image_sha256": "85059d55a348be4310a6947ca2b03d2b863cafb9cbd28f37bf2a8953df8a8b07",
+        "ocr_sha256": "2bed7ce5258417c5bbde28d7ba3470d893a320326591d70b55db1aa6c7bed6e2",
+        "text": "1 台中銀行\n活動日期115/12/5~116/1/5\n5,000元\n綁卡消費滿\n貨動\n享8%現金回饋\n2支付\n限量登錄/回饋上限400元\n参加活動須啟用本行 LINE 個人化信用卡消費通知服務 /\nお行動支付綁卡消費,享8%現金回饋\n(活動期間\n115年12月5日~116年1月5日止(交易須於活動期間入帳)。\n8 活動對象\n啟用本行LINE個人化信用卡消費通知服務之持卡人。\n日 適用卡別|本行信用卡(不含MySense悠遊御璽卡)\n活動登錄 溈\n|活動內容\n活動期間內,持卡人使用下列指定支付工具綁定本行信用卡進行國內\n消費,累積消費金額達新臺幣5,000元,並於指定登錄期間内完成活\n動登錄,即可享8%現金回饋新臺幣400元,每戶限回饋乙次,限量登\n錄1,200名。\n指定支付,\n• LINE Pay g司 街口支付\nc 悠遊付\n日 icash Pay\n(5 橘子支付\n登錄時間115年12月10日10:00:00起至115年12月31日23:59:59止。\n1指定行動支付交易認列\n本活動指定行動支付交易,係指持卡人使用道用卡別綁定上述指定支\n付工具進行付款之交易,並以信用卡帳單明細所載之特店名稱或交易\n說明資訊作為認列依據。\n以LINE Pay交易為例,帳單明細如顯示「連加*」、「LINE Pay」、\n「LINEPAY」、「LINE PA*」、「LPEPI」或「連支」等名稱,得作為\nLINEPAY」、「LINE PA*」、「LPEPI」或「連支」等名稱,得作為\n交易辨識參考;買際認列之交易顏型及金額,仍以本行系統紀錄為準。\n如因交易資料未能辨識或其他因素,致無法確認為指定行動支付交易者,\n恕不列入回饋計算。\n1 LINE 個人化信用卡消費通知服務—\n● 本活動回饋資格以116年1月5日23:59:59本行系統所載之LINE個人\n化綁定及「信用卡消費通知」服務啟用狀態為認定基準。\n● 活動開始前已完成LINE個人化綁定並啟用「信用卡消費通知」服務\n者,無須重新辦理;僅加入本行LINE官方帳號,未啟用「信用卡消\n費通知」服務者,不符合本活動回饋資格。\n● 另持卡人須持續維持LINE個人化綁定及「信用卡消費通知」服務啟\n用狀態至刷卡金回饋入帳前,如於回饋入帳前取消綁定或停止啟用\n服務者,本行得取消其回饋資格。\nLINE官方帳號加入及信用卡消費通知個人化綁定方式\n加入本行LINE官方帳號\n完成個人化綁定\n啟用消費通知\n搭描QR Code,\n>\n進入「個人化設定」\nへ\n進入「訊息通知設定」,\n或搜尋「台中銀行」\n或點選「立即綁定」,\n點選「信用卡通知」,\n口:\n加入本行LINE官方帳號。\n完成身分驗證。\n勾選「信用卡消費通知」。\n掃描加入好友\n- | 活動注意事項---\n1.本活動需登錄,正卡持卡人須於指定登錄期間進入本活動專屬網頁\n,依指示輸入相關資料完成登錄,並以活動登錄頁面顯示「登錄成\n功」為認定依據。本活動採限量登錄,名額依完成登錄並顯示「登\n錄成功」之時間順序認定,額滿即停止受理,恕不另行通知。逾期\n未登錄、未輸入持卡人身分證字號、資料輸入錯誤,或因電腦、網\n路、電話、技術及其他不可歸責於本行之事由致未登錄成功者,均\n視同未完成登錄,喪失活動回饋資格,恕不接受補登或異議。\n2.正、附卡消費金額合併歸戶計算,刷卡金統一於116年2月底前回饋\n至正卡持卡人帳戶,限折抵本行信用卡消費帳款,不得折換現金、\n兌換其他商品或轉讓予第三人。如持卡人於刷卡金回饋入帳後,發\n生退貨、退款、取消交易情形,致扣除該筆交易金額後未達活動消\n費門檻者,本行得取消回饋資格或追回已回饋之刷卡金。\n3.本活動消費須於活動期間內完成,且交易須於115年12月5日至116\n年1月5日期間完成請款並入帳,始得列入累積消費金額計算。交易\n如有退貨、退款、取消或其他負向交易情形,該筆交易金額不予計\n入活動累積消費金額。本行信用卡結帳日固定為每月5日,遇假日\n則提前至前一營業日結帳。倘因商店請款時間較早或較晚,或交易\n尚未完成請款,致該筆交易未納入上述期間之帳單結帳週期,則該\n筆交易不予計入本活動累積消費金額。\n4.持卡人持有之本行信用卡於活動期間及刷卡金回饋時,須為有效卡\n,且無逾期繳款或未繳款情形。如有信用卡遭限制使用、停卡、延\n滯繳款或其他違反本活動規定之情事,本行得取消其回饋資格。持\n卡人不得以虚偽交易、異常交易或其他不正當方式取得活動回饋,\n如經本行查證屬實,本行得取消其活動參加及回饋資格,並追回已\n回饋之刷卡金。\n5.登錄參加本活動即視為同意本行辦理本活動之特定目的範圍內,蒐\n集、處理及利用參加之個人資料,並同意遵守本活動注意事項。本\n活動相關之最新注意事項條款及細則皆以本行官網公告為準,參加\n者於參加本活動之同時,即同意接受本活動注意事項之規範,如有\n未盡事宜、疑義或爭議,本行擁有活動最終解釋權及決定權;其他\n活動詳情請洽詢24小時客戶服務專線,全國市話直撥4499888(行動\n電話請加04)或本行網站www.tcbbank.com.tw查詢。\n信用卡循環息年利率2.88%~14.98%(循環利率基準日113/10/1)\n謹慎理財 信用無價\n預借現金手續費:每筆預借現金金額X3.5%+NT$100\n客服專線:0809-096888/4499888(行動電話請加04)\n活動詳情及其他費用詳参本行網站www.tcbbank.com.tw"
+      }
+    ],
+    "review": {
+      "scope": "single",
+      "no_expand": true,
+      "reward_excerpts": [
+        "國內累積消費滿5,000元，完成活動登錄並啟用本行LINE個人化信用卡消費通知服務，享8%現金回饋新臺幣400元，每戶限回饋乙次，限量登錄1,200名。"
+      ],
+      "summary": "指定行動支付綁卡於國內累積滿5,000元，登錄且啟用LINE個人化信用卡消費通知，享8%現金回饋，每戶限400元。MySense悠遊御璽卡除外。",
+      "period_excerpt": "活動期間：2026/12/5~2027/1/5",
+      "registration_excerpts": [
+        "登錄時間：2026/12/10 10:00~2026/12/31 23:59。"
+      ]
+    }
+  },
   "source_aliases": [],
   "source_alternate_evidence": []
 }

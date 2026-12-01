@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-d6274ff9ae80",
   "bank_id": "sinopac",
   "title": "學費代繳享三重優惠，回饋最高500元刷卡金",
@@ -54,7 +54,15 @@
       "evidence_id": "88f4f596db0a759a2825e92d"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "學費代繳享三重優惠，回饋最高500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "8bd46c9cfe69da956908f032"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -133,11 +141,118 @@
         "start": 1110,
         "end": 1155,
         "quote": "上述繳納費用不列入本行「一般消費」定義，公司卡、配銷卡、八通卡、儲值卡、簽帳金融卡不適用。"
+      },
+      {
+        "id": "8bd46c9cfe69da956908f032",
+        "field": "offer_condition",
+        "document_hash": "0677f7ebe2e67ef29eebf03ab98ff9c3072d6fea9e9e44f89f95ebc6ef891e0a",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 0,
+        "end": 21,
+        "quote": "學費代繳享三重優惠，回饋最高500元刷卡金"
+      },
+      {
+        "id": "3b2a3c0aacc9b95fc4ae95e8",
+        "field": "offer_condition",
+        "document_hash": "0677f7ebe2e67ef29eebf03ab98ff9c3072d6fea9e9e44f89f95ebc6ef891e0a",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 173,
+        "end": 211,
+        "quote": "※回饋排除卡別：永豐八通卡、公司卡、配銷卡、承銷卡、Debit卡不適用本活動"
+      },
+      {
+        "id": "9bcd87e42f12154fd1e72d10",
+        "field": "offer_condition",
+        "document_hash": "0677f7ebe2e67ef29eebf03ab98ff9c3072d6fea9e9e44f89f95ebc6ef891e0a",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 388,
+        "end": 424,
+        "quote": "限於i繳費、聯合信用卡中心學費通平台繳納始得享有，其他繳納學費方式不適用"
+      },
+      {
+        "id": "c7a34a0beeec8c3a033e65d3",
+        "field": "offer_condition",
+        "document_hash": "0677f7ebe2e67ef29eebf03ab98ff9c3072d6fea9e9e44f89f95ebc6ef891e0a",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 472,
+        "end": 563,
+        "quote": "請於帳單結帳日前，自行登入網路會員或致電客服專線(02)2528-7776申辦，且單筆金額需滿1,000元，並需簽署「消費分期約定事項」始得享有分期優惠，若當月款項已結帳，則無法處理"
+      },
+      {
+        "id": "e2e838465727b55231241507",
+        "field": "offer_condition",
+        "document_hash": "0677f7ebe2e67ef29eebf03ab98ff9c3072d6fea9e9e44f89f95ebc6ef891e0a",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 565,
+        "end": 619,
+        "quote": "信用卡正卡持卡人申請(正、附卡之消費均可)，申請時額度不得超過持卡人永久信用額度，分期總金額將占用信用卡額度"
+      },
+      {
+        "id": "7ce7b8e7bf8b1cda3ada1ebd",
+        "field": "offer_condition",
+        "document_hash": "0677f7ebe2e67ef29eebf03ab98ff9c3072d6fea9e9e44f89f95ebc6ef891e0a",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 684,
+        "end": 746,
+        "quote": "若持卡人於分期還款期間內有停卡、逾期繳款或違反信用卡契約，所有未償還之分期金額將視為全部到期，並列入下期信用卡帳單之應繳金額"
+      },
+      {
+        "id": "ce92332e03aa04667d399b32",
+        "field": "offer_condition",
+        "document_hash": "0677f7ebe2e67ef29eebf03ab98ff9c3072d6fea9e9e44f89f95ebc6ef891e0a",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 1281,
+        "end": 1315,
+        "quote": "持卡人若於活動回饋前有停卡、延滯繳款或違反信用卡契約，將喪失回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8bd46c9cfe69da956908f032"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3b2a3c0aacc9b95fc4ae95e8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9bcd87e42f12154fd1e72d10"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c7a34a0beeec8c3a033e65d3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e2e838465727b55231241507"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7ce7b8e7bf8b1cda3ada1ebd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ce92332e03aa04667d399b32"
+      }
     ]
   },
   "source_links": [

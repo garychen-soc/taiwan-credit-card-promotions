@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-0bcd2ee35f6d",
   "bank_id": "sinopac",
   "title": "【2026數位通路專屬優惠】大咖DACARD APP繳稅滿額抽萬元禮券！",
@@ -156,11 +156,59 @@
         "start": 1657,
         "end": 1808,
         "quote": "永豐銀行保留審核參加者於本活動參加資格、擴大更改活動截止日期、更換贈(獎)品及處理任何未頒發之贈(獎)品之權利，如有未盡事宜，以活動網站公告為主，恕不另行通知。如有任何爭議，永豐銀行保留最終解釋、處理及決定之權利；如遇不可抗力或不可歸責之事由，永豐銀行保留隨時修改、變更、取消、終止或暫停本活動之權利。"
+      },
+      {
+        "id": "4722c35400ada5be1e777b80",
+        "field": "offer_condition",
+        "document_hash": "63a358bfa4d2140f0768aad85f88c6777643850d01b28f2a0ceb89e01af356e6",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 64,
+        "end": 87,
+        "quote": "活動對象：永豐信用卡之正卡持卡人且為本國自然人"
+      },
+      {
+        "id": "2b71ed0778e40b128ad313b4",
+        "field": "offer_condition",
+        "document_hash": "63a358bfa4d2140f0768aad85f88c6777643850d01b28f2a0ceb89e01af356e6",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 89,
+        "end": 179,
+        "quote": "活動內容：永豐信用卡卡友活動期間內於大咖DACARD APP持任一永豐信用卡成功繳納任一稅款且單筆稅款滿3,000元(自動扣繳交易除外)並登錄活動，即可抽10,000元SOGO禮券"
+      },
+      {
+        "id": "247dacaf301196638ec8d048",
+        "field": "offer_condition",
+        "document_hash": "63a358bfa4d2140f0768aad85f88c6777643850d01b28f2a0ceb89e01af356e6",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 228,
+        "end": 264,
+        "quote": "*排除卡別：永豐八通卡、公司卡、配銷卡、承銷卡、Debit卡不適用本活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4722c35400ada5be1e777b80"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "2b71ed0778e40b128ad313b4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "247dacaf301196638ec8d048"
+      }
     ]
   },
   "source_links": [

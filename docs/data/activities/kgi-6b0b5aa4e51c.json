@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-6b0b5aa4e51c",
   "bank_id": "kgi",
   "title": "誠品生活分店&線上購物樂 享最高7%",
@@ -86,10 +86,42 @@
         "start": 64,
         "end": 88,
         "quote": "當日單筆分6期/12期滿額最高贈1.6%誠品禮券"
+      },
+      {
+        "id": "7d016f0de34cf7e8ac1a9630",
+        "field": "offer_condition",
+        "document_hash": "b2d518aa013810b2957f02e7fc288ec64c4c07c2b236fbc135c6a898042362e1",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite-a",
+        "start": 89,
+        "end": 110,
+        "quote": "滿15,000元贈200元 (限100份)"
+      },
+      {
+        "id": "7c7149e7efc3f6b957c24961",
+        "field": "offer_condition",
+        "document_hash": "b2d518aa013810b2957f02e7fc288ec64c4c07c2b236fbc135c6a898042362e1",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite-a",
+        "start": 111,
+        "end": 131,
+        "quote": "滿30,000元贈500元 (限80份)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7d016f0de34cf7e8ac1a9630"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7c7149e7efc3f6b957c24961"
+      }
     ]
   },
   "source_links": [

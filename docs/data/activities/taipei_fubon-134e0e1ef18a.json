@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-134e0e1ef18a",
   "bank_id": "taipei_fubon",
   "title": "金大鋤壽喜燒 享95折",
@@ -37,23 +37,96 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "5f5889a8e9950ce4ed7f450c"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "5f5889a8e9950ce4ed7f450c",
+        "field": "spend_period",
+        "document_hash": "af572e4c32b6b025349f78622bfa65723e977fb2866b5a23ddc48c90e4789d6a",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000043",
+        "start": 94,
+        "end": 115,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "ec2b7497ddf6b2d895dd2539",
+        "field": "offer_condition",
+        "document_hash": "af572e4c32b6b025349f78622bfa65723e977fb2866b5a23ddc48c90e4789d6a",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000043",
+        "start": 0,
+        "end": 19,
+        "quote": "富邦信用卡 - 金大鋤壽喜燒 享95折"
+      },
+      {
+        "id": "7024f71042d59e8571763c54",
+        "field": "offer_condition",
+        "document_hash": "af572e4c32b6b025349f78622bfa65723e977fb2866b5a23ddc48c90e4789d6a",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000043",
+        "start": 8,
+        "end": 19,
+        "quote": "金大鋤壽喜燒 享95折"
+      },
+      {
+        "id": "54ca493f4b80b0ced453d56d",
+        "field": "offer_condition",
+        "document_hash": "af572e4c32b6b025349f78622bfa65723e977fb2866b5a23ddc48c90e4789d6a",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000043",
+        "start": 116,
+        "end": 167,
+        "quote": "店內消費刷富邦信用卡/簽帳金融卡享週一~週四消費，並加入小蒙牛餐飲會員，享95折電子優惠券(現領現折)"
+      },
+      {
+        "id": "6b44697ad344321ae56ce77c",
+        "field": "offer_condition",
+        "document_hash": "af572e4c32b6b025349f78622bfa65723e977fb2866b5a23ddc48c90e4789d6a",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000043",
+        "start": 288,
+        "end": 336,
+        "quote": "需使用富邦信用卡/簽帳金融卡全額支付結帳方，且加入小蒙牛餐飲會員領取95折優惠券，可立即抵用消費"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ec2b7497ddf6b2d895dd2539"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7024f71042d59e8571763c54"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "54ca493f4b80b0ced453d56d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6b44697ad344321ae56ce77c"
+      }
     ]
   },
   "source_links": [],

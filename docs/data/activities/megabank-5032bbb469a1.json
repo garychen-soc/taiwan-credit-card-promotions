@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-5032bbb469a1",
   "bank_id": "megabank",
   "title": "Gogoro分期購車滿額禮",
@@ -45,7 +45,57 @@
       "evidence_id": "c3391da388f7afebb3311a58"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "活動內容：Gogoro 聯名卡於實體門市購車單筆分期消費滿 NT$30,000，並完成【登錄】享加碼 NT$500 刷卡金回饋，總限量 2,000 名",
+        "unit": "TWD",
+        "evidence_id": "5a799a273998a7481ef6785d"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "※本活動可與新卡首刷禮併用，最高回饋NT$2,500 (新卡首刷禮刷卡金NT$1,000+購車分期滿額禮刷卡金NT$500+限時購車滿額禮NT$1,000好禮即享券)",
+        "unit": "TWD",
+        "evidence_id": "1ea2d73014835573ab9147df"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "※本活動可與新卡首刷禮併用，最高回饋NT$2,500 (新卡首刷禮刷卡金NT$1,000+購車分期滿額禮刷卡金NT$500+限時購車滿額禮NT$1,000好禮即享券)",
+        "unit": "TWD",
+        "evidence_id": "1ea2d73014835573ab9147df"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "本活動正、附卡合併，每戶(以正卡人身分證字號歸戶計算)最高回饋NT$500刷卡金",
+        "unit": "TWD",
+        "evidence_id": "0be068fb35c5d41c728fd4d9"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "本活動正、附卡合併，每戶(以正卡人身分證字號歸戶計算)最高回饋NT$500刷卡金",
+        "unit": "TWD",
+        "evidence_id": "0be068fb35c5d41c728fd4d9"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "本活動可與新卡首刷禮及限時購車滿額禮併用，正附卡消費合併計算，正附卡合併每戶(以正卡人身分證字號歸戶計算)最高回饋NT$2,500 (新卡首刷禮刷卡金NT$1,000+購車分期滿額禮刷卡金NT$500+限時購車加碼最高NT$1,000好禮即享券)",
+        "unit": "TWD",
+        "evidence_id": "c6dd1d3692204992224a7b1d"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "本活動可與新卡首刷禮及限時購車滿額禮併用，正附卡消費合併計算，正附卡合併每戶(以正卡人身分證字號歸戶計算)最高回饋NT$2,500 (新卡首刷禮刷卡金NT$1,000+購車分期滿額禮刷卡金NT$500+限時購車加碼最高NT$1,000好禮即享券)",
+        "unit": "TWD",
+        "evidence_id": "c6dd1d3692204992224a7b1d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -62,11 +112,173 @@
         "start": 37,
         "end": 55,
         "quote": "活動期間：115/7/1~12/31"
+      },
+      {
+        "id": "5a799a273998a7481ef6785d",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 56,
+        "end": 131,
+        "quote": "活動內容：Gogoro 聯名卡於實體門市購車單筆分期消費滿 NT$30,000，並完成【登錄】享加碼 NT$500 刷卡金回饋，總限量 2,000 名"
+      },
+      {
+        "id": "1ea2d73014835573ab9147df",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 333,
+        "end": 416,
+        "quote": "※本活動可與新卡首刷禮併用，最高回饋NT$2,500 (新卡首刷禮刷卡金NT$1,000+購車分期滿額禮刷卡金NT$500+限時購車滿額禮NT$1,000好禮即享券)"
+      },
+      {
+        "id": "2f082db9658f161dc9b751c4",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 431,
+        "end": 554,
+        "quote": "本活動僅限以Gogoro聯名卡於 Gogoro門市購買 Gogoro 全車系且於結帳時辦理分期之持卡人（須非法人或相關團體），Gogoro門市不包含Gogoro特約推廣站、家樂福、大全聯等通路，詳細Gogoro門市位置請依Gogoro官網公告為準"
+      },
+      {
+        "id": "6c9a7a62796f3caa6f60a14f",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 556,
+        "end": 697,
+        "quote": "持卡人最晚須於115/12/31前於本行網站完成登錄，115/7/1~9/30登錄符合資格之持卡人刷卡金將於115年11月底前回饋至正卡持卡人信用卡帳戶，115/10/1~12/31登錄符合資格之持卡人刷卡金將於116年2月底前回饋至正卡持卡人信用卡帳戶，實際回饋時間依本行作業為準"
+      },
+      {
+        "id": "0be068fb35c5d41c728fd4d9",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 1011,
+        "end": 1051,
+        "quote": "本活動正、附卡合併，每戶(以正卡人身分證字號歸戶計算)最高回饋NT$500刷卡金"
+      },
+      {
+        "id": "c6dd1d3692204992224a7b1d",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 1053,
+        "end": 1176,
+        "quote": "本活動可與新卡首刷禮及限時購車滿額禮併用，正附卡消費合併計算，正附卡合併每戶(以正卡人身分證字號歸戶計算)最高回饋NT$2,500 (新卡首刷禮刷卡金NT$1,000+購車分期滿額禮刷卡金NT$500+限時購車加碼最高NT$1,000好禮即享券)"
+      },
+      {
+        "id": "817282f20c5003565db304b5",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 1232,
+        "end": 1292,
+        "quote": "刷卡金回饋時所持之Gogoro聯名卡須為有效卡，若已遭停用、凍結、或有延遲繳款及其他違反本活動辦法之情事，將喪失領取資格"
+      },
+      {
+        "id": "1d0cdb8f7db75159f2b44587",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 1353,
+        "end": 1392,
+        "quote": "回饋時，持卡人所持之Gogoro聯名卡卡片狀態非正常者(如卡片已強停、申停等)"
+      },
+      {
+        "id": "a7583264ac104f12ebf56b78",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 1502,
+        "end": 1528,
+        "quote": "持卡人倘有本行信用卡約定條款所列喪失期限利益等情事者"
+      },
+      {
+        "id": "2b6f92033f992efd35535e59",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 1530,
+        "end": 1572,
+        "quote": "持卡人持有之本行其他信用卡已遭停用，或持卡人有延遲繳款及其他違反本活動注意事項之情事"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "title_source": {
+      "quote": "Gogoro分期購車滿額禮",
+      "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+      "content_hash": "5699044a84c852d882dcd56b3686ce020ea6a5a5ea56ec1e276d82194c18ea76"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5a799a273998a7481ef6785d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1ea2d73014835573ab9147df"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "2f082db9658f161dc9b751c4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6c9a7a62796f3caa6f60a14f"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "0be068fb35c5d41c728fd4d9"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "c6dd1d3692204992224a7b1d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "817282f20c5003565db304b5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1d0cdb8f7db75159f2b44587"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a7583264ac104f12ebf56b78"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2b6f92033f992efd35535e59"
+      }
     ]
   },
   "source_links": [

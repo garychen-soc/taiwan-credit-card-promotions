@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-10e2e6cbbb62",
   "bank_id": "taishin",
   "title": "【投保車險就刷台新Richart卡，假日刷最高享2%回饋】",
@@ -49,7 +49,22 @@
       "evidence_id": "92fe6bed95fbe14ba57438b3"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "【投保車險就刷台新Richart卡，假日刷最高享2%回饋】",
+        "unit": "percent",
+        "evidence_id": "fd2567f7cc5e39f999ccd4b8"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※任務內容：需完成設定「台新帳戶自動扣繳台新信用卡帳款」，始享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "c660665e2021abd1e3163d30"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -81,10 +96,102 @@
         "start": 71,
         "end": 86,
         "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "fd2567f7cc5e39f999ccd4b8",
+        "field": "offer_condition",
+        "document_hash": "8dca6f1236d71e18bd948c64e9e0ea7757e2f80a1964a721fdd337ce2d076b82",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 0,
+        "end": 29,
+        "quote": "【投保車險就刷台新Richart卡，假日刷最高享2%回饋】"
+      },
+      {
+        "id": "d25cf3322f1a39e93eb721a3",
+        "field": "offer_condition",
+        "document_hash": "8dca6f1236d71e18bd948c64e9e0ea7757e2f80a1964a721fdd337ce2d076b82",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 71,
+        "end": 86,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "6f3f6061f195a61254337726",
+        "field": "offer_condition",
+        "document_hash": "8dca6f1236d71e18bd948c64e9e0ea7757e2f80a1964a721fdd337ce2d076b82",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 93,
+        "end": 130,
+        "quote": "(1)節假日刷車險：切換「假日刷」，最高享2%台新Point(信用卡)回饋"
+      },
+      {
+        "id": "5c2af82a8f292e7e58f955b8",
+        "field": "offer_condition",
+        "document_hash": "8dca6f1236d71e18bd948c64e9e0ea7757e2f80a1964a721fdd337ce2d076b82",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 132,
+        "end": 166,
+        "quote": "(2)平日刷車險：免切換，最高享1.3%台新Point(信用卡)回饋"
+      },
+      {
+        "id": "c660665e2021abd1e3163d30",
+        "field": "offer_condition",
+        "document_hash": "8dca6f1236d71e18bd948c64e9e0ea7757e2f80a1964a721fdd337ce2d076b82",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 168,
+        "end": 205,
+        "quote": "※任務內容：需完成設定「台新帳戶自動扣繳台新信用卡帳款」，始享最高2%回饋"
+      },
+      {
+        "id": "8acbbaa758fd7f66bebfb745",
+        "field": "offer_condition",
+        "document_hash": "8dca6f1236d71e18bd948c64e9e0ea7757e2f80a1964a721fdd337ce2d076b82",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 207,
+        "end": 258,
+        "quote": "未完成設定「台新帳戶自動扣繳台新信用卡帳款」，享切換刷加碼通路最高1.3%台新Point(信用卡)回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "fd2567f7cc5e39f999ccd4b8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d25cf3322f1a39e93eb721a3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6f3f6061f195a61254337726"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5c2af82a8f292e7e58f955b8"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c660665e2021abd1e3163d30"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8acbbaa758fd7f66bebfb745"
+      }
     ]
   },
   "source_links": [

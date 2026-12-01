@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-55ce03b37c04",
   "bank_id": "taipei_fubon",
   "title": "DJB全球上網",
@@ -51,9 +51,42 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "534b04f58d382f29234f1263",
+        "field": "offer_condition",
+        "document_hash": "f992e41584ef63b5eb8349c97b5d6bd971d5dc74a15d75e05ede4edb80eb3085",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000299",
+        "start": 104,
+        "end": 159,
+        "quote": "全卡友於DJB官網並註冊會員，於專屬網頁輸入富邦卡號前6碼即享DJB SIM卡/eSIM 全站商品9折優惠優惠"
+      },
+      {
+        "id": "23fc766edaccd50e2266f141",
+        "field": "offer_condition",
+        "document_hash": "f992e41584ef63b5eb8349c97b5d6bd971d5dc74a15d75e05ede4edb80eb3085",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000299",
+        "start": 554,
+        "end": 687,
+        "quote": "4.請加入DJB 官方客服系統（https://lihi2.me/UjKco）提供 DJB 會員帳號(email)、訂單編號、富邦卡號前六碼以利客服查詢，一經核對確認後，系統自動歸戶於會員帳戶裡（請務必加入DJB官網會員），紅利點數效期至2026/12/31使用完畢"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "534b04f58d382f29234f1263"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "23fc766edaccd50e2266f141"
+      }
     ]
   },
   "source_links": [],

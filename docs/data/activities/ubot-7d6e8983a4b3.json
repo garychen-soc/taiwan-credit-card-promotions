@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-7d6e8983a4b3",
   "bank_id": "ubot",
   "title": "活動期間：115/7/1~115/12/31",
@@ -40,23 +40,58 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "216d194955e4b450aa657313"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "生活代扣繳費最高1%回饋",
+        "unit": "percent",
+        "evidence_id": "e946ce684c742f51bf668e14"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "216d194955e4b450aa657313",
+        "field": "spend_period",
+        "document_hash": "7c6882bc60e47c839d46a6ee16f07a15ac69eae3b2bd164bfbf37083033209de",
+        "url": "https://activity.ubot.com.tw/2026GreenCard/index.htm",
+        "start": 5,
+        "end": 22,
+        "quote": "115/7/1~115/12/31"
+      },
+      {
+        "id": "e946ce684c742f51bf668e14",
+        "field": "offer_condition",
+        "document_hash": "7c6882bc60e47c839d46a6ee16f07a15ac69eae3b2bd164bfbf37083033209de",
+        "url": "https://activity.ubot.com.tw/2026GreenCard/index.htm",
+        "start": 45,
+        "end": 57,
+        "quote": "生活代扣繳費最高1%回饋"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e946ce684c742f51bf668e14"
+      }
     ]
   },
   "source_links": [],

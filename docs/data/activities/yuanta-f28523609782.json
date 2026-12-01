@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-f28523609782",
   "bank_id": "yuanta",
   "title": "果陀劇場 刷元大信用卡購票享9折優惠",
@@ -99,10 +99,59 @@
         "start": 159,
         "end": 216,
         "quote": "1.本活動需以元大信用卡支付全額消費票券款項方可享有(VISA金融卡不適用)，恕不得與其他優惠合併使用或兌換現金。"
+      },
+      {
+        "id": "d35ac1845ce5a1a515f2fcc3",
+        "field": "offer_condition",
+        "document_hash": "fb850f87496a3f28bd3980a3c8cef62caa4fe378bada246510214ddf1b2350a0",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f24b89e8b0000053b2f",
+        "start": 0,
+        "end": 18,
+        "quote": "果陀劇場 刷元大信用卡購票享9折優惠"
+      },
+      {
+        "id": "3269494e966175e3788dcbc8",
+        "field": "offer_condition",
+        "document_hash": "fb850f87496a3f28bd3980a3c8cef62caa4fe378bada246510214ddf1b2350a0",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f24b89e8b0000053b2f",
+        "start": 76,
+        "end": 133,
+        "quote": "持元大信用卡於OPENTIX兩廳院文化生活售票平台購買「果陀劇場」主辦節目票券，享原票價9折優惠(最低票價不適用)"
+      },
+      {
+        "id": "3f97d5a82a6b51de893e820f",
+        "field": "offer_condition",
+        "document_hash": "fb850f87496a3f28bd3980a3c8cef62caa4fe378bada246510214ddf1b2350a0",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f24b89e8b0000053b2f",
+        "start": 402,
+        "end": 416,
+        "quote": "持卡人不得因此拒付信用卡款項"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "d35ac1845ce5a1a515f2fcc3"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "3269494e966175e3788dcbc8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3f97d5a82a6b51de893e820f"
+      }
     ]
   },
   "source_links": [

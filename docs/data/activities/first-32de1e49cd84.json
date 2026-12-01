@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-32de1e49cd84",
   "bank_id": "first",
   "title": "宜蘭力麗威斯汀度假酒店卡友獨享優惠!",
@@ -37,7 +37,15 @@
       "evidence_id": "f5e5d89a428a8778485ffe77"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "★刷宜蘭卡飯店類消費再享3%刷卡金回饋!",
+        "unit": "percent",
+        "evidence_id": "690c62d23af2f94cb8411856"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -125,10 +133,87 @@
         "start": 658,
         "end": 684,
         "quote": "本優惠不適用於:國定假日期間(依飯店官網公告為準)。"
+      },
+      {
+        "id": "a0cdddb9b39c5eb5a31edf96",
+        "field": "offer_condition",
+        "document_hash": "196cfb9e0df4bb171c2fb1cb096b2b8a91f89541865c8999ceced71ae993e9c6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698684875",
+        "start": 71,
+        "end": 85,
+        "quote": "活動對象 : 第一銀行信用卡"
+      },
+      {
+        "id": "27adb7583ccd4691cfdc1998",
+        "field": "offer_condition",
+        "document_hash": "196cfb9e0df4bb171c2fb1cb096b2b8a91f89541865c8999ceced71ae993e9c6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698684875",
+        "start": 140,
+        "end": 152,
+        "quote": "活動對象 : 宜蘭認同卡"
+      },
+      {
+        "id": "690c62d23af2f94cb8411856",
+        "field": "offer_condition",
+        "document_hash": "196cfb9e0df4bb171c2fb1cb096b2b8a91f89541865c8999ceced71ae993e9c6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698684875",
+        "start": 241,
+        "end": 261,
+        "quote": "★刷宜蘭卡飯店類消費再享3%刷卡金回饋!"
+      },
+      {
+        "id": "3362e7494ac36af998ba7ca1",
+        "field": "offer_condition",
+        "document_hash": "196cfb9e0df4bb171c2fb1cb096b2b8a91f89541865c8999ceced71ae993e9c6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698684875",
+        "start": 505,
+        "end": 530,
+        "quote": "本優惠不適用於：國定假日期間(依飯店官網公告為準)"
+      },
+      {
+        "id": "22ecbf6f7d5689c7d7a1601c",
+        "field": "offer_condition",
+        "document_hash": "196cfb9e0df4bb171c2fb1cb096b2b8a91f89541865c8999ceced71ae993e9c6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698684875",
+        "start": 658,
+        "end": 683,
+        "quote": "本優惠不適用於:國定假日期間(依飯店官網公告為準)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a0cdddb9b39c5eb5a31edf96"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "27adb7583ccd4691cfdc1998"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "690c62d23af2f94cb8411856"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3362e7494ac36af998ba7ca1"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "22ecbf6f7d5689c7d7a1601c"
+      }
     ]
   },
   "source_links": [],

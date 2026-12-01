@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-406a9cc263d9",
   "bank_id": "megabank",
   "title": "1212年終購物滿額享2500元",
@@ -47,7 +47,92 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "累積消費(含一次付清及分期付款)滿NT$5,000，享200元刷卡金(限量140名)",
+        "unit": "TWD",
+        "evidence_id": "cbbc859e8a518e1d4ea2ed88"
+      },
+      {
+        "kind": "amount",
+        "value": 2500,
+        "conditions": "單筆分期金額滿NT$40,000，享2,500元刷卡金 (限量40名)",
+        "unit": "TWD",
+        "evidence_id": "ab2e8f70df10b497f3441414"
+      },
+      {
+        "kind": "amount",
+        "value": 1800,
+        "conditions": "12/1~12/10單筆分期滿NT$25,000，享1,800元刷卡金 (限量30名)",
+        "unit": "TWD",
+        "evidence_id": "616b31d10e9b528e3c729eae"
+      },
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "12/19~12/22單筆分期滿NT$8,000，享600元刷卡金 (限量50名)",
+        "unit": "TWD",
+        "evidence_id": "bc1be7926f4ea0e141f62103"
+      },
+      {
+        "kind": "amount",
+        "value": 222,
+        "conditions": "單筆滿NT$2,222，享222元刷卡金 (限量130名)",
+        "unit": "TWD",
+        "evidence_id": "722aa4fdc5fd0ffb5f6775a0"
+      },
+      {
+        "kind": "amount",
+        "value": 2222,
+        "conditions": "單筆分期滿NT$22,222，享2,222元刷卡金 (限量50名)",
+        "unit": "TWD",
+        "evidence_id": "995ea64501862ea69e920684"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "同一平台累積消費(含一次付清及分期付款)滿NT$5,000，享200元刷卡金(限量260名)",
+        "unit": "TWD",
+        "evidence_id": "cb1e17821fb9d0d9ca9ae3d0"
+      },
+      {
+        "kind": "amount",
+        "value": 2500,
+        "conditions": "單筆分期金額滿NT$40,000，享2,500元刷卡金 (限量110名)",
+        "unit": "TWD",
+        "evidence_id": "53afc00c2e90a5a553ccb1da"
+      },
+      {
+        "kind": "amount",
+        "value": 1800,
+        "conditions": "12/1~12/10單筆分期滿NT$25,000，享1,800元刷卡金 (限量70名)",
+        "unit": "TWD",
+        "evidence_id": "18bdfab737cd0bb7d95455dd"
+      },
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "12/18~12/25單筆分期滿NT$8,000，享600元刷卡金 (限量150名)",
+        "unit": "TWD",
+        "evidence_id": "f61617d96c894e5d5304d11f"
+      },
+      {
+        "kind": "amount",
+        "value": 222,
+        "conditions": "單筆滿NT$2,222，享222元刷卡金 (限量370名)",
+        "unit": "TWD",
+        "evidence_id": "5893b51cb249ebe21d8a08de"
+      },
+      {
+        "kind": "amount",
+        "value": 2222,
+        "conditions": "單筆分期滿NT$22,222，享2,222元刷卡金 (限量200名)",
+        "unit": "TWD",
+        "evidence_id": "fc62e974aa56257a03ba276d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -135,10 +220,330 @@
         "start": 954,
         "end": 1037,
         "quote": "12/1~12/31蝦皮購物APP商城單筆滿NT$3,000以上，結帳時於全站優惠券優惠代碼欄位輸入「MEGASP2612」，現折220元(兆豐卡專屬，限量400名)"
+      },
+      {
+        "id": "cbbc859e8a518e1d4ea2ed88",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 84,
+        "end": 126,
+        "quote": "累積消費(含一次付清及分期付款)滿NT$5,000，享200元刷卡金(限量140名)"
+      },
+      {
+        "id": "ab2e8f70df10b497f3441414",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 127,
+        "end": 162,
+        "quote": "單筆分期金額滿NT$40,000，享2,500元刷卡金 (限量40名)"
+      },
+      {
+        "id": "616b31d10e9b528e3c729eae",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 178,
+        "end": 221,
+        "quote": "12/1~12/10單筆分期滿NT$25,000，享1,800元刷卡金 (限量30名)"
+      },
+      {
+        "id": "bc1be7926f4ea0e141f62103",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 222,
+        "end": 263,
+        "quote": "12/19~12/22單筆分期滿NT$8,000，享600元刷卡金 (限量50名)"
+      },
+      {
+        "id": "722aa4fdc5fd0ffb5f6775a0",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 284,
+        "end": 313,
+        "quote": "單筆滿NT$2,222，享222元刷卡金 (限量130名)"
+      },
+      {
+        "id": "995ea64501862ea69e920684",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 314,
+        "end": 347,
+        "quote": "單筆分期滿NT$22,222，享2,222元刷卡金 (限量50名)"
+      },
+      {
+        "id": "cb1e17821fb9d0d9ca9ae3d0",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 420,
+        "end": 466,
+        "quote": "同一平台累積消費(含一次付清及分期付款)滿NT$5,000，享200元刷卡金(限量260名)"
+      },
+      {
+        "id": "53afc00c2e90a5a553ccb1da",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 467,
+        "end": 503,
+        "quote": "單筆分期金額滿NT$40,000，享2,500元刷卡金 (限量110名)"
+      },
+      {
+        "id": "18bdfab737cd0bb7d95455dd",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 519,
+        "end": 562,
+        "quote": "12/1~12/10單筆分期滿NT$25,000，享1,800元刷卡金 (限量70名)"
+      },
+      {
+        "id": "f61617d96c894e5d5304d11f",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 563,
+        "end": 605,
+        "quote": "12/18~12/25單筆分期滿NT$8,000，享600元刷卡金 (限量150名)"
+      },
+      {
+        "id": "5893b51cb249ebe21d8a08de",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 626,
+        "end": 655,
+        "quote": "單筆滿NT$2,222，享222元刷卡金 (限量370名)"
+      },
+      {
+        "id": "fc62e974aa56257a03ba276d",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 656,
+        "end": 690,
+        "quote": "單筆分期滿NT$22,222，享2,222元刷卡金 (限量200名)"
+      },
+      {
+        "id": "b57b6f4f0f1380ae43688c3d",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 744,
+        "end": 812,
+        "quote": "※以上【momo購物網】、【蝦皮購物、PChome 24h線上購物、酷澎Coupang】活動每戶限擇優回饋乙次，回饋上限NT$2,500"
+      },
+      {
+        "id": "a612bdbe64617306ebbbf717",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 836,
+        "end": 898,
+        "quote": "12/12當日蝦皮購物APP商城單筆消費滿NT$2,000結帳時使用指定優惠券享88折，最高折抵1,500元(限量100名)"
+      },
+      {
+        "id": "77e354702abf2804fe0c1145",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 954,
+        "end": 1037,
+        "quote": "12/1~12/31蝦皮購物APP商城單筆滿NT$3,000以上，結帳時於全站優惠券優惠代碼欄位輸入「MEGASP2612」，現折220元(兆豐卡專屬，限量400名)"
+      },
+      {
+        "id": "16afe664103ecd71230d07bd",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 1039,
+        "end": 1113,
+        "quote": "12/12蝦皮購物APP商城單筆滿NT$4,800以上，結帳時於全站優惠券優惠代碼欄位輸入「BKSP261212」，現折400元(限量3,000名)"
+      },
+      {
+        "id": "49987720ed5811c2d6457bf3",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 1211,
+        "end": 1359,
+        "quote": "正附卡消費合併計算，回饋金計算至新臺幣元為止，小數點以下金額均無條件捨去，同月份【momo購物網、蝦皮購物、PChome 24h購物、酷澎Coupang加碼回饋】活動併計，正、附卡合併每戶(依正卡人身分證字號歸戶計算)限擇優回饋乙次，將視客戶當月該筆最高回饋之消費計算，每戶回饋上限為2,500元"
+      },
+      {
+        "id": "7711b29a28459361b145165e",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 1586,
+        "end": 1687,
+        "quote": "消費並使用指定優惠券，於結帳時使用兆豐信用卡滿額即可享有優惠！數量有限，將依活動當日開放後按結帳時間依序折抵至額滿(用完)為止，若無成功使用即無法享有折扣，其代表名額已額滿或您購買的品項不適用本活動優惠"
+      },
+      {
+        "id": "58234315b13d188e4c3c08d5",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 1780,
+        "end": 1900,
+        "quote": "本活動回饋限直接使用兆豐信用卡刷卡或使用該卡加入Apple Pay/Samsung Pay/Google Pay/台灣Pay消費，不適用第三方支付(如街口支付、LINE Pay、Pi拍錢包、icash Pay、悠遊付等)及貨到刷卡之付款方式"
+      },
+      {
+        "id": "24097becba62fcbe1c7e266a",
+        "field": "offer_condition",
+        "document_hash": "70954ed24b34cdfc8106986bbeea5bc979ed91dd72940cca41a61fb525250880",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+        "start": 2219,
+        "end": 2341,
+        "quote": "獲贈之刷卡金將於2027/3/31前匯入正卡持卡人信用卡帳戶，惟實際回饋時間皆依本行作業時間為準，並自刷卡金入帳後連續抵用三期帳單之新增消費款及消費帳款分期之每期應付分期本金(不含帳單分期帳款)，未抵扣完則歸零，恕不得要求折現或以溢繳款方式領回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "1212年終購物滿額享2500元",
+      "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202612",
+      "content_hash": "f000168f40c4486939fe93ce2b03db7248a55dc8396253a5ea7925e0d7632c89"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "cbbc859e8a518e1d4ea2ed88"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "ab2e8f70df10b497f3441414"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "616b31d10e9b528e3c729eae"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "bc1be7926f4ea0e141f62103"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "722aa4fdc5fd0ffb5f6775a0"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "995ea64501862ea69e920684"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "cb1e17821fb9d0d9ca9ae3d0"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "53afc00c2e90a5a553ccb1da"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "18bdfab737cd0bb7d95455dd"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "f61617d96c894e5d5304d11f"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5893b51cb249ebe21d8a08de"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "fc62e974aa56257a03ba276d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "b57b6f4f0f1380ae43688c3d"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "a612bdbe64617306ebbbf717"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "77e354702abf2804fe0c1145"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "16afe664103ecd71230d07bd"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "49987720ed5811c2d6457bf3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7711b29a28459361b145165e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "58234315b13d188e4c3c08d5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "24097becba62fcbe1c7e266a"
+      }
     ]
   },
   "source_links": [

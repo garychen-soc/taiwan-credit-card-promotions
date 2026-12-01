@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-1816ec19c70a",
   "bank_id": "kgi",
   "title": "蝦皮購物 滿額最高回饋1,700元",
@@ -54,7 +54,43 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
+        "unit": "percent",
+        "evidence_id": "ed44f552ba85fb79e5624cda"
+      },
+      {
+        "kind": "amount",
+        "value": 400.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n15,000元\n400元\n登錄時間:2026/12/23 18:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "bcf13e5194dba0332eb7c4a4"
+      },
+      {
+        "kind": "amount",
+        "value": 1700.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n40,000元\n1,700元\n登錄時間:2026/12/23 18:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "c9fa14bbfb891ff32492c097"
+      },
+      {
+        "kind": "amount",
+        "value": 500.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n20,000元\n500元\n登錄時間:2026/12/29 18:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "a131296bb4bc5c3e0ced0b49"
+      },
+      {
+        "kind": "amount",
+        "value": 900.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n30,000元\n900元\n登錄時間:2026/12/29 18:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "cabd7389a62990d9de13ead3"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -71,11 +107,144 @@
         "start": 787,
         "end": 829,
         "quote": "正附卡消費歸戶合併計算，分期累積或單筆滿5,000元享1.5%，每戶最高回饋500元"
+      },
+      {
+        "id": "ed44f552ba85fb79e5624cda",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 102,
+        "end": 178,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "bcf13e5194dba0332eb7c4a4",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 229,
+        "end": 304,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n15,000元\n400元\n登錄時間:2026/12/23 18:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "c9fa14bbfb891ff32492c097",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 359,
+        "end": 436,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n40,000元\n1,700元\n登錄時間:2026/12/23 18:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "a131296bb4bc5c3e0ced0b49",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 486,
+        "end": 561,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n20,000元\n500元\n登錄時間:2026/12/29 18:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "cabd7389a62990d9de13ead3",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 611,
+        "end": 686,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期\n30,000元\n900元\n登錄時間:2026/12/29 18:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "065aada3faab751f35a0e27e",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 787,
+        "end": 847,
+        "quote": "正附卡消費歸戶合併計算，分期累積或單筆滿5,000元享1.5%，每戶最高回饋500元；當月所有活動每戶限「擇優」回饋乙次"
+      },
+      {
+        "id": "91d22f01a3bcbbad0118eef0",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 849,
+        "end": 884,
+        "quote": "本活動均以新臺幣計算，刷卡金將於116年3月底前回饋至正卡人信用卡帳戶"
+      },
+      {
+        "id": "4d7cf355282711c3bc9125cf",
+        "field": "offer_condition",
+        "document_hash": "10cb7fb0d73ba4a49b3ede8dbaa7a86445a6ec3a066c5ba58fe01750d7d7cd5d",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+        "start": 1039,
+        "end": 1104,
+        "quote": "回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有凱基銀行任一有效流通卡或違反凱基銀行信用卡契約等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_scope_unresolved"
+    ],
+    "title_source": {
+      "quote": "蝦皮購物滿額最高回饋1,700元",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+      "content_hash": "e1fddaafae74c3d53416938156575df3be81158a3ef64141cf9bb8f136763527"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "ed44f552ba85fb79e5624cda"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "bcf13e5194dba0332eb7c4a4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "c9fa14bbfb891ff32492c097"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "a131296bb4bc5c3e0ced0b49"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "cabd7389a62990d9de13ead3"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "065aada3faab751f35a0e27e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "91d22f01a3bcbbad0118eef0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4d7cf355282711c3bc9125cf"
+      }
     ]
   },
   "source_links": [

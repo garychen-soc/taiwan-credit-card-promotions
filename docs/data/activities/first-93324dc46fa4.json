@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-93324dc46fa4",
   "bank_id": "first",
   "title": "王品瘋美食",
@@ -36,7 +36,36 @@
       "evidence_id": "5c19b1780cca72fe8972881a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "註1. 6%瘋點數回饋：包含3%贈與會員瘋點數及綁定第一銀行信用卡再回饋加碼瘋點數3%",
+        "unit": "percent",
+        "evidence_id": "e8f369653a3ddfeb63936010"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "註1. 6%瘋點數回饋：包含3%贈與會員瘋點數及綁定第一銀行信用卡再回饋加碼瘋點數3%",
+        "unit": "percent",
+        "evidence_id": "e8f369653a3ddfeb63936010"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "註1. 6%瘋點數回饋：包含3%贈與會員瘋點數及綁定第一銀行信用卡再回饋加碼瘋點數3%",
+        "unit": "percent",
+        "evidence_id": "e8f369653a3ddfeb63936010"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "Step2：於適用餐廳消費，主動出示王品瘋美食會員卡，即可依單筆消費發票金額之3%贈與會員瘋點數，瘋點數依四捨五入計算；若於活動指定日期付款使用「瘋Pay」電子錢包並綁第一信用卡再回饋3%瘋點數，瘋點數依四捨五入計算",
+        "unit": "percent",
+        "evidence_id": "3a86ba796a3b6528dba8b16f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -166,10 +195,135 @@
         "start": 1676,
         "end": 1749,
         "quote": "如發現有註冊多重會員帳號、重複參加活動或偽造、盜用他人資料註冊或其他異常狀況者，主辦單位王品集團有權取消回饋，且可不經通知直接取消持卡人參加資格。"
+      },
+      {
+        "id": "13ba6677e6f5c57b442cad53",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 43,
+        "end": 119,
+        "quote": "使用王品瘋美食App內的電子錢包「瘋Pay」綁定第一銀行信用卡，於王品集團旗下指定餐廳/通路，消費不限金額每週六、週日、週一享最高6%瘋點數回饋(註1)"
+      },
+      {
+        "id": "e8f369653a3ddfeb63936010",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 152,
+        "end": 195,
+        "quote": "註1. 6%瘋點數回饋：包含3%贈與會員瘋點數及綁定第一銀行信用卡再回饋加碼瘋點數3%"
+      },
+      {
+        "id": "e623e6b8d65e6775c66e11f3",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 197,
+        "end": 251,
+        "quote": "註2. 不適用門市：青花驕台北新光A11店、青花驕台南新光新天地店，結帳前請洽詢門市，實際狀況以現場公告為準"
+      },
+      {
+        "id": "c82eb41dce02de2a455b4cfb",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 346,
+        "end": 403,
+        "quote": "指定餐廳/通路：[Asset Included(Id:1565692190483;Type:CardImage)]"
+      },
+      {
+        "id": "3a86ba796a3b6528dba8b16f",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 495,
+        "end": 603,
+        "quote": "Step2：於適用餐廳消費，主動出示王品瘋美食會員卡，即可依單筆消費發票金額之3%贈與會員瘋點數，瘋點數依四捨五入計算；若於活動指定日期付款使用「瘋Pay」電子錢包並綁第一信用卡再回饋3%瘋點數，瘋點數依四捨五入計算"
+      },
+      {
+        "id": "7d9de9617a37d386b4c11488",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 1060,
+        "end": 1084,
+        "quote": "使用銀行信用卡折扣活動，不得與瘋點數折抵合併使用"
+      },
+      {
+        "id": "986c86eb9e106f6991c8c5e6",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 1349,
+        "end": 1361,
+        "quote": "不適用卡別為：簽帳金融卡"
+      },
+      {
+        "id": "4a60694ade525bde423d07f1",
+        "field": "offer_condition",
+        "document_hash": "01dbd73da9e6013cb8cc279bafaf4b787dc796427e6f44adae70cc76f9e51226",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692180127",
+        "start": 1363,
+        "end": 1483,
+        "quote": "瘋點數回饋至王品瘋美食會員帳戶前，持卡人若於瘋Pay有取消綁卡紀錄或所綁定之卡片有失效、停卡(含信用卡強制停用、申請停用、掛失不補發、到期不續卡)、延滯繳款或未繳納、取消交易或違反信用卡約定條款等情事者，即視為不符合本活動之資格，則不予回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "13ba6677e6f5c57b442cad53"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "e8f369653a3ddfeb63936010"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "e623e6b8d65e6775c66e11f3"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c82eb41dce02de2a455b4cfb"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "3a86ba796a3b6528dba8b16f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7d9de9617a37d386b4c11488"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "986c86eb9e106f6991c8c5e6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4a60694ade525bde423d07f1"
+      }
     ]
   },
   "source_links": [],

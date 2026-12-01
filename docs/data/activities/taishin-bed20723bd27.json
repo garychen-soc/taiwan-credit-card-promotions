@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-bed20723bd27",
   "bank_id": "taishin",
   "title": "Agoda訂房享最高14%。Richart卡再享最高3.3%",
@@ -47,7 +47,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "2. Agoda刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "68a1dfeca4e2ce871c248e8f"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡玩旅刷，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "57c9ed242ac622190c2fa33f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -205,10 +220,429 @@
         "start": 1299,
         "end": 1361,
         "quote": "•活動一：使用Mastercard世界卡訂房，單筆金額達USD200(含)以上最高享現折10%，單筆訂單回饋上限為USD45"
+      },
+      {
+        "id": "fa22780c2a82ef1f142d52b6",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 283,
+        "end": 312,
+        "quote": "1. Agoda日本訂房刷台新JCB信用卡，最高現折14%"
+      },
+      {
+        "id": "68a1dfeca4e2ce871c248e8f",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 313,
+        "end": 349,
+        "quote": "2. Agoda刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋"
+      },
+      {
+        "id": "de9c01f7bbbd1e3e201a8212",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 286,
+        "end": 312,
+        "quote": "Agoda日本訂房刷台新JCB信用卡，最高現折14%"
+      },
+      {
+        "id": "55078542730be45d272ebb1f",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 427,
+        "end": 472,
+        "quote": "於Agoda x台新JCB信用卡專屬網頁，刷台新JCB信用卡，預定日本飯店享最高現折14%"
+      },
+      {
+        "id": "b87795db049fe253c4466aaf",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 473,
+        "end": 489,
+        "quote": "(單筆訂單回饋上限為USD30)"
+      },
+      {
+        "id": "839d01f6308f39e37f8d576b",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 490,
+        "end": 541,
+        "quote": "於Agoda x台新JCB信用卡專屬網頁，刷台新JCB信用卡，預定全球飯店(不含日本)享最高現折12%"
+      },
+      {
+        "id": "020ea65a9da12fd01a0fff29",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 664,
+        "end": 692,
+        "quote": "Agoda刷Mastercard商務卡訂房最高現折10%"
+      },
+      {
+        "id": "36357eaddc55cfe263e70462",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 742,
+        "end": 787,
+        "quote": "適用卡別：台新Richart卡、街口商務卡、Woojii鈦金商務卡、Woojii世界商務卡"
+      },
+      {
+        "id": "b4c10439a85cdc9f51f215b6",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 788,
+        "end": 807,
+        "quote": "*適用卡別前六碼為515721方可適用"
+      },
+      {
+        "id": "4e437b363048122d8d30942a",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 844,
+        "end": 912,
+        "quote": "於Agoda x 台新Mastercard商務卡活動「專屬網頁」，刷台新Mastercard世界商務卡、鈦金商務卡訂房，享最高現折10%"
+      },
+      {
+        "id": "fd85b19a33c6cc6c5445153a",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1031,
+        "end": 1061,
+        "quote": "Mastercard卡訂房最高現折10%(商務卡企業卡除外)"
+      },
+      {
+        "id": "1f2ce806350631e1166a6637",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1111,
+        "end": 1203,
+        "quote": "適用卡別：台新Mastercard卡 (不包含台新Richart卡、街口商務卡、台新商務鈦金卡、台新商務卡、Woojii鈦金商務卡、Woojii世界商務卡、玫瑰悠遊商務鈦金卡、企業卡)"
+      },
+      {
+        "id": "43144fbf9b44d3dc1cb22df4",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1236,
+        "end": 1297,
+        "quote": "活動內容：於Agoda x 台新Mastercard卡活動「專屬網頁」，刷台新Mastercard卡訂房，享最高現折10%"
+      },
+      {
+        "id": "4edf5b1bd80cba67907b0d4b",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1299,
+        "end": 1361,
+        "quote": "•活動一：使用Mastercard世界卡訂房，單筆金額達USD200(含)以上最高享現折10%，單筆訂單回饋上限為USD45"
+      },
+      {
+        "id": "915aef9d286268aefb0eb3ad",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1373,
+        "end": 1444,
+        "quote": "•活動二：使用Mastercard世界卡/白金卡/鈦金卡訂房，單筆金額達USD150(含)以上最高享現折8%優惠，單筆訂單回饋上限為USD25"
+      },
+      {
+        "id": "8e34dd05339fb3b23013b254",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1635,
+        "end": 1659,
+        "quote": "Agoda 訂房刷Richart卡，最高現折8%"
+      },
+      {
+        "id": "17e7cf0f599eef2d9378c506",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 742,
+        "end": 757,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "afd888f8f7781e610f368b48",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1725,
+        "end": 1768,
+        "quote": "於Agoda x Richart卡專屬網頁訂房，刷台新Richart卡，享最高現折8%"
+      },
+      {
+        "id": "72e9241d79eb7e41e1341411",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1837,
+        "end": 1860,
+        "quote": "Agoda訂房刷台新JCB信用卡 最高現折7%"
+      },
+      {
+        "id": "0bf1771e5c8d5ed996743378",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 1911,
+        "end": 1955,
+        "quote": "於Agoda x台新JCB信用卡專屬網頁，刷台新JCB信用卡，預定全球飯店享最高現折7%"
+      },
+      {
+        "id": "6bf8c7b9fd9cb17c394a2870",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 2058,
+        "end": 2078,
+        "quote": "Agoda訂房刷台新信用卡，最高現折6%"
+      },
+      {
+        "id": "e64691849a1fca91b1285d54",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 2128,
+        "end": 2138,
+        "quote": "適用卡別：台新信用卡"
+      },
+      {
+        "id": "fe156af2c853c968c8ae9a2b",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 2139,
+        "end": 2170,
+        "quote": "於Agoda x台新專屬網頁，刷台新信用卡訂房，享最高現折6%"
+      },
+      {
+        "id": "57c9ed242ac622190c2fa33f",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 2233,
+        "end": 2255,
+        "quote": "Richart卡玩旅刷，再享最高3.3%回饋"
+      },
+      {
+        "id": "97578a0f8a79dc693dda0afd",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 2283,
+        "end": 2329,
+        "quote": "Agoda刷Richart卡，切換「玩旅刷」，再享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "adf15dcfc3d8127a8a89ef0a",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 3155,
+        "end": 3247,
+        "quote": "本優惠折扣僅適用於指定的預繳模式飯店及房型且須線上訂房並線上支付房費方可符合優惠資格，不適用於「到店付款」房型(非預繳模式飯店會有注意提示)及以綁定Apple Pay或其他支付方式付款"
+      },
+      {
+        "id": "0980b80d23fd89506c92cdbf",
+        "field": "offer_condition",
+        "document_hash": "49d5d54b1ce36e160d506335470a9241174da1b8976e3eb2733b20fec2d7e33c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+        "start": 3513,
+        "end": 3550,
+        "quote": "Agoda網頁為國外授權網站，使用信用卡消費將依消費金額收取國外交易服務費"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "fa22780c2a82ef1f142d52b6"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "68a1dfeca4e2ce871c248e8f"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "de9c01f7bbbd1e3e201a8212"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "55078542730be45d272ebb1f"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "b87795db049fe253c4466aaf"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "839d01f6308f39e37f8d576b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "020ea65a9da12fd01a0fff29"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "36357eaddc55cfe263e70462"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b4c10439a85cdc9f51f215b6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4e437b363048122d8d30942a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "fd85b19a33c6cc6c5445153a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1f2ce806350631e1166a6637"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "43144fbf9b44d3dc1cb22df4"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "4edf5b1bd80cba67907b0d4b"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "915aef9d286268aefb0eb3ad"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8e34dd05339fb3b23013b254"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "17e7cf0f599eef2d9378c506"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "afd888f8f7781e610f368b48"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "72e9241d79eb7e41e1341411"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "0bf1771e5c8d5ed996743378"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "6bf8c7b9fd9cb17c394a2870"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e64691849a1fca91b1285d54"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "fe156af2c853c968c8ae9a2b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "57c9ed242ac622190c2fa33f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "97578a0f8a79dc693dda0afd"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "adf15dcfc3d8127a8a89ef0a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0980b80d23fd89506c92cdbf"
+      }
     ]
   },
   "source_links": [

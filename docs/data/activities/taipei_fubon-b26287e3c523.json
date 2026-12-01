@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-b26287e3c523",
   "bank_id": "taipei_fubon",
   "title": "Klook eSIM 5折",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "e7596d3d2dd28e9c06d2a2ca"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "e7596d3d2dd28e9c06d2a2ca",
+        "field": "spend_period",
+        "document_hash": "9c40faaf951562ae000af3597343bae032f06884a0a465dedde44b4955f61adb",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000321",
+        "start": 95,
+        "end": 116,
+        "quote": "2026/07/01~2026/12/31"
+      },
+      {
         "id": "9ec1d63a8b5148303f314e14",
         "field": "eligibility",
         "document_hash": "9c40faaf951562ae000af3597343bae032f06884a0a465dedde44b4955f61adb",
@@ -67,10 +76,27 @@
         "start": 458,
         "end": 501,
         "quote": "4. 獨家及優惠商品及部分指定商品恕不提供折扣，不適用商品以Klook 官網公告為準。"
+      },
+      {
+        "id": "cab7ce7a8492b8982d8654f7",
+        "field": "offer_condition",
+        "document_hash": "9c40faaf951562ae000af3597343bae032f06884a0a465dedde44b4955f61adb",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000321",
+        "start": 337,
+        "end": 398,
+        "quote": "2. 優惠碼限用於Klook 台灣地區用戶使用Klook 預訂，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)全額付款方可折抵"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cab7ce7a8492b8982d8654f7"
+      }
     ]
   },
   "source_links": [],

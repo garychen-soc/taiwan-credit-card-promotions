@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-6eb40fcb986a",
   "bank_id": "taishin",
   "title": "香草集滿額贈香氛禮，Richart卡再享2%",
@@ -46,7 +46,15 @@
       "evidence_id": "d913a9b73e08701d3c3cfc67"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "台新Richart卡，切換『假日刷』，最高享2%回饋！",
+        "unit": "percent",
+        "evidence_id": "99665758b282ee7f5f8d4bf9"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -78,10 +86,87 @@
         "start": 622,
         "end": 667,
         "quote": "本活動不適用於香草集百貨專櫃之母親節及週年慶檔期期間，其他未盡事宜請依香草集現場公告為準。"
+      },
+      {
+        "id": "99665758b282ee7f5f8d4bf9",
+        "field": "offer_condition",
+        "document_hash": "b46d7a5dc5007057c12ffe7b042ea0452b3aa8242df77d34d14d8f01d41266ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250108105440628",
+        "start": 251,
+        "end": 278,
+        "quote": "台新Richart卡，切換『假日刷』，最高享2%回饋！"
+      },
+      {
+        "id": "dcad849b7faab37dbbd7681a",
+        "field": "offer_condition",
+        "document_hash": "b46d7a5dc5007057c12ffe7b042ea0452b3aa8242df77d34d14d8f01d41266ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250108105440628",
+        "start": 338,
+        "end": 371,
+        "quote": "•單筆達888元贈「香草集沐浴體驗禮」乙份(全臺限量5,000份)"
+      },
+      {
+        "id": "1e952e3f8b719e6f404f458e",
+        "field": "offer_condition",
+        "document_hash": "b46d7a5dc5007057c12ffe7b042ea0452b3aa8242df77d34d14d8f01d41266ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250108105440628",
+        "start": 372,
+        "end": 422,
+        "quote": "•單筆達3,500元贈「花植香氛沐浴/洗髮系列100ML」乙份(市價250元，全臺限量3,000份)"
+      },
+      {
+        "id": "70db503ce675c0133a034533",
+        "field": "offer_condition",
+        "document_hash": "b46d7a5dc5007057c12ffe7b042ea0452b3aa8242df77d34d14d8f01d41266ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250108105440628",
+        "start": 423,
+        "end": 474,
+        "quote": "•單筆達5,800元贈「氣場淨化乳油木皂(120G，2入)」乙份(市價600元，全臺限量3,000份)"
+      },
+      {
+        "id": "96c81e2fa383b696e6747a1e",
+        "field": "offer_condition",
+        "document_hash": "b46d7a5dc5007057c12ffe7b042ea0452b3aa8242df77d34d14d8f01d41266ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250108105440628",
+        "start": 523,
+        "end": 556,
+        "quote": "本活動限正、附卡持卡人以台新信用卡/簽帳金融卡支付全額款項始得享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "99665758b282ee7f5f8d4bf9"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "dcad849b7faab37dbbd7681a"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "1e952e3f8b719e6f404f458e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "70db503ce675c0133a034533"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "96c81e2fa383b696e6747a1e"
+      }
     ]
   },
   "source_links": [

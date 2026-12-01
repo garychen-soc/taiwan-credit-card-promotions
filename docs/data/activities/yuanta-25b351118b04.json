@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-25b351118b04",
   "bank_id": "yuanta",
   "title": "元大信用卡 × 悠遊付消費滿168元享5%刷卡金",
@@ -53,7 +53,29 @@
       "evidence_id": "3e087d69c2b9dd0f6a1f9ec0"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "元大信用卡 × 悠遊付消費滿168元享5%刷卡金",
+        "unit": "percent",
+        "evidence_id": "5b3907c67dc22d8bede4481c"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間內，持卡人使用悠遊付APP綁定元大銀行信用卡支付一般消費，單筆消費金額達新臺幣168元以上，即可享該筆消費金額5%刷卡金回饋(每戶每月回饋上限新臺幣100元，每月活動回饋總額上限為新臺幣10萬元)",
+        "unit": "percent",
+        "evidence_id": "5984ac3f00f22256c9c107a7"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間內，持卡人使用悠遊付APP綁定元大銀行信用卡支付一般消費，單筆消費金額達新臺幣168元以上，即可享該筆消費金額5%刷卡金回饋(每戶每月回饋上限新臺幣100元，每月活動回饋總額上限為新臺幣10萬元)",
+        "unit": "TWD",
+        "evidence_id": "5984ac3f00f22256c9c107a7"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -94,10 +116,151 @@
         "start": 80,
         "end": 182,
         "quote": "活動期間內，持卡人使用悠遊付APP綁定元大銀行信用卡支付一般消費，單筆消費金額達新臺幣168元以上，即可享該筆消費金額5%刷卡金回饋(每戶每月回饋上限新臺幣100元，每月活動回饋總額上限為新臺幣10萬元)"
+      },
+      {
+        "id": "5b3907c67dc22d8bede4481c",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 0,
+        "end": 24,
+        "quote": "元大信用卡 × 悠遊付消費滿168元享5%刷卡金"
+      },
+      {
+        "id": "5984ac3f00f22256c9c107a7",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 80,
+        "end": 182,
+        "quote": "活動期間內，持卡人使用悠遊付APP綁定元大銀行信用卡支付一般消費，單筆消費金額達新臺幣168元以上，即可享該筆消費金額5%刷卡金回饋(每戶每月回饋上限新臺幣100元，每月活動回饋總額上限為新臺幣10萬元)"
+      },
+      {
+        "id": "1ed0989d8eeec0f166ed0aa2",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 184,
+        "end": 202,
+        "quote": "活動期間回饋總額上限為新臺幣30萬元"
+      },
+      {
+        "id": "e3a341cce624b1385dc45261",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 364,
+        "end": 442,
+        "quote": "2.持卡人應完成註冊悠遊付帳戶並綁定元大銀行信用卡付款，且本活動限使用悠遊付APP綁定元大銀行發行之信用卡付款之正卡持卡人參加，前揭信用卡不含Visa金融卡"
+      },
+      {
+        "id": "3c7f5cd3bca8aff72aab6772",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 444,
+        "end": 524,
+        "quote": "3.符合活動資格之交易，須為活動期間內完成、單筆實付金額達新臺幣168元以上之一般消費，且未發生付款失敗、取消訂單、取消交易、退貨、退款或其他退還交易款項之情形"
+      },
+      {
+        "id": "0b43eb7e02477147169ca286",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 578,
+        "end": 639,
+        "quote": "符合回饋資格之刷卡金預計於2027年2月28日前，回饋至正卡持卡人之元大銀行信用卡帳戶，實際回饋時間依元大銀行作業時間為準"
+      },
+      {
+        "id": "008bb6635c69780e6baf3840",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 835,
+        "end": 879,
+        "quote": "8.回饋刷卡金將自動折抵信用卡帳單之一般消費款項，未折抵完畢之刷卡金將於次期帳單繼續抵扣"
+      },
+      {
+        "id": "4156ebfefca743303edde742",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 972,
+        "end": 1019,
+        "quote": "10.回饋時，持卡人之悠遊付帳戶及所綁定之元大銀行信用卡均須維持正常註冊、開通、有效及連結狀態"
+      },
+      {
+        "id": "f33e43a24a5a40c661664bc7",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 1064,
+        "end": 1184,
+        "quote": "11.回饋時如經檢核不符合回饋資格，或持卡人有信用卡逾期繳款、強制停用、申請停用、停卡、取消交易、掛失不補發、到期不續卡、信用卡失效，或其他違反元大銀行信用卡約定條款或本活動辦法之情形，元大銀行得取消回饋資格或扣回已回饋之刷卡金，不另行通知"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5b3907c67dc22d8bede4481c"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "5984ac3f00f22256c9c107a7"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "1ed0989d8eeec0f166ed0aa2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e3a341cce624b1385dc45261"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3c7f5cd3bca8aff72aab6772"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0b43eb7e02477147169ca286"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "008bb6635c69780e6baf3840"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4156ebfefca743303edde742"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f33e43a24a5a40c661664bc7"
+      }
     ]
   },
   "source_links": [

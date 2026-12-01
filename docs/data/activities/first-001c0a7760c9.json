@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-001c0a7760c9",
   "bank_id": "first",
   "title": "宏佳騰智慧電車刷卡分期購",
@@ -43,7 +43,29 @@
       "evidence_id": "b5dda0219b4a15f6b52f2741"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)",
+        "unit": "TWD",
+        "evidence_id": "1485648d460b0768bb58b01b"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "活動需每季登錄，每季最高回饋刷卡金1,000元",
+        "unit": "TWD",
+        "evidence_id": "73b83faa34fab7fcedc2f2a3"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "活動期間每季最高回饋刷卡金1,000元",
+        "unit": "TWD",
+        "evidence_id": "cf2b25ea1b39d83e8043a6f5"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -112,11 +134,122 @@
         "start": 81,
         "end": 114,
         "quote": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)"
+      },
+      {
+        "id": "1485648d460b0768bb58b01b",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 81,
+        "end": 114,
+        "quote": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)"
+      },
+      {
+        "id": "73b83faa34fab7fcedc2f2a3",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 125,
+        "end": 148,
+        "quote": "活動需每季登錄，每季最高回饋刷卡金1,000元"
+      },
+      {
+        "id": "cf2b25ea1b39d83e8043a6f5",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 441,
+        "end": 460,
+        "quote": "活動期間每季最高回饋刷卡金1,000元"
+      },
+      {
+        "id": "8f1564d0a87b0a5b2b210f5d",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 497,
+        "end": 538,
+        "quote": "一銀統一於活動結束後45天回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
+      },
+      {
+        "id": "f97cda75e66ea94fe3c0f6a3",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 540,
+        "end": 572,
+        "quote": "分期交易限信用卡額度內之交易，臨時額度或超出永久額度交易均不適用"
+      },
+      {
+        "id": "aaf7a1287844237e50a90eff",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 626,
+        "end": 691,
+        "quote": "被回饋客戶所持之第一銀行信用卡於回饋當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失本活動資格"
+      },
+      {
+        "id": "33a37567ebff4f610ffa14cf",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 745,
+        "end": 879,
+        "quote": "第一銀行於宏佳騰智慧電車門市分期付款交易中，並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽宏佳騰智慧電車門市尋求解決，如仍無法解決，持卡人得於國際信用卡組織規定之期限內 ，通知第一銀行就該筆交易以「帳款疑義之處理程序」辦理"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "1485648d460b0768bb58b01b"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "73b83faa34fab7fcedc2f2a3"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "cf2b25ea1b39d83e8043a6f5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8f1564d0a87b0a5b2b210f5d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f97cda75e66ea94fe3c0f6a3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aaf7a1287844237e50a90eff"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "33a37567ebff4f610ffa14cf"
+      }
     ]
   },
   "source_links": [

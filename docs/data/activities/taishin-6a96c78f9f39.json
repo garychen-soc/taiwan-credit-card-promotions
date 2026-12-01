@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-6a96c78f9f39",
   "bank_id": "taishin",
   "title": "太平洋旅行社，指定行程最高折2,000元",
@@ -46,7 +46,22 @@
       "evidence_id": "34949f6241d99a58b93021a4"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "搭配Richart卡「假日刷」，再享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "106cb4910e07fddf9c422bc5"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "搭配Richart卡切換「假日刷」，節假日消費，再享最高2%回饋！",
+        "unit": "percent",
+        "evidence_id": "c651d5b6db6881664a669853"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-03-01",
@@ -92,10 +107,72 @@
         "start": 738,
         "end": 805,
         "quote": "折扣優惠，由太平洋旅行社提供，不可與其他優惠合併使用、不適用嬰兒參團、同業轉報名、自組團、聯營團、湊票，適用優惠行程依旅行社公告為準。"
+      },
+      {
+        "id": "106cb4910e07fddf9c422bc5",
+        "field": "offer_condition",
+        "document_hash": "ba3b7d891726a28aeafde6d054ebe19ecc8f7ceb5ba1f68347f8ae241fea8175",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260226163559149",
+        "start": 267,
+        "end": 291,
+        "quote": "搭配Richart卡「假日刷」，再享最高2%回饋"
+      },
+      {
+        "id": "c651d5b6db6881664a669853",
+        "field": "offer_condition",
+        "document_hash": "ba3b7d891726a28aeafde6d054ebe19ecc8f7ceb5ba1f68347f8ae241fea8175",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260226163559149",
+        "start": 471,
+        "end": 504,
+        "quote": "搭配Richart卡切換「假日刷」，節假日消費，再享最高2%回饋！"
+      },
+      {
+        "id": "a77f1812dbe89529b5fc5f7c",
+        "field": "offer_condition",
+        "document_hash": "ba3b7d891726a28aeafde6d054ebe19ecc8f7ceb5ba1f68347f8ae241fea8175",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260226163559149",
+        "start": 606,
+        "end": 641,
+        "quote": "本活動限台新信用卡持卡人參加(含正、附卡)適用，不含簽帳金融卡及企業卡"
+      },
+      {
+        "id": "559ffb0a8961c6b743038ad4",
+        "field": "offer_condition",
+        "document_hash": "ba3b7d891726a28aeafde6d054ebe19ecc8f7ceb5ba1f68347f8ae241fea8175",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260226163559149",
+        "start": 683,
+        "end": 736,
+        "quote": "本活動須透太平洋旅行社(官網、直營門市)訂購指定行程，刷台新銀行信用卡支付，恕不接受追溯於活動前訂購之訂單"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "106cb4910e07fddf9c422bc5"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c651d5b6db6881664a669853"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a77f1812dbe89529b5fc5f7c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "559ffb0a8961c6b743038ad4"
+      }
     ]
   },
   "source_links": [

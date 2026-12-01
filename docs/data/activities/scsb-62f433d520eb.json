@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-62f433d520eb",
   "bank_id": "scsb",
   "title": "持Teresa卡當月一般消費滿額，享指定餐廳滿兩千送200",
@@ -44,7 +44,43 @@
       "evidence_id": "a0f9574817f0ce116ab5966d"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "二、TeresaCard原國內指定通路(餐廳)3.8%回饋(每期帳單上限NT$380)及指定外幣(日幣)回饋2%(每期帳單上限NT$1,000)維持不變",
+        "unit": "percent",
+        "evidence_id": "6014701fdae6aaa1955c5c8f"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "二、TeresaCard原國內指定通路(餐廳)3.8%回饋(每期帳單上限NT$380)及指定外幣(日幣)回饋2%(每期帳單上限NT$1,000)維持不變",
+        "unit": "percent",
+        "evidence_id": "6014701fdae6aaa1955c5c8f"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "凡持卡人於活動期間內至本行網站完成登錄，達成當月累積消費門檻，於國內餐廳或日本地區實體餐廳消費，單筆刷卡交易滿NT$2,000（得計入累積消費門檻），享加碼回饋刷卡金NT$200，每戶每月回饋以NT$200為上限，本活動採每月登錄制，每月限量500名，登錄名額額滿即止",
+        "unit": "TWD",
+        "evidence_id": "adcf88ec2a723e22cb0fc94c"
+      },
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "TeresaCard原國內指定通路(餐廳)3.8%回饋(每期帳單上限NT380)及指定外幣(日幣)回饋2%(每期帳單上限NT1,000)維持不變",
+        "unit": "percent",
+        "evidence_id": "1d5774b5e8e92548fac470b6"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "TeresaCard原國內指定通路(餐廳)3.8%回饋(每期帳單上限NT380)及指定外幣(日幣)回饋2%(每期帳單上限NT1,000)維持不變",
+        "unit": "percent",
+        "evidence_id": "1d5774b5e8e92548fac470b6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -70,10 +106,182 @@
         "start": 125,
         "end": 199,
         "quote": "TeresaCard正卡當月登錄並累積一般消費達活動門檻，享指定餐廳消費單筆滿NT$2,000送NT$200 (加計原卡友指定通路現金回饋3.8%)"
+      },
+      {
+        "id": "947fbf229efbe42c50b7546f",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 226,
+        "end": 330,
+        "quote": "於活動期間內，持TeresaCard正卡於當月完成活動登錄並累積一般消費達NT$3,888，其中含國內餐廳或日本地區實體餐廳消費(註一)單筆滿NT$2,000(含)，即享NT$200回饋金，每戶每月限回饋乙次"
+      },
+      {
+        "id": "6014701fdae6aaa1955c5c8f",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 497,
+        "end": 573,
+        "quote": "二、TeresaCard原國內指定通路(餐廳)3.8%回饋(每期帳單上限NT$380)及指定外幣(日幣)回饋2%(每期帳單上限NT$1,000)維持不變"
+      },
+      {
+        "id": "5cfb64d2e30657ead71db3b2",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 681,
+        "end": 824,
+        "quote": "活動所指當月累積消費滿NT$3,888，係指於活動期間持TeresaCard正卡累積一般消費(含餐廳滿額消費)，商店須在次月15日（含）前請款入帳且未取消、退貨退款或有其他爭議者，一般消費排除項目除分期付款交易可計入外，其他均同本行公告之不回饋紅利點數及現金回饋之項目(排除項目之說明)"
+      },
+      {
+        "id": "adcf88ec2a723e22cb0fc94c",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 866,
+        "end": 1000,
+        "quote": "凡持卡人於活動期間內至本行網站完成登錄，達成當月累積消費門檻，於國內餐廳或日本地區實體餐廳消費，單筆刷卡交易滿NT$2,000（得計入累積消費門檻），享加碼回饋刷卡金NT$200，每戶每月回饋以NT$200為上限，本活動採每月登錄制，每月限量500名，登錄名額額滿即止"
+      },
+      {
+        "id": "1d5774b5e8e92548fac470b6",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 1036,
+        "end": 1108,
+        "quote": "TeresaCard原國內指定通路(餐廳)3.8%回饋(每期帳單上限NT380)及指定外幣(日幣)回饋2%(每期帳單上限NT1,000)維持不變"
+      },
+      {
+        "id": "0614dca1968d9bd56e715cad",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 1741,
+        "end": 1867,
+        "quote": "*倘因該特約商店登錄於收單機構之代碼(MCC Code須為5811或5812或5813或5814之消費)與其營業項目不相符，導致未能正確判斷，該筆消費則視為未符合本活動於國內餐廳或日本實體餐廳單筆消費滿$2,000之回饋條件，惟仍得計入當月累積消費門檻"
+      },
+      {
+        "id": "539a1a52fe3d646f7ff648be",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 1869,
+        "end": 1974,
+        "quote": "參加本活動需於活動期間內，於本活動登錄網頁完成當月登錄，且符合消費門檻(當月一般消費累積滿NT$3,888其中含指定餐廳消費滿NT$2,000)，始符合活動當月份之回饋資格，每月限量登錄500名，登錄額滿即截止"
+      },
+      {
+        "id": "dc53a9236f84815b37d532e1",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 2413,
+        "end": 2512,
+        "quote": "符合本活動回饋資格之刷卡金將於消費次月月底回饋至TeresaCard正卡持卡人信用卡帳戶，回饋之刷卡金僅限折抵TeresaCard刷卡一般消費，不得要求折換現金、其他利益、轉讓他人或以溢繳款方式領回"
+      },
+      {
+        "id": "e2095ffda1bd4041c98a7dd2",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 2513,
+        "end": 2573,
+        "quote": "若事後因取消交易、退貨，致未符合回饋資格時，上海商銀得不需通知逕行取消持卡人之回饋資格，並於信用卡帳單扣除已回饋之刷卡金"
+      },
+      {
+        "id": "4a7c7f3a1fa54ed341aca16e",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 2629,
+        "end": 2666,
+        "quote": "刷卡金回饋入帳時，正卡持卡人須持有正常有效之TeresaCard信用卡正卡"
+      },
+      {
+        "id": "31ef2884c3d9509d9e985cac",
+        "field": "offer_condition",
+        "document_hash": "9b46c27bafc7b47452bd5e86c0991fc8e4095667684533bf3b24f4caeb358113",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+        "start": 2667,
+        "end": 2822,
+        "quote": "本行有權檢視各交易行為，持卡人如有違反本行信用卡約定條款、本活動注意事項及相關規定、以惡意、虛偽交易或其他顯失公平之方法參與本活動、持卡人如因任何原因致其正卡卡片遭限制或停卡(含信用卡強制停用、申請停用、掛失不補發)、延滯繳款、到期不續卡、取消交易致未達本活動要求之金額或違反信用卡契約等情事者，將取消回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "947fbf229efbe42c50b7546f"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "6014701fdae6aaa1955c5c8f"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "5cfb64d2e30657ead71db3b2"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "adcf88ec2a723e22cb0fc94c"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "1d5774b5e8e92548fac470b6"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0614dca1968d9bd56e715cad"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "539a1a52fe3d646f7ff648be"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dc53a9236f84815b37d532e1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e2095ffda1bd4041c98a7dd2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4a7c7f3a1fa54ed341aca16e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "31ef2884c3d9509d9e985cac"
+      }
     ]
   },
   "source_links": [

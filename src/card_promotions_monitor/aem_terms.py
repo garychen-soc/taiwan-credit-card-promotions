@@ -76,7 +76,39 @@ def _paired_sections(base, model, receipt, plan):
     return rows
 
 
+def _campaign_sections(base, model, receipt, plan):
+    url = base["source_url"]
+    segments = []
+    def field(component, key):
+        path = MAIN + [":items", component, key]
+        text = render(at(model, path), url)
+        if not text:
+            raise ValueError("empty campaign field")
+        segments.append({"path":path, "text":text})
+        return text
+    title = field(plan["title_component"], "title")
+    if field(plan["period_component"], "title") != "活動期間":
+        raise ValueError("campaign period label changed")
+    period = field(plan["period_component"], "text")
+    benefits = {}
+    for component in plan["campaign_sections"]:
+        field(component, "title")
+        benefits[component] = field(component, "text")
+    field(plan["notes_component"], "text")
+    raw = "\n".join(s["text"] for s in segments)
+    row = deepcopy(base)
+    row.update(title=" ".join(title.splitlines()), terms_raw=raw, source_document=receipt,
+               source_headings=[], source_links=[], last_detail_checked_at=receipt["fetched_at"],
+               source_extraction={"method":"aem_components", "document":receipt, "segments":segments,
+               "text":raw, "review":{"no_expand":True, "scope":"single", "period_excerpt":period,
+               "benefit_kind":"points","reward_excerpts":[benefits[plan["reward_section"]]],
+               "summary":" ".join(benefits[plan["reward_section"]].splitlines())}})
+    return [row]
+
+
 def native_offers(base,model,receipt,plan):
+ if "campaign_sections" in plan:
+  return _campaign_sections(base, model, receipt, plan)
  if 'sections' in plan:
   return _paired_sections(base, model, receipt, plan)
  url=base['source_url'];segments=components(model,url);context='\n'.join(s['text'] for s in segments);rows=[]

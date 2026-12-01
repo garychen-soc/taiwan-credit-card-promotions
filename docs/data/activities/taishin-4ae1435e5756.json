@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-4ae1435e5756",
   "bank_id": "taishin",
   "title": "【滿額現折100元，康是美網購刷台新信用卡】",
@@ -81,10 +81,43 @@
         "start": 136,
         "end": 164,
         "quote": "*部分優惠商品不適用折價，依康是美網購eShop公告為準"
+      },
+      {
+        "id": "aca827097fc7540a851f4894",
+        "field": "offer_condition",
+        "document_hash": "bdd2d1a27f344f48e3087753d64355be61c97152d5f4bdded88434a5cf6e0f20",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251201141904432",
+        "start": 0,
+        "end": 22,
+        "quote": "【滿額現折100元，康是美網購刷台新信用卡】"
+      },
+      {
+        "id": "87a451be4909f791ffe92166",
+        "field": "offer_condition",
+        "document_hash": "bdd2d1a27f344f48e3087753d64355be61c97152d5f4bdded88434a5cf6e0f20",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251201141904432",
+        "start": 59,
+        "end": 104,
+        "quote": "於康是美網購eShop刷台新信用卡，單筆消費滿1,200元，結帳輸入折價碼即可折抵100元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aca827097fc7540a851f4894"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "87a451be4909f791ffe92166"
+      }
     ]
   },
   "source_links": [

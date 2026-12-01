@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-30bac8154027",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "【領券+完成任務】LINE Pay享最高3.8%!｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615104836373",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-30bac8154027",
     "campaign_id": "taishin-2e77fbbec6d3",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "【領券+完成任務】LINE Pay享最高3.8%!｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615104836373",
@@ -47,7 +47,22 @@
       "evidence_id": "f946c93a9a99d2e5e669d9bf"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "解鎖LINE Pay最高3.8%回饋💡",
+        "unit": "percent",
+        "evidence_id": "28d51c83372bc5066af3c5cb"
+      },
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "🎟️領券操作步驟：登入Richart Life APP＞點擊優惠tab＞ 點擊最上方「優惠券」icon＞進入「Richart卡加碼」類別＞點選(【領券+完成任務】LINE Pay綁定台新Richart卡享最高3.8%回饋)加碼優惠券＞完成領取",
+        "unit": "percent",
+        "evidence_id": "a92aff12b9cab462bd23f869"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -73,10 +88,63 @@
         "start": 170,
         "end": 229,
         "quote": "LINE Pay綁定台新Richart卡消費，不限金額享1.5%台新Point(信用卡)加碼回饋，每戶每月上限500點"
+      },
+      {
+        "id": "28d51c83372bc5066af3c5cb",
+        "field": "offer_condition",
+        "document_hash": "c7620b19931dd2e0289cd062f08867281c8ecd9806f76b30d45b8b34f2903eda",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615104836373",
+        "start": 37,
+        "end": 56,
+        "quote": "解鎖LINE Pay最高3.8%回饋💡"
+      },
+      {
+        "id": "72cdd7f0f2b0e926df46a6c9",
+        "field": "offer_condition",
+        "document_hash": "c7620b19931dd2e0289cd062f08867281c8ecd9806f76b30d45b8b34f2903eda",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615104836373",
+        "start": 170,
+        "end": 229,
+        "quote": "LINE Pay綁定台新Richart卡消費，不限金額享1.5%台新Point(信用卡)加碼回饋，每戶每月上限500點"
+      },
+      {
+        "id": "a92aff12b9cab462bd23f869",
+        "field": "offer_condition",
+        "document_hash": "c7620b19931dd2e0289cd062f08867281c8ecd9806f76b30d45b8b34f2903eda",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615104836373",
+        "start": 330,
+        "end": 451,
+        "quote": "🎟️領券操作步驟：登入Richart Life APP＞點擊優惠tab＞ 點擊最上方「優惠券」icon＞進入「Richart卡加碼」類別＞點選(【領券+完成任務】LINE Pay綁定台新Richart卡享最高3.8%回饋)加碼優惠券＞完成領取"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "【領券+完成任務】LINE Pay享最高3.8%!",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615104836373",
+      "content_hash": "3d58cd1704b3330d986863c016dde3e9bef280248648490b69ce299265515168"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "28d51c83372bc5066af3c5cb"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "72cdd7f0f2b0e926df46a6c9"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a92aff12b9cab462bd23f869"
+      }
     ]
   },
   "source_links": [

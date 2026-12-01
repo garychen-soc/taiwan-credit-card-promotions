@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-7f9304743b63",
   "bank_id": "kgi",
   "title": "尋找你的獨特香氣 全商品享9折優惠",
@@ -69,10 +69,63 @@
         "start": 56,
         "end": 79,
         "quote": "活動期間：115/1/20~115/12/31"
+      },
+      {
+        "id": "fb7b1a675622557d540d95c5",
+        "field": "offer_condition",
+        "document_hash": "835314eaf2d9963dccf9391a15d6b0f5b5f03d6381afab9ecd57a150aa753155",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/farfaraway-village",
+        "start": 24,
+        "end": 32,
+        "quote": "全商品享9折優惠"
+      },
+      {
+        "id": "a02d315ebdd81aba924c6cb1",
+        "field": "offer_condition",
+        "document_hash": "835314eaf2d9963dccf9391a15d6b0f5b5f03d6381afab9ecd57a150aa753155",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/farfaraway-village",
+        "start": 80,
+        "end": 126,
+        "quote": "於小村遠遠官網全館消費刷凱基卡，結帳輸入凱基專屬折扣碼【凱基卡友專屬香氣】可享商品9折優惠！"
+      },
+      {
+        "id": "2fd657530a6dfdb42a7f6d32",
+        "field": "offer_condition",
+        "document_hash": "835314eaf2d9963dccf9391a15d6b0f5b5f03d6381afab9ecd57a150aa753155",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/farfaraway-village",
+        "start": 127,
+        "end": 167,
+        "quote": "每筆訂單消費滿3,000元(含)以上，即贈【香草全能潤護水精華】乙瓶(90ml)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "尋找你的獨特香氣全商品享9折優惠",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/farfaraway-village",
+      "content_hash": "9806822d27d3f99c7e51ff8d216f429403998f52c88de9539ab5989c64413c52"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "fb7b1a675622557d540d95c5"
+      },
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "a02d315ebdd81aba924c6cb1"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "2fd657530a6dfdb42a7f6d32"
+      }
     ]
   },
   "source_links": [

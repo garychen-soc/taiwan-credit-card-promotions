@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f90ff00a7e6a",
   "bank_id": "taishin",
   "title": "最高免稅10%+5%回饋，指定專櫃現折5%",
@@ -47,7 +47,29 @@
       "evidence_id": "d6f68fe582640ca7d5ab4dfa"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "最高免稅10%+5%回饋，指定專櫃現折5%",
+        "unit": "percent",
+        "evidence_id": "3d53ba40640f1bf1d52beb7f"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "最高免稅10%+5%回饋，指定專櫃現折5%",
+        "unit": "percent",
+        "evidence_id": "3d53ba40640f1bf1d52beb7f"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "c686f18c652c7e5f3cefaac0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-01",
@@ -64,10 +86,88 @@
         "start": 22,
         "end": 41,
         "quote": "活動期間：2026/2/1-12/31"
+      },
+      {
+        "id": "3d53ba40640f1bf1d52beb7f",
+        "field": "offer_condition",
+        "document_hash": "406b294639fa57aac6825bc4e6446e985ce594a963199b485e42f3a0799a63f1",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 0,
+        "end": 21,
+        "quote": "最高免稅10%+5%回饋，指定專櫃現折5%"
+      },
+      {
+        "id": "c686f18c652c7e5f3cefaac0",
+        "field": "offer_condition",
+        "document_hash": "406b294639fa57aac6825bc4e6446e985ce594a963199b485e42f3a0799a63f1",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 71,
+        "end": 77,
+        "quote": "5%現金回饋"
+      },
+      {
+        "id": "fd07ca64d96a86bf31163199",
+        "field": "offer_condition",
+        "document_hash": "406b294639fa57aac6825bc4e6446e985ce594a963199b485e42f3a0799a63f1",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 78,
+        "end": 91,
+        "quote": "東館1樓化妝品專櫃現折5%"
+      },
+      {
+        "id": "8de0df6bbbbc1de66ecc88b8",
+        "field": "offer_condition",
+        "document_hash": "406b294639fa57aac6825bc4e6446e985ce594a963199b485e42f3a0799a63f1",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 92,
+        "end": 104,
+        "quote": "東館4樓手錶專區現折5%"
+      },
+      {
+        "id": "3ccb47333e287e10e6cb6e0c",
+        "field": "offer_condition",
+        "document_hash": "406b294639fa57aac6825bc4e6446e985ce594a963199b485e42f3a0799a63f1",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 206,
+        "end": 284,
+        "quote": "※化妝品專櫃及手錶專區現折5%依未稅金額計算後現場直接折抵，適用品牌以現場公告為準，須於刷卡時出示卡友本人中華民國發行之有效護照(限入境日本未滿6個月遊客)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount",
+          "reward"
+        ],
+        "evidence_id": "3d53ba40640f1bf1d52beb7f"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c686f18c652c7e5f3cefaac0"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "fd07ca64d96a86bf31163199"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8de0df6bbbbc1de66ecc88b8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3ccb47333e287e10e6cb6e0c"
+      }
     ]
   },
   "source_links": [

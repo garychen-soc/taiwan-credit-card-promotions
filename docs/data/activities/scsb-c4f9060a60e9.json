@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-c4f9060a60e9",
   "bank_id": "scsb",
   "title": "暢遊日本！百貨、家電、藥粧刷上海商銀JCB卡享回饋",
@@ -68,12 +68,74 @@
         "start": 2792,
         "end": 2836,
         "quote": "店内部分商品（例：專櫃化妝品、酒、藥師調劑之藥品等）不適用本活動，詳情請洽店内服務人員。"
+      },
+      {
+        "id": "30cd037e53eac16bc9637b7e",
+        "field": "offer_condition",
+        "document_hash": "a84cd2844a7813e509cff343464f91626c3a4538e019a459f27af3729783f1c4",
+        "url": "https://www.scsb.com.tw/content/card/news_230320.html",
+        "start": 2472,
+        "end": 2503,
+        "quote": "店内購物，單筆消費未稅滿1萬日圓以上，即可享3％OFF折扣優惠"
+      },
+      {
+        "id": "c8bae63591c09c74b50e935a",
+        "field": "offer_condition",
+        "document_hash": "a84cd2844a7813e509cff343464f91626c3a4538e019a459f27af3729783f1c4",
+        "url": "https://www.scsb.com.tw/content/card/news_230320.html",
+        "start": 2505,
+        "end": 2536,
+        "quote": "店内購物，單筆消費未稅滿3萬日圓以上，即可享5％OFF折扣優惠"
+      },
+      {
+        "id": "62ef180876e0b3cb2e641b15",
+        "field": "offer_condition",
+        "document_hash": "a84cd2844a7813e509cff343464f91626c3a4538e019a459f27af3729783f1c4",
+        "url": "https://www.scsb.com.tw/content/card/news_230320.html",
+        "start": 2538,
+        "end": 2569,
+        "quote": "店内購物，單筆消費未稅滿5萬日圓以上，即可享7％OFF折扣優惠"
+      },
+      {
+        "id": "880b96129fb93aa66155a5e2",
+        "field": "offer_condition",
+        "document_hash": "a84cd2844a7813e509cff343464f91626c3a4538e019a459f27af3729783f1c4",
+        "url": "https://www.scsb.com.tw/content/card/news_230320.html",
+        "start": 3032,
+        "end": 3096,
+        "quote": "活動期間內持上海商銀JCB卡至日本境內指定品牌旗下免稅商店實體店面刷卡消費，消費達免稅門檻，即可享免稅10％＋JCB5％折扣優惠"
       }
     ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "30cd037e53eac16bc9637b7e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c8bae63591c09c74b50e935a"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "62ef180876e0b3cb2e641b15"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "880b96129fb93aa66155a5e2"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-9a7a5de6f9e4",
   "bank_id": "esun",
   "title": "《高第逝世百年特展》",
@@ -51,9 +51,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "0d8d3753f01f6d38876dec67",
+        "field": "offer_condition",
+        "document_hash": "adafb9698e2c7bc5b60828b7a1b81a684abc77d33163a0a9e86ea6027f24de56",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9027",
+        "start": 1272,
+        "end": 1305,
+        "quote": "2026/12/23~2027/4/6：玉山卡友享單人票95折優惠"
+      },
+      {
+        "id": "d02066400e9b2ab112d1c1f7",
+        "field": "offer_condition",
+        "document_hash": "adafb9698e2c7bc5b60828b7a1b81a684abc77d33163a0a9e86ea6027f24de56",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9027",
+        "start": 1315,
+        "end": 1336,
+        "quote": "須於寬宏官網刷玉山信用卡購票，每卡限購8張"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0d8d3753f01f6d38876dec67"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "d02066400e9b2ab112d1c1f7"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-ff2295cb6ae5",
   "bank_id": "cathay",
   "title": "活動１：momo會員刷卡滿額加碼享最高1%mo點",
@@ -23,7 +23,14 @@
       "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1.html",
       "text_hash": "efff08c8a1bdb74f51566d10cd87fd518b01c8b79605b29bc8d3ccb6aaf6e807",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1",
+        "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "f8ae3e0c51fa0dd99c345fe88d53eb70df64363a0d29af9747bba7b51de54b9c",
+        "fetched_at": "2026-11-30T16:35:07.515186+00:00"
+      },
       "listing": {},
       "extraction": {
         "method": "text_context",
@@ -47,14 +54,42 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "194c895b5eff810d33a0f5fa",
+        "field": "offer_condition",
+        "document_hash": "efff08c8a1bdb74f51566d10cd87fd518b01c8b79605b29bc8d3ccb6aaf6e807",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1.html",
+        "start": 0,
+        "end": 199,
+        "quote": "【活動１：momo會員刷卡滿額加碼享最高1%mo點】 2026/12/1~2026/12/31 momo會員於momo購物網刷國泰世華信用卡，指定消費累積(含一次付清及分期付款)滿NT$150,000(含)以上 ，成功登錄再享1,500 mo點！ ※本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格，登錄名額限量800名，額滿即關閉"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "194c895b5eff810d33a0f5fa"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "momo購物網2026/12_雙12嘉年華"
+  ],
+  "source_document": {
+    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1",
+    "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "f8ae3e0c51fa0dd99c345fe88d53eb70df64363a0d29af9747bba7b51de54b9c",
+    "fetched_at": "2026-11-30T16:35:07.515186+00:00"
+  },
   "source_listing": {},
   "source_extraction": {
     "method": "text_context",

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-5846bec85214",
   "bank_id": "taishin",
   "title": "指定百貨最高贈500元現金禮券，刷Richart卡再加碼！",
@@ -46,7 +46,22 @@
       "evidence_id": "d141b557e182ad55548deed3"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "5cb5b179d1f6049723a39c72"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【台新Richart卡，再享最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "7028a018ee6db3e6595939ab"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-18",
@@ -87,10 +102,207 @@
         "start": 464,
         "end": 502,
         "quote": "累計消費滿10,000元，贈Qsquare現金禮券500元 (限量300份)"
+      },
+      {
+        "id": "5cb5b179d1f6049723a39c72",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 294,
+        "end": 312,
+        "quote": "Richart卡再享最高3.3%回饋"
+      },
+      {
+        "id": "3a98b721f65de0c9e6cea992",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 330,
+        "end": 386,
+        "quote": "活動期間於指定百貨當日刷台新信用卡/簽帳金融卡消費達指定門檻，可憑同卡號簽單和信用卡/簽帳金融卡現場兌換贈品乙份"
+      },
+      {
+        "id": "4cec2b20bbac096521862492",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 464,
+        "end": 502,
+        "quote": "累計消費滿10,000元，贈Qsquare現金禮券500元 (限量300份)"
+      },
+      {
+        "id": "5fc3a1af5dd96995d6a5f68a",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 503,
+        "end": 541,
+        "quote": "累計消費滿15,000元，贈Qsquare現金禮券200元 (限量100份)"
+      },
+      {
+        "id": "db4d72445108af776e5af764",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 542,
+        "end": 578,
+        "quote": "累計消費滿36,000元，贈Qsquare現金禮券500元 (限量50)"
+      },
+      {
+        "id": "eb3d62544d76f814770d8ab1",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 608,
+        "end": 635,
+        "quote": "累計消費滿12,000元，贈手提旅行袋 (限量40份)"
+      },
+      {
+        "id": "37abd45e5855d6a628e65b19",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 636,
+        "end": 667,
+        "quote": "累計消費滿22,000元，贈童趣春漾餐具5件組 (限量40份)"
+      },
+      {
+        "id": "7028a018ee6db3e6595939ab",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 668,
+        "end": 691,
+        "quote": "【台新Richart卡，再享最高3.3%回饋】"
+      },
+      {
+        "id": "029dade980b0211b3959f81e",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 726,
+        "end": 777,
+        "quote": "台新Richart卡於指定百貨消費，並切換「大筆刷」方案，享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "c13cd6d9cc4fc8351e9348e2",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 845,
+        "end": 902,
+        "quote": "台新Richart卡切換「Pay著刷」方案，以LINE Pay綁定支付享最高2.3%台新Point(信用卡)回饋；"
+      },
+      {
+        "id": "3c952a18471665925b0d97c0",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 903,
+        "end": 936,
+        "quote": "節假日切換「假日刷」方案，享最高2%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "b725928b75eda364ff31ec6d",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 1010,
+        "end": 1051,
+        "quote": "本活動僅限台新信用卡持卡人(包含正、附卡持卡人)、簽帳金融卡持卡人適用，不含企業卡"
+      },
+      {
+        "id": "87f4d8b64f756840a0515d13",
+        "field": "offer_condition",
+        "document_hash": "57d0425b54dab218e070ab2f856b7ee406dd2ae018e8c942010cfad810d8f0c0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261110105847722",
+        "start": 1053,
+        "end": 1094,
+        "quote": "除特殊註明，行動支付等非直接使用實體台新信用卡/簽帳金融卡之交易恕不適用滿額禮活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "5cb5b179d1f6049723a39c72"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3a98b721f65de0c9e6cea992"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "4cec2b20bbac096521862492"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "5fc3a1af5dd96995d6a5f68a"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "db4d72445108af776e5af764"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "eb3d62544d76f814770d8ab1"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "37abd45e5855d6a628e65b19"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "7028a018ee6db3e6595939ab"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "029dade980b0211b3959f81e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c13cd6d9cc4fc8351e9348e2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3c952a18471665925b0d97c0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b725928b75eda364ff31ec6d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "87f4d8b64f756840a0515d13"
+      }
     ]
   },
   "source_links": [

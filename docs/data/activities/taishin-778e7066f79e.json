@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-778e7066f79e",
   "bank_id": "taishin",
   "title": "台新Richart卡「好饗刷」方案，購票最高3.3%回饋",
@@ -48,7 +48,22 @@
       "evidence_id": "85430b16b9f125c2b7fee512"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【台新Richart卡「好饗刷」方案，購票最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "573ff3e6d1c7586931d90414"
+      },
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "演唱會當天搭高鐵/計程車或餐飲/購物消費，刷台新Richart卡，並切換指定權益方案，再享最高3.8%回饋!",
+        "unit": "percent",
+        "evidence_id": "76f106bf7c357172caef5871"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -65,10 +80,57 @@
         "start": 31,
         "end": 57,
         "quote": "活動期間：2026/7/1 – 2027/12/31"
+      },
+      {
+        "id": "573ff3e6d1c7586931d90414",
+        "field": "offer_condition",
+        "document_hash": "95c7ec30a729ae2d04a9e18845f2f8b822c211b5fe0d5328a16e237369962044",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261021134430317",
+        "start": 0,
+        "end": 30,
+        "quote": "【台新Richart卡「好饗刷」方案，購票最高3.3%回饋】"
+      },
+      {
+        "id": "535788a0d665842765fa9bf4",
+        "field": "offer_condition",
+        "document_hash": "95c7ec30a729ae2d04a9e18845f2f8b822c211b5fe0d5328a16e237369962044",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261021134430317",
+        "start": 63,
+        "end": 123,
+        "quote": "刷台新Richart卡，於KKTIX售票購買演唱會門票，切換「好饗刷」方案，享最高3.3%台新Point(信用卡)回饋!"
+      },
+      {
+        "id": "76f106bf7c357172caef5871",
+        "field": "offer_condition",
+        "document_hash": "95c7ec30a729ae2d04a9e18845f2f8b822c211b5fe0d5328a16e237369962044",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261021134430317",
+        "start": 124,
+        "end": 178,
+        "quote": "演唱會當天搭高鐵/計程車或餐飲/購物消費，刷台新Richart卡，並切換指定權益方案，再享最高3.8%回饋!"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "573ff3e6d1c7586931d90414"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "535788a0d665842765fa9bf4"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "76f106bf7c357172caef5871"
+      }
     ]
   },
   "source_links": [

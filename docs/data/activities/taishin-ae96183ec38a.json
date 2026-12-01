@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-ae96183ec38a",
   "bank_id": "taishin",
   "title": "【刷台新Richart卡最高3.3%回饋】",
@@ -48,7 +48,36 @@
       "evidence_id": "985c0eb0074d8881c0e77710"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【刷台新Richart卡最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "469c76548e4b5ed8da87446e"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "切換「好饗刷」，指定飯店最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "512584dfa61974254cf11b6a"
+      },
+      {
+        "kind": "percent",
+        "value": 2.3,
+        "conditions": "切換「Pay著刷」，LINE Pay綁定支付最高2.3%回饋",
+        "unit": "percent",
+        "evidence_id": "a020342c4753bde14dcbb210"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "※若選擇其他權益方案，將依一般消費0.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "c36e0eb8e6b51c45b46df79e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -108,10 +137,72 @@
         "start": 1244,
         "end": 1568,
         "quote": "飯店/餐廳優惠除特殊註明，平、假日均適用。惟不適用於國定假日、特殊節日及連續假期及其前夕或後一天(如：元旦1/1、農曆春節2/14-2/22、和平紀念日連假2/27-3/1、清明節連假4/3-4/6、勞動節5/1-5/3、母親節5/9-5/10、端午節6/19-6/21、父親節8/8-8/9、七夕情人節8/19、中秋節連假9/25-9/27、教師節9/28、國慶連假10/9-10/11、光復節連假10/24-26、行憲紀念日連假12/25-12/27、跨年12/31等、餐廳不定期包場、主題美食節、春酒尾牙等各別促銷專案活動期間)，部分餐廳於節慶前一週亦不適用。平假日定義、優惠適用範圍、特殊節日及其他不適用日期，請依各飯店/餐廳現場公告為準。"
+      },
+      {
+        "id": "469c76548e4b5ed8da87446e",
+        "field": "offer_condition",
+        "document_hash": "2c97ce7c6fe49ee9b5738d4b326ac5a58119966a65f79111780a37f26d46c77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20221229194111856",
+        "start": 0,
+        "end": 21,
+        "quote": "【刷台新Richart卡最高3.3%回饋】"
+      },
+      {
+        "id": "512584dfa61974254cf11b6a",
+        "field": "offer_condition",
+        "document_hash": "2c97ce7c6fe49ee9b5738d4b326ac5a58119966a65f79111780a37f26d46c77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20221229194111856",
+        "start": 51,
+        "end": 71,
+        "quote": "切換「好饗刷」，指定飯店最高3.3%回饋"
+      },
+      {
+        "id": "a020342c4753bde14dcbb210",
+        "field": "offer_condition",
+        "document_hash": "2c97ce7c6fe49ee9b5738d4b326ac5a58119966a65f79111780a37f26d46c77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20221229194111856",
+        "start": 72,
+        "end": 102,
+        "quote": "切換「Pay著刷」，LINE Pay綁定支付最高2.3%回饋"
+      },
+      {
+        "id": "c36e0eb8e6b51c45b46df79e",
+        "field": "offer_condition",
+        "document_hash": "2c97ce7c6fe49ee9b5738d4b326ac5a58119966a65f79111780a37f26d46c77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20221229194111856",
+        "start": 103,
+        "end": 128,
+        "quote": "※若選擇其他權益方案，將依一般消費0.3%回饋計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "469c76548e4b5ed8da87446e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "512584dfa61974254cf11b6a"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a020342c4753bde14dcbb210"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c36e0eb8e6b51c45b46df79e"
+      }
     ]
   },
   "source_links": [

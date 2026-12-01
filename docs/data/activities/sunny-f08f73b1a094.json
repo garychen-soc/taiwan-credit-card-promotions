@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-f08f73b1a094",
   "bank_id": "sunny",
   "title": "冬季旅遊優惠｜滿額刷卡金、抽獎與卡片權益分開計算",
@@ -188,6 +188,87 @@
         "extraction_hash": "aaad88165a537c8493bf4227a8d32e7b66e85b652f011610dcbba43e01122246",
         "image_sha256": "75bca2ee4c83abaaa476966c118a7ca487652f525cefa8fc269cc686c3aaaa3c",
         "ocr_sha256": "4433dc5f35eebbfafbfe09b01c48dbfbcfe76fa4d787fcd0cb579ed228c0d948"
+      },
+      {
+        "id": "4027fe45a13c9cf8e7d9dc09",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 87,
+        "end": 137,
+        "quote": "使用陽信信用卡於可樂旅遊、雄獅旅遊.等指定旅行社;Booking.com、Agoda.等指定訂房網;"
+      },
+      {
+        "id": "71ff5cc95058b0bff5a70f97",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 181,
+        "end": 194,
+        "quote": "※活動適用通路請詳網頁下方"
+      },
+      {
+        "id": "e70db5c48e6a5b09f4fb573e",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 241,
+        "end": 249,
+        "quote": "滿70,000元"
+      },
+      {
+        "id": "d08dcc11d980a3ab330788d5",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 255,
+        "end": 264,
+        "quote": "滿120,000元"
+      },
+      {
+        "id": "3bbf484b0aec6fc1be832e02",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 375,
+        "end": 384,
+        "quote": "於指定通路累積消費"
+      },
+      {
+        "id": "0a070659bbcc814d6cb8dc7b",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 642,
+        "end": 675,
+        "quote": "使用陽信信用卡支付持卡人本人、配偶、本人父母及扶養之未滿25歲未婚"
+      },
+      {
+        "id": "12f4d042f2b2a9e440b136f5",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 711,
+        "end": 733,
+        "quote": "遊不便險等保障,各項細節請至陽信銀行官網查詢"
+      },
+      {
+        "id": "892cbb45f95f1eb5b0c4e328",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 1638,
+        "end": 1685,
+        "quote": "●本活動最高回饋2,000元,回饋之刷卡金統一將於116年2月底前回饋至有效正卡之信用卡帳戶,"
+      },
+      {
+        "id": "c99e901ac48de321c2b54909",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 1960,
+        "end": 2005,
+        "quote": "本活動之消費係以消費日為準,限於指定通路之刷卡交易,消費金額以實際刷卡金額計算,分期付款需"
       }
     ],
     "issues": [
@@ -195,6 +276,62 @@
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4027fe45a13c9cf8e7d9dc09"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "71ff5cc95058b0bff5a70f97"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "e70db5c48e6a5b09f4fb573e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d08dcc11d980a3ab330788d5"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3bbf484b0aec6fc1be832e02"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0a070659bbcc814d6cb8dc7b"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "12f4d042f2b2a9e440b136f5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "892cbb45f95f1eb5b0c4e328"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c99e901ac48de321c2b54909"
+      }
     ]
   },
   "source_links": [],

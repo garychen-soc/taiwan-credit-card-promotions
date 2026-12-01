@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-d9d5ff4b024d",
   "bank_id": "kgi",
   "title": "海外實體消費 最高5%回饋",
@@ -52,7 +52,43 @@
       "evidence_id": "511f533a859e44c6ef8aaf08"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "最高5%回饋",
+        "unit": "percent",
+        "evidence_id": "0799d895299375a197bfba9e"
+      },
+      {
+        "kind": "amount",
+        "value": 1500,
+        "conditions": "財管會員最高+1%：累積滿15萬元，加碼1,500元刷卡金，回饋乙次",
+        "unit": "TWD",
+        "evidence_id": "5af0a22958ff94477f842ec2"
+      },
+      {
+        "kind": "amount",
+        "value": 1500,
+        "conditions": "日韓泰越美最高+1% ：累積滿15萬元，加碼1,500元刷卡金，回饋乙次",
+        "unit": "TWD",
+        "evidence_id": "29a2419a1cb5170a23f79732"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "立即登錄：第4季海外實體最高5%回饋",
+        "unit": "percent",
+        "evidence_id": "899742d831d9141330e38049"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "刷幣享卡/魔BUY卡/現金回饋卡再享原卡權益國外消費2%無上限",
+        "unit": "percent",
+        "evidence_id": "f8a71c53cb97913e04d422e7"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -107,11 +143,156 @@
         "start": 85,
         "end": 140,
         "quote": "海外實體最高+1%：累積滿5萬元/10萬元/15萬元，回饋300元/800元/1,500元刷卡金，擇優回饋乙次"
+      },
+      {
+        "id": "0799d895299375a197bfba9e",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 22,
+        "end": 28,
+        "quote": "最高5%回饋"
+      },
+      {
+        "id": "ea6bab519f68db79b38980be",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 85,
+        "end": 140,
+        "quote": "海外實體最高+1%：累積滿5萬元/10萬元/15萬元，回饋300元/800元/1,500元刷卡金，擇優回饋乙次"
+      },
+      {
+        "id": "5af0a22958ff94477f842ec2",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 141,
+        "end": 175,
+        "quote": "財管會員最高+1%：累積滿15萬元，加碼1,500元刷卡金，回饋乙次"
+      },
+      {
+        "id": "29a2419a1cb5170a23f79732",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 176,
+        "end": 212,
+        "quote": "日韓泰越美最高+1% ：累積滿15萬元，加碼1,500元刷卡金，回饋乙次"
+      },
+      {
+        "id": "899742d831d9141330e38049",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 217,
+        "end": 235,
+        "quote": "立即登錄：第4季海外實體最高5%回饋"
+      },
+      {
+        "id": "f8a71c53cb97913e04d422e7",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 236,
+        "end": 267,
+        "quote": "刷幣享卡/魔BUY卡/現金回饋卡再享原卡權益國外消費2%無上限"
+      },
+      {
+        "id": "37f6ea7c8a31bf0c165cba3a",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 357,
+        "end": 437,
+        "quote": "本活動限於國外實體商店使用實體凱基信用卡刷卡，且交易須於116/1/15前請款，以Apple Pay/Google Pay/LINE Pay等行動支付結帳不適用"
+      },
+      {
+        "id": "c6dbedd718bc257712d048a9",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 493,
+        "end": 586,
+        "quote": "正、附卡消費合併歸戶，回饋金額依活動期間實際請款換算之新臺幣金額累積加總計算，上限4,500元刷卡金，預計於116年2月底前回饋至正卡持卡人信用卡帳戶，實際回饋時間依凱基銀行作業時間為準"
+      },
+      {
+        "id": "f760ac8e4430bf9e22c87398",
+        "field": "offer_condition",
+        "document_hash": "7f4c0b5e597509dd56ca9f0c049b23978de75bd08df43a05616e643b9e22055e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+        "start": 1047,
+        "end": 1136,
+        "quote": "倘持卡人於回饋前，因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反凱基銀行信用卡會員約定條款者，即自動喪失參加本活動之資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "title_source": {
+      "quote": "海外實體消費最高5%回饋",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+      "content_hash": "54bf96bca4d40e106cf83d5037ebfdfe2e689041fcdc12eec0c4964acee9f554"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0799d895299375a197bfba9e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ea6bab519f68db79b38980be"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5af0a22958ff94477f842ec2"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "29a2419a1cb5170a23f79732"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "899742d831d9141330e38049"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f8a71c53cb97913e04d422e7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "37f6ea7c8a31bf0c165cba3a"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "c6dbedd718bc257712d048a9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f760ac8e4430bf9e22c87398"
+      }
     ]
   },
   "source_links": [

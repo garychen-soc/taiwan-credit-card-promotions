@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-cb61eefea17d",
   "bank_id": "ubot",
   "title": "好友推薦",
@@ -48,7 +48,15 @@
       "evidence_id": "ab68b3ce3729d227b027963e"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "聯邦M卡卡友成功推薦每名新戶享300元刷卡金無上限",
+        "unit": "TWD",
+        "evidence_id": "f1b8675b9c41f0fa48f3fd81"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -84,10 +92,27 @@
         "start": 1752,
         "end": 1817,
         "quote": "自115/2/1-115/12/31止，凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費，且申辦電子化帳單享基本回饋3%無上限"
+      },
+      {
+        "id": "f1b8675b9c41f0fa48f3fd81",
+        "field": "offer_condition",
+        "document_hash": "99063a9b4254f30750c0c3aa9ac8fdbcb54b5c617e2694d03ec8d50427d5c42d",
+        "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+        "start": 28,
+        "end": 53,
+        "quote": "聯邦M卡卡友成功推薦每名新戶享300元刷卡金無上限"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f1b8675b9c41f0fa48f3fd81"
+      }
     ]
   },
   "source_links": [

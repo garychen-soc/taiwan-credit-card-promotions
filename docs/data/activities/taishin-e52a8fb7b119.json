@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e52a8fb7b119",
   "bank_id": "taishin",
   "title": "Richart卡刷健康/保健通路 最高8%，立即完成健康任務！",
@@ -49,7 +49,15 @@
       "evidence_id": "a9b5fcbd816626351a5a29e4"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "※搭配Richart卡「Chill刷」權益最高5%，加碼回饋合計最高8%",
+        "unit": "percent",
+        "evidence_id": "a15af3da469c92e7a54c0997"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -66,10 +74,87 @@
         "start": 84,
         "end": 109,
         "quote": "活動期間：2026/10/1-2026/12/31"
+      },
+      {
+        "id": "d8d0a991cd4cec35fadb2c68",
+        "field": "offer_condition",
+        "document_hash": "970bdff0c1a659e44c003a198836821298f0bdd4e8145c5d65ca4225fa21a556",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260930152321027",
+        "start": 32,
+        "end": 80,
+        "quote": "完成健康任務，指定健康/保健通路 刷Richart卡，享最高3%台新Point(信用卡)加碼回饋"
+      },
+      {
+        "id": "3400cd3ba529923b892b64a8",
+        "field": "offer_condition",
+        "document_hash": "970bdff0c1a659e44c003a198836821298f0bdd4e8145c5d65ca4225fa21a556",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260930152321027",
+        "start": 317,
+        "end": 357,
+        "quote": "健康新手：當月完成「關卡1」享加碼1% (上限50點，每月限量 10,000人)"
+      },
+      {
+        "id": "180a72f33ed911427513609a",
+        "field": "offer_condition",
+        "document_hash": "970bdff0c1a659e44c003a198836821298f0bdd4e8145c5d65ca4225fa21a556",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260930152321027",
+        "start": 358,
+        "end": 401,
+        "quote": "健康高手：當月完成「關卡1+2」享加碼2% (上限100點，每月限量 10,000人)"
+      },
+      {
+        "id": "59f8c4a7cb28a294118a0201",
+        "field": "offer_condition",
+        "document_hash": "970bdff0c1a659e44c003a198836821298f0bdd4e8145c5d65ca4225fa21a556",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260930152321027",
+        "start": 402,
+        "end": 447,
+        "quote": "健康熟手：當月完成「關卡1+2+3」享加碼3% (上限150點，每月限量 10,000人)"
+      },
+      {
+        "id": "a15af3da469c92e7a54c0997",
+        "field": "offer_condition",
+        "document_hash": "970bdff0c1a659e44c003a198836821298f0bdd4e8145c5d65ca4225fa21a556",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260930152321027",
+        "start": 873,
+        "end": 909,
+        "quote": "※搭配Richart卡「Chill刷」權益最高5%，加碼回饋合計最高8%"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d8d0a991cd4cec35fadb2c68"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "3400cd3ba529923b892b64a8"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "180a72f33ed911427513609a"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "59f8c4a7cb28a294118a0201"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a15af3da469c92e7a54c0997"
+      }
     ]
   },
   "source_links": [

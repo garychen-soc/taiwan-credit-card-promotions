@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-736dcd1a486e",
   "bank_id": "esun",
   "title": "玉山漢神巨蛋聯名卡，館內消費最優惠",
@@ -47,7 +47,15 @@
       "evidence_id": "274ad91b76692006ce2bc221"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "平日指定餐飲最高享回饋10%漢神巨蛋電子商品券",
+        "unit": "percent",
+        "evidence_id": "6ae6084a41f97487119eb961"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +72,42 @@
         "start": 20,
         "end": 46,
         "quote": "活動期間：2026/1/1 ~ 2026/12/31"
+      },
+      {
+        "id": "6ae6084a41f97487119eb961",
+        "field": "offer_condition",
+        "document_hash": "7f59f3ac8a7dc0a807d9eec8d6da00f88727da77066eee3e1ec9ded20dac2f50",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1034",
+        "start": 47,
+        "end": 70,
+        "quote": "平日指定餐飲最高享回饋10%漢神巨蛋電子商品券"
+      },
+      {
+        "id": "140aacc22986c34de587b55d",
+        "field": "offer_condition",
+        "document_hash": "7f59f3ac8a7dc0a807d9eec8d6da00f88727da77066eee3e1ec9ded20dac2f50",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1034",
+        "start": 93,
+        "end": 104,
+        "quote": "購物、餐飲享9折起優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6ae6084a41f97487119eb961"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "140aacc22986c34de587b55d"
+      }
     ]
   },
   "source_links": [

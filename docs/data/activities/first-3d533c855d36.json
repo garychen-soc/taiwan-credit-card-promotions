@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-3d533c855d36",
   "bank_id": "first",
   "title": "Yahoo奇摩購物中心、拍賣",
@@ -38,7 +38,106 @@
       "evidence_id": "a2c273330d69ecd2949cc93e"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "單筆滿萬分期升級5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "a8a711ab947d9c9d0c5eef7b"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "活動一：單筆滿千享3%現金回饋",
+        "unit": "percent",
+        "evidence_id": "99bcc3f7bcce812f506b820e"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "單筆消費(含分期)滿$1,000享3%現金回饋(每月回饋上限1,000元，限量700份)",
+        "unit": "percent",
+        "evidence_id": "e461ada314c0386b38962c0b"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆消費(含分期)滿$1,000享3%現金回饋(每月回饋上限1,000元，限量700份)",
+        "unit": "TWD",
+        "evidence_id": "e461ada314c0386b38962c0b"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動二：單筆滿萬分期升級5%現金回饋（含活動一3%及加碼2%）",
+        "unit": "percent",
+        "evidence_id": "9eedb21f11564126fae5e2af"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "活動二：單筆滿萬分期升級5%現金回饋（含活動一3%及加碼2%）",
+        "unit": "percent",
+        "evidence_id": "9eedb21f11564126fae5e2af"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動二：單筆滿萬分期升級5%現金回饋（含活動一3%及加碼2%）",
+        "unit": "percent",
+        "evidence_id": "9eedb21f11564126fae5e2af"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "單筆分期消費滿$10,000享再加碼2%現金回饋(每月回饋上限1,500元，限量100份)",
+        "unit": "percent",
+        "evidence_id": "aa02e1481d2608bfb1dbde6b"
+      },
+      {
+        "kind": "amount",
+        "value": 1500,
+        "conditions": "單筆分期消費滿$10,000享再加碼2%現金回饋(每月回饋上限1,500元，限量100份)",
+        "unit": "TWD",
+        "evidence_id": "aa02e1481d2608bfb1dbde6b"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "※ 符合活動二加碼2%，再同享活動一3%，合計5%現金回饋，每戶回饋上限共2,500元",
+        "unit": "percent",
+        "evidence_id": "21d8b9221f2f169f186f64a6"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "活動三：wonderful星璨卡再享1.5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "d27c0deaadf7988ab10b0f7d"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "刷wonderful星璨卡享1.5%回饋 (不須登錄)",
+        "unit": "percent",
+        "evidence_id": "e88797b6f42342e0c34fdce2"
+      },
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "※原卡片權益回饋0.5%，回饋無上限",
+        "unit": "percent",
+        "evidence_id": "f5b2b450a9135548ab844f5d"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※加碼1%每月帳單回饋上限500元",
+        "unit": "percent",
+        "evidence_id": "d035893a67319cddb07478cd"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -93,10 +192,228 @@
         "start": 99,
         "end": 143,
         "quote": "單筆消費(含分期)滿$1,000享3%現金回饋(每月回饋上限1,000元，限量700份)"
+      },
+      {
+        "id": "a8a711ab947d9c9d0c5eef7b",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 40,
+        "end": 54,
+        "quote": "單筆滿萬分期升級5%現金回饋"
+      },
+      {
+        "id": "99bcc3f7bcce812f506b820e",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 55,
+        "end": 70,
+        "quote": "活動一：單筆滿千享3%現金回饋"
+      },
+      {
+        "id": "9102d7f54a152fff438a4aeb",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 71,
+        "end": 98,
+        "quote": "活動期間持第一銀行信用卡於Yahoo奇摩購物中心、拍賣"
+      },
+      {
+        "id": "e461ada314c0386b38962c0b",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 99,
+        "end": 143,
+        "quote": "單筆消費(含分期)滿$1,000享3%現金回饋(每月回饋上限1,000元，限量700份)"
+      },
+      {
+        "id": "9eedb21f11564126fae5e2af",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 144,
+        "end": 175,
+        "quote": "活動二：單筆滿萬分期升級5%現金回饋（含活動一3%及加碼2%）"
+      },
+      {
+        "id": "aa02e1481d2608bfb1dbde6b",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 204,
+        "end": 249,
+        "quote": "單筆分期消費滿$10,000享再加碼2%現金回饋(每月回饋上限1,500元，限量100份)"
+      },
+      {
+        "id": "21d8b9221f2f169f186f64a6",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 251,
+        "end": 294,
+        "quote": "※ 符合活動二加碼2%，再同享活動一3%，合計5%現金回饋，每戶回饋上限共2,500元"
+      },
+      {
+        "id": "4670f49db1b81f698de96f3c",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 312,
+        "end": 329,
+        "quote": "(指定登錄日期於一銀官網活動登錄)"
+      },
+      {
+        "id": "d27c0deaadf7988ab10b0f7d",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 565,
+        "end": 591,
+        "quote": "活動三：wonderful星璨卡再享1.5%現金回饋"
+      },
+      {
+        "id": "e88797b6f42342e0c34fdce2",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 592,
+        "end": 619,
+        "quote": "刷wonderful星璨卡享1.5%回饋 (不須登錄)"
+      },
+      {
+        "id": "f5b2b450a9135548ab844f5d",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 620,
+        "end": 638,
+        "quote": "※原卡片權益回饋0.5%，回饋無上限"
+      },
+      {
+        "id": "d035893a67319cddb07478cd",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 639,
+        "end": 656,
+        "quote": "※加碼1%每月帳單回饋上限500元"
+      },
+      {
+        "id": "81013e8cdb95152fa58a00c0",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 1063,
+        "end": 1108,
+        "quote": "一銀統一於每月活動結束後45天內前回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
+      },
+      {
+        "id": "89afbcdee440a06bc42822e3",
+        "field": "offer_condition",
+        "document_hash": "dc71a53efcc29042953a8456cbc812859505f99ec3511122b1f7e7a4506a6e4f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701881603",
+        "start": 1133,
+        "end": 1189,
+        "quote": "若於獲得本行回饋之刷卡金後辦理退貨退款，本行得不需通知逕行取消持卡人之回饋資格，並於信用卡帳單扣除已回饋之刷卡金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a8a711ab947d9c9d0c5eef7b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "99bcc3f7bcce812f506b820e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9102d7f54a152fff438a4aeb"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "e461ada314c0386b38962c0b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9eedb21f11564126fae5e2af"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "aa02e1481d2608bfb1dbde6b"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "21d8b9221f2f169f186f64a6"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "4670f49db1b81f698de96f3c"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d27c0deaadf7988ab10b0f7d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e88797b6f42342e0c34fdce2"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f5b2b450a9135548ab844f5d"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "d035893a67319cddb07478cd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "81013e8cdb95152fa58a00c0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "89afbcdee440a06bc42822e3"
+      }
     ]
   },
   "source_links": [],

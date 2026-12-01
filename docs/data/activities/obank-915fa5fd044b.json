@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "obank-915fa5fd044b",
   "bank_id": "obank",
   "title": "年終犒賞季 ! 指定百貨餐飲最高享8.8%現金回饋",
@@ -50,7 +50,14 @@
       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_12",
       "text_hash": "6770a0fb7aadfbe0aa51b35350ee273be52afbe6a7e39a2fc7c573b43253f801",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_12",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_12",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "2d9da3fc678869f579723b107bc853fd9209f0a650953faaf1c57df260f2cbd2",
+        "fetched_at": "2026-11-30T16:35:19.252408+00:00"
+      },
       "listing": {},
       "extraction": {},
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
@@ -154,15 +161,90 @@
         "start": 278,
         "end": 318,
         "quote": "※ 本活動每月總限額2,000名，須登錄，每人每月加碼最高回饋上限新台幣500元"
+      },
+      {
+        "id": "738bfd5e3c1528a4eb408b59",
+        "field": "offer_condition",
+        "document_hash": "6770a0fb7aadfbe0aa51b35350ee273be52afbe6a7e39a2fc7c573b43253f801",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_12",
+        "start": 0,
+        "end": 208,
+        "quote": "活動期間：2026/10/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容：活動期間內持本行實體簽帳金融卡於以下指定實體百貨餐飲刷卡一般消費並完成活動登錄，最高享8.8%現金回饋(含原卡片現金回饋1%+O! Range Card 指定百貨餐飲額外加碼2.8%及本活動額外加碼5%現金回饋)，活動期間每人每月加碼最高回饋上限新台幣500元，活動須每月按月消費登錄，本活動不適用綁定行動支付之交易"
+      },
+      {
+        "id": "1c655f1f4f26638a43098859",
+        "field": "offer_condition",
+        "document_hash": "6770a0fb7aadfbe0aa51b35350ee273be52afbe6a7e39a2fc7c573b43253f801",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_12",
+        "start": 209,
+        "end": 276,
+        "quote": "(持王道財富無限卡客戶免登錄) ※ 本活動限實體簽帳金融卡直接刷卡交易，不適用綁定Apple Pay、LINE Pay等行動支付之交易"
+      },
+      {
+        "id": "02ddf1d64b4a26648c30a793",
+        "field": "offer_condition",
+        "document_hash": "6770a0fb7aadfbe0aa51b35350ee273be52afbe6a7e39a2fc7c573b43253f801",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_12",
+        "start": 278,
+        "end": 318,
+        "quote": "※ 本活動每月總限額2,000名，須登錄，每人每月加碼最高回饋上限新台幣500元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "年終犒賞季 ! 指定百貨餐飲最高享8.8%現金回饋",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_12",
+      "content_hash": "2d9da3fc678869f579723b107bc853fd9209f0a650953faaf1c57df260f2cbd2"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "738bfd5e3c1528a4eb408b59"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "1c655f1f4f26638a43098859"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "02ddf1d64b4a26648c30a793"
+      }
     ]
   },
-  "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_links": [
+    {
+      "url": "https://www.o-bank.com/egift/RegisterCampaign",
+      "text": "活動登錄>>"
+    }
+  ],
+  "source_headings": [
+    "年終犒賞季 ! 指定百貨餐飲最高享8.8%現金回饋",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_12",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_12",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "2d9da3fc678869f579723b107bc853fd9209f0a650953faaf1c57df260f2cbd2",
+    "fetched_at": "2026-11-30T16:35:19.252408+00:00"
+  },
   "source_listing": {},
   "source_extraction": {},
   "source_aliases": [],

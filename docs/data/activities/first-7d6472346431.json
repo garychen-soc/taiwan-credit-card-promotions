@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-7d6472346431",
   "bank_id": "first",
   "title": "趣苗栗TWQR回饋很給利",
@@ -37,7 +37,15 @@
       "evidence_id": "2b568087bdf83517ac817264"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "於活動期間至活動地點消費，進行掃碼支付，參與機構支付採單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣1,000元等值點數或現金",
+        "unit": "percent",
+        "evidence_id": "3a2d977a2b4c77bb8ff247d7"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -69,10 +77,43 @@
         "start": 641,
         "end": 720,
         "quote": "主、協辦單位就用戶之資格，交易成功與否等，保有審查之權利，經查核若有不符本活動之規定者，主、協辦單位得取消其參加資格，追回回饋金，若有損害，並得請求損害賠償。"
+      },
+      {
+        "id": "3a2d977a2b4c77bb8ff247d7",
+        "field": "offer_condition",
+        "document_hash": "d989c30646e5b5da5360ad0ee45794b7d200e3988f4d35f780fcdc89faee6378",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713618739",
+        "start": 55,
+        "end": 174,
+        "quote": "於活動期間至活動地點消費，進行掃碼支付，參與機構支付採單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣1,000元等值點數或現金"
+      },
+      {
+        "id": "142481016fa4aa13a3e14be1",
+        "field": "offer_condition",
+        "document_hash": "d989c30646e5b5da5360ad0ee45794b7d200e3988f4d35f780fcdc89faee6378",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713618739",
+        "start": 175,
+        "end": 204,
+        "quote": "本活動回饋總金額上限5萬元，額滿為止，並公告於第一銀行官網"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3a2d977a2b4c77bb8ff247d7"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "142481016fa4aa13a3e14be1"
+      }
     ]
   },
   "source_links": [],

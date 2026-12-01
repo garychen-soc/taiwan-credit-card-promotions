@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-c7ed9dc5e13f",
   "bank_id": "taipei_fubon",
   "title": "台中日月千禧酒店",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "bfaadde00ab5dd66206af38a"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -73,6 +73,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "bfaadde00ab5dd66206af38a",
+        "field": "spend_period",
+        "document_hash": "6be3a354f3dbc65ea8ace10c6d184efb1e1e6a0235a19048204afdd3a9a2ed93",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000121",
+        "start": 79,
+        "end": 100,
+        "quote": "2026/01/01~2026/12/31"
+      },
       {
         "id": "2b5c3dff8d5d79028e34e5d7",
         "field": "eligibility",
@@ -108,10 +117,58 @@
         "start": 752,
         "end": 773,
         "quote": "不適用期間：不適用日期依飯店官網公告為主。"
+      },
+      {
+        "id": "e513d93626d16de4fe2d5a48",
+        "field": "offer_condition",
+        "document_hash": "6be3a354f3dbc65ea8ace10c6d184efb1e1e6a0235a19048204afdd3a9a2ed93",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000121",
+        "start": 71,
+        "end": 78,
+        "quote": "平日85折優惠"
+      },
+      {
+        "id": "f723f403fa46773f5e92c122",
+        "field": "offer_condition",
+        "document_hash": "6be3a354f3dbc65ea8ace10c6d184efb1e1e6a0235a19048204afdd3a9a2ed93",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000121",
+        "start": 101,
+        "end": 141,
+        "quote": "於饗樂全日餐廳、極炙牛排館刷富邦Costco世界卡、尊御世界卡，享平日85折優惠"
+      },
+      {
+        "id": "c96ebffc527a798bc0316255",
+        "field": "offer_condition",
+        "document_hash": "6be3a354f3dbc65ea8ace10c6d184efb1e1e6a0235a19048204afdd3a9a2ed93",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000121",
+        "start": 147,
+        "end": 175,
+        "quote": "優惠限刷指定卡別方可享有，請於結帳前告知使用富邦銀行優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e513d93626d16de4fe2d5a48"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "f723f403fa46773f5e92c122"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c96ebffc527a798bc0316255"
+      }
     ]
   },
   "source_links": [],

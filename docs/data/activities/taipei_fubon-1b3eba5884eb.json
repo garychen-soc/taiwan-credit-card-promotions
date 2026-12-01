@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-1b3eba5884eb",
   "bank_id": "taipei_fubon",
   "title": "《維也納美泉宮管弦樂團》",
@@ -52,9 +52,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "95b7f9834dcce8de0db2305d",
+        "field": "offer_condition",
+        "document_hash": "76084af088126250073f85f9a33a93442f0f710cfd1ed95dc9a93e5bec964c36",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000162",
+        "start": 150,
+        "end": 187,
+        "quote": "優惠內容：全面售票期間富邦卡友享92折 (折扣適用$3,280元以上票區)"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "95b7f9834dcce8de0db2305d"
+      }
     ]
   },
   "source_links": [],

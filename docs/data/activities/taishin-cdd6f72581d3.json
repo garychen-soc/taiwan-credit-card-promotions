@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-cdd6f72581d3",
   "bank_id": "taishin",
   "title": "台新Richart卡，日本三越・伊勢丹百貨最高8.3%",
@@ -47,7 +47,64 @@
       "evidence_id": "02273e445bf928deb0ecdd1d"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "持台新Richart JCB卡，消費滿額享最高5%現金回饋，切換至「玩旅刷」再享最高8.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "2b0c5c7033492289e2f44a7e"
+      },
+      {
+        "kind": "percent",
+        "value": 8.3,
+        "conditions": "持台新Richart JCB卡，消費滿額享最高5%現金回饋，切換至「玩旅刷」再享最高8.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "2b0c5c7033492289e2f44a7e"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "持Richart JCB卡，指定期間累積消費，滿額享最高5%現金回饋，切換至「玩旅刷」再享最高8.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "570b706f881a8691af335e74"
+      },
+      {
+        "kind": "percent",
+        "value": 8.3,
+        "conditions": "持Richart JCB卡，指定期間累積消費，滿額享最高5%現金回饋，切換至「玩旅刷」再享最高8.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "570b706f881a8691af335e74"
+      },
+      {
+        "kind": "percent",
+        "value": 8.3,
+        "conditions": "※最高8.3%回饋 = 最高5%現金回饋(日本三越・伊勢丹百貨實體交易最高5%) +最高3.3%台新Point(信用卡)回饋(台新Richart卡「玩旅刷」方案)",
+        "unit": "percent",
+        "evidence_id": "72d66f691d474cbdd8f66580"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "※最高8.3%回饋 = 最高5%現金回饋(日本三越・伊勢丹百貨實體交易最高5%) +最高3.3%台新Point(信用卡)回饋(台新Richart卡「玩旅刷」方案)",
+        "unit": "percent",
+        "evidence_id": "72d66f691d474cbdd8f66580"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "※最高8.3%回饋 = 最高5%現金回饋(日本三越・伊勢丹百貨實體交易最高5%) +最高3.3%台新Point(信用卡)回饋(台新Richart卡「玩旅刷」方案)",
+        "unit": "percent",
+        "evidence_id": "72d66f691d474cbdd8f66580"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "※最高8.3%回饋 = 最高5%現金回饋(日本三越・伊勢丹百貨實體交易最高5%) +最高3.3%台新Point(信用卡)回饋(台新Richart卡「玩旅刷」方案)",
+        "unit": "percent",
+        "evidence_id": "72d66f691d474cbdd8f66580"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -149,10 +206,193 @@
         "start": 2027,
         "end": 2152,
         "quote": "本活動及相關注意事項之款項及細則，如有未盡事宜，以台新銀行官方網站說明為主，如有疑義或爭議，日本三越・伊勢丹百貨與台新銀行擁有最終解釋權及決定權；日本三越・伊勢丹百貨與台新銀行亦對本活動之參加資格、回饋資格等，保留最後審核權及修正、暫停與終止之權利。"
+      },
+      {
+        "id": "6355e3bbccf2a48a4b8e5a54",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 271,
+        "end": 310,
+        "quote": "於日本三越・伊勢丹百貨東京3家門市(伊勢丹新宿店/日本橋三越總店/銀座三越)，"
+      },
+      {
+        "id": "2b0c5c7033492289e2f44a7e",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 311,
+        "end": 360,
+        "quote": "持台新Richart JCB卡，消費滿額享最高5%現金回饋，切換至「玩旅刷」再享最高8.3%回饋！"
+      },
+      {
+        "id": "ed758f5ab3d6b0f746d8e29f",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 387,
+        "end": 406,
+        "quote": "活動對象：台新Richart JCB卡"
+      },
+      {
+        "id": "570b706f881a8691af335e74",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 496,
+        "end": 550,
+        "quote": "持Richart JCB卡，指定期間累積消費，滿額享最高5%現金回饋，切換至「玩旅刷」再享最高8.3%回饋！"
+      },
+      {
+        "id": "0263e6ce059ab0787f7d1da3",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 551,
+        "end": 570,
+        "quote": "消費滿20萬日圓以上享1萬日圓現金回饋"
+      },
+      {
+        "id": "f23ac14024ec5a8071dad516",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 571,
+        "end": 599,
+        "quote": "消費滿40萬日圓以上再享1萬日圓現金回饋(合計2萬日圓)"
+      },
+      {
+        "id": "8f67706d12cc33b0bdede67d",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 600,
+        "end": 628,
+        "quote": "消費滿60萬日圓以上再享1萬日圓現金回饋(合計3萬日圓)"
+      },
+      {
+        "id": "72d66f691d474cbdd8f66580",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 629,
+        "end": 710,
+        "quote": "※最高8.3%回饋 = 最高5%現金回饋(日本三越・伊勢丹百貨實體交易最高5%) +最高3.3%台新Point(信用卡)回饋(台新Richart卡「玩旅刷」方案)"
+      },
+      {
+        "id": "548b59ae5f9cb1917e869566",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 717,
+        "end": 766,
+        "quote": "本活動適用卡別：為台新Richart JCB卡實體卡，於日本境內實體店面支付成功之消費方為回饋對象"
+      },
+      {
+        "id": "d3740e59196ce34d8144c145",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 864,
+        "end": 875,
+        "quote": "本活動回饋上限3萬日圓"
+      },
+      {
+        "id": "635a3b0d61316f30c015cfb5",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 1086,
+        "end": 1152,
+        "quote": "本活動即便交易日發生於活動期間內，任何JCB International Co., Ltd.於以下日期之後清算之交易皆不列為活動對象"
+      },
+      {
+        "id": "b13dc21cb2cb0302307d69a4",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 1319,
+        "end": 1361,
+        "quote": "本活動為事後回饋，實際回饋至持卡人信用卡帳單明細之日期，依海外消費清算之作業時程為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6355e3bbccf2a48a4b8e5a54"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2b0c5c7033492289e2f44a7e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ed758f5ab3d6b0f746d8e29f"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "570b706f881a8691af335e74"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0263e6ce059ab0787f7d1da3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f23ac14024ec5a8071dad516"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8f67706d12cc33b0bdede67d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "72d66f691d474cbdd8f66580"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "548b59ae5f9cb1917e869566"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "d3740e59196ce34d8144c145"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "635a3b0d61316f30c015cfb5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b13dc21cb2cb0302307d69a4"
+      }
     ]
   },
   "source_links": [

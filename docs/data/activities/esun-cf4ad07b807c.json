@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-cf4ad07b807c",
   "bank_id": "esun",
   "title": "悠遊付週五會員日 筆筆最高2%悠遊付回饋金",
@@ -65,10 +65,57 @@
         "start": 24,
         "end": 57,
         "quote": "活動期間：2026/10/2 (五)~2026/12/25 (五)"
+      },
+      {
+        "id": "e6a9bf5057a78c2fc991f0a2",
+        "field": "offer_condition",
+        "document_hash": "e5368ef7365a94a0f21df1ab2566c6841987365970deb80aab5f5d98b582866f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 64,
+        "end": 112,
+        "quote": "活動期間之每週五，使用玉山信用卡 (不限卡別) 綁定悠遊付扣款交易，筆筆享最高2%悠遊付回饋金！"
+      },
+      {
+        "id": "86c886596c6095143832a240",
+        "field": "offer_condition",
+        "document_hash": "e5368ef7365a94a0f21df1ab2566c6841987365970deb80aab5f5d98b582866f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 113,
+        "end": 155,
+        "quote": "※ 活動期間之每週五，每日每一悠遊付帳戶回饋上限100元，每日總回饋金額上限55萬元"
+      },
+      {
+        "id": "9c76ed35c4052c52f9a5b5aa",
+        "field": "offer_condition",
+        "document_hash": "e5368ef7365a94a0f21df1ab2566c6841987365970deb80aab5f5d98b582866f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 157,
+        "end": 214,
+        "quote": "※ 悠遊付綁定本人持有的信用卡或銀行帳戶，當月付款＋轉帳 (出) 會有30萬的上限，繳稅費金額亦合計於此金額上限內"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e6a9bf5057a78c2fc991f0a2"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "86c886596c6095143832a240"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9c76ed35c4052c52f9a5b5aa"
+      }
     ]
   },
   "source_links": [

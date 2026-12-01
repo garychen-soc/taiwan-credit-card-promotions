@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-888a74330aaa",
   "bank_id": "esun",
   "title": "玉山公務人員國民旅遊卡",
@@ -47,7 +47,15 @@
       "evidence_id": "8261c7d2c88984bc442c60f7"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.2,
+        "conditions": "單筆滿額登錄最高享2.2%回饋",
+        "unit": "percent",
+        "evidence_id": "58d7181305edcb32ca9e5c7e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -64,10 +72,27 @@
         "start": 77,
         "end": 101,
         "quote": "活動期間：2026/9/1~2026/12/31"
+      },
+      {
+        "id": "58d7181305edcb32ca9e5c7e",
+        "field": "offer_condition",
+        "document_hash": "994ecfd1cf260882f3196c85781d18ecaf1f3cc72e418a54eebc18924b5d1fc1",
+        "url": "https://event.esunbank.com.tw/credit/1090918insurance/index.html",
+        "start": 20,
+        "end": 35,
+        "quote": "單筆滿額登錄最高享2.2%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "58d7181305edcb32ca9e5c7e"
+      }
     ]
   },
   "source_links": [],

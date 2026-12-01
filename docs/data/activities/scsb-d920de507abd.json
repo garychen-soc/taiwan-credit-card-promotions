@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-d920de507abd",
   "bank_id": "scsb",
   "title": "卡友專屬獨家優惠!《World Gym新會員免費30天體驗》",
@@ -90,10 +90,57 @@
         "start": 547,
         "end": 586,
         "quote": "符合參加資格之持卡人憑上海商銀信用卡購買會籍，最高享NT$4,888會費折扣。"
+      },
+      {
+        "id": "51555e947cdc88da3d87534d",
+        "field": "offer_condition",
+        "document_hash": "600acdfdf11c94146d67b60eaebf66638815eda729f33d2c3063e1b5aa66a50d",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3957",
+        "start": 280,
+        "end": 317,
+        "quote": "本活動限上海商銀（下稱本行）信用卡持卡人需年滿20歲（以下簡稱持卡人）參加"
+      },
+      {
+        "id": "12af5326e247b10a3b039f03",
+        "field": "offer_condition",
+        "document_hash": "600acdfdf11c94146d67b60eaebf66638815eda729f33d2c3063e1b5aa66a50d",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3957",
+        "start": 324,
+        "end": 370,
+        "quote": "符合參加資格之持卡人憑上海商銀信用卡可於全省World Gym據點，享有單點免費體 驗30天"
+      },
+      {
+        "id": "d44c408809dabfe172c45f3a",
+        "field": "offer_condition",
+        "document_hash": "600acdfdf11c94146d67b60eaebf66638815eda729f33d2c3063e1b5aa66a50d",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3957",
+        "start": 547,
+        "end": 585,
+        "quote": "符合參加資格之持卡人憑上海商銀信用卡購買會籍，最高享NT$4,888會費折扣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "51555e947cdc88da3d87534d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "12af5326e247b10a3b039f03"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d44c408809dabfe172c45f3a"
+      }
     ]
   },
   "source_links": [],

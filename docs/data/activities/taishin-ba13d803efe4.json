@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-ba13d803efe4",
   "bank_id": "taishin",
   "title": "全國加油站最高降1.1元/L，台新Richart卡享3.3%",
@@ -46,7 +46,22 @@
       "evidence_id": "63a194efe97e3cd38941dff4"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "台新Richart卡，切換「天天刷」，可再享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "c5b876e66ebd7ca05efeebb3"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "◎Richart卡天天刷，再享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "0a2fbcb99deb06a5fb9869da"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -106,10 +121,102 @@
         "start": 779,
         "end": 896,
         "quote": "活動期間每日實際每公升油價金額均依加油站現場公告為準，並依各加油站現場當日牌告油價自動降價；惟本活動所稱降價優惠僅限加入單輛車輛油箱者始得享有，若以其他方式加油者一律不適用。全國自助加油規範單筆最高交易限額為2,250元或100公升。"
+      },
+      {
+        "id": "c5b876e66ebd7ca05efeebb3",
+        "field": "offer_condition",
+        "document_hash": "6a4e3f7b8d2dcab09088c00cae3535141b65a04350e115542bec82da4c14dc3f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260612174156077",
+        "start": 328,
+        "end": 359,
+        "quote": "台新Richart卡，切換「天天刷」，可再享最高3.3%回饋！"
+      },
+      {
+        "id": "7e0c1155e0e1785d34b14e53",
+        "field": "offer_condition",
+        "document_hash": "6a4e3f7b8d2dcab09088c00cae3535141b65a04350e115542bec82da4c14dc3f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260612174156077",
+        "start": 419,
+        "end": 452,
+        "quote": "週三享：每週三人工及自助加汽油單筆加滿25公升(含)以上，折15元"
+      },
+      {
+        "id": "0a2fbcb99deb06a5fb9869da",
+        "field": "offer_condition",
+        "document_hash": "6a4e3f7b8d2dcab09088c00cae3535141b65a04350e115542bec82da4c14dc3f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260612174156077",
+        "start": 466,
+        "end": 490,
+        "quote": "◎Richart卡天天刷，再享最高3.3%回饋！"
+      },
+      {
+        "id": "228350d155e67e45ab818fbc",
+        "field": "offer_condition",
+        "document_hash": "6a4e3f7b8d2dcab09088c00cae3535141b65a04350e115542bec82da4c14dc3f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260612174156077",
+        "start": 511,
+        "end": 575,
+        "quote": "台新Richart卡於全國加油站加油，並切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋，詳官網>>點這裡立即申辦"
+      },
+      {
+        "id": "71ee85d9ff8119c6cdba69eb",
+        "field": "offer_condition",
+        "document_hash": "6a4e3f7b8d2dcab09088c00cae3535141b65a04350e115542bec82da4c14dc3f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260612174156077",
+        "start": 718,
+        "end": 777,
+        "quote": "每週三單筆汽油加滿25公升(含)以上折15元活動不適用簽約、現銷、油券及零元發票交易，且優惠後金額需超過16元方可抵用"
+      },
+      {
+        "id": "facd1087516dff015bc43b4f",
+        "field": "offer_condition",
+        "document_hash": "6a4e3f7b8d2dcab09088c00cae3535141b65a04350e115542bec82da4c14dc3f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260612174156077",
+        "start": 977,
+        "end": 1073,
+        "quote": "人工加油島倘因持卡人所持台新信用卡及簽帳金融卡(含晶片卡或磁條卡)之卡片毀損、手機或行動載具感應失效而無法判別或遇刷卡設備故障、網路斷線或系統當機等因素而導致無法享有降價優惠，恕不賠償任何損失"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c5b876e66ebd7ca05efeebb3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7e0c1155e0e1785d34b14e53"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0a2fbcb99deb06a5fb9869da"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "228350d155e67e45ab818fbc"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "71ee85d9ff8119c6cdba69eb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "facd1087516dff015bc43b4f"
+      }
     ]
   },
   "source_links": [

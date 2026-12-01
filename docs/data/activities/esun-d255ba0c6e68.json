@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-d255ba0c6e68",
   "bank_id": "esun",
   "title": "IKEA",
@@ -98,7 +98,15 @@
         "calendar_uid": "322ad2d115636eb8930d0f50@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1300,
+        "conditions": "分期滿額贈活動需於活動期間內以正卡人資料登錄成功，始符合回饋資格，正附卡合併計算，統一於2027年2月中旬起陸續回饋於正卡人名下，持卡人可於玉山Wallet「生活>e point」查看回饋明細，活動期間每歸戶擇優回饋1次，回饋上限1,300點玉山e point",
+        "unit": "points",
+        "evidence_id": "d41d94ec7cce714294b090b7"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -162,11 +170,89 @@
         "start": 1317,
         "end": 1349,
         "quote": "單筆分期滿 20,000元以上，贈「500點玉山e point」"
+      },
+      {
+        "id": "6c3666c0ec8bfed6610f3138",
+        "field": "offer_condition",
+        "document_hash": "97602c43c3281121d4ef703e2119e6dd6f5946687f572d2c6643a03871c41e98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5031",
+        "start": 1317,
+        "end": 1349,
+        "quote": "單筆分期滿 20,000元以上，贈「500點玉山e point」"
+      },
+      {
+        "id": "67d44d78b122db1907ea81fa",
+        "field": "offer_condition",
+        "document_hash": "97602c43c3281121d4ef703e2119e6dd6f5946687f572d2c6643a03871c41e98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5031",
+        "start": 1351,
+        "end": 1385,
+        "quote": "單筆分期滿 50,000元以上，贈「1,300點玉山e point」"
+      },
+      {
+        "id": "1648a9dfa3470d84a9f7f922",
+        "field": "offer_condition",
+        "document_hash": "97602c43c3281121d4ef703e2119e6dd6f5946687f572d2c6643a03871c41e98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5031",
+        "start": 1387,
+        "end": 1429,
+        "quote": "※登錄辦法：統一開放正卡人於玉山銀行官網登錄，總限量4,500名，每歸戶僅限登錄1次"
+      },
+      {
+        "id": "d41d94ec7cce714294b090b7",
+        "field": "offer_condition",
+        "document_hash": "97602c43c3281121d4ef703e2119e6dd6f5946687f572d2c6643a03871c41e98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5031",
+        "start": 1951,
+        "end": 2081,
+        "quote": "分期滿額贈活動需於活動期間內以正卡人資料登錄成功，始符合回饋資格，正附卡合併計算，統一於2027年2月中旬起陸續回饋於正卡人名下，持卡人可於玉山Wallet「生活>e point」查看回饋明細，活動期間每歸戶擇優回饋1次，回饋上限1,300點玉山e point"
+      },
+      {
+        "id": "9c5cebe90895dcaa29333291",
+        "field": "offer_condition",
+        "document_hash": "97602c43c3281121d4ef703e2119e6dd6f5946687f572d2c6643a03871c41e98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5031",
+        "start": 2153,
+        "end": 2216,
+        "quote": "若正卡持卡人終止信用卡、掛失不補發、到期不續卡或遭銀行停止使用信用卡權利、延滯繳款或其他違反信用卡契約等情事時，即喪失回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_without_local_evidence"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "6c3666c0ec8bfed6610f3138"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "67d44d78b122db1907ea81fa"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "1648a9dfa3470d84a9f7f922"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "d41d94ec7cce714294b090b7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9c5cebe90895dcaa29333291"
+      }
     ]
   },
   "source_links": [

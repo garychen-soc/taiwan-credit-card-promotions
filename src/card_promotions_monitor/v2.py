@@ -300,6 +300,10 @@ def compile_offer(activity: dict, *, source_status: str = "complete") -> dict:
     item["terms_raw"] = raw
     derivation_raw = scoped_derivation_text(raw, item["title"])
     periods = labelled_periods(derivation_raw)
+    from .offer_conditions import fubon_purchase_period
+    native_period = fubon_purchase_period(item)
+    if native_period:
+        periods = list(re.finditer("(" + re.escape(native_period) + ")", derivation_raw))
     if reviewed.get('period_excerpt'):
         quote = reviewed['period_excerpt']
         if quote not in derivation_raw:
@@ -343,7 +347,7 @@ def compile_offer(activity: dict, *, source_status: str = "complete") -> dict:
     if stale_snapshot:
         issues.append("source_incomplete")
     limited_text = item.get("source_document", {}).get("text_coverage") in {"image_only", "listing_only"}
-    if (len(raw.strip()) < 100 and not labelled_periods(raw)
+    if (len(raw.strip()) < 100 and extraction.get("method") != "issuer_card" and not labelled_periods(raw)
             and not re.search(r"(?:活動|優惠|消費|申辦|預訂|登錄)(?:期間|日期|時間)|每(?:月|週).{0,30}(?:登錄|開放)", raw)):
         limited_text = True
     if limited_text:
@@ -679,7 +683,7 @@ def validate_offer(activity: dict) -> None:
         if (proof["document_hash"] != digest(raw) or raw[proof["start"]:proof["end"]] != proof["quote"]
                 or not origin_bound):
             raise ValueError(f"invalid evidence: {activity['id']}")
-    for record in [*offer["reward_rules"], *offer["registration_actions"], *offer["eligibility"]]:
+    for record in [*offer["reward_rules"], *offer["registration_actions"], *offer["eligibility"], *offer.get("condition_clauses", [])]:
         if record["evidence_id"] not in proofs:
             raise ValueError(f"unbound claim: {activity['id']}")
     local_scope = scoped_derivation_text(raw, activity["title"])
@@ -854,6 +858,9 @@ def compile_catalog(activities: list[dict], health: list[dict]) -> list[dict]:
             activity["source_links"] = [link for link in page.links if "登錄" in link["text"] or "登記" in link["text"]]
             activity["source_headings"] = page.heading_records
         policy = document_policies.get(activity['id'])
+        if activity.get('source_extraction', {}).get('method') == 'api_image_ocr':
+            from .offer_conditions import poster_reviews
+            policy = poster_reviews().get(activity['source_extraction']['image_sha256'], policy)
         if policy and policy.get('requires_offer_id') and policy['requires_offer_id'] not in available_ids:
             policy = None
         if policy and activity.get('source_extraction') and (not policy.get('extraction_method') or policy['extraction_method']==activity['source_extraction'].get('method')):
@@ -864,6 +871,9 @@ def compile_catalog(activities: list[dict], health: list[dict]) -> list[dict]:
             activity.setdefault('source_extraction', {})['review'] = deepcopy(policy['review'])
         for item in expand_offers(activity):
             policy = document_policies.get(item['id'])
+            if item.get('source_extraction', {}).get('method') == 'api_image_ocr':
+                from .offer_conditions import poster_reviews
+                policy = poster_reviews().get(item['source_extraction']['image_sha256'], policy)
             if policy and policy.get('requires_offer_id') and policy['requires_offer_id'] not in available_ids:
                 policy = None
             if policy and item.get('source_extraction') and not policy['review'].get('sections') and (not policy.get('extraction_method') or policy['extraction_method']==item['source_extraction'].get('method')):
@@ -1002,7 +1012,12 @@ def compile_public_catalog(activities, health):
         by_bank[activity["bank_id"]].append(activity)
     statuses = {source["id"]: source["status"] for source in health}
     result = []
+    from .offer_conditions import bind_ctbc, bind_tcb, enrich_conditions, match_source_title, reviewed_revision
     for bank, rows in by_bank.items():
+        if bank == "ctbc":
+            bind_ctbc(rows)
+        elif bank == "tcbbank":
+            bind_tcb(rows)
         try:
             if statuses[bank] != "failed":
                 result.extend(compile_catalog(deepcopy(rows), health))
@@ -1024,6 +1039,11 @@ def compile_public_catalog(activities, health):
                     reason = "官網內容與既有解析規則不符，方案欄位待核對。"
                     print(f"{bank} {group[0]['source_url']}: {error}", file=sys.stderr)
             for row in group:
+                revision = reviewed_revision(row, statuses[bank])
+                if revision is not None:
+                    validate_offer(revision)
+                    result.append(revision)
+                    continue
                 item = deepcopy(row)
                 item.update(start_date="", end_date=None, activity_periods=[], registration_windows=[],
                             reward_tiers=[], source_extraction={"method":"unresolved_scope",
@@ -1037,8 +1057,16 @@ def compile_public_catalog(activities, health):
                 validate_offer(item)
                 result.append(item)
     field_checks = json.loads((Path(__file__).resolve().parents[2] / "config/reviewed_field_values.json").read_text())
-    for item in result:
+    from .offer_conditions import campaign_revisions
+    for index, item in enumerate(result):
+        revision_spec = campaign_revisions().get(item["id"], {})
+        if revision_spec.get("primary_count"):
+            revision = reviewed_revision(item, statuses[item["bank_id"]])
+            if revision is not None:
+                item = result[index] = revision
         apply_public_evidence(item, field_checks.get(item["id"]))
+        match_source_title(item)
+        enrich_conditions(item)
         validate_offer(item)
     return result
 
@@ -1062,6 +1090,15 @@ def apply_public_evidence(item, check=None):
             item["title"] = offer["title"] = title
     fields["title"] = "supported" if scoped or (title in raw and not item.get("parent_activity_id")
         and extraction.get("method") != "unresolved_scope") else "listing_only"
+    def normalized(text):
+        return re.sub(r"[\s｜|]+", "", unicodedata.normalize("NFKC", text))
+    heading = normalized(title.split("｜")[-1])
+    if (extraction.get("method") != "unresolved_scope" and len(heading) >= 3
+            and any(normalized(line) == heading for line in raw.splitlines())):
+        fields["title"] = "supported"
+    if title.startswith(("※ 聯邦銀行僅提供", "謹慎理財")) and item.get("merchant"):
+        item["title"] = offer["title"] = item["merchant"] + "｜注意事項"
+        fields["title"] = "listing_only"
     if scoped:
         return
     # A number in a paragraph cannot establish the eligible card, the
@@ -1073,6 +1110,14 @@ def apply_public_evidence(item, check=None):
         for w in item["registration_windows"]:
             quote = proofs.get(w.get("evidence_id"), "")
             if w.get("verification") == "supported" and w["start"] in check.get("starts", []):
+                windows.append(w)
+                continue
+            explicit_period = item["offer_v2"]["offer_period"]["verification"] == "supported"
+            if (w.get("verification") == "supported" and len(quote) <= 280 and
+                    re.search(r"登錄(?:期間|時間|日期)|開放登錄|開始登錄|登錄開放", quote) and
+                    (re.search(r"(?:20\d{2}|1\d{2})[./年-]\d", quote) or
+                     explicit_period and re.search(r"每月\s*\d{1,2}\s*(?:號|日)", quote)) and
+                    not re.search(r"範例|舉例|取消|抽獎|兌換|(?:活動|方案)[一二三四五六]", quote)):
                 windows.append(w)
                 continue
             if (w.get("verification") == "supported" and w.get("precision") == "datetime"
@@ -1120,7 +1165,7 @@ def apply_public_evidence(item, check=None):
     # spending dates of an automatically extracted offer.
     matches = labelled_periods(raw)
     dates = {m.group(1) for m in matches}
-    direct = len(dates) == 1 and any(m.group() == proof.get("quote") for m in matches)
+    direct = len(dates) == 1 and any(proof.get("quote") in {m.group(), m.group(1)} for m in matches)
     if item["bank_id"] == "ctbc" and len(raw.splitlines()) >= 2:
         dateline = raw.splitlines()[1].strip()
         direct |= bool(re.fullmatch(DATE_RANGE, dateline) and proof.get("quote") == dateline
@@ -1132,6 +1177,9 @@ def apply_public_evidence(item, check=None):
                 item["summary"] = "官方條款摘錄：" + discount
                 offer["evidence"].append(evidence(raw, discount, "reward_condition", item["source_url"]))
                 fields["reward_condition_excerpt"] = True
+    from .offer_conditions import fubon_purchase_period
+    if proof.get("quote") and proof["quote"] == fubon_purchase_period(item):
+        direct = True
     competing = re.search(r"入住期限|預訂期限|預訂期間|各檔期|各館別", raw)
     if not (direct and not competing and fields["scope"] == "supported" or
             check.get("period") == [item["start_date"], item["end_date"]] and period["verification"] == "supported"):

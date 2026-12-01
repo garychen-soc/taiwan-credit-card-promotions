@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-ec1968afa3c5",
   "bank_id": "esun",
   "title": "小北百貨專屬活動",
@@ -45,7 +45,29 @@
       "evidence_id": "bf2fe819f3471d306be5f5b8"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "透過小北百貨專屬連結首次申辦玉山Unicard正卡，並於核卡後30天內持該卡至小北百貨刷卡消費享「8% 玉山e point 回饋 」(歸戶回饋上限300點)",
+        "unit": "percent",
+        "evidence_id": "5a767a4e49ac6bb970f8a73d"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "透過小北百貨專屬連結首次申辦玉山Unicard正卡，並於核卡後30天內持該卡至小北百貨刷卡消費享「8% 玉山e point 回饋 」(歸戶回饋上限300點)",
+        "unit": "points",
+        "evidence_id": "5a767a4e49ac6bb970f8a73d"
+      },
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "須於活動期間透過小北百貨專屬連結首次申辦玉山Unicard正卡，不分新舊戶，核卡後30天內持該卡於小北百貨 (含網購) 刷卡消費享加碼8%玉山e point回饋 (上限300點)",
+        "unit": "percent",
+        "evidence_id": "b65db7fa375d41cbe3a8c683"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -100,10 +122,59 @@
         "start": 1315,
         "end": 1393,
         "quote": "透過小北百貨專屬連結首次申辦玉山Unicard正卡，並於核卡後30天內持該卡至小北百貨刷卡消費享「8% 玉山e point 回饋 」(歸戶回饋上限300點)"
+      },
+      {
+        "id": "5a767a4e49ac6bb970f8a73d",
+        "field": "offer_condition",
+        "document_hash": "ce9321a9b3bdbedc126fc9c1bfeacc9f51d87c36d68fcbcb1d90eeea8f768845",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5006",
+        "start": 1315,
+        "end": 1393,
+        "quote": "透過小北百貨專屬連結首次申辦玉山Unicard正卡，並於核卡後30天內持該卡至小北百貨刷卡消費享「8% 玉山e point 回饋 」(歸戶回饋上限300點)"
+      },
+      {
+        "id": "b65db7fa375d41cbe3a8c683",
+        "field": "offer_condition",
+        "document_hash": "ce9321a9b3bdbedc126fc9c1bfeacc9f51d87c36d68fcbcb1d90eeea8f768845",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5006",
+        "start": 1468,
+        "end": 1557,
+        "quote": "須於活動期間透過小北百貨專屬連結首次申辦玉山Unicard正卡，不分新舊戶，核卡後30天內持該卡於小北百貨 (含網購) 刷卡消費享加碼8%玉山e point回饋 (上限300點)"
+      },
+      {
+        "id": "382d4d865bda7845e2d42cde",
+        "field": "offer_condition",
+        "document_hash": "ce9321a9b3bdbedc126fc9c1bfeacc9f51d87c36d68fcbcb1d90eeea8f768845",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5006",
+        "start": 1659,
+        "end": 1778,
+        "quote": "回饋時須持有有效之玉山Unicard，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消其首刷禮資格或保留追回回饋之權利"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "5a767a4e49ac6bb970f8a73d"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b65db7fa375d41cbe3a8c683"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "382d4d865bda7845e2d42cde"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-f6c61cdbba50",
   "bank_id": "sunny",
   "title": "115年度學費分期輕鬆繳",
@@ -150,9 +150,86 @@
         "extraction_hash": "71dd32545912894254fd246a8f50a340e32a97f65666299f764fe794f984a0f8",
         "image_sha256": "6e8f51a35f4193a3c858b38a9af801a3728e315916345e02658114794e6b7259",
         "ocr_sha256": "9638f92f047adbbbbb9823385919bfd7ac2b0661f5e76d4434c5659af4de539e"
+      },
+      {
+        "id": "da4fe344837d788ad79d6300",
+        "field": "offer_condition",
+        "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tuition/web.html",
+        "start": 121,
+        "end": 147,
+        "quote": "活動期間內使用陽信信用卡繳交國內公私立學校學雜費,單"
+      },
+      {
+        "id": "ac4342a7d497965eaeb078b2",
+        "field": "offer_condition",
+        "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tuition/web.html",
+        "start": 666,
+        "end": 717,
+        "quote": "2.活動期間刷卡繳學雜費單筆金額需達新臺幣3,000元(含)以上,始可享分3期、分6期、分9期、分12"
+      },
+      {
+        "id": "813a39208a6cf47f3838f178",
+        "field": "offer_condition",
+        "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tuition/web.html",
+        "start": 723,
+        "end": 739,
+        "quote": "單筆分期限於信用卡永久額度內辦理"
+      },
+      {
+        "id": "7f9c15c8b285664e26a8deaf",
+        "field": "offer_condition",
+        "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tuition/web.html",
+        "start": 873,
+        "end": 919,
+        "quote": "台繳費單筆金額未達新臺幣3,000者均無法分期;分期本金以每一月為一期,依期數平均攤還,未能"
+      },
+      {
+        "id": "ca7c91906b06ee803cee2840",
+        "field": "offer_condition",
+        "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tuition/web.html",
+        "start": 964,
+        "end": 986,
+        "quote": "未清償之餘額將佔用持卡人信用卡帳戶的信用額度"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "da4fe344837d788ad79d6300"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ac4342a7d497965eaeb078b2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "813a39208a6cf47f3838f178"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7f9c15c8b285664e26a8deaf"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ca7c91906b06ee803cee2840"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

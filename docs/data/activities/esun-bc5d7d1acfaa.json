@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-bc5d7d1acfaa",
   "bank_id": "esun",
   "title": "PChome線上購物12月網購活動｜活動三 24力會員日，最高享4,000元回饋",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-14",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "0fc07333707e63c449128c36"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-14",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -64,6 +64,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "0fc07333707e63c449128c36",
+        "field": "spend_period",
+        "document_hash": "43ea39a554c15292c932bfddba58aa33f7d2bb3ada9750cab8a3242829f934c8",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 29,
+        "end": 50,
+        "quote": "2026/12/14~2026/12/31"
+      },
       {
         "id": "3d357280d065a1ddecfe4992",
         "field": "eligibility",
@@ -81,10 +90,42 @@
         "start": 473,
         "end": 495,
         "quote": "※ 簽帳金融卡、公司卡及採購卡等，恕不適用。"
+      },
+      {
+        "id": "7767f9fa7d1305119b9d1fec",
+        "field": "offer_condition",
+        "document_hash": "43ea39a554c15292c932bfddba58aa33f7d2bb3ada9750cab8a3242829f934c8",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 51,
+        "end": 95,
+        "quote": "單筆滿12,000元享900點玉山e point，1點＝1元 (一次付清或分期付款適用)"
+      },
+      {
+        "id": "645924d52e9f9216036f94c0",
+        "field": "offer_condition",
+        "document_hash": "43ea39a554c15292c932bfddba58aa33f7d2bb3ada9750cab8a3242829f934c8",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 97,
+        "end": 131,
+        "quote": "單筆分期滿30,000元享2,000點玉山e point，1點＝1元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7767f9fa7d1305119b9d1fec"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "645924d52e9f9216036f94c0"
+      }
     ]
   },
   "source_links": [

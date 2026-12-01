@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-b276ba20addd",
   "bank_id": "ubot",
   "title": "聯邦Visa卡",
@@ -64,10 +64,27 @@
         "start": 8,
         "end": 29,
         "quote": "活動期間：115/4/1-118/3/31"
+      },
+      {
+        "id": "468f74efd6ecf3d8a5ca0b07",
+        "field": "offer_condition",
+        "document_hash": "52342fcb035c2b927c4fa976916807f2e1451215586e0c37bd2e6e133a81943b",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026agoda/index.htm",
+        "start": 72,
+        "end": 82,
+        "quote": "刷聯邦Visa卡訂房"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "468f74efd6ecf3d8a5ca0b07"
+      }
     ]
   },
   "source_links": [],

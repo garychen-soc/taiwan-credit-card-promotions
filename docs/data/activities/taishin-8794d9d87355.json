@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-8794d9d87355",
   "bank_id": "taishin",
   "title": "佑全、健康人生享最高3.3%，天天刷Richart卡",
@@ -47,7 +47,29 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "2.本活動限使用Richart卡實體卡刷卡之交易(含線上輸入卡號) 或於台新Pay、Apple Pay、Google錢包或Samsung Pay綁定Richart卡之交易，始享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "364c2b3d962fee6364d81deb"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "3.本活動需完成設定「台新帳戶自動扣繳台新信用卡帳款」，始享最高3.3%回饋；未完成上述任務則享加碼通路1.3%台新Point(信用卡)",
+        "unit": "percent",
+        "evidence_id": "5cd5b3ea63fe0445cd5a4a01"
+      },
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "若選擇其他權益方案，將依一般消費0.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "32fb0871b86763e513b39f6b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -70,10 +92,103 @@
         "start": 301,
         "end": 316,
         "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "0bf70bd8ff15bbbf044022d4",
+        "field": "offer_condition",
+        "document_hash": "72560e4a50024b26c57d16659ff707edd72736b5a137d5b73b72f4a5cb41dea2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230135727704",
+        "start": 301,
+        "end": 316,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "c2cbe1a378939c68ba1f4ff8",
+        "field": "offer_condition",
+        "document_hash": "72560e4a50024b26c57d16659ff707edd72736b5a137d5b73b72f4a5cb41dea2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230135727704",
+        "start": 323,
+        "end": 393,
+        "quote": "活動期間於佑全保健藥妝、健康人生藥局實體門市及佑全線上購，刷Richart卡並切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋"
+      },
+      {
+        "id": "364c2b3d962fee6364d81deb",
+        "field": "offer_condition",
+        "document_hash": "72560e4a50024b26c57d16659ff707edd72736b5a137d5b73b72f4a5cb41dea2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230135727704",
+        "start": 524,
+        "end": 620,
+        "quote": "2.本活動限使用Richart卡實體卡刷卡之交易(含線上輸入卡號) 或於台新Pay、Apple Pay、Google錢包或Samsung Pay綁定Richart卡之交易，始享最高3.3%回饋"
+      },
+      {
+        "id": "5cd5b3ea63fe0445cd5a4a01",
+        "field": "offer_condition",
+        "document_hash": "72560e4a50024b26c57d16659ff707edd72736b5a137d5b73b72f4a5cb41dea2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230135727704",
+        "start": 622,
+        "end": 690,
+        "quote": "3.本活動需完成設定「台新帳戶自動扣繳台新信用卡帳款」，始享最高3.3%回饋；未完成上述任務則享加碼通路1.3%台新Point(信用卡)"
+      },
+      {
+        "id": "32fb0871b86763e513b39f6b",
+        "field": "offer_condition",
+        "document_hash": "72560e4a50024b26c57d16659ff707edd72736b5a137d5b73b72f4a5cb41dea2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230135727704",
+        "start": 691,
+        "end": 715,
+        "quote": "若選擇其他權益方案，將依一般消費0.3%回饋計算"
+      },
+      {
+        "id": "41397d52498ad75319902498",
+        "field": "offer_condition",
+        "document_hash": "72560e4a50024b26c57d16659ff707edd72736b5a137d5b73b72f4a5cb41dea2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230135727704",
+        "start": 760,
+        "end": 788,
+        "quote": "(2)使用悠遊卡或其他APP綁定信用卡儲值加值交易之消費"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0bf70bd8ff15bbbf044022d4"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "c2cbe1a378939c68ba1f4ff8"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "364c2b3d962fee6364d81deb"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "5cd5b3ea63fe0445cd5a4a01"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "32fb0871b86763e513b39f6b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "41397d52498ad75319902498"
+      }
     ]
   },
   "source_links": [

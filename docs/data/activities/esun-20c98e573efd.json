@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-20c98e573efd",
   "bank_id": "esun",
   "title": "Gogoro購車享優惠｜【玉山數位e卡支付Gogoro電池資費 最高享5%回饋】",
@@ -81,10 +81,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "72d8b64c797d76c410c5defd",
+        "field": "offer_condition",
+        "document_hash": "2db36edb6709fcbc1f8150b95ccd400d1cff460d1e90d3e081474191f0091e83",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7017",
+        "start": 93,
+        "end": 148,
+        "quote": "※指定類別消費加碼4.5%活動需登錄及同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費，歸戶每期回饋上限250點"
+      }
+    ],
     "issues": [
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "72d8b64c797d76c410c5defd"
+      }
     ]
   },
   "source_links": [],

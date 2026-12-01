@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-b28e13574a42",
   "bank_id": "taipei_fubon",
   "title": "日暉國際渡假村",
@@ -51,9 +51,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "203f757c8de28ef695786c94",
+        "field": "offer_condition",
+        "document_hash": "fd78d22d0a035ce4c816a6cf340a63cc6687fc88bccbd52ae977ffcec89d7975",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000089",
+        "start": 664,
+        "end": 693,
+        "quote": "4.請於訂房時告知服務人員使用信用卡優惠，以便為您快速訂房"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "203f757c8de28ef695786c94"
+      }
     ]
   },
   "source_links": [],

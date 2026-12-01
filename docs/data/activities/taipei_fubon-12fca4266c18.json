@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-12fca4266c18",
   "bank_id": "taipei_fubon",
   "title": "NSO歲末饗宴-璀璨維也納",
@@ -52,9 +52,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "88e8e92448a42eb40c890683",
+        "field": "offer_condition",
+        "document_hash": "619c3c0d36170b03e19251f8602c0431f1474aa943c1ee6a5dbed5553c7a17bc",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000166",
+        "start": 135,
+        "end": 199,
+        "quote": "優惠內容：10/3（六）12:00起至演出日，富邦信用卡卡友透過OPENTIX售票網購買票券（不限票級）享9折優惠，票券售完為止"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "88e8e92448a42eb40c890683"
+      }
     ]
   },
   "source_links": [],

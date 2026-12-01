@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2a6d8544ce8d",
   "bank_id": "taishin",
   "title": "【消費贈口口噴汁辣味珍珠香腸】",
@@ -80,10 +80,57 @@
         "start": 42,
         "end": 58,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "40c52c2169636b2355f1f5c6",
+        "field": "offer_condition",
+        "document_hash": "2324d66a668d3cfc2e11c0eaf4c7f10fb3cc282c0854658bca8414cebaf21360",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185330167",
+        "start": 42,
+        "end": 58,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "c394de72467b1d9a29948488",
+        "field": "offer_condition",
+        "document_hash": "2324d66a668d3cfc2e11c0eaf4c7f10fb3cc282c0854658bca8414cebaf21360",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185330167",
+        "start": 59,
+        "end": 104,
+        "quote": "於【RÒU BY T-HAM餐廳】用餐，刷台新信用卡/簽帳金融卡單筆消費滿額即贈指定餐點！"
+      },
+      {
+        "id": "83460f6061d18235bdfb2486",
+        "field": "offer_condition",
+        "document_hash": "2324d66a668d3cfc2e11c0eaf4c7f10fb3cc282c0854658bca8414cebaf21360",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185330167",
+        "start": 105,
+        "end": 151,
+        "quote": "敦南總店－2F餐飲空間：消費滿1,980元，贈「口口噴汁辣味珍珠香腸」乙份 (價值250元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "40c52c2169636b2355f1f5c6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c394de72467b1d9a29948488"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "83460f6061d18235bdfb2486"
+      }
     ]
   },
   "source_links": [

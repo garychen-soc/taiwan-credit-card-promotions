@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-78cedd7b95dd",
   "bank_id": "taishin",
   "title": "【海外商品96折】(已額滿)",
@@ -100,10 +100,42 @@
         "start": 783,
         "end": 888,
         "quote": "以上優惠不適用於直接進入Klook官方網頁（https://www.klook.com/zh-TW/） 預訂旅遊行程，且持卡人將不會獲得退還相關折扣款項；若無顯示折扣金額進行交易，交易後亦不得要求退還折扣金額。"
+      },
+      {
+        "id": "656bada9f1965ffa0e5a24cf",
+        "field": "offer_condition",
+        "document_hash": "f4908b2024a844983aea4288591e208275c4c3a6079f16626f6455f638cae7d0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240827093846396",
+        "start": 35,
+        "end": 51,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "513bc60a1d6e94a491ca2e79",
+        "field": "offer_condition",
+        "document_hash": "f4908b2024a844983aea4288591e208275c4c3a6079f16626f6455f638cae7d0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240827093846396",
+        "start": 110,
+        "end": 125,
+        "quote": "即可享「海外商品96折」優惠！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "656bada9f1965ffa0e5a24cf"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "513bc60a1d6e94a491ca2e79"
+      }
     ]
   },
   "source_links": [

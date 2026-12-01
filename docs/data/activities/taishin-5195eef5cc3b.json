@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-5195eef5cc3b",
   "bank_id": "taishin",
   "title": "Hotels.com專屬訂房網，享最高現折8%",
@@ -47,7 +47,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "💳Hotels.com刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "0f4023c6b91c213cf2e53a1e"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡玩旅刷，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "a0011b728c3b1790652781f8"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -98,10 +113,257 @@
         "start": 2263,
         "end": 2437,
         "quote": "本優惠僅適用於Hotels.com指定之飯店及房間類型，訂房額滿恕不再提供。不適用優惠飯店將由Hotels.com不定期更新於活動網頁(https://tw.hotels.com/page/tw-hotel-exclusions/?pos=HCOM_TW&locale=zh_TW)，請於訂房前自行前往查看，參與本活動的飯店若有異動，恕不另行通知。"
+      },
+      {
+        "id": "d73787a00a3aaf94f7764c61",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 0,
+        "end": 30,
+        "quote": "Hotels.com專屬訂房網，享最高現折8% ： 台新銀行"
+      },
+      {
+        "id": "83ff1d7aa47168ec6726e9d0",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 0,
+        "end": 23,
+        "quote": "Hotels.com專屬訂房網，享最高現折8%"
+      },
+      {
+        "id": "5ebc427a4e8cc12a971c9557",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 255,
+        "end": 296,
+        "quote": "🏠Hotels.com x 台新專屬網頁，刷台新信用卡預訂指定飯店，享最高現折8%"
+      },
+      {
+        "id": "0f4023c6b91c213cf2e53a1e",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 297,
+        "end": 337,
+        "quote": "💳Hotels.com刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋！"
+      },
+      {
+        "id": "3d61a72b6d951621b4f59844",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 338,
+        "end": 363,
+        "quote": "Hotels.com訂房刷台新信用卡，最高現折8%"
+      },
+      {
+        "id": "4300807e550e4ddb6fc943e9",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 413,
+        "end": 423,
+        "quote": "適用卡別：台新信用卡"
+      },
+      {
+        "id": "cb0d84217182da5b3a87e714",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 424,
+        "end": 476,
+        "quote": "於Hotels.com x 台新專屬網頁，刷台新信用卡預訂指定飯店，並輸入優惠碼TSBＨ，享最高現折8%"
+      },
+      {
+        "id": "67338543d72ec641963c6e5a",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 508,
+        "end": 536,
+        "quote": "Hotels.com刷台新JCB信用卡，訂房最高現折8%"
+      },
+      {
+        "id": "aff4f8eda76bf15f2ba463d5",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 587,
+        "end": 656,
+        "quote": "於Hotels.com x台新JCB信用卡專屬網頁，刷台新JCB信用卡預訂指定飯店，並於結帳時輸入專屬優惠碼JCBTWH8，享最高現折8%"
+      },
+      {
+        "id": "a0011b728c3b1790652781f8",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 788,
+        "end": 810,
+        "quote": "Richart卡玩旅刷，再享最高3.3%回饋"
+      },
+      {
+        "id": "562dfc24b2d9ab3fc9b526de",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 838,
+        "end": 889,
+        "quote": "Hotels.com刷Richart卡，切換「玩旅刷」，再享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "aa1c2904359bad207674f947",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 1172,
+        "end": 1205,
+        "quote": "7. 於付款資訊處輸入持卡人姓名、有效台新銀行信用卡卡號等付款資訊"
+      },
+      {
+        "id": "044eb9324d454e542d0389ac",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 1386,
+        "end": 1428,
+        "quote": "本活動僅限台新銀行所發行之信用卡正、附卡持卡人（不含簽帳金融卡，以下簡稱持卡人）參加"
+      },
+      {
+        "id": "56b803b65c4f164d6434a976",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 1430,
+        "end": 1565,
+        "quote": "本活動須透過Hotels.com x台新專屬網頁(https://tw.hotels.com/tsb)預訂，且以台新信用卡(不含簽帳金融卡)線上全額立即付款或達指定金額，並輸入優惠碼，方可享有折扣優惠；並於入住時出示並使用與線上訂房交易相同之台新銀行信用卡付款，方得適用"
+      },
+      {
+        "id": "aae232d87a95763d5a0843a2",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 2037,
+        "end": 2071,
+        "quote": "本優惠於訂單成立結帳時，必須以新臺幣刷台新信用卡付費方能適用折扣優惠"
+      },
+      {
+        "id": "4af8d14d9213031aa3ba1153",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 2476,
+        "end": 2520,
+        "quote": "Hotels.com訂房網站為國外授權網站，使用信用卡消費將依消費金額收取國外交易服務費"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d73787a00a3aaf94f7764c61"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "83ff1d7aa47168ec6726e9d0"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "5ebc427a4e8cc12a971c9557"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0f4023c6b91c213cf2e53a1e"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "3d61a72b6d951621b4f59844"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4300807e550e4ddb6fc943e9"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "cb0d84217182da5b3a87e714"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "67338543d72ec641963c6e5a"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "aff4f8eda76bf15f2ba463d5"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a0011b728c3b1790652781f8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "562dfc24b2d9ab3fc9b526de"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aa1c2904359bad207674f947"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "044eb9324d454e542d0389ac"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "56b803b65c4f164d6434a976"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aae232d87a95763d5a0843a2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4af8d14d9213031aa3ba1153"
+      }
     ]
   },
   "source_links": [

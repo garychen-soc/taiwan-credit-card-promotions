@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2e64ab93a801",
   "bank_id": "taishin",
   "title": "最高現折10%",
@@ -65,10 +65,43 @@
         "start": 10,
         "end": 29,
         "quote": "活動期間：2026/7/1-12/31"
+      },
+      {
+        "id": "bde22cbb0198cf11a13ec855",
+        "field": "offer_condition",
+        "document_hash": "458d9c014edc1f0f08fdf25adc028dfa3c7ff665e90d646435282b69451bbd36",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165136410",
+        "start": 0,
+        "end": 9,
+        "quote": "【最高現折10%】"
+      },
+      {
+        "id": "1aa380456bb54ddce2d8b42e",
+        "field": "offer_condition",
+        "document_hash": "458d9c014edc1f0f08fdf25adc028dfa3c7ff665e90d646435282b69451bbd36",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165136410",
+        "start": 158,
+        "end": 227,
+        "quote": "*持台新信用卡消費單筆訂單滿2,000元(含)以上，且該筆訂單內商品需有一項售價達200元(含)方可折抵，每筆訂單限用一張E-Coupon"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bde22cbb0198cf11a13ec855"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "1aa380456bb54ddce2d8b42e"
+      }
     ]
   },
   "source_links": [

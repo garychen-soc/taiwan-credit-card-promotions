@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-ce3404a8073d",
   "bank_id": "esun",
   "title": "TEMPUR丹普床墊",
@@ -67,11 +67,58 @@
         "start": 1510,
         "end": 1537,
         "quote": "公司卡及採購卡等僅適用其原卡片之回饋，恕不適用本活動。"
+      },
+      {
+        "id": "8b861785e98de3130b00c583",
+        "field": "offer_condition",
+        "document_hash": "3f3b8ae0f136e25aa5b72552b614680cd759e51ce91e8f69af43eb963a2a464e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5013",
+        "start": 1313,
+        "end": 1336,
+        "quote": "單筆滿10,000元 (含) 以上贈萬用毯1份"
+      },
+      {
+        "id": "d3bac3e59b00b00ceeb4ca94",
+        "field": "offer_condition",
+        "document_hash": "3f3b8ae0f136e25aa5b72552b614680cd759e51ce91e8f69af43eb963a2a464e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5013",
+        "start": 1337,
+        "end": 1360,
+        "quote": "購買北歐極緻電動床組享商品售價現折2%專屬回饋"
+      },
+      {
+        "id": "3ffd9314fa6a834a9507b7f8",
+        "field": "offer_condition",
+        "document_hash": "3f3b8ae0f136e25aa5b72552b614680cd759e51ce91e8f69af43eb963a2a464e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5013",
+        "start": 1459,
+        "end": 1508,
+        "quote": "活動限Tempur丹普床墊 / Sealy席伊麗床墊實體門市內刷卡消費享有，不含百貨店及店中店門市"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8b861785e98de3130b00c583"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d3bac3e59b00b00ceeb4ca94"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3ffd9314fa6a834a9507b7f8"
+      }
     ]
   },
   "source_links": [

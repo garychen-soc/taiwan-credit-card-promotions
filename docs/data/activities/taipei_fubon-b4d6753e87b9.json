@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-b4d6753e87b9",
   "bank_id": "taipei_fubon",
   "title": "和逸飯店 台南西門館",
@@ -94,10 +94,42 @@
         "start": 581,
         "end": 622,
         "quote": "5. 特殊商品及季節性商品不適用優惠活動，不適用優惠活動之品項由現場保留調整權益。"
+      },
+      {
+        "id": "e691995b8597c262de7d8fed",
+        "field": "offer_condition",
+        "document_hash": "17ebf3d102860b7d62a75a9103a111e17912150da081a4fa5e49ba6a538de268",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000152",
+        "start": 103,
+        "end": 130,
+        "quote": "於Cozzi KITCHÉN，刷富邦卡用餐享95折優惠"
+      },
+      {
+        "id": "8fcfa5232ca5f6d62c75fa45",
+        "field": "offer_condition",
+        "document_hash": "17ebf3d102860b7d62a75a9103a111e17912150da081a4fa5e49ba6a538de268",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000152",
+        "start": 732,
+        "end": 855,
+        "quote": "9. 使用此信用卡優惠的貴賓恕無法同時合併於和逸飯店使用國泰飯店觀光事業 AMAZZING CLUB、亞洲萬里通、LINE 會員等優惠折扣與獎勵積點，以及於台北慕軒飯店，臻品之選使用萬豪旅享家Marriott Bonvoy 會員優惠與累積會員點數"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e691995b8597c262de7d8fed"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8fcfa5232ca5f6d62c75fa45"
+      }
     ]
   },
   "source_links": [],

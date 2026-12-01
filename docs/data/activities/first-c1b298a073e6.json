@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-c1b298a073e6",
   "bank_id": "first",
   "title": "Gogoro 刷卡分期購",
@@ -43,7 +43,36 @@
       "evidence_id": "dc88a25c0ead36faa4934e08"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)",
+        "unit": "TWD",
+        "evidence_id": "40b7d2eb9cd0edf8d7d7d5ad"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "活動需每季登錄，每季最高回饋刷卡金1,000元",
+        "unit": "TWD",
+        "evidence_id": "02fdb5eb78bd3a0133da2573"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "僅提供予自2026.1.1~2026.12.31止，於Gogoro 實體門市 (不含家樂福、大全聯等通路) 購買Gogoro 全車系，單筆新增消費金額滿50,000元(含)且結帳時辦理分期，並於第一銀行官網登錄完畢者可享刷卡金1,000元",
+        "unit": "TWD",
+        "evidence_id": "7da514cc830cd4fa26f403b4"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "每季最高可回饋刷卡金1,000元，限量刷卡金贈送，持卡人須完成活動登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能",
+        "unit": "TWD",
+        "evidence_id": "7550480ea1c957e33001a876"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -98,11 +127,92 @@
         "start": 81,
         "end": 114,
         "quote": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)"
+      },
+      {
+        "id": "40b7d2eb9cd0edf8d7d7d5ad",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 81,
+        "end": 114,
+        "quote": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)"
+      },
+      {
+        "id": "02fdb5eb78bd3a0133da2573",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 125,
+        "end": 148,
+        "quote": "活動需每季登錄，每季最高回饋刷卡金1,000元"
+      },
+      {
+        "id": "7da514cc830cd4fa26f403b4",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 181,
+        "end": 300,
+        "quote": "僅提供予自2026.1.1~2026.12.31止，於Gogoro 實體門市 (不含家樂福、大全聯等通路) 購買Gogoro 全車系，單筆新增消費金額滿50,000元(含)且結帳時辦理分期，並於第一銀行官網登錄完畢者可享刷卡金1,000元"
+      },
+      {
+        "id": "7550480ea1c957e33001a876",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 382,
+        "end": 442,
+        "quote": "每季最高可回饋刷卡金1,000元，限量刷卡金贈送，持卡人須完成活動登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能"
+      },
+      {
+        "id": "bd46ead871ccdb8bc8fd57fd",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 443,
+        "end": 484,
+        "quote": "一銀統一於活動結束後45天回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "40b7d2eb9cd0edf8d7d7d5ad"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "02fdb5eb78bd3a0133da2573"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "7da514cc830cd4fa26f403b4"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "7550480ea1c957e33001a876"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bd46ead871ccdb8bc8fd57fd"
+      }
     ]
   },
   "source_links": [

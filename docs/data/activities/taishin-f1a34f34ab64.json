@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f1a34f34ab64",
   "bank_id": "taishin",
   "title": "雄獅旅遊，指定行程享最高折1萬元",
@@ -109,12 +109,59 @@
         "start": 300,
         "end": 323,
         "quote": "適用卡別：台新信用卡(不含簽帳金融卡及企業卡)"
+      },
+      {
+        "id": "001e3b4857adf5f700eb1aca",
+        "field": "offer_condition",
+        "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 105,
+        "end": 145,
+        "quote": "適用卡別：台新Mercedes-Benz無限卡/Mercedes-Benz御璽卡"
+      },
+      {
+        "id": "1bd2280fa34601eca58ac80d",
+        "field": "offer_condition",
+        "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 300,
+        "end": 323,
+        "quote": "適用卡別：台新信用卡(不含簽帳金融卡及企業卡)"
+      },
+      {
+        "id": "1a4469bab92f139cd2ea5a4b",
+        "field": "offer_condition",
+        "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 410,
+        "end": 441,
+        "quote": "4.指定「永續旅行」行程，刷台新信用卡，並支付全額，享2%折扣"
       }
     ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "001e3b4857adf5f700eb1aca"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1bd2280fa34601eca58ac80d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1a4469bab92f139cd2ea5a4b"
+      }
     ]
   },
   "source_links": [

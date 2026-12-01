@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-de06e5ada1c6",
   "bank_id": "scsb",
   "title": "生活小確幸!一般消費滿額 7-11、全家指定支付最高享5%",
@@ -46,7 +46,29 @@
       "evidence_id": "911041affebd6dfb916cf949"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動內容：辦理本行帳戶扣繳本行信用卡款，當月完成登錄並新增一般消費(註1)累計達NT$5,000以上，即享兩大超商以指定支付*消費最高5%現金回饋(每歸戶每月回饋上限$200)",
+        "unit": "percent",
+        "evidence_id": "95886ef1fb5bb4baa22b2625"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "活動內容：辦理本行帳戶扣繳本行信用卡款，當月完成登錄並新增一般消費(註1)累計達NT$5,000以上，即享兩大超商以指定支付*消費最高5%現金回饋(每歸戶每月回饋上限$200)",
+        "unit": "TWD",
+        "evidence_id": "95886ef1fb5bb4baa22b2625"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動登錄位置【網購、Teresa、台灣Pay登錄】由此去 >>【生活小確幸!便利商店筆筆最高享5%回饋】",
+        "unit": "percent",
+        "evidence_id": "522f4cab679eaf289c53377d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -78,11 +100,150 @@
         "start": 548,
         "end": 596,
         "quote": "※外送平台(foodpanda、Uber Eats)及悠遊卡自動加值消費及小額支付不適用於本活動"
+      },
+      {
+        "id": "95886ef1fb5bb4baa22b2625",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 184,
+        "end": 272,
+        "quote": "活動內容：辦理本行帳戶扣繳本行信用卡款，當月完成登錄並新增一般消費(註1)累計達NT$5,000以上，即享兩大超商以指定支付*消費最高5%現金回饋(每歸戶每月回饋上限$200)"
+      },
+      {
+        "id": "522f4cab679eaf289c53377d",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 447,
+        "end": 499,
+        "quote": "活動登錄位置【網購、Teresa、台灣Pay登錄】由此去 >>【生活小確幸!便利商店筆筆最高享5%回饋】"
+      },
+      {
+        "id": "f73963e72f83b1dd15bc5e05",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 597,
+        "end": 638,
+        "quote": "※本活動每月每歸戶回饋上限$200，超過消費皆不享紅利點數、現金回饋及各項消費回饋"
+      },
+      {
+        "id": "d9f89e54f0dbd5dd937235db",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 832,
+        "end": 904,
+        "quote": "2. 持卡人於活動期間內完成且持續設定以「本行帳戶自動扣繳本行信用卡帳單」、至本行指定網頁完成登錄，且達成當月累積消費門檻，始符合本活動回饋資格"
+      },
+      {
+        "id": "b9c1a6d0e3288cb9d6dc8574",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 905,
+        "end": 1037,
+        "quote": "本活動所指當月累積消費滿NT$5,000，係指於活動期間歸戶累積一般消費，商店須在次月10日（含）前請款入帳且未取消、退貨退款或未有其他爭議者，一般消費排除項目均同本行公告之「紅利點數/現金回饋排除項目」(排除項目之說明)，如有退貨交易入帳時，將視為當月消費之減項"
+      },
+      {
+        "id": "be9be703a2109c168d7de129",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 1185,
+        "end": 1357,
+        "quote": "回饋資格係依活動期間內於當月月底前(含)已完成設定以「本行帳戶自動扣繳本行信用卡帳單」、完成登錄且已達成當月累積一般消費門檻者，計算歸戶內商店交易日為當月份1日至月底日且商店在次月10日（含）前請款入帳之符合活動條件之新增加碼回饋消費金額，扣除退款金額後之淨額乘以回饋比例（回饋金不足元之部分無條件捨去），於次月月底日回饋至正卡持卡人信用卡帳單"
+      },
+      {
+        "id": "aa6c229be8deafb359efd3f6",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 1493,
+        "end": 1551,
+        "quote": "若事後因取消交易、退貨，致未符合回饋資格時，本行得不需通知逕行取消持卡人之回饋資格，並於信用卡帳單扣除已回饋之刷卡金"
+      },
+      {
+        "id": "bffd3a9693921ba1ec0c262c",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 1607,
+        "end": 1636,
+        "quote": "6.回饋金入帳時，持卡人須持有任一正常有效之本行信用卡正卡"
+      },
+      {
+        "id": "f52b9456723868ce4c4ee351",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 1637,
+        "end": 1791,
+        "quote": "本行有權檢視各交易行為，持卡人如有違反本行信用卡約定條款、違反或不符合本活動注意事項及相關規定、以惡意、虛偽交易或其他顯失公平或不正之方法參與本活動、持卡人如因任何原因致其正、附卡卡片遭限制或停卡(含信用卡強制停用、申請停用、掛失不補發)、延滯繳款、到期不續卡、或違反信用卡契約等情事者，本行有權取消回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "95886ef1fb5bb4baa22b2625"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "522f4cab679eaf289c53377d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f73963e72f83b1dd15bc5e05"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d9f89e54f0dbd5dd937235db"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "b9c1a6d0e3288cb9d6dc8574"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "be9be703a2109c168d7de129"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aa6c229be8deafb359efd3f6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bffd3a9693921ba1ec0c262c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f52b9456723868ce4c4ee351"
+      }
     ]
   },
   "source_links": [

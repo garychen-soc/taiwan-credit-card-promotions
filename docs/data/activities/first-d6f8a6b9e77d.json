@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-d6f8a6b9e77d",
   "bank_id": "first",
   "title": "耐斯購物Pay你享回饋",
@@ -38,7 +38,15 @@
       "evidence_id": "2f66467b033f790d8c0053a1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "單筆消費不限金額可享20%現金回饋",
+        "unit": "percent",
+        "evidence_id": "6e000c2b0130451a976bf1c2"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -70,10 +78,73 @@
         "start": 840,
         "end": 915,
         "quote": "主、協辦單位就用戶之資格、交易成功與否等，保有審查之權利，經查核若有不符本活動之規定者，主、協辦單位得取消其參加資格，並得追回折扣金額或請求損害賠償。"
+      },
+      {
+        "id": "6e000c2b0130451a976bf1c2",
+        "field": "offer_condition",
+        "document_hash": "c1f17217507f85cc2b27c1ac64606d8b06c7b2823193992e65cf5dee84be8583",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713414619",
+        "start": 37,
+        "end": 54,
+        "quote": "單筆消費不限金額可享20%現金回饋"
+      },
+      {
+        "id": "35a9feadbd3d9f832b0b6f6b",
+        "field": "offer_condition",
+        "document_hash": "c1f17217507f85cc2b27c1ac64606d8b06c7b2823193992e65cf5dee84be8583",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713414619",
+        "start": 148,
+        "end": 300,
+        "quote": "用戶於活動期間至活動地點消費，並出示「台灣Pay」付款條碼(信用卡/金融卡/帳戶)進行支付，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，每信用卡/金融卡/帳戶於活動期間以1,000元為回饋上限，本活動回饋總金額上限110萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網"
+      },
+      {
+        "id": "1449de2c4025ca3964ac0b2c",
+        "field": "offer_condition",
+        "document_hash": "c1f17217507f85cc2b27c1ac64606d8b06c7b2823193992e65cf5dee84be8583",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713414619",
+        "start": 494,
+        "end": 537,
+        "quote": "如經彰化銀行確認已達本活動回饋總金額上限，即停止回饋，並公告於彰化銀行官網，不另行通知"
+      },
+      {
+        "id": "90f9ffa074eb3b1a3b24a213",
+        "field": "offer_condition",
+        "document_hash": "c1f17217507f85cc2b27c1ac64606d8b06c7b2823193992e65cf5dee84be8583",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713414619",
+        "start": 604,
+        "end": 735,
+        "quote": "回饋金撥入用戶之金融卡/帳戶/信用卡，倘持卡人有信用卡停卡（含信用卡強制停用、申請停用、掛失不補發）、無效卡、延滯繳款、到期不續卡、取消交易，金融卡/帳戶已結清銷戶、警示戶、凍結、取消綁定、違反與參與金融機構間契約或其他無法匯入款項之情形，視同用戶放棄其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6e000c2b0130451a976bf1c2"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "35a9feadbd3d9f832b0b6f6b"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "1449de2c4025ca3964ac0b2c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "90f9ffa074eb3b1a3b24a213"
+      }
     ]
   },
   "source_links": [],

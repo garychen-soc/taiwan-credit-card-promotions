@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-07577d62595a",
   "bank_id": "first",
   "title": "國內外指定網購",
@@ -39,7 +39,36 @@
       "evidence_id": "c9ccd74fcea46510ce1ac2de"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "單筆消費滿千享2%回饋",
+        "unit": "percent",
+        "evidence_id": "2156d6494d0136736b01ecfd"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "單筆消費滿1,000元享2%現金回饋(指定登錄日期於一銀官網活動登錄)",
+        "unit": "percent",
+        "evidence_id": "0e058f2675a549e0f73a8785"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "【網購神卡推薦】指定信用卡最高再享1.5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "a6e3e652d3d6b9a989daba41"
+      },
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "原卡片權益0.5%回饋無上限；活動加碼1%，每期帳單回饋上限500元",
+        "unit": "percent",
+        "evidence_id": "38d9c13e3338728b758ee3e6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -94,10 +123,120 @@
         "start": 726,
         "end": 740,
         "quote": "每戶每月回饋上限1,000元"
+      },
+      {
+        "id": "2156d6494d0136736b01ecfd",
+        "field": "offer_condition",
+        "document_hash": "cfe30d669440bc0668a1e336e1517441526e9a9255337bc5de088f1b1c0171f4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701882614",
+        "start": 33,
+        "end": 44,
+        "quote": "單筆消費滿千享2%回饋"
+      },
+      {
+        "id": "0e058f2675a549e0f73a8785",
+        "field": "offer_condition",
+        "document_hash": "cfe30d669440bc0668a1e336e1517441526e9a9255337bc5de088f1b1c0171f4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701882614",
+        "start": 45,
+        "end": 80,
+        "quote": "單筆消費滿1,000元享2%現金回饋(指定登錄日期於一銀官網活動登錄)"
+      },
+      {
+        "id": "a6e3e652d3d6b9a989daba41",
+        "field": "offer_condition",
+        "document_hash": "cfe30d669440bc0668a1e336e1517441526e9a9255337bc5de088f1b1c0171f4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701882614",
+        "start": 299,
+        "end": 324,
+        "quote": "【網購神卡推薦】指定信用卡最高再享1.5%現金回饋"
+      },
+      {
+        "id": "38d9c13e3338728b758ee3e6",
+        "field": "offer_condition",
+        "document_hash": "cfe30d669440bc0668a1e336e1517441526e9a9255337bc5de088f1b1c0171f4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701882614",
+        "start": 368,
+        "end": 402,
+        "quote": "原卡片權益0.5%回饋無上限；活動加碼1%，每期帳單回饋上限500元"
+      },
+      {
+        "id": "9f0192e6a1289940fe730742",
+        "field": "offer_condition",
+        "document_hash": "cfe30d669440bc0668a1e336e1517441526e9a9255337bc5de088f1b1c0171f4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701882614",
+        "start": 726,
+        "end": 740,
+        "quote": "每戶每月回饋上限1,000元"
+      },
+      {
+        "id": "6f506cee26217a118806b350",
+        "field": "offer_condition",
+        "document_hash": "cfe30d669440bc0668a1e336e1517441526e9a9255337bc5de088f1b1c0171f4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701882614",
+        "start": 894,
+        "end": 941,
+        "quote": "第一銀行統一於每月活動結束後45天內前回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
+      },
+      {
+        "id": "5463f8fda900402e89b9af47",
+        "field": "offer_condition",
+        "document_hash": "cfe30d669440bc0668a1e336e1517441526e9a9255337bc5de088f1b1c0171f4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701882614",
+        "start": 966,
+        "end": 1022,
+        "quote": "若於獲得本行回饋之刷卡金後辦理退貨退款，本行得不需通知逕行取消持卡人之回饋資格，並於信用卡帳單扣除已回饋之刷卡金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2156d6494d0136736b01ecfd"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "0e058f2675a549e0f73a8785"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a6e3e652d3d6b9a989daba41"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "38d9c13e3338728b758ee3e6"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "9f0192e6a1289940fe730742"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6f506cee26217a118806b350"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5463f8fda900402e89b9af47"
+      }
     ]
   },
   "source_links": [],

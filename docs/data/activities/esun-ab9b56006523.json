@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-ab9b56006523",
   "bank_id": "esun",
   "title": "首次申辦玉山Unicard享最高12.5%回饋",
@@ -48,7 +48,15 @@
       "evidence_id": "8c71cc0b603600da6aaa92c2"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 12.5,
+        "conditions": "【首次申辦玉山Unicard享最高12.5%回饋】",
+        "unit": "percent",
+        "evidence_id": "81d08696fd2ceaa323e6cd0a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -80,10 +88,27 @@
         "start": 51,
         "end": 118,
         "quote": "活動期間內首次申辦玉山Unicard並綁定全盈+PAY，新增一般消費 (全家便利商店不適用) 享最高12.5%玉山e point回饋！"
+      },
+      {
+        "id": "81d08696fd2ceaa323e6cd0a",
+        "field": "offer_condition",
+        "document_hash": "1b978c78f0b57ef47a2d96b456042b01311071b6b4b0bc6a704e7070bd954476",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
+        "start": 0,
+        "end": 25,
+        "quote": "【首次申辦玉山Unicard享最高12.5%回饋】"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "81d08696fd2ceaa323e6cd0a"
+      }
     ]
   },
   "source_links": [

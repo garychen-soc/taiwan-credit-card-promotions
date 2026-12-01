@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-ed46d0cbd16b",
   "bank_id": "sinopac",
   "title": "永豐帳戶扣繳卡費活動",
@@ -52,7 +52,29 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "2026年首次自扣繳卡費享500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "02c4291feb5cfbeee1e7fba3"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "2026/1/1~12/31期間首次成功以永豐銀行/京城銀行帳戶自動扣繳本人之永豐信用卡費，並完成登錄者，享500元刷卡金回饋(每戶限回饋一次)",
+        "unit": "TWD",
+        "evidence_id": "e6dfee244959d4a68125bd38"
+      },
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "客戶需於2026/1/1~12/31以永豐銀行/京城銀行帳戶（實體或數位帳戶均可）設定自動扣繳本人之永豐信用卡卡費且自動扣繳成功者，，並完成登錄者，始得享500元刷卡金回饋",
+        "unit": "TWD",
+        "evidence_id": "ab5c5c1ce015bbef19a94708"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -60,11 +82,140 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "02c4291feb5cfbeee1e7fba3",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 21,
+        "end": 41,
+        "quote": "2026年首次自扣繳卡費享500元刷卡金"
+      },
+      {
+        "id": "0ca2aef5d3ac5872381d8d7f",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 88,
+        "end": 125,
+        "quote": "未持有永豐銀行帳戶，或未曾使用永豐銀行/京城銀行帳戶扣繳永豐信用卡帳款，且"
+      },
+      {
+        "id": "3c92fcb6acda4613f61f0a74",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 126,
+        "end": 218,
+        "quote": "回饋前未持有DAWAY卡、DAWHO現金回饋信用卡、永豐SPORT卡、現金回饋Green卡、現金回饋JCB卡、三井聯名卡、55688聯名卡、幣倍卡、Combo卡（金融信用卡）之信用卡戶"
+      },
+      {
+        "id": "e6dfee244959d4a68125bd38",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 273,
+        "end": 345,
+        "quote": "2026/1/1~12/31期間首次成功以永豐銀行/京城銀行帳戶自動扣繳本人之永豐信用卡費，並完成登錄者，享500元刷卡金回饋(每戶限回饋一次)"
+      },
+      {
+        "id": "ab5c5c1ce015bbef19a94708",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 602,
+        "end": 688,
+        "quote": "客戶需於2026/1/1~12/31以永豐銀行/京城銀行帳戶（實體或數位帳戶均可）設定自動扣繳本人之永豐信用卡卡費且自動扣繳成功者，，並完成登錄者，始得享500元刷卡金回饋"
+      },
+      {
+        "id": "63fdb52d22db84eb50009f07",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 972,
+        "end": 1110,
+        "quote": "A1：(1)未持有永豐銀行帳戶，或未曾使用永豐銀行/京城銀行帳戶扣繳永豐信用卡帳款，且(2)回饋前未持有DAWAY卡、DAWHO現金回饋信用卡、永豐SPORT卡、現金回饋Green卡、現金回饋JCB卡、三井聯名卡、55688聯名卡、幣倍卡、Combo卡（金融信用卡）之信用卡戶"
+      },
+      {
+        "id": "2ddb61110c02367b7141a42a",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 1320,
+        "end": 1356,
+        "quote": "A5：可以，但若曾經使用京城銀行帳戶扣繳永豐信用卡費，則不符合本活動資格"
+      },
+      {
+        "id": "5c408c78db0198764b10ca12",
+        "field": "offer_condition",
+        "document_hash": "ca7b52554f9663761b5ffd2e81eba4b91bf948f45374019e352302597607f521",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+        "start": 1693,
+        "end": 1726,
+        "quote": "約定自動轉帳繳款者，須限定以正卡持卡人本人之帳戶繳付本人之信用卡款"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "永豐帳戶扣繳卡費活動",
+      "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+      "content_hash": "59d170412b3553aafe4ae1f41f462eea44a85acbd5dfefca519f84a76e8b0315"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "02c4291feb5cfbeee1e7fba3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0ca2aef5d3ac5872381d8d7f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3c92fcb6acda4613f61f0a74"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "e6dfee244959d4a68125bd38"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ab5c5c1ce015bbef19a94708"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "63fdb52d22db84eb50009f07"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2ddb61110c02367b7141a42a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5c408c78db0198764b10ca12"
+      }
     ]
   },
   "source_links": [

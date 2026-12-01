@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-5dd133d6e52a",
   "bank_id": "taipei_fubon",
   "title": "高鐵刷富邦卡享升等商務車廂",
@@ -52,9 +52,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "f85925f74b7accbaa32b98b3",
+        "field": "offer_condition",
+        "document_hash": "62a820b49f3339b9a8f76e6c6dfaffb2bc957346f2cad0088dc7f335b2269a9b",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000276",
+        "start": 232,
+        "end": 344,
+        "quote": "活動期間內，於高鐵各車站售票窗口或網路訂票系統及手機「T-EX行動購票」App之「信用卡優惠專區」刷卡購買標準車廂對號座車票，刷指定富邦信用卡，即可以加價升等費用或以紅利點數/哩程數兌換限量空位升等商務車廂，每次交易限購4張"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f85925f74b7accbaa32b98b3"
+      }
     ]
   },
   "source_links": [],

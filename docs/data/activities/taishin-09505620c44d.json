@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-09505620c44d",
   "bank_id": "taishin",
   "title": "台新Richart卡「數趣刷」，最高回饋3.3%",
@@ -49,7 +49,15 @@
       "evidence_id": "ce530e66a41a4eaa26b80a1c"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【台新Richart卡「數趣刷」，最高回饋3.3%】",
+        "unit": "percent",
+        "evidence_id": "c4c63e6f53162abae967176c"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -81,10 +89,57 @@
         "start": 57,
         "end": 125,
         "quote": "活動內容：台新Richart卡於博客來消費，並切換「數趣刷」方案，享最高3.3%台新Point(信用卡)回饋，分期交易不適用，詳台新官網"
+      },
+      {
+        "id": "c4c63e6f53162abae967176c",
+        "field": "offer_condition",
+        "document_hash": "565c5115d32cf16f44e4fafc58c8602f2b694ca99f76627d8f0f9ff1b028b722",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165136410",
+        "start": 0,
+        "end": 26,
+        "quote": "【台新Richart卡「數趣刷」，最高回饋3.3%】"
+      },
+      {
+        "id": "27abaf3c175cab6434c45243",
+        "field": "offer_condition",
+        "document_hash": "565c5115d32cf16f44e4fafc58c8602f2b694ca99f76627d8f0f9ff1b028b722",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165136410",
+        "start": 57,
+        "end": 125,
+        "quote": "活動內容：台新Richart卡於博客來消費，並切換「數趣刷」方案，享最高3.3%台新Point(信用卡)回饋，分期交易不適用，詳台新官網"
+      },
+      {
+        "id": "552f41610bf5295f822d399e",
+        "field": "offer_condition",
+        "document_hash": "565c5115d32cf16f44e4fafc58c8602f2b694ca99f76627d8f0f9ff1b028b722",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165136410",
+        "start": 126,
+        "end": 175,
+        "quote": "👉️2026/10/31前，新戶申辦且核卡30天內，累積消費滿2,000元，贈20吋前開式行李箱！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c4c63e6f53162abae967176c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "27abaf3c175cab6434c45243"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "552f41610bf5295f822d399e"
+      }
     ]
   },
   "source_links": [

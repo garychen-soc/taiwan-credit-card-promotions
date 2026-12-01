@@ -1,15 +1,15 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ctbc-721241ed977d",
   "bank_id": "ctbc",
   "title": "百貨購物",
   "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
   "registration_text": "",
   "registration_windows": [],
-  "terms_raw": "LINE Pay支付 百貨購物享週週領100元優惠券 2026/10/3~2026/12/27 限綁定卡片並使用LINE Pay支付 活動詳情",
+  "terms_raw": "百貨購物\n2026/10/3~2026/12/27\n週週領100元優惠券\n限綁定卡片並使用LINE Pay支付",
   "terms_sections": {
-    "overview": "LINE Pay支付 百貨購物享週週領100元優惠券 2026/10/3~2026/12/27 限綁定卡片並使用LINE Pay支付 活動詳情"
+    "overview": "百貨購物\n2026/10/3~2026/12/27\n週週領100元優惠券\n限綁定卡片並使用LINE Pay支付"
   },
   "offer_v2": {
     "schema_version": 2,
@@ -21,39 +21,100 @@
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
-      "text_hash": "766070333187364fec6f4ae4bb3fd28d58caab1be240104e055303a0374b6f5e",
+      "text_hash": "f98b8e7074e7dddc69f39c9d18491f48f889b6fb1b050082876fdfb1e0773e1d",
       "listing_aliases": [],
       "document": {
         "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
         "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "d7479111e59e81d6fea5246e63fe2014805c17821116ae49fb6827aba9517b0f",
-        "fetched_at": "2026-11-30T16:19:56.544168+00:00"
+        "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+        "fetched_at": "2026-11-30T16:35:11.118205+00:00"
       },
       "listing": {},
-      "extraction": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+          "fetched_at": "2026-11-30T16:35:11.118205+00:00"
+        },
+        "text": "百貨購物\n2026/10/3~2026/12/27\n週週領100元優惠券\n限綁定卡片並使用LINE Pay支付",
+        "card_title": "百貨購物",
+        "period": "2026/10/3~2026/12/27",
+        "headline": "週週領100元優惠券",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/3~2026/12/27",
+          "reward_excerpts": [
+            "週週領100元優惠券"
+          ]
+        }
+      },
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-03",
+      "end": "2026-12-27",
+      "verification": "supported",
+      "evidence_id": "aab65809bbadbcb384a216ae"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-03",
+      "end": "2026-12-27",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
-    "issues": [
-      "incomplete_terms_text",
-      "offer_conditions_unconfirmed"
+    "evidence": [
+      {
+        "id": "aab65809bbadbcb384a216ae",
+        "field": "spend_period",
+        "document_hash": "f98b8e7074e7dddc69f39c9d18491f48f889b6fb1b050082876fdfb1e0773e1d",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 5,
+        "end": 25,
+        "quote": "2026/10/3~2026/12/27"
+      },
+      {
+        "id": "66116849caf68cd27d86ff5e",
+        "field": "offer_condition",
+        "document_hash": "f98b8e7074e7dddc69f39c9d18491f48f889b6fb1b050082876fdfb1e0773e1d",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 0,
+        "end": 4,
+        "quote": "百貨購物"
+      },
+      {
+        "id": "db6a70fa05110b60d3d29678",
+        "field": "offer_condition",
+        "document_hash": "f98b8e7074e7dddc69f39c9d18491f48f889b6fb1b050082876fdfb1e0773e1d",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 37,
+        "end": 55,
+        "quote": "限綁定卡片並使用LINE Pay支付"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "66116849caf68cd27d86ff5e"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "db6a70fa05110b60d3d29678"
+      }
     ]
   },
   "source_links": [
@@ -129,11 +190,33 @@
     "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "d7479111e59e81d6fea5246e63fe2014805c17821116ae49fb6827aba9517b0f",
-    "fetched_at": "2026-11-30T16:19:56.544168+00:00"
+    "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+    "fetched_at": "2026-11-30T16:35:11.118205+00:00"
   },
   "source_listing": {},
-  "source_extraction": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "3672b248e784fdafa20108b064562ba06ae52f909f025ef488ccb2399832a1b5",
+      "fetched_at": "2026-11-30T16:35:11.118205+00:00"
+    },
+    "text": "百貨購物\n2026/10/3~2026/12/27\n週週領100元優惠券\n限綁定卡片並使用LINE Pay支付",
+    "card_title": "百貨購物",
+    "period": "2026/10/3~2026/12/27",
+    "headline": "週週領100元優惠券",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/3~2026/12/27",
+      "reward_excerpts": [
+        "週週領100元優惠券"
+      ]
+    }
+  },
   "source_aliases": [],
   "source_alternate_evidence": []
 }

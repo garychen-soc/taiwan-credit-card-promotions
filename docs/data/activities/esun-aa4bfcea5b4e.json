@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-aa4bfcea5b4e",
   "bank_id": "esun",
   "title": "玉山漢神巨蛋聯名卡滿額活動",
@@ -65,11 +65,29 @@
         "start": 16,
         "end": 42,
         "quote": "活動期間：2026/11/16~2026/12/31"
+      },
+      {
+        "id": "754aeb8c7b1626467c2faddc",
+        "field": "offer_condition",
+        "document_hash": "3943a60e03c0584172865d5f1650743bc303e288c6f16628ffb9441e66ea59fb",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1034",
+        "start": 43,
+        "end": 114,
+        "quote": "活動期間登錄且刷玉山漢神巨蛋聯名卡(Mastercard、JCB)不限通路累積一般消費滿35,000元(含)以上，贈「熊本熊20吋行李箱1個」"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "754aeb8c7b1626467c2faddc"
+      }
     ]
   },
   "source_links": [

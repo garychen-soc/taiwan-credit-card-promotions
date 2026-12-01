@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-1132200b0bf6",
   "bank_id": "sinopac",
   "title": "Trip預訂機票或飯店享最高 7% 折扣優惠！",
@@ -113,10 +113,57 @@
         "start": 911,
         "end": 1053,
         "quote": "訂房優惠：於飯店預訂頁面預訂飯店時，輸入指定優惠代碼「BANKSINOPAC26H」，該張訂單金額(僅房價，不含稅項及其他附加費)享5%折扣；滿NT$10,000享6%折扣；滿NT$15,000享7%折扣，折扣金額無上限，適用於全球指定飯酒店之指定預付房間，但不適用於部分飯酒店房型。"
+      },
+      {
+        "id": "7ab6f6e353900bb2391ebbb0",
+        "field": "offer_condition",
+        "document_hash": "ccf118dbb0efc15db511b7d3861182f7df86b0ca45b301b8716920464dd55d8d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 86,
+        "end": 141,
+        "quote": "三、活動內容：活動期間以指定預訂連結至Trip平台，刷永豐信用卡並使用以下指定優惠碼，即可享預訂機票/飯店折扣"
+      },
+      {
+        "id": "a57ce88b71c4ab62a3de8f50",
+        "field": "offer_condition",
+        "document_hash": "ccf118dbb0efc15db511b7d3861182f7df86b0ca45b301b8716920464dd55d8d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 737,
+        "end": 865,
+        "quote": "機票優惠：於機票預訂頁面預訂機票時，輸入指定優惠代碼「BANKSINOPAC26F」，該張訂單金額(僅成人機票票價，不含稅項及其他附加費)滿NT$10,000享NT$200折扣；滿NT$13,000享NT$300折扣；滿NT$16,000享NT$400折扣"
+      },
+      {
+        "id": "0528857befd79ab619d2c721",
+        "field": "offer_condition",
+        "document_hash": "ccf118dbb0efc15db511b7d3861182f7df86b0ca45b301b8716920464dd55d8d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 1054,
+        "end": 1091,
+        "quote": "每張訂單僅可以使用一個優惠代碼，並需刷永豐銀行信用卡以新台幣（NT$）付款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7ab6f6e353900bb2391ebbb0"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "a57ce88b71c4ab62a3de8f50"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0528857befd79ab619d2c721"
+      }
     ]
   },
   "source_links": [

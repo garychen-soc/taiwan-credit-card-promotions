@@ -1,15 +1,15 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ctbc-7f92bcaec032",
   "bank_id": "ctbc",
   "title": "OLIVE YOUNG Global線上購物",
   "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
   "registration_text": "",
   "registration_windows": [],
-  "terms_raw": "LINE Pay支付/Visa OLIVE YOUNG Global 線上購物享最高LINE POINTS 10% 2026/11/29~2026/12/5 限綁定卡片並使用LINE Pay支付 (需以LINE Pay APP進入活動頁面) 活動詳情 立即前往",
+  "terms_raw": "OLIVE YOUNG Global線上購物\n2026/11/29~2026/12/5\n最高LINE POINTS 10%\n限綁定卡片並使用LINE Pay支付",
   "terms_sections": {
-    "overview": "LINE Pay支付/Visa OLIVE YOUNG Global 線上購物享最高LINE POINTS 10% 2026/11/29~2026/12/5 限綁定卡片並使用LINE Pay支付 (需以LINE Pay APP進入活動頁面) 活動詳情 立即前往"
+    "overview": "OLIVE YOUNG Global線上購物\n2026/11/29~2026/12/5\n最高LINE POINTS 10%\n限綁定卡片並使用LINE Pay支付"
   },
   "offer_v2": {
     "schema_version": 2,
@@ -21,38 +21,132 @@
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-      "text_hash": "64d9d9903d76ba779900abce27581fd11407477aa03a0d2a3e8a2ede626b93fe",
+      "text_hash": "1d2f544023611ec61cd56c6dbaed78d93c47b91cfc40489b049a886fc5890c62",
       "listing_aliases": [],
       "document": {
         "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
         "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "ade48dd8c73b01d23c0b0577679fe26c189f1044accd1115c709634218daa5f7",
-        "fetched_at": "2026-11-30T16:19:56.542116+00:00"
+        "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+        "fetched_at": "2026-11-30T16:35:11.546710+00:00"
       },
       "listing": {},
-      "extraction": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+          "fetched_at": "2026-11-30T16:35:11.546710+00:00"
+        },
+        "text": "OLIVE YOUNG Global線上購物\n2026/11/29~2026/12/5\n最高LINE POINTS 10%\n限綁定卡片並使用LINE Pay支付",
+        "card_title": "OLIVE YOUNG Global線上購物",
+        "period": "2026/11/29~2026/12/5",
+        "headline": "最高LINE POINTS 10%",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/11/29~2026/12/5",
+          "reward_excerpts": [
+            "最高LINE POINTS 10%"
+          ]
+        }
+      },
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "verification": "supported",
+      "evidence_id": "93bea5ee872169609f0591d9"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "最高LINE POINTS 10%",
+        "evidence_id": "22b8d99ac0ad18a88f12a9c8",
+        "unit": "percent"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
-    "issues": [
-      "offer_conditions_unconfirmed"
+    "evidence": [
+      {
+        "id": "93bea5ee872169609f0591d9",
+        "field": "spend_period",
+        "document_hash": "1d2f544023611ec61cd56c6dbaed78d93c47b91cfc40489b049a886fc5890c62",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 23,
+        "end": 43,
+        "quote": "2026/11/29~2026/12/5"
+      },
+      {
+        "id": "22b8d99ac0ad18a88f12a9c8",
+        "field": "reward",
+        "document_hash": "1d2f544023611ec61cd56c6dbaed78d93c47b91cfc40489b049a886fc5890c62",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 44,
+        "end": 61,
+        "quote": "最高LINE POINTS 10%"
+      },
+      {
+        "id": "ab184e33e3be6b2d62c3619e",
+        "field": "offer_condition",
+        "document_hash": "1d2f544023611ec61cd56c6dbaed78d93c47b91cfc40489b049a886fc5890c62",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 0,
+        "end": 22,
+        "quote": "OLIVE YOUNG Global線上購物"
+      },
+      {
+        "id": "09c4aed874a298baee03733b",
+        "field": "offer_condition",
+        "document_hash": "1d2f544023611ec61cd56c6dbaed78d93c47b91cfc40489b049a886fc5890c62",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 44,
+        "end": 61,
+        "quote": "最高LINE POINTS 10%"
+      },
+      {
+        "id": "23a59c539181d26286085fc1",
+        "field": "offer_condition",
+        "document_hash": "1d2f544023611ec61cd56c6dbaed78d93c47b91cfc40489b049a886fc5890c62",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 62,
+        "end": 80,
+        "quote": "限綁定卡片並使用LINE Pay支付"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ab184e33e3be6b2d62c3619e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "09c4aed874a298baee03733b"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "23a59c539181d26286085fc1"
+      }
     ]
   },
   "source_links": [
@@ -121,11 +215,33 @@
     "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "ade48dd8c73b01d23c0b0577679fe26c189f1044accd1115c709634218daa5f7",
-    "fetched_at": "2026-11-30T16:19:56.542116+00:00"
+    "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+    "fetched_at": "2026-11-30T16:35:11.546710+00:00"
   },
   "source_listing": {},
-  "source_extraction": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+      "fetched_at": "2026-11-30T16:35:11.546710+00:00"
+    },
+    "text": "OLIVE YOUNG Global線上購物\n2026/11/29~2026/12/5\n最高LINE POINTS 10%\n限綁定卡片並使用LINE Pay支付",
+    "card_title": "OLIVE YOUNG Global線上購物",
+    "period": "2026/11/29~2026/12/5",
+    "headline": "最高LINE POINTS 10%",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/11/29~2026/12/5",
+      "reward_excerpts": [
+        "最高LINE POINTS 10%"
+      ]
+    }
+  },
   "source_aliases": [],
   "source_alternate_evidence": []
 }

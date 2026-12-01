@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e3098572dde9",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "精選航空公司最高10%優惠。Richart卡再享最高3.3%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-e3098572dde9",
     "campaign_id": "taishin-f099cd3d3030",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "精選航空公司最高10%優惠。Richart卡再享最高3.3%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
@@ -47,7 +47,29 @@
       "evidence_id": "691825b527bfd7348ec759c2"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "15大指定航空公司刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "4c5864fd1f06716048a35c0c"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart 玩旅刷，15大指定航空最高回饋3.3%",
+        "unit": "percent",
+        "evidence_id": "bb68ae1bebb0086cb62fe577"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "刷台新Richart卡，切換「玩旅刷」最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "42df65ee00822a1a1971004e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +86,92 @@
         "start": 5,
         "end": 31,
         "quote": "活動期間\n2026-01-01~2026-12-31"
+      },
+      {
+        "id": "63263ce188563b150013511d",
+        "field": "offer_condition",
+        "document_hash": "115e56112ce074abe04931646f548adbe8b42d5e300f034b6843b8e6c4e16fbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 37,
+        "end": 66,
+        "quote": "✈️購買機票刷台新信用卡，伴您一起遨遊天際、開啟精彩旅程！"
+      },
+      {
+        "id": "71c0a3f86e50cc001dfe7b5a",
+        "field": "offer_condition",
+        "document_hash": "115e56112ce074abe04931646f548adbe8b42d5e300f034b6843b8e6c4e16fbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 79,
+        "end": 107,
+        "quote": "台新JCB信用卡，台灣虎航日韓機票最高享９折=10%優惠"
+      },
+      {
+        "id": "4c5864fd1f06716048a35c0c",
+        "field": "offer_condition",
+        "document_hash": "115e56112ce074abe04931646f548adbe8b42d5e300f034b6843b8e6c4e16fbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 108,
+        "end": 145,
+        "quote": "15大指定航空公司刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋"
+      },
+      {
+        "id": "bb68ae1bebb0086cb62fe577",
+        "field": "offer_condition",
+        "document_hash": "115e56112ce074abe04931646f548adbe8b42d5e300f034b6843b8e6c4e16fbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 146,
+        "end": 173,
+        "quote": "Richart 玩旅刷，15大指定航空最高回饋3.3%"
+      },
+      {
+        "id": "42df65ee00822a1a1971004e",
+        "field": "offer_condition",
+        "document_hash": "115e56112ce074abe04931646f548adbe8b42d5e300f034b6843b8e6c4e16fbc",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 202,
+        "end": 229,
+        "quote": "刷台新Richart卡，切換「玩旅刷」最高3.3%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "精選航空公司最高10%優惠。Richart卡再享最高3.3%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+      "content_hash": "113277298b3d916c2ed3c4565fe1ac742cbe8eecea27d517d4d8f1a26108a5f6"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "63263ce188563b150013511d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "71c0a3f86e50cc001dfe7b5a"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "4c5864fd1f06716048a35c0c"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "bb68ae1bebb0086cb62fe577"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "42df65ee00822a1a1971004e"
+      }
     ]
   },
   "source_links": [

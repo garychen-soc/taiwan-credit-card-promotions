@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-ac67c329c61c",
   "bank_id": "taipei_fubon",
   "title": "2027搶先跟富邦飛",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "947cb2bdec2942cc00f1c72d"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "947cb2bdec2942cc00f1c72d",
+        "field": "spend_period",
+        "document_hash": "c214d018bb79b4868d26151df288cd001186110503cdc388baae7b135e9d329d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000335",
+        "start": 93,
+        "end": 114,
+        "quote": "2026/12/01~2026/12/31"
+      },
+      {
         "id": "9bae76eba3b79361bf1b14c1",
         "field": "eligibility",
         "document_hash": "c214d018bb79b4868d26151df288cd001186110503cdc388baae7b135e9d329d",
@@ -67,10 +76,57 @@
         "start": 372,
         "end": 632,
         "quote": "※折扣碼折抵限制：限2027/6/30前出發，國際機票折扣碼依未稅價計算不含行李加購;餐券.網卡.電影票.國內機票.廉航機票.國內機加酒.廉航機加酒.環球影城票券.eSIM.KOL團購商品不適用。(廉航定義如下：台灣虎航/酷航/樂桃航空/宿霧太平洋航空/越捷航空/泰越捷航空/菲律賓亞洲航空/馬亞洲航空/全亞洲航空/泰國亞洲航空/捷星亞洲航空/捷星日本/巴澤航空/馬印航空/泰國獅子航空/濟州航空/德威航空/釜山航空/真航空/江原航空/春秋航空/大灣區航空/漢恩航空/可依航空/菲律賓皇家航空) ，及延後付款訂單不適用。"
+      },
+      {
+        "id": "2ba9f93df65fc1c00128bce3",
+        "field": "offer_condition",
+        "document_hash": "c214d018bb79b4868d26151df288cd001186110503cdc388baae7b135e9d329d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000335",
+        "start": 127,
+        "end": 211,
+        "quote": "於APP下單國際機票，訂單金額未稅(及不含行李加購)滿NT$10,000且全額刷富邦信用卡限量折700元，限2027/6/30前出發，數量有限，用完為止，每會員限用一次"
+      },
+      {
+        "id": "f1c79daed3ea7fa17a8c9a62",
+        "field": "offer_condition",
+        "document_hash": "c214d018bb79b4868d26151df288cd001186110503cdc388baae7b135e9d329d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000335",
+        "start": 221,
+        "end": 270,
+        "quote": "輸入折扣碼代號【q4tfbfly700】於APP單筆消費滿10,000元折700元 (限296份)"
+      },
+      {
+        "id": "45fed56d8315d57c33a036f4",
+        "field": "offer_condition",
+        "document_hash": "c214d018bb79b4868d26151df288cd001186110503cdc388baae7b135e9d329d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000335",
+        "start": 633,
+        "end": 749,
+        "quote": "※銀行折扣碼付款限制：銀行信用卡折扣碼付款方式包括易遊網線上僅限手輸信用卡或易遊卡綁卡付款，但不包含行動裝置支付（Apple pay、Google Pay、LINE Pay等非輸信用卡卡號支付消費）、門市線下刷卡及傳真刷卡單付款方式"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2ba9f93df65fc1c00128bce3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f1c79daed3ea7fa17a8c9a62"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "45fed56d8315d57c33a036f4"
+      }
     ]
   },
   "source_links": [],

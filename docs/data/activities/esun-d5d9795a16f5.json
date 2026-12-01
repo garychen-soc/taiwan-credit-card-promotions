@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-d5d9795a16f5",
   "bank_id": "esun",
   "title": "momo購物12月網購活動｜玉山卡友獨享 3C指定商品折價券",
@@ -43,7 +43,15 @@
       "evidence_id": "4bd38ce23385c84993c3072a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.5,
+        "conditions": "結帳刷玉山Unicard最高再享4.5%回饋",
+        "unit": "percent",
+        "evidence_id": "d29052759303ddb15499d564"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -69,10 +77,72 @@
         "start": 72,
         "end": 95,
         "quote": "於momo領券享單筆滿5,000元現折800元"
+      },
+      {
+        "id": "8c45ad1c5428fee7cf112f3d",
+        "field": "offer_condition",
+        "document_hash": "f8c7f95227b85d7bd1a9989a72790a431ef54f2a23e1819a74fcc06dc1c7a4e5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 18,
+        "end": 45,
+        "quote": "於momo購物網，領券購買指定3C商品，最高現折16%"
+      },
+      {
+        "id": "3892801acb4efa165e02b820",
+        "field": "offer_condition",
+        "document_hash": "f8c7f95227b85d7bd1a9989a72790a431ef54f2a23e1819a74fcc06dc1c7a4e5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 72,
+        "end": 95,
+        "quote": "於momo領券享單筆滿5,000元現折800元"
+      },
+      {
+        "id": "d29052759303ddb15499d564",
+        "field": "offer_condition",
+        "document_hash": "f8c7f95227b85d7bd1a9989a72790a431ef54f2a23e1819a74fcc06dc1c7a4e5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 97,
+        "end": 119,
+        "quote": "結帳刷玉山Unicard最高再享4.5%回饋"
+      },
+      {
+        "id": "a4ed56958eac29435bf88259",
+        "field": "offer_condition",
+        "document_hash": "f8c7f95227b85d7bd1a9989a72790a431ef54f2a23e1819a74fcc06dc1c7a4e5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 150,
+        "end": 170,
+        "quote": "※ 需使用玉山信用卡結帳方可使用此折價券"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8c45ad1c5428fee7cf112f3d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3892801acb4efa165e02b820"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d29052759303ddb15499d564"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a4ed56958eac29435bf88259"
+      }
     ]
   },
   "source_links": [

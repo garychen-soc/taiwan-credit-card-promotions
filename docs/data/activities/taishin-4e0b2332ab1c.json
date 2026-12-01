@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-4e0b2332ab1c",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "VOLVO 保養贈Sisley，假日刷指定卡最高2%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
   "registration_text": "",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "taishin-4e0b2332ab1c",
     "campaign_id": "taishin-b4d0e2bf5985",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "VOLVO 保養贈Sisley，假日刷指定卡最高2%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
@@ -48,7 +48,15 @@
       "evidence_id": "685018737701c2afe1284045"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "優惠2：購車訂金、維修保養及配件精品等消費，節假日刷台新 Richart 卡，最高享2%回饋!",
+        "unit": "percent",
+        "evidence_id": "5874b429e871a21f100f1e1e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -65,10 +73,92 @@
         "start": 5,
         "end": 31,
         "quote": "活動期間\n2026-12-01~2027-01-31"
+      },
+      {
+        "id": "ae54be60fa19a370a446e46e",
+        "field": "offer_condition",
+        "document_hash": "40f4deafdd4ec5e0997f2c4f5ff5de2227c70d395fa5b5135c713e72935da960",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 42,
+        "end": 73,
+        "quote": "優惠1：回廠保養刷台新信用卡，滿額贈「Sisley尊寵旅行組」"
+      },
+      {
+        "id": "5874b429e871a21f100f1e1e",
+        "field": "offer_condition",
+        "document_hash": "40f4deafdd4ec5e0997f2c4f5ff5de2227c70d395fa5b5135c713e72935da960",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 74,
+        "end": 121,
+        "quote": "優惠2：購車訂金、維修保養及配件精品等消費，節假日刷台新 Richart 卡，最高享2%回饋!"
+      },
+      {
+        "id": "4c5f1d14030a81027c65ea97",
+        "field": "offer_condition",
+        "document_hash": "40f4deafdd4ec5e0997f2c4f5ff5de2227c70d395fa5b5135c713e72935da960",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 199,
+        "end": 236,
+        "quote": "於全臺VOLVO 授權經銷據點，刷台新信用卡支付保養維修費用(含配件精品)"
+      },
+      {
+        "id": "8b35fe845506fc30e5230454",
+        "field": "offer_condition",
+        "document_hash": "40f4deafdd4ec5e0997f2c4f5ff5de2227c70d395fa5b5135c713e72935da960",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 237,
+        "end": 282,
+        "quote": "單筆滿NT$20,000，現場贈「Sisley尊寵旅行組」乙組(總價值約NT$6,000)"
+      },
+      {
+        "id": "8c63238222cb175596c535b3",
+        "field": "offer_condition",
+        "document_hash": "40f4deafdd4ec5e0997f2c4f5ff5de2227c70d395fa5b5135c713e72935da960",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 331,
+        "end": 356,
+        "quote": "單筆消費滿NT$3萬，現場即享最高分12期0%優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "VOLVO 保養贈Sisley，假日刷指定卡最高2%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+      "content_hash": "9fad42500bf4695964c38e5220afda0fd7a5fcebca34eb3479795fe587b5b4ed"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ae54be60fa19a370a446e46e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "5874b429e871a21f100f1e1e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4c5f1d14030a81027c65ea97"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8b35fe845506fc30e5230454"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8c63238222cb175596c535b3"
+      }
     ]
   },
   "source_links": [

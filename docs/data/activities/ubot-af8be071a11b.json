@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-af8be071a11b",
   "bank_id": "ubot",
   "title": "2026年聯邦飯店優惠",
@@ -66,11 +66,103 @@
         "start": 52,
         "end": 68,
         "quote": "活動對象：聯邦銀行信用卡持卡人。"
+      },
+      {
+        "id": "28250769a9b70af65a8b483f",
+        "field": "offer_condition",
+        "document_hash": "8fdef81149948768f1dd8b696dadeb97cbebe397863117ba33eac0e309016d1d",
+        "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
+        "start": 52,
+        "end": 67,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "e5a41a8fc61539de905c5dca",
+        "field": "offer_condition",
+        "document_hash": "8fdef81149948768f1dd8b696dadeb97cbebe397863117ba33eac0e309016d1d",
+        "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
+        "start": 120,
+        "end": 130,
+        "quote": "住宿享優惠價38折起"
+      },
+      {
+        "id": "4c42cca607883909d8248ce2",
+        "field": "offer_condition",
+        "document_hash": "8fdef81149948768f1dd8b696dadeb97cbebe397863117ba33eac0e309016d1d",
+        "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
+        "start": 161,
+        "end": 172,
+        "quote": "訂房享現場房價9折優惠"
+      },
+      {
+        "id": "3b6f6410368eef7b2b59864b",
+        "field": "offer_condition",
+        "document_hash": "8fdef81149948768f1dd8b696dadeb97cbebe397863117ba33eac0e309016d1d",
+        "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
+        "start": 209,
+        "end": 223,
+        "quote": "頂級卡平日午晚餐第2人75折"
+      },
+      {
+        "id": "9bdfa95f1ea848fca386bd8b",
+        "field": "offer_condition",
+        "document_hash": "8fdef81149948768f1dd8b696dadeb97cbebe397863117ba33eac0e309016d1d",
+        "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
+        "start": 489,
+        "end": 506,
+        "quote": "住宿平日1,900元起、假日57折"
+      },
+      {
+        "id": "b67a519aca389350c2d975f5",
+        "field": "offer_condition",
+        "document_hash": "8fdef81149948768f1dd8b696dadeb97cbebe397863117ba33eac0e309016d1d",
+        "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
+        "start": 611,
+        "end": 622,
+        "quote": "平日住宿指定房型7折起"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "28250769a9b70af65a8b483f"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e5a41a8fc61539de905c5dca"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4c42cca607883909d8248ce2"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3b6f6410368eef7b2b59864b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9bdfa95f1ea848fca386bd8b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b67a519aca389350c2d975f5"
+      }
     ]
   },
   "source_links": [],

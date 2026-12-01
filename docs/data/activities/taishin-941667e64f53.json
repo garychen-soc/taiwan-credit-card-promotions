@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-941667e64f53",
   "bank_id": "taishin",
   "title": "Trip.com租車刷台新信用卡，最高現折8%",
@@ -48,7 +48,15 @@
       "evidence_id": "e89162d447b646699cbffe63"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡玩旅刷，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "c62c35e27deafccec952c930"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-01",
@@ -136,10 +144,103 @@
         "start": 1042,
         "end": 1139,
         "quote": "機加酒產品不適用本活動優惠，適用優惠之產品以活動專屬網頁所示為準。本優惠仍須視各飯店房間及航班供應情況而定，持卡人須於入住或搭乘航班時向飯店或航空公司出示與訂房或預訂機票同張且有效之台新信用卡。"
+      },
+      {
+        "id": "c5ea611a8780f768ae0d7474",
+        "field": "offer_condition",
+        "document_hash": "f2f58faa1e0f3d0d74ccfe0cd54e861fa702410c855bcbe22c51d44c8889b254",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226095755269",
+        "start": 0,
+        "end": 23,
+        "quote": "Trip.com租車刷台新信用卡，最高現折8%"
+      },
+      {
+        "id": "2e9b2721005ad8447a6cb496",
+        "field": "offer_condition",
+        "document_hash": "f2f58faa1e0f3d0d74ccfe0cd54e861fa702410c855bcbe22c51d44c8889b254",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226095755269",
+        "start": 75,
+        "end": 141,
+        "quote": "於台新銀行信用卡X Trip.com 專屬網頁，客戶於租車預訂頁面，預訂租車並刷台新信用卡預付全額，輸入指定優惠代碼，享下列現折優惠"
+      },
+      {
+        "id": "d5c4f6fda4ff3c14a107129e",
+        "field": "offer_condition",
+        "document_hash": "f2f58faa1e0f3d0d74ccfe0cd54e861fa702410c855bcbe22c51d44c8889b254",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226095755269",
+        "start": 143,
+        "end": 161,
+        "quote": "租車新客：輸入TSBCＮ，享現折８%"
+      },
+      {
+        "id": "b9bb66b90f4626d9d3ee38bd",
+        "field": "offer_condition",
+        "document_hash": "f2f58faa1e0f3d0d74ccfe0cd54e861fa702410c855bcbe22c51d44c8889b254",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226095755269",
+        "start": 162,
+        "end": 181,
+        "quote": "租車現有客戶：輸入TSBC，享現折5%"
+      },
+      {
+        "id": "c62c35e27deafccec952c930",
+        "field": "offer_condition",
+        "document_hash": "f2f58faa1e0f3d0d74ccfe0cd54e861fa702410c855bcbe22c51d44c8889b254",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226095755269",
+        "start": 296,
+        "end": 318,
+        "quote": "Richart卡玩旅刷，再享最高3.3%回饋"
+      },
+      {
+        "id": "234d1700638ba03a77a8a558",
+        "field": "offer_condition",
+        "document_hash": "f2f58faa1e0f3d0d74ccfe0cd54e861fa702410c855bcbe22c51d44c8889b254",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226095755269",
+        "start": 346,
+        "end": 395,
+        "quote": "Trip.com刷Richart卡，切換「玩旅刷」，再享最高3.3%台新Point(信用卡)回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "c5ea611a8780f768ae0d7474"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2e9b2721005ad8447a6cb496"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d5c4f6fda4ff3c14a107129e"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b9bb66b90f4626d9d3ee38bd"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c62c35e27deafccec952c930"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "234d1700638ba03a77a8a558"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-244e9c36a7f2",
   "bank_id": "ubot",
   "title": "2026年聯邦卡做公益",
@@ -44,7 +44,15 @@
       "evidence_id": "382fe9e8faefe2cbee34ca1d"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 6000,
+        "conditions": "紅利點數以每3,000點為1單位，每單位價值約等同新臺幣120元，捐贈6,000點，約同等捐贈新台幣240元，以此類推",
+        "unit": "points",
+        "evidence_id": "be45d5edcde9c7bdf1bcf21b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -76,10 +84,57 @@
         "start": 43,
         "end": 58,
         "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "868118649e1062fa429a3c3d",
+        "field": "offer_condition",
+        "document_hash": "b4abce4ba8f8028ac5d208b5ab7f06ebeeb0cb28abf286bf97a95f80691484ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
+        "start": 43,
+        "end": 58,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "2029c7e7e82f521a31f7132d",
+        "field": "offer_condition",
+        "document_hash": "b4abce4ba8f8028ac5d208b5ab7f06ebeeb0cb28abf286bf97a95f80691484ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
+        "start": 59,
+        "end": 123,
+        "quote": "聯邦銀行邀請您一同響應公益，使用聯邦信用卡捐款給指定公益機構即可獲贈禮品，或可使用紅利點數轉為實際捐款金額，幫助社會上有需要的人"
+      },
+      {
+        "id": "be45d5edcde9c7bdf1bcf21b",
+        "field": "offer_condition",
+        "document_hash": "b4abce4ba8f8028ac5d208b5ab7f06ebeeb0cb28abf286bf97a95f80691484ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
+        "start": 779,
+        "end": 838,
+        "quote": "紅利點數以每3,000點為1單位，每單位價值約等同新臺幣120元，捐贈6,000點，約同等捐贈新台幣240元，以此類推"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "868118649e1062fa429a3c3d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2029c7e7e82f521a31f7132d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "be45d5edcde9c7bdf1bcf21b"
+      }
     ]
   },
   "source_links": [],

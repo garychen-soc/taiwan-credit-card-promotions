@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-684958979009",
   "bank_id": "taipei_fubon",
   "title": "雄獅旅遊 鐵道旅遊季",
@@ -80,10 +80,27 @@
         "start": 270,
         "end": 342,
         "quote": "1.本專案每卡限折乙次，可同享線上優惠，以實體卡單筆刷卡或分期支付均可，惟以第三方支付(如Line pay/apple pay...等)不適用。"
+      },
+      {
+        "id": "3a422dcaecf2b017cca76b7d",
+        "field": "offer_condition",
+        "document_hash": "da9e2ee087f36d8f19c53fcbd1dbc140a66040c9d340056aca32270f0eeebf05",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000313",
+        "start": 109,
+        "end": 130,
+        "quote": "刷富邦信用卡訂購，國內外鐵道行程享折價優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3a422dcaecf2b017cca76b7d"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-ae87a397fae6",
   "bank_id": "taishin",
   "title": "高鐵假期享10%折扣",
@@ -64,10 +64,27 @@
         "start": 11,
         "end": 30,
         "quote": "活動期間：2026/1/1-12/31"
+      },
+      {
+        "id": "f4bc0ac00c603e37957c4e57",
+        "field": "offer_condition",
+        "document_hash": "ed26919b2ed4d5e1c484622b9b93545594a9dfbedeaa52f668f0f92404ccb358",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+        "start": 31,
+        "end": 85,
+        "quote": "於可樂旅遊線上訂購「高鐵假期系列商品」，輸入優惠代碼【TSB2026】，並刷台新信用卡支付全額，享10%折扣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f4bc0ac00c603e37957c4e57"
+      }
     ]
   },
   "source_links": [

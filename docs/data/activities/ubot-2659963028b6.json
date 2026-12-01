@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-2659963028b6",
   "bank_id": "ubot",
   "title": "康是美｜網購折扣碼",
@@ -116,9 +116,56 @@
         "start": 538,
         "end": 668,
         "quote": "本活動不適用Visa金融卡、商務差旅卡(個人商務卡仍得參加本活動)及採購卡所為之交易及於交易種類為退貨交易及退貨之原請款交易、爭議款、該交易經取消、非持卡人本人所為之交易、違反信用卡約定條款之交易、非真實之融資性交易或其他不實交易，違反國際組織相關規範之交易。"
+      },
+      {
+        "id": "952c8051b31efd0ee7ce6bf8",
+        "field": "offer_condition",
+        "document_hash": "4b974fbd872778b7074422aab5bae59a385c1d054e98d2ab93f392b34d3831e9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm?p=cosmed",
+        "start": 31,
+        "end": 46,
+        "quote": "單筆滿1,200元 輸入折扣碼"
+      },
+      {
+        "id": "a12a6cf4523219408a180032",
+        "field": "offer_condition",
+        "document_hash": "4b974fbd872778b7074422aab5bae59a385c1d054e98d2ab93f392b34d3831e9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm?p=cosmed",
+        "start": 264,
+        "end": 330,
+        "quote": "本活動僅適用於康是美「網購eShop」消費滿額，結帳時輸入優惠序號，單筆訂單總金額滿1,200元，即可折抵100元，目前尚無分期服務"
+      },
+      {
+        "id": "2b82d4a1ae117d849e9744b5",
+        "field": "offer_condition",
+        "document_hash": "4b974fbd872778b7074422aab5bae59a385c1d054e98d2ab93f392b34d3831e9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm?p=cosmed",
+        "start": 538,
+        "end": 667,
+        "quote": "本活動不適用Visa金融卡、商務差旅卡(個人商務卡仍得參加本活動)及採購卡所為之交易及於交易種類為退貨交易及退貨之原請款交易、爭議款、該交易經取消、非持卡人本人所為之交易、違反信用卡約定條款之交易、非真實之融資性交易或其他不實交易，違反國際組織相關規範之交易"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "952c8051b31efd0ee7ce6bf8"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "a12a6cf4523219408a180032"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2b82d4a1ae117d849e9744b5"
+      }
+    ]
   },
   "source_links": [
     {

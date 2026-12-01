@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-7973445255bf",
   "bank_id": "esun",
   "title": "北投晶泉丰旅",
@@ -90,10 +90,42 @@
         "start": 2131,
         "end": 2145,
         "quote": "本專案不適用愛旅行回饋計畫。"
+      },
+      {
+        "id": "cb7b3cb8d56c45a8900a548f",
+        "field": "offer_condition",
+        "document_hash": "29e54fae8b6ea2b06b4b3958cbb7d3bec3b81eb257a453045ae08001a34dae40",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3090",
+        "start": 1242,
+        "end": 1308,
+        "quote": "於北投晶泉丰旅官網-專案代碼訂房輸入「ESGOV26」，持玉山公務人員國民旅遊卡享「指定房型NT$8,000起 (含翌日2客早餐)」"
+      },
+      {
+        "id": "0c5a10d56ad239d59cba85c1",
+        "field": "offer_condition",
+        "document_hash": "29e54fae8b6ea2b06b4b3958cbb7d3bec3b81eb257a453045ae08001a34dae40",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3090",
+        "start": 1383,
+        "end": 1419,
+        "quote": "【微醺】Happy Hour酒精飲品無限暢飲 (依官網活動公告時間為準)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "cb7b3cb8d56c45a8900a548f"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "0c5a10d56ad239d59cba85c1"
+      }
     ]
   },
   "source_links": [

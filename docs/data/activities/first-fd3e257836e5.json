@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-fd3e257836e5",
   "bank_id": "first",
   "title": "全聯卡友日｜2026/10/30~12/3 信用卡滿額禮（限每週六、日）",
@@ -242,9 +242,71 @@
         "start": 76,
         "end": 93,
         "quote": "贈全聯福利點數780點(=78元)"
+      },
+      {
+        "id": "b46aa10b6707082c55f5a31c",
+        "field": "offer_condition",
+        "document_hash": "c9b359f2b7cafa9c2c13260cfd3cfa75fce2279b008ddf0ec064e221ac3096c7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 63,
+        "end": 93,
+        "quote": "滿1,300元(含)以上，贈全聯福利點數780點(=78元)"
+      },
+      {
+        "id": "ca4be57bd49ae643265faa56",
+        "field": "offer_condition",
+        "document_hash": "c9b359f2b7cafa9c2c13260cfd3cfa75fce2279b008ddf0ec064e221ac3096c7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 94,
+        "end": 104,
+        "quote": "每福利卡上限780點"
+      },
+      {
+        "id": "617389c6763dfbd350478935",
+        "field": "offer_condition",
+        "document_hash": "c9b359f2b7cafa9c2c13260cfd3cfa75fce2279b008ddf0ec064e221ac3096c7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 118,
+        "end": 216,
+        "quote": "活動一須使用一銀卡於全聯福利中心門市刷卡消費，始符合回饋資格(含以 Apple Pay、Google Pay等行動付款方式支付；不含使用一卡通票證、悠遊卡票證等電子票證功能扣款)，每波活動限贈一次"
+      },
+      {
+        "id": "1e7c2bc3436c2f6a302ef513",
+        "field": "offer_condition",
+        "document_hash": "c9b359f2b7cafa9c2c13260cfd3cfa75fce2279b008ddf0ec064e221ac3096c7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 218,
+        "end": 268,
+        "quote": "活動二須使用「全聯PX Pay APP」綁定一銀卡於全聯福利中心門市消費(不含儲值)，始符合回饋資格"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "b46aa10b6707082c55f5a31c"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "ca4be57bd49ae643265faa56"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "617389c6763dfbd350478935"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "1e7c2bc3436c2f6a302ef513"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [

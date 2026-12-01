@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-7214033fbe5b",
   "bank_id": "taishin",
   "title": "喜鴻假期，指定行程享最高7%",
@@ -80,10 +80,57 @@
         "start": 39,
         "end": 54,
         "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "a01548437b7df43a9ead56a5",
+        "field": "offer_condition",
+        "document_hash": "0cf1c34c6190dd066933fa70a003c8c6f4719de6958c9b4d20baffceaf5e81de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 39,
+        "end": 54,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "05b143142211ec0ebf10b45e",
+        "field": "offer_condition",
+        "document_hash": "0cf1c34c6190dd066933fa70a003c8c6f4719de6958c9b4d20baffceaf5e81de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 94,
+        "end": 125,
+        "quote": "1. 「歐美、中東亞非、紐澳」團體行程(單筆上限3,000元)"
+      },
+      {
+        "id": "cf2130e3b8411ad75bcbf0f9",
+        "field": "offer_condition",
+        "document_hash": "0cf1c34c6190dd066933fa70a003c8c6f4719de6958c9b4d20baffceaf5e81de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 126,
+        "end": 156,
+        "quote": "2. 「日韓、東南亞、郵輪」團體行程(單筆上限1,500元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a01548437b7df43a9ead56a5"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "05b143142211ec0ebf10b45e"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "cf2130e3b8411ad75bcbf0f9"
+      }
     ]
   },
   "source_links": [

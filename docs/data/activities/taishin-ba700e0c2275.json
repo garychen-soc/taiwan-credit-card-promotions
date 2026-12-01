@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-ba700e0c2275",
   "bank_id": "taishin",
   "title": "Richart卡好饗刷，再享最高3.3%回饋",
@@ -48,7 +48,22 @@
       "evidence_id": "681726b9b624542c12301df1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡好饗刷，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "2f4943f58d451c4f67043498"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "高雄洲際酒店刷台新Richart卡，切換「好饗刷」，享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "b3c040e1bc4a1a1300edfca3"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -136,10 +151,42 @@
         "start": 867,
         "end": 984,
         "quote": "本優惠恕不保證座位席次，如遇餐廳公休日或包場活動則不適用優惠，為確保使用權益，請於用餐前先致電飯店/餐廳預約並表明使用台新銀行信用卡專案。且應於結帳時出示使用台新信用卡，未於訂位及付款時告知為台新卡友致無法使用折扣，恕不接受追溯優惠。"
+      },
+      {
+        "id": "2f4943f58d451c4f67043498",
+        "field": "offer_condition",
+        "document_hash": "97abf74ead9804f0c7c65404e06faeebd336eb73a6fc85d30a39ef5d60519f10",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251030090709481",
+        "start": 0,
+        "end": 22,
+        "quote": "Richart卡好饗刷，再享最高3.3%回饋"
+      },
+      {
+        "id": "b3c040e1bc4a1a1300edfca3",
+        "field": "offer_condition",
+        "document_hash": "97abf74ead9804f0c7c65404e06faeebd336eb73a6fc85d30a39ef5d60519f10",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251030090709481",
+        "start": 52,
+        "end": 87,
+        "quote": "高雄洲際酒店刷台新Richart卡，切換「好饗刷」，享最高3.3%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2f4943f58d451c4f67043498"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b3c040e1bc4a1a1300edfca3"
+      }
     ]
   },
   "source_links": [

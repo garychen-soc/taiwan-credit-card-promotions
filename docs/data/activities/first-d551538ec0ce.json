@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-d551538ec0ce",
   "bank_id": "first",
   "title": "追星(演唱會)FUN價趣樂享刷卡金!",
@@ -43,7 +43,22 @@
       "evidence_id": "e7ebfb8c877cb42af44aacad"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "活動期間內持第一銀行信用卡至指定購票平台消費，即享3%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "9f311fb78c9946518d62ee27"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "活動期間內同時有指定購票平台及周邊指定通路消費，周邊指定通路消費同享3%刷卡金回饋! (活動分為兩季，須分別登錄，每戶每季回饋上限250元)",
+        "unit": "percent",
+        "evidence_id": "2f617d8cf68f0ffad77aa38e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -112,11 +127,60 @@
         "start": 216,
         "end": 286,
         "quote": "活動期間內同時有指定購票平台及周邊指定通路消費，周邊指定通路消費同享3%刷卡金回饋! (活動分為兩季，須分別登錄，每戶每季回饋上限250元)"
+      },
+      {
+        "id": "9f311fb78c9946518d62ee27",
+        "field": "offer_condition",
+        "document_hash": "97319fc179b041383d74321459a281fa6b256af53331a25d4fd9018e1a9e87e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713318066",
+        "start": 55,
+        "end": 87,
+        "quote": "活動期間內持第一銀行信用卡至指定購票平台消費，即享3%刷卡金回饋"
+      },
+      {
+        "id": "148b2ca0887471cc442f7e53",
+        "field": "offer_condition",
+        "document_hash": "97319fc179b041383d74321459a281fa6b256af53331a25d4fd9018e1a9e87e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713318066",
+        "start": 88,
+        "end": 104,
+        "quote": "(需登錄，每戶每月上限200元)"
+      },
+      {
+        "id": "2f617d8cf68f0ffad77aa38e",
+        "field": "offer_condition",
+        "document_hash": "97319fc179b041383d74321459a281fa6b256af53331a25d4fd9018e1a9e87e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713318066",
+        "start": 216,
+        "end": 286,
+        "quote": "活動期間內同時有指定購票平台及周邊指定通路消費，周邊指定通路消費同享3%刷卡金回饋! (活動分為兩季，須分別登錄，每戶每季回饋上限250元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "9f311fb78c9946518d62ee27"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "148b2ca0887471cc442f7e53"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "2f617d8cf68f0ffad77aa38e"
+      }
     ]
   },
   "source_links": [

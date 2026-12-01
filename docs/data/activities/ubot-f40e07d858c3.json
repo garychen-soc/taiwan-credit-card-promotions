@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-f40e07d858c3",
   "bank_id": "ubot",
   "title": "JCB綁定行動支付滿額贈",
@@ -104,10 +104,118 @@
         "start": 104,
         "end": 128,
         "quote": "※活動期間限量15,000戶，每戶回饋上限50元"
+      },
+      {
+        "id": "560e9651d7287d0d8e11b179",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 47,
+        "end": 58,
+        "quote": "活動對象：聯邦卡持卡人"
+      },
+      {
+        "id": "d5d3f6fb6255dafad3967550",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 79,
+        "end": 90,
+        "quote": "國內消費累積滿200元"
+      },
+      {
+        "id": "63d61e24a47dc88a43a096af",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 104,
+        "end": 128,
+        "quote": "※活動期間限量15,000戶，每戶回饋上限50元"
+      },
+      {
+        "id": "fd1842856caac763f0493931",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 134,
+        "end": 195,
+        "quote": "本活動僅適用以聯邦JCB卡綁定Google Pay(不適用於實體卡及其他支付方式等)，於國內消費累積滿200元享50元回饋"
+      },
+      {
+        "id": "a52460b41b938f0c55ed113f",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 201,
+        "end": 270,
+        "quote": "活動期間限量15,000戶，每戶回饋上限50元，贈完為止，若活動回饋達總回饋上限，即提前結束活動，並公告於聯邦銀行信用卡網站，恕不另行通知"
+      },
+      {
+        "id": "39af4d41a72d8302a7c6c53b",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 436,
+        "end": 531,
+        "quote": "本活動以正卡持卡人為參加活動之名義人，正、附卡消費合併計算，活動期間限量15,000戶，每戶回饋上限50元，當月1日至當月月底消費需於次月10日前入帳，將於次月15日回饋至正卡人之信用卡帳戶"
+      },
+      {
+        "id": "144d41622abdecde6d76f34c",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 536,
+        "end": 590,
+        "quote": "若活動回饋達總回饋上限，即提前結束活動，並公告於聯邦銀行信用卡網站，恕不另行通知，額滿時間依本行系統認定為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "560e9651d7287d0d8e11b179"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d5d3f6fb6255dafad3967550"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "63d61e24a47dc88a43a096af"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "fd1842856caac763f0493931"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "a52460b41b938f0c55ed113f"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "39af4d41a72d8302a7c6c53b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "144d41622abdecde6d76f34c"
+      }
     ]
   },
   "source_links": [],

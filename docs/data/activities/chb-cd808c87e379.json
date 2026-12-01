@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-cd808c87e379",
   "bank_id": "chb",
   "title": "【3C/通訊】數位生活，刷彰銀卡最smart",
@@ -86,11 +86,59 @@
         "start": 46,
         "end": 77,
         "quote": "適用卡別：彰銀信用卡（不含公司商務卡、VISA Debit卡）"
+      },
+      {
+        "id": "cd5839cdaeb821343063b62c",
+        "field": "offer_condition",
+        "document_hash": "0a50f40afe5628b996a7bda97e08b8aa5463245c970070577dd8e5f6464ecea1",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3381",
+        "start": 46,
+        "end": 77,
+        "quote": "適用卡別：彰銀信用卡（不含公司商務卡、VISA Debit卡）"
+      },
+      {
+        "id": "6e0b7c4efa98d4395b26cc09",
+        "field": "offer_condition",
+        "document_hash": "0a50f40afe5628b996a7bda97e08b8aa5463245c970070577dd8e5f6464ecea1",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3381",
+        "start": 159,
+        "end": 223,
+        "quote": "（一） 持卡人需於活動期間至彰化銀行官網之活動登錄專區登錄分期期數，限以正卡人資料登錄，正卡申請成功者，附卡亦得享有同等分期優惠"
+      },
+      {
+        "id": "752a794d9a56bb657a988635",
+        "field": "offer_condition",
+        "document_hash": "0a50f40afe5628b996a7bda97e08b8aa5463245c970070577dd8e5f6464ecea1",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3381",
+        "start": 337,
+        "end": 501,
+        "quote": "（三） 持卡人須於上述指定通路之適用店家進行交易始享有本活動分期(排除自動加值及店外消費及其他通路商城(包含但不限momo購物網、蝦皮購物等))，該交易須於信用卡帳單明細明確顯示指定通路之適用店家名稱(包含順發3C、燦坤、三井3C)，惟不限實體通路、網路之交易皆可分期，相關通路及帳單明細上所載內容之認定仍以彰化銀行系統判斷為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cd5839cdaeb821343063b62c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6e0b7c4efa98d4395b26cc09"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "752a794d9a56bb657a988635"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-971d635c5d17",
   "bank_id": "esun",
   "title": "詩肯柚木",
@@ -105,10 +105,27 @@
         "start": 1456,
         "end": 1516,
         "quote": "使用第三方支付，如 Pi 拍錢包、街口支付、LINE Pay、歐付寶…等，及便利商店貨到付款刷卡方式，恕不適用分期活動。"
+      },
+      {
+        "id": "222461f9c4ae10f283fa91c2",
+        "field": "offer_condition",
+        "document_hash": "d3931fc7d845803b6cf30ea87cd6c2210228b150a6b1dab471790eed8ef64dfe",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5007",
+        "start": 1281,
+        "end": 1316,
+        "quote": "※ 分期期數及條件限制請洽詩肯柚木 / 詩肯居家 / 詩肯睡眠獨立門市"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "222461f9c4ae10f283fa91c2"
+      }
     ]
   },
   "source_links": [

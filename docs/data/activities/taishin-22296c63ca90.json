@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-22296c63ca90",
   "bank_id": "taishin",
   "title": "關西國際機場 JCB專屬優惠",
@@ -80,10 +80,42 @@
         "start": 319,
         "end": 355,
         "quote": "※購買非活動指定車票，仍可使用台新JCB信用卡付款，惟不適用本活動優惠。"
+      },
+      {
+        "id": "74c72dfd20586d0608d8fb8f",
+        "field": "offer_condition",
+        "document_hash": "cc763454b40cee01fd1dfeb828b8cf08ef0319c5937b636d4187756cc87d4dee",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 214,
+        "end": 256,
+        "quote": "🚩請持台新JCB信用卡，在JCB專屬通道排隊，並使用台新JCB信用卡購買活動指定車票"
+      },
+      {
+        "id": "9acd378a4a9ec95649b107e8",
+        "field": "offer_condition",
+        "document_hash": "cc763454b40cee01fd1dfeb828b8cf08ef0319c5937b636d4187756cc87d4dee",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 319,
+        "end": 354,
+        "quote": "※購買非活動指定車票，仍可使用台新JCB信用卡付款，惟不適用本活動優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "74c72dfd20586d0608d8fb8f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9acd378a4a9ec95649b107e8"
+      }
     ]
   },
   "source_links": [

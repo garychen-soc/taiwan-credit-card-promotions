@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-c9bbe0612430",
   "bank_id": "esun",
   "title": "耐斯廣場購物中心",
@@ -85,10 +85,72 @@
         "start": 1277,
         "end": 1315,
         "quote": "當日累積分期消費滿6,000元，贈【耐斯廣場100元購物券】(限量120份)"
+      },
+      {
+        "id": "643fadc955b356270f93aacb",
+        "field": "offer_condition",
+        "document_hash": "68338ffac0bb15490eff5c8cf89bd5207826109bc88fb0f43be82a33611e93ea",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1050",
+        "start": 1277,
+        "end": 1315,
+        "quote": "當日累積分期消費滿6,000元，贈【耐斯廣場100元購物券】(限量120份)"
+      },
+      {
+        "id": "3b22cfa09fb2c3172bbd781c",
+        "field": "offer_condition",
+        "document_hash": "68338ffac0bb15490eff5c8cf89bd5207826109bc88fb0f43be82a33611e93ea",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1050",
+        "start": 1317,
+        "end": 1356,
+        "quote": "當日累積分期消費滿12,000元，贈【耐斯廣場200元購物券】(限量100份)"
+      },
+      {
+        "id": "2646e1f81510b57083640dcb",
+        "field": "offer_condition",
+        "document_hash": "68338ffac0bb15490eff5c8cf89bd5207826109bc88fb0f43be82a33611e93ea",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1050",
+        "start": 1358,
+        "end": 1396,
+        "quote": "當日累積分期消費滿20,000元，贈【耐斯廣場400元購物券】(限量80份)"
+      },
+      {
+        "id": "3f4c9c6d15b58635c9bf698b",
+        "field": "offer_condition",
+        "document_hash": "68338ffac0bb15490eff5c8cf89bd5207826109bc88fb0f43be82a33611e93ea",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1050",
+        "start": 1557,
+        "end": 1607,
+        "quote": "滿額禮需當日同卡累積，正附卡分開計算，每卡每日限當天兌換1次，兌獎需持信用卡＋同卡號簽帳單＋發票兌換"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "643fadc955b356270f93aacb"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3b22cfa09fb2c3172bbd781c"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "2646e1f81510b57083640dcb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3f4c9c6d15b58635c9bf698b"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-581293955f99",
   "bank_id": "esun",
   "title": "遠東SOGO",
@@ -82,10 +82,42 @@
         "start": 1074,
         "end": 1126,
         "quote": "滿額禮、加碼禮及不適用分期付款的櫃位與商品詳細活動辦法及優惠內容，請以活動現場公告為準或洽現場服務人員。"
+      },
+      {
+        "id": "2a891c2934fbcebb36457294",
+        "field": "offer_condition",
+        "document_hash": "849cc22c6eb8d9c2919c62f96577afd38694c42dc5c9af20c483c75192cfc5c0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1003",
+        "start": 114,
+        "end": 156,
+        "quote": "持玉山信用卡於遠東SOGO配合店別，當日累積分期消費達下列指定門檻，贈該門檻贈禮1份"
+      },
+      {
+        "id": "8659b754f730fcf1453c62e6",
+        "field": "offer_condition",
+        "document_hash": "849cc22c6eb8d9c2919c62f96577afd38694c42dc5c9af20c483c75192cfc5c0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1003",
+        "start": 466,
+        "end": 522,
+        "quote": "持玉山信用卡於遠東SOGO配合店別，當日累積消費達下列指定門檻，加贈該門檻「遠東SOGO電子商品券」1份，不累贈"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2a891c2934fbcebb36457294"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8659b754f730fcf1453c62e6"
+      }
     ]
   },
   "source_links": [

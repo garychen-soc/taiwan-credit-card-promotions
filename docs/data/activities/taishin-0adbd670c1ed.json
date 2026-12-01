@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-0adbd670c1ed",
   "bank_id": "taishin",
   "title": "【滿額贈1萬點，POYA Pay綁定台新信用卡】",
@@ -90,10 +90,59 @@
         "start": 52,
         "end": 128,
         "quote": "👉️活動內容：活動期間內於全臺寶雅實體門市/寶雅線上買，使用POYA Pay綁定台新信用卡，週二或週五消費或儲值單筆滿799元，贈寶雅點數10,000點"
+      },
+      {
+        "id": "9d182e566dff9a7a42288a8b",
+        "field": "offer_condition",
+        "document_hash": "3a677376c09b3f1827f09d9950150737da89bcb00ced4b752a112d9703527bfd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+        "start": 0,
+        "end": 24,
+        "quote": "【滿額贈1萬點，POYA Pay綁定台新信用卡】"
+      },
+      {
+        "id": "fd39316f507a1188f7810b21",
+        "field": "offer_condition",
+        "document_hash": "3a677376c09b3f1827f09d9950150737da89bcb00ced4b752a112d9703527bfd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+        "start": 52,
+        "end": 128,
+        "quote": "👉️活動內容：活動期間內於全臺寶雅實體門市/寶雅線上買，使用POYA Pay綁定台新信用卡，週二或週五消費或儲值單筆滿799元，贈寶雅點數10,000點"
+      },
+      {
+        "id": "264c6ac7ace4253d4d51f285",
+        "field": "offer_condition",
+        "document_hash": "3a677376c09b3f1827f09d9950150737da89bcb00ced4b752a112d9703527bfd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+        "start": 129,
+        "end": 158,
+        "quote": "每季限量1,800份，正/附卡分開計算，每季每人限回饋乙次"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9d182e566dff9a7a42288a8b"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "fd39316f507a1188f7810b21"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "264c6ac7ace4253d4d51f285"
+      }
     ]
   },
   "source_links": [

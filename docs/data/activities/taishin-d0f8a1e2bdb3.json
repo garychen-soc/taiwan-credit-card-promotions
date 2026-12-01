@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-d0f8a1e2bdb3",
   "bank_id": "taishin",
   "title": "AIRSIM，海外上網享最高10%回饋金",
@@ -48,7 +48,15 @@
       "evidence_id": "cf8c8aa4e994e7961b7363b5"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "AIRSIM，海外上網享最高10%回饋金",
+        "unit": "percent",
+        "evidence_id": "e6a925c0078d83be492f7234"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -80,10 +88,57 @@
         "start": 45,
         "end": 60,
         "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "e6a925c0078d83be492f7234",
+        "field": "offer_condition",
+        "document_hash": "a4cca52f2497392e81db5d3fafde4e3143a1c48d4cc19d995bb40e718dc5a945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 0,
+        "end": 20,
+        "quote": "AIRSIM，海外上網享最高10%回饋金"
+      },
+      {
+        "id": "21c8c26e339ade46bb393586",
+        "field": "offer_condition",
+        "document_hash": "a4cca52f2497392e81db5d3fafde4e3143a1c48d4cc19d995bb40e718dc5a945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 45,
+        "end": 60,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "54faa50705a314dfebf3eb05",
+        "field": "offer_condition",
+        "document_hash": "a4cca52f2497392e81db5d3fafde4e3143a1c48d4cc19d995bb40e718dc5a945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 159,
+        "end": 240,
+        "quote": "※本活動需下載AIRSIM Roam /AIRSIM Talk App並加入AIRSIM會員，且於APP線上完成訂購，始得享有回饋，更多限制詳AIRSIM官網公告"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e6a925c0078d83be492f7234"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "21c8c26e339ade46bb393586"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "54faa50705a314dfebf3eb05"
+      }
     ]
   },
   "source_links": [

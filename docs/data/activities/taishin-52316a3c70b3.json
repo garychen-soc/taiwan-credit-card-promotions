@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-52316a3c70b3",
   "bank_id": "taishin",
   "title": "AsiaYo滿額現折8.5%，Richart卡再享2%",
@@ -46,7 +46,22 @@
       "evidence_id": "2572edef82b2174b98b2b803"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "💳AsiaYo APP全站刷Richart卡，切換「假日刷」，國內節假日再享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "16a9b9de7f8c0a8aab39167d"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡假日刷，再享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "999012869d36b548077cf56f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -72,10 +87,181 @@
         "start": 271,
         "end": 312,
         "quote": "🏠AsiaYo APP全站，刷台新卡單筆金額滿3,500元，現折300元=8.5%"
+      },
+      {
+        "id": "ef8055a76e729e4ff5fbe618",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 0,
+        "end": 34,
+        "quote": "AsiaYo滿額現折8.5%，Richart卡再享2% ： 台新銀行"
+      },
+      {
+        "id": "f2f01ec4549cdba511a0a465",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 0,
+        "end": 27,
+        "quote": "AsiaYo滿額現折8.5%，Richart卡再享2%"
+      },
+      {
+        "id": "a56b8c82ba36b6c874dba1dd",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 271,
+        "end": 312,
+        "quote": "🏠AsiaYo APP全站，刷台新卡單筆金額滿3,500元，現折300元=8.5%"
+      },
+      {
+        "id": "16a9b9de7f8c0a8aab39167d",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 313,
+        "end": 357,
+        "quote": "💳AsiaYo APP全站刷Richart卡，切換「假日刷」，國內節假日再享最高2%回饋"
+      },
+      {
+        "id": "68e9d69166905abce61a2c33",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 462,
+        "end": 494,
+        "quote": "單筆金額達3,500元(含)以上，現折300元(=8.5%優惠)"
+      },
+      {
+        "id": "8e02ea47ef0294e554e18302",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 495,
+        "end": 519,
+        "quote": "單筆金額達10,000元(含)以上，現折500元"
+      },
+      {
+        "id": "7ad714e822e79e52d2bfd1cb",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 520,
+        "end": 544,
+        "quote": "單筆金額達25,000元(含)以上，現折800元"
+      },
+      {
+        "id": "af0fc9a776995e6771695657",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 613,
+        "end": 692,
+        "quote": "於AsiaYo亞揪遊APP預訂高鐵假期，刷台新信用卡/簽帳金融卡，並輸入優惠碼TSTHSR26，單筆金額達2,999元(含)以上，現折300元(=10%優惠)"
+      },
+      {
+        "id": "999012869d36b548077cf56f",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 708,
+        "end": 728,
+        "quote": "Richart卡假日刷，再享最高2%回饋"
+      },
+      {
+        "id": "39dcc74641708be52bd5db53",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 756,
+        "end": 812,
+        "quote": "AsiaYo APP全站刷Richart卡，切換「假日刷」國內節假日，再享最高2%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "86f54222d3b716f871167033",
+        "field": "offer_condition",
+        "document_hash": "2f541382431542ba9c0f99c382eaecf32d9be1c269145e5e6cf77ef35a7e7d79",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226114651368",
+        "start": 1058,
+        "end": 1116,
+        "quote": "優惠碼適用於AsiaYo亞揪遊所有商品，僅限於AsiaYo APP使用，使用期限以AsiaYo亞揪遊官網公告內容為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ef8055a76e729e4ff5fbe618"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f2f01ec4549cdba511a0a465"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "a56b8c82ba36b6c874dba1dd"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "16a9b9de7f8c0a8aab39167d"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "68e9d69166905abce61a2c33"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8e02ea47ef0294e554e18302"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7ad714e822e79e52d2bfd1cb"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "af0fc9a776995e6771695657"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "999012869d36b548077cf56f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "39dcc74641708be52bd5db53"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "86f54222d3b716f871167033"
+      }
     ]
   },
   "source_links": [

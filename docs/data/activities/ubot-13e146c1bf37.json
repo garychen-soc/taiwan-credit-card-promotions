@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-13e146c1bf37",
   "bank_id": "ubot",
   "title": "租車刷聯邦卡尊享優惠",
@@ -166,12 +166,104 @@
         "start": 2415,
         "end": 2464,
         "quote": "本優惠農曆春節期間(自115年2月13日至115年2月22日止)不適用，且不得與其他優惠合併使用。"
+      },
+      {
+        "id": "4aa8b02ecf9224bc8377aeb6",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 85,
+        "end": 100,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "d3dad72cd8b5cb14b6d20bc2",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 114,
+        "end": 124,
+        "quote": "持聯邦銀行信用卡刷卡"
+      },
+      {
+        "id": "d190ab638a739df867402b7a",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 195,
+        "end": 277,
+        "quote": "(1)聯邦卡友以有效聯邦銀行信用卡支付租金者適用本優惠；出車時若無持有有效聯邦銀行信用卡，恕無法享有該優惠，須補與承租車輛租金定價之差額，聯邦租車保留出車與否之權利"
+      },
+      {
+        "id": "52e2a1185470fd81c1dc3837",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 498,
+        "end": 515,
+        "quote": "優惠二【全車系】平日6折 假日7折"
+      },
+      {
+        "id": "eee021539ce851b6bad6cb57",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 1030,
+        "end": 1056,
+        "quote": "本活動僅限聯邦信用卡持卡人(包含正、附卡持卡人)適用"
+      },
+      {
+        "id": "d783e5c0730740dd60896c28",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 1754,
+        "end": 1805,
+        "quote": "除Avis Prestige 車款承租人須年滿 25 歲，且限用承租人本人白金卡 (含) 以上之信用卡"
       }
     ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4aa8b02ecf9224bc8377aeb6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d3dad72cd8b5cb14b6d20bc2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d190ab638a739df867402b7a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "52e2a1185470fd81c1dc3837"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "eee021539ce851b6bad6cb57"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d783e5c0730740dd60896c28"
+      }
     ]
   },
   "source_links": [],

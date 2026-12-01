@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-26ce94abf5f3",
   "bank_id": "taishin",
   "title": "APP限定！札幌美食之旅 享最高30%現金回饋",
@@ -47,7 +47,22 @@
       "evidence_id": "a8ecaa78ec52fcb0744cefbd"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 30.0,
+        "conditions": "【APP限定！札幌美食之旅 享最高30%現金回饋】",
+        "unit": "percent",
+        "evidence_id": "61fb3ae7b950da9e6b4370ec"
+      },
+      {
+        "kind": "percent",
+        "value": 30.0,
+        "conditions": "透過「MyJapan+ by JCB」APP於指定期間完成事前登錄，並於指定消費期間內於札幌指定商店刷JCB卡消費，享最高5,000日圓事後現金回饋 (最高30%回饋)",
+        "unit": "percent",
+        "evidence_id": "6da90fdcd38b8dc6772b522d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-15",
@@ -64,10 +79,42 @@
         "start": 26,
         "end": 46,
         "quote": "活動期間：2026/9/15-12/31"
+      },
+      {
+        "id": "61fb3ae7b950da9e6b4370ec",
+        "field": "offer_condition",
+        "document_hash": "35b22b3afd973b81fd54aaeffb6964c90b2f5537f80d65d3170755e294d9c7f8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 0,
+        "end": 25,
+        "quote": "【APP限定！札幌美食之旅 享最高30%現金回饋】"
+      },
+      {
+        "id": "6da90fdcd38b8dc6772b522d",
+        "field": "offer_condition",
+        "document_hash": "35b22b3afd973b81fd54aaeffb6964c90b2f5537f80d65d3170755e294d9c7f8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 47,
+        "end": 131,
+        "quote": "透過「MyJapan+ by JCB」APP於指定期間完成事前登錄，並於指定消費期間內於札幌指定商店刷JCB卡消費，享最高5,000日圓事後現金回饋 (最高30%回饋)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "61fb3ae7b950da9e6b4370ec"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6da90fdcd38b8dc6772b522d"
+      }
     ]
   },
   "source_links": [

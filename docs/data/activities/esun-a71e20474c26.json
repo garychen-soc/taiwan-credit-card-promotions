@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-a71e20474c26",
   "bank_id": "esun",
   "title": "好好生活",
@@ -44,7 +44,15 @@
       "evidence_id": "c40ce0ff8bb064e67608f932"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.5,
+        "conditions": "※ 分期消費同享百大指定消費加碼最高3.5%回饋",
+        "unit": "percent",
+        "evidence_id": "3228513128884c8ae1468823"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -61,10 +69,27 @@
         "start": 1234,
         "end": 1258,
         "quote": "活動期間：2026/7/1~2026/12/31"
+      },
+      {
+        "id": "3228513128884c8ae1468823",
+        "field": "offer_condition",
+        "document_hash": "4a350444cdfb41e168d339eaa29c938a9562f1f973337d11f1ed366309a1e295",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5012",
+        "start": 1382,
+        "end": 1406,
+        "quote": "※ 分期消費同享百大指定消費加碼最高3.5%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3228513128884c8ae1468823"
+      }
     ]
   },
   "source_links": [

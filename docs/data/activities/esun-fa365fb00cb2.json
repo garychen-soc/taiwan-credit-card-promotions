@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-fa365fb00cb2",
   "bank_id": "esun",
   "title": "五福旅遊",
@@ -110,9 +110,26 @@
         "start": 25,
         "end": 35,
         "quote": "適用卡別：玉山全卡友"
+      },
+      {
+        "id": "476f1ef9976f3fa714cc8328",
+        "field": "offer_condition",
+        "document_hash": "e511d7866ebaa37d42e0a02c9a259d8b698e34673a006284600c148cbf840f00",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3119",
+        "start": 25,
+        "end": 35,
+        "quote": "適用卡別：玉山全卡友"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "476f1ef9976f3fa714cc8328"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

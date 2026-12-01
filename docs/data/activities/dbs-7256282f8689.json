@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "dbs-7256282f8689",
   "bank_id": "dbs",
   "title": "網購星精彩 分期0%利率",
@@ -44,7 +44,43 @@
       "evidence_id": "b5e0b05f646cecda8207230b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "單筆分期滿NT$5,000\n享刷卡金NT$300",
+        "unit": "TWD",
+        "evidence_id": "9ee2db052d1ebdd6f5ebd06b"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆分期滿NT$15,000\n享刷卡金NT$1,000",
+        "unit": "TWD",
+        "evidence_id": "08492df374e818c96e288bd0"
+      },
+      {
+        "kind": "amount",
+        "value": 2500,
+        "conditions": "單筆分期滿NT$32,000\n享刷卡金NT$2,500",
+        "unit": "TWD",
+        "evidence_id": "3079d3bfb12cc44ff7ef2328"
+      },
+      {
+        "kind": "amount",
+        "value": 4500,
+        "conditions": "單筆分期滿NT$50,000\n享刷卡金NT$4,500",
+        "unit": "TWD",
+        "evidence_id": "6a9b681e24f9a8476237e560"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆分期滿NT$10,000且分6期（含）以上\n享刷卡金NT$1,000",
+        "unit": "TWD",
+        "evidence_id": "b1529689ac9093fde3ba60a8"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -104,10 +140,197 @@
         "start": 2517,
         "end": 2622,
         "quote": "相關活動辦法、未盡事宜或變更，依本行網站或特約商店公告為準。持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，本行得取消其參加資格，並對於任何破壞本活動之行為保留相關權利。"
+      },
+      {
+        "id": "b12a85cf02b9b2884732c067",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 375,
+        "end": 407,
+        "quote": "於指定電商及指定金流合作品牌網站刷星展信用卡分期達消費指定門檻，"
+      },
+      {
+        "id": "9ee2db052d1ebdd6f5ebd06b",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 443,
+        "end": 467,
+        "quote": "單筆分期滿NT$5,000\n享刷卡金NT$300"
+      },
+      {
+        "id": "08492df374e818c96e288bd0",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 479,
+        "end": 506,
+        "quote": "單筆分期滿NT$15,000\n享刷卡金NT$1,000"
+      },
+      {
+        "id": "3079d3bfb12cc44ff7ef2328",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 518,
+        "end": 545,
+        "quote": "單筆分期滿NT$32,000\n享刷卡金NT$2,500"
+      },
+      {
+        "id": "6a9b681e24f9a8476237e560",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 557,
+        "end": 584,
+        "quote": "單筆分期滿NT$50,000\n享刷卡金NT$4,500"
+      },
+      {
+        "id": "b1529689ac9093fde3ba60a8",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 840,
+        "end": 876,
+        "quote": "單筆分期滿NT$10,000且分6期（含）以上\n享刷卡金NT$1,000"
+      },
+      {
+        "id": "7b73deb57822512dfe096914",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 910,
+        "end": 926,
+        "quote": "博客來會員單筆滿NT$2,000"
+      },
+      {
+        "id": "b269b99169e7f371256c6ade",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 1189,
+        "end": 1238,
+        "quote": "於指定電商及指定金流合作品牌網站刷星展信用卡分期達指定門檻並於指定期間內完成登錄，即可享刷卡金回饋"
+      },
+      {
+        "id": "d58c4a72f57aa24941849e7f",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 1288,
+        "end": 1340,
+        "quote": "本活動限星展銀行（台灣）發行之星展信用卡正卡持卡人參加，星展信用卡持卡人，其正卡名下附卡交易金額亦可計入"
+      },
+      {
+        "id": "c815b7a40a69f045bb7c0095",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 1557,
+        "end": 1592,
+        "quote": "星展銀行將於當月活動結束後次次月底前將刷卡金回饋至正卡持卡人信用卡帳戶"
+      },
+      {
+        "id": "fea8da7ec4108a89b1f36af5",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 1593,
+        "end": 1626,
+        "quote": "回饋之刷卡金僅限抵扣信用卡一般消費帳款，恕不得要求折現或轉讓予他人"
+      },
+      {
+        "id": "e61ec6e9a317ed390d84345f",
+        "field": "offer_condition",
+        "document_hash": "4731d8838963e6459665619bcd2c4b9683ff0e07f5e70cc248a2744102873076",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_11.html",
+        "start": 1962,
+        "end": 2006,
+        "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行得取消其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b12a85cf02b9b2884732c067"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "9ee2db052d1ebdd6f5ebd06b"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "08492df374e818c96e288bd0"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "3079d3bfb12cc44ff7ef2328"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "6a9b681e24f9a8476237e560"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "b1529689ac9093fde3ba60a8"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7b73deb57822512dfe096914"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b269b99169e7f371256c6ade"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d58c4a72f57aa24941849e7f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c815b7a40a69f045bb7c0095"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fea8da7ec4108a89b1f36af5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e61ec6e9a317ed390d84345f"
+      }
     ]
   },
   "source_links": [],

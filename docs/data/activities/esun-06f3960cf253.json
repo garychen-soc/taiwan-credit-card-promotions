@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-06f3960cf253",
   "bank_id": "esun",
   "title": "台北六福萬怡酒店",
@@ -147,10 +147,72 @@
         "start": 2080,
         "end": 2113,
         "quote": "敘日全日餐廳：本優惠不適用於早餐餐期、年齡五歲以下不列入人數計算。"
+      },
+      {
+        "id": "a5cc750d958288d4dfdf81e8",
+        "field": "offer_condition",
+        "document_hash": "79224bc26d48bd318a58f9f5000af6b710d98fdf31142478e7e238e4358dafe0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3255",
+        "start": 1284,
+        "end": 1288,
+        "quote": "適用卡別"
+      },
+      {
+        "id": "0f94c1599076b0f588f76a71",
+        "field": "offer_condition",
+        "document_hash": "79224bc26d48bd318a58f9f5000af6b710d98fdf31142478e7e238e4358dafe0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3255",
+        "start": 1314,
+        "end": 1319,
+        "quote": "享9折優惠"
+      },
+      {
+        "id": "355c8d02235966ad962ce65e",
+        "field": "offer_condition",
+        "document_hash": "79224bc26d48bd318a58f9f5000af6b710d98fdf31142478e7e238e4358dafe0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3255",
+        "start": 1611,
+        "end": 1737,
+        "quote": "請於結帳前主動告知使用玉山卡 (玉山信用卡或簽帳金融卡) 優惠，結帳時需以實體玉山卡刷卡支付，本優惠不適用透過綁定其他型態支付工具之消費 (如：Apple Pay、Google Pay、Samsung Pay、LINE Pay、街口支付、台灣Pay等)"
+      },
+      {
+        "id": "8f236c95629144e7e610cb8b",
+        "field": "offer_condition",
+        "document_hash": "79224bc26d48bd318a58f9f5000af6b710d98fdf31142478e7e238e4358dafe0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3255",
+        "start": 1850,
+        "end": 1943,
+        "quote": "本優惠專案限指定卡別持卡人本人刷實體信用卡使用，自助餐以人數計，以單點型態為主之餐廳，每人至少點一道餐點，每卡每日限使用1次優惠，恕不得與其他優惠同時併用，且不得要求折抵現金、退款或轉讓"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a5cc750d958288d4dfdf81e8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0f94c1599076b0f588f76a71"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "355c8d02235966ad962ce65e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8f236c95629144e7e610cb8b"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-13c5cced87cf",
   "bank_id": "taipei_fubon",
   "title": "貳虎消費刷悍勇 滿額贈雞排",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "767082ce331470f43d8e78b9"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -59,6 +59,15 @@
     ],
     "evidence": [
       {
+        "id": "767082ce331470f43d8e78b9",
+        "field": "spend_period",
+        "document_hash": "3b98d90d96e19083f5fc045f18511c5fe28e71bb9c6771ea15868ae5d8f36013",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000181",
+        "start": 95,
+        "end": 116,
+        "quote": "2026/10/01~2026/12/31"
+      },
+      {
         "id": "388d280fcfb519e54ad55275",
         "field": "eligibility",
         "document_hash": "3b98d90d96e19083f5fc045f18511c5fe28e71bb9c6771ea15868ae5d8f36013",
@@ -66,10 +75,58 @@
         "start": 239,
         "end": 287,
         "quote": "2. 此優惠限於貳虎門市現場消費使用，不適用於外送平台、電話預訂、行動預訂及其他第三方訂餐服務。"
+      },
+      {
+        "id": "f52357a8ea4a129aa4d68ebe",
+        "field": "offer_condition",
+        "document_hash": "3b98d90d96e19083f5fc045f18511c5fe28e71bb9c6771ea15868ae5d8f36013",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000181",
+        "start": 117,
+        "end": 177,
+        "quote": "於貳虎門市單筆消費滿100元(含)以上，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)付款，即可獲贈【虎標燕麥去骨雞排】乙份"
+      },
+      {
+        "id": "0dd9fabfd359e08f4c90b88e",
+        "field": "offer_condition",
+        "document_hash": "3b98d90d96e19083f5fc045f18511c5fe28e71bb9c6771ea15868ae5d8f36013",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000181",
+        "start": 239,
+        "end": 286,
+        "quote": "2. 此優惠限於貳虎門市現場消費使用，不適用於外送平台、電話預訂、行動預訂及其他第三方訂餐服務"
+      },
+      {
+        "id": "0613d59f8720c2daa5d42e14",
+        "field": "offer_condition",
+        "document_hash": "3b98d90d96e19083f5fc045f18511c5fe28e71bb9c6771ea15868ae5d8f36013",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000181",
+        "start": 288,
+        "end": 375,
+        "quote": "3. 活動期間內，悍將勇士聯名卡卡友消費滿100元（含）以上，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)結帳、即可獲贈【虎標燕麥去骨雞排】乙份（品項恕不指定、更換或折抵現金）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "f52357a8ea4a129aa4d68ebe"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "0dd9fabfd359e08f4c90b88e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0613d59f8720c2daa5d42e14"
+      }
     ]
   },
   "source_links": [],

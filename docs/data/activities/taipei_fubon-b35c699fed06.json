@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-b35c699fed06",
   "bank_id": "taipei_fubon",
   "title": "好市多線上購物限時滿額現折",
@@ -43,7 +43,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "刷「富邦Costco聯名卡」再享線上購物 3% 回饋無上限！",
+        "unit": "percent",
+        "evidence_id": "7c3308c84ce6b174e177e68d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -51,9 +59,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "7c3308c84ce6b174e177e68d",
+        "field": "offer_condition",
+        "document_hash": "b3f846350efffbbbd8cba6ba542233ffd0ad58bdf6e23c5f5eff5b9a46578f73",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000023",
+        "start": 180,
+        "end": 210,
+        "quote": "刷「富邦Costco聯名卡」再享線上購物 3% 回饋無上限！"
+      },
+      {
+        "id": "61e8fec9256c55929269763c",
+        "field": "offer_condition",
+        "document_hash": "b3f846350efffbbbd8cba6ba542233ffd0ad58bdf6e23c5f5eff5b9a46578f73",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000023",
+        "start": 352,
+        "end": 409,
+        "quote": "📢更多活動詳情可至Costco官網查詢：https://www.costco.com.tw/cybermonday"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "7c3308c84ce6b174e177e68d"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "61e8fec9256c55929269763c"
+      }
     ]
   },
   "source_links": [],

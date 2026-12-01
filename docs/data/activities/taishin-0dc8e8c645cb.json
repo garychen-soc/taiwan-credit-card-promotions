@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-0dc8e8c645cb",
   "bank_id": "taishin",
   "title": "台新Richart卡，享最高3.3%回饋",
@@ -50,7 +50,15 @@
       "evidence_id": "bb5e53a5101f5bf291118cb8"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "台新Richart卡，享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "873bbc14131e98d90c1335b6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -96,10 +104,42 @@
         "start": 306,
         "end": 342,
         "quote": "除特殊註明，行動支付等非直接使用實體台新信用卡之交易恕不適用滿額禮活動。"
+      },
+      {
+        "id": "873bbc14131e98d90c1335b6",
+        "field": "offer_condition",
+        "document_hash": "7e721345bc6cd9dddb3dca56d5f724ed934a065b50484db923c632abbdf66c4f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223104553647",
+        "start": 0,
+        "end": 20,
+        "quote": "台新Richart卡，享最高3.3%回饋"
+      },
+      {
+        "id": "866270b08677cbce032d1627",
+        "field": "offer_condition",
+        "document_hash": "7e721345bc6cd9dddb3dca56d5f724ed934a065b50484db923c632abbdf66c4f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223104553647",
+        "start": 51,
+        "end": 156,
+        "quote": "活動內容：台新Richart卡於FunNow，以使用新臺幣消費，並切換「好饗刷」方案，享最高3.3%台新Point(信用卡)回饋；如以外幣消費，並切換「玩旅刷」方案，享最高3.3%台新Point(信用卡)回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "873bbc14131e98d90c1335b6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "866270b08677cbce032d1627"
+      }
     ]
   },
   "source_links": [

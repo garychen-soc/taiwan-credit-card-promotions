@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-22058a73a802",
   "bank_id": "first",
   "title": "GREEN & SAFE真食物專賣店",
@@ -93,10 +93,28 @@
         "start": 158,
         "end": 255,
         "quote": "活動內容：活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費金額滿新臺幣(以下同)1,500元(含)以上，即享現折300元優惠(單筆不得拆單、不累折)"
+      },
+      {
+        "id": "b2e1d6353cd20d87e627d623",
+        "field": "offer_condition",
+        "document_hash": "d6f037b253bab70fed23de114428af9bd03ece907ac5da2351d965d905a6ff8a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714261805",
+        "start": 256,
+        "end": 294,
+        "quote": "本活動回饋總金額上限55萬元，如達該總額上限即終止回饋，並公告於臺灣銀行官網"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "b2e1d6353cd20d87e627d623"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-490e97105406",
   "bank_id": "esun",
   "title": "「玉山銀⾏｜RO仙境傳説口袋戰記」",
@@ -44,7 +44,15 @@
       "evidence_id": "de853f457593520f191c51cc"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+        "unit": "percent",
+        "evidence_id": "db8d155e7608bf4b370e3fe2"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -61,10 +69,42 @@
         "start": 1305,
         "end": 1330,
         "quote": "活動期間：2026/12/1~2026/12/31"
+      },
+      {
+        "id": "db8d155e7608bf4b370e3fe2",
+        "field": "offer_condition",
+        "document_hash": "cb26cc4ddfc6769b07f06512060d5ab0f46752f3a4cd3237ff0f7bf10867186e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+        "start": 1383,
+        "end": 1404,
+        "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋"
+      },
+      {
+        "id": "0e9ef41cde1661f18237cee1",
+        "field": "offer_condition",
+        "document_hash": "cb26cc4ddfc6769b07f06512060d5ab0f46752f3a4cd3237ff0f7bf10867186e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+        "start": 1410,
+        "end": 1422,
+        "quote": "繳學費 就愛刷玉山信用卡"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "db8d155e7608bf4b370e3fe2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0e9ef41cde1661f18237cee1"
+      }
     ]
   },
   "source_links": [

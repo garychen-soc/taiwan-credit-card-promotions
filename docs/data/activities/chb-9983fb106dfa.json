@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-9983fb106dfa",
   "bank_id": "chb",
   "title": "【交通/加油】刷彰銀悠遊卡&一卡通聯名卡，台亞加油享優惠",
@@ -54,7 +54,22 @@
       "evidence_id": "4f0d798a6988366928533e0f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.5,
+        "conditions": "3.累OPENPOINT點數優惠:人工/自助加油汽油滿1公升(含)以上， 享 OPENPOINT點數回饋2.5%",
+        "unit": "percent",
+        "evidence_id": "c53a674aa0b1bcfa04f2c180"
+      },
+      {
+        "kind": "percent",
+        "value": 2.5,
+        "conditions": "持彰銀指定卡別，於台亞加油站天天累OPENPOINT點數優惠回饋方式:汽油滿1公升(含)以上並使用指定卡別，付款時須出示OPENPOINT APP會員條碼，享OPENPOINT點數回饋2.5%；累OPENPOINT點數或加油降價或累台塑石油APP F幣點數優惠僅能3擇1，恕無法合併使用",
+        "unit": "percent",
+        "evidence_id": "a9ee55286719ce73e584558e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -128,10 +143,118 @@
         "start": 832,
         "end": 1053,
         "quote": "本活動僅限結帳時選擇以信用卡或行動支付(台灣Pay感應支付、Google Pay(註))結帳付款，如使用其他電子支付(包含LINE Pay、街口支付等進行交易)不適用，致交易之代碼與本行所指定之代碼不符或無法辨識，本活動恕不提供優惠。行動支付APP內顯示之自助加油交易記錄為預授權金額，實際應付款項依簽單或本行結帳帳單為主。註: Google Pay指的是經過「代碼化」之卡號交易，而非由Google Chrome自動帶入實體卡號之付款交易。"
+      },
+      {
+        "id": "7928818d90fbb16eca2b1a42",
+        "field": "offer_condition",
+        "document_hash": "03d73cea39bad6893464587dc1b9dd8622ecdf8c383bb02ab2d5cb75f92c4e0c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3593",
+        "start": 0,
+        "end": 28,
+        "quote": "【交通/加油】刷彰銀悠遊卡&一卡通聯名卡，台亞加油享優惠"
+      },
+      {
+        "id": "3120e51f7e676238e9a8f4c0",
+        "field": "offer_condition",
+        "document_hash": "03d73cea39bad6893464587dc1b9dd8622ecdf8c383bb02ab2d5cb75f92c4e0c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3593",
+        "start": 54,
+        "end": 99,
+        "quote": "適用卡別：\nVISA悠遊御璽卡、VISA一卡通御璽卡、JCB悠遊晶緻卡、JCB一卡通晶緻卡"
+      },
+      {
+        "id": "c53a674aa0b1bcfa04f2c180",
+        "field": "offer_condition",
+        "document_hash": "03d73cea39bad6893464587dc1b9dd8622ecdf8c383bb02ab2d5cb75f92c4e0c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3593",
+        "start": 210,
+        "end": 266,
+        "quote": "3.累OPENPOINT點數優惠:人工/自助加油汽油滿1公升(含)以上， 享 OPENPOINT點數回饋2.5%"
+      },
+      {
+        "id": "a17a9f2628aef66b28443ad5",
+        "field": "offer_condition",
+        "document_hash": "03d73cea39bad6893464587dc1b9dd8622ecdf8c383bb02ab2d5cb75f92c4e0c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3593",
+        "start": 324,
+        "end": 350,
+        "quote": "活動期間限以彰銀指定卡別參加，正、附卡皆享有同等優惠"
+      },
+      {
+        "id": "a9ee55286719ce73e584558e",
+        "field": "offer_condition",
+        "document_hash": "03d73cea39bad6893464587dc1b9dd8622ecdf8c383bb02ab2d5cb75f92c4e0c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3593",
+        "start": 634,
+        "end": 777,
+        "quote": "持彰銀指定卡別，於台亞加油站天天累OPENPOINT點數優惠回饋方式:汽油滿1公升(含)以上並使用指定卡別，付款時須出示OPENPOINT APP會員條碼，享OPENPOINT點數回饋2.5%；累OPENPOINT點數或加油降價或累台塑石油APP F幣點數優惠僅能3擇1，恕無法合併使用"
+      },
+      {
+        "id": "b09fbbbbafa2cd98df12f9ea",
+        "field": "offer_condition",
+        "document_hash": "03d73cea39bad6893464587dc1b9dd8622ecdf8c383bb02ab2d5cb75f92c4e0c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3593",
+        "start": 832,
+        "end": 948,
+        "quote": "本活動僅限結帳時選擇以信用卡或行動支付(台灣Pay感應支付、Google Pay(註))結帳付款，如使用其他電子支付(包含LINE Pay、街口支付等進行交易)不適用，致交易之代碼與本行所指定之代碼不符或無法辨識，本活動恕不提供優惠"
+      },
+      {
+        "id": "189724a9707414f1eb6a4cff",
+        "field": "offer_condition",
+        "document_hash": "03d73cea39bad6893464587dc1b9dd8622ecdf8c383bb02ab2d5cb75f92c4e0c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3593",
+        "start": 1295,
+        "end": 1379,
+        "quote": "持卡人未折抵完畢之回饋金，如持卡人之信用卡契約終止，不論終止原因(如卡片遭遭強制停用、卡片有效期限屆滿或持卡人主動註銷等)為何，持卡人已取得但尚未折抵之回饋金將全數失效"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7928818d90fbb16eca2b1a42"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3120e51f7e676238e9a8f4c0"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c53a674aa0b1bcfa04f2c180"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a17a9f2628aef66b28443ad5"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "a9ee55286719ce73e584558e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b09fbbbbafa2cd98df12f9ea"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "189724a9707414f1eb6a4cff"
+      }
     ]
   },
   "source_links": [

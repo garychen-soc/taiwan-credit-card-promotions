@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c52184072313",
   "bank_id": "taishin",
   "title": "北投春天酒店",
@@ -85,10 +85,42 @@
         "start": 29,
         "end": 45,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "f367b69884187fb2b9e80d2e",
+        "field": "offer_condition",
+        "document_hash": "be75d8beee8224a6a6faed6ca157f2b8f9d3290c50274ec88be17ee7afb0bf52",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 29,
+        "end": 45,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "bdbfbc77f4739eedd8e2d8e7",
+        "field": "offer_condition",
+        "document_hash": "be75d8beee8224a6a6faed6ca157f2b8f9d3290c50274ec88be17ee7afb0bf52",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 71,
+        "end": 97,
+        "quote": "客房泡湯 雙人平日7折、假日8折 (使用時間2小時)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f367b69884187fb2b9e80d2e"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bdbfbc77f4739eedd8e2d8e7"
+      }
     ]
   },
   "source_links": [

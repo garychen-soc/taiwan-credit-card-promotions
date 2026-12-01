@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f32e49254038",
   "bank_id": "taishin",
   "title": "日常採買 享最高3.3%，天天刷Richart卡！",
@@ -45,7 +45,15 @@
       "evidence_id": "42f0bd5d82b4684db493eab4"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "※若選擇其他權益方案，將依一般消費0.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "1af3d37a8addb47ad186bee0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -62,10 +70,73 @@
         "start": 231,
         "end": 257,
         "quote": "活動期間\n2026-07-01~2027-03-31"
+      },
+      {
+        "id": "58f9fb58cd29c1274e9cab03",
+        "field": "offer_condition",
+        "document_hash": "65b755cfb0968177646c98bae827d3720619828509b4b1bc8758bce0526524bd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230193747319",
+        "start": 268,
+        "end": 324,
+        "quote": "刷台新Richart卡，於以下「日常採買」通路，切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "3648ab38bd934cfb84a85239",
+        "field": "offer_condition",
+        "document_hash": "65b755cfb0968177646c98bae827d3720619828509b4b1bc8758bce0526524bd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230193747319",
+        "start": 336,
+        "end": 402,
+        "quote": "適用通路：\n超商量販｜7-11及全家(兩大超商限台新Pay)、萬家福、樂家康、大買家、唐吉訶德、LOPIA、智生活(7/8起新增)；"
+      },
+      {
+        "id": "1af3d37a8addb47ad186bee0",
+        "field": "offer_condition",
+        "document_hash": "65b755cfb0968177646c98bae827d3720619828509b4b1bc8758bce0526524bd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230193747319",
+        "start": 403,
+        "end": 428,
+        "quote": "※若選擇其他權益方案，將依一般消費0.3%回饋計算"
+      },
+      {
+        "id": "c475f3765d4889b96debe8ad",
+        "field": "offer_condition",
+        "document_hash": "65b755cfb0968177646c98bae827d3720619828509b4b1bc8758bce0526524bd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230193747319",
+        "start": 429,
+        "end": 497,
+        "quote": "※限使用實體信用卡(含線上輸入卡號)、台新Pay、Apple Pay、Google 錢包或Samsung Pay綁定消費，享加碼回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "58f9fb58cd29c1274e9cab03"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3648ab38bd934cfb84a85239"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1af3d37a8addb47ad186bee0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c475f3765d4889b96debe8ad"
+      }
     ]
   },
   "source_links": [

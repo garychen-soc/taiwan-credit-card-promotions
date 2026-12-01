@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-063fb723ff62",
   "bank_id": "taipei_fubon",
   "title": "J卡日本專屬伴手禮",
@@ -66,10 +66,58 @@
         "start": 302,
         "end": 310,
         "quote": "※虛擬J卡不適用"
+      },
+      {
+        "id": "56796774befef50ead8ae199",
+        "field": "offer_condition",
+        "document_hash": "50b96d7824b8666c17ee039fd7c7fb04f112fb587e8f6274bc58e2337e434500",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000004",
+        "start": 112,
+        "end": 148,
+        "quote": "日本旅遊刷J卡，送爆品伴手禮，日本官方正版授權娃娃等多樣好禮等您帶回家！"
+      },
+      {
+        "id": "8c1ce91b0488f10ba0d06e3a",
+        "field": "offer_condition",
+        "document_hash": "50b96d7824b8666c17ee039fd7c7fb04f112fb587e8f6274bc58e2337e434500",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000004",
+        "start": 217,
+        "end": 300,
+        "quote": "於該次日本行程中，須於兌換當日(含)前一週內累積消費滿10,000日圓(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【日本伴手禮兌換券】免費兌換日本伴手禮"
+      },
+      {
+        "id": "f129cbbe932f72189937e14c",
+        "field": "offer_condition",
+        "document_hash": "50b96d7824b8666c17ee039fd7c7fb04f112fb587e8f6274bc58e2337e434500",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000004",
+        "start": 944,
+        "end": 1007,
+        "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次日本行程中，須於兌換當日(含)前一週內累積消費滿10,000日圓(正附卡合併計算)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "56796774befef50ead8ae199"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8c1ce91b0488f10ba0d06e3a"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "f129cbbe932f72189937e14c"
+      }
     ]
   },
   "source_links": [],

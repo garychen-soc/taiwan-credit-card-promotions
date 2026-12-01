@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-3fbbbd12015a",
   "bank_id": "taishin",
   "title": "易飛旅遊刷Richart卡，折最高3千5，再享3.3%",
@@ -47,7 +47,29 @@
       "evidence_id": "3f82055aac48956afb87f256"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "搭配Richart卡「玩旅刷」，再享3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "37bbace5acf1cd785e5d92a4"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【搭配Richart卡「玩旅刷」享最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "b8bc47eb4c2a4735f8e29a69"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "易飛旅遊刷台新Richart卡，切換「玩旅刷」享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "039ce01a2285838ecc7d53c4"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -107,10 +129,117 @@
         "start": 1022,
         "end": 1067,
         "quote": "易飛旅遊折扣碼限指定行程優惠適用，部分特價商品恕不適用本優惠活動，詳情以易飛旅遊公告為準。"
+      },
+      {
+        "id": "37bbace5acf1cd785e5d92a4",
+        "field": "offer_condition",
+        "document_hash": "b5b3d04cbae58e6b2fa555b22cfd6f355260ade5507f4f75283bfb68817947ff",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+        "start": 297,
+        "end": 321,
+        "quote": "搭配Richart卡「玩旅刷」，再享3.3%回饋"
+      },
+      {
+        "id": "2b61b12578ad34d2bfecbf09",
+        "field": "offer_condition",
+        "document_hash": "b5b3d04cbae58e6b2fa555b22cfd6f355260ade5507f4f75283bfb68817947ff",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+        "start": 338,
+        "end": 363,
+        "quote": "適用卡別：台新銀行信用卡(不含簽帳金融卡及企業卡)"
+      },
+      {
+        "id": "b8bc47eb4c2a4735f8e29a69",
+        "field": "offer_condition",
+        "document_hash": "b5b3d04cbae58e6b2fa555b22cfd6f355260ade5507f4f75283bfb68817947ff",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+        "start": 659,
+        "end": 685,
+        "quote": "【搭配Richart卡「玩旅刷」享最高3.3%回饋】"
+      },
+      {
+        "id": "039ce01a2285838ecc7d53c4",
+        "field": "offer_condition",
+        "document_hash": "b5b3d04cbae58e6b2fa555b22cfd6f355260ade5507f4f75283bfb68817947ff",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+        "start": 720,
+        "end": 752,
+        "quote": "易飛旅遊刷台新Richart卡，切換「玩旅刷」享最高3.3%回饋"
+      },
+      {
+        "id": "678818da90d3cb9df31bed87",
+        "field": "offer_condition",
+        "document_hash": "b5b3d04cbae58e6b2fa555b22cfd6f355260ade5507f4f75283bfb68817947ff",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+        "start": 753,
+        "end": 804,
+        "quote": "*適用2026/7/1-2027/3/31之消費，需完成指定任務，限使用實體信用卡(含線上輸入卡號)，"
+      },
+      {
+        "id": "38a07b392af65ac763a69063",
+        "field": "offer_condition",
+        "document_hash": "b5b3d04cbae58e6b2fa555b22cfd6f355260ade5507f4f75283bfb68817947ff",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+        "start": 902,
+        "end": 937,
+        "quote": "本活動限台新信用卡持卡人參加(含正、附卡)適用，不含簽帳金融卡及企業卡"
+      },
+      {
+        "id": "b4d72f328b0564786a530d35",
+        "field": "offer_condition",
+        "document_hash": "b5b3d04cbae58e6b2fa555b22cfd6f355260ade5507f4f75283bfb68817947ff",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+        "start": 1280,
+        "end": 1321,
+        "quote": "此優惠不得與易飛旅遊其他優惠合併使用，且需以台新信用卡刷卡支付訂單全額費用方可享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "37bbace5acf1cd785e5d92a4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2b61b12578ad34d2bfecbf09"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b8bc47eb4c2a4735f8e29a69"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "039ce01a2285838ecc7d53c4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "678818da90d3cb9df31bed87"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "38a07b392af65ac763a69063"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b4d72f328b0564786a530d35"
+      }
     ]
   },
   "source_links": [

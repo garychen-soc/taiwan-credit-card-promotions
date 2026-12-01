@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-3106dbfa0648",
   "bank_id": "sinopac",
   "title": "月月超級Pay",
@@ -84,10 +84,42 @@
         "start": 128,
         "end": 186,
         "quote": "※排除卡別：DAWAY卡、永豐SPORT卡、幣倍卡、永豐八通卡、公司卡、配銷卡、承銷卡、Debit卡等不適用本活動。"
+      },
+      {
+        "id": "0004758e83eed902892c1198",
+        "field": "offer_condition",
+        "document_hash": "617618b655e775e6bf6169201487a378162f6583da703e830590f905e2a63eb7",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+        "start": 29,
+        "end": 76,
+        "quote": "活動內容：使用指定支付刷永豐信用卡，登錄後單滿7,000元(含)以上，最高享「200元刷卡金」"
+      },
+      {
+        "id": "d03db1bcec2592500a58ab89",
+        "field": "offer_condition",
+        "document_hash": "617618b655e775e6bf6169201487a378162f6583da703e830590f905e2a63eb7",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+        "start": 128,
+        "end": 185,
+        "quote": "※排除卡別：DAWAY卡、永豐SPORT卡、幣倍卡、永豐八通卡、公司卡、配銷卡、承銷卡、Debit卡等不適用本活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0004758e83eed902892c1198"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d03db1bcec2592500a58ab89"
+      }
     ]
   },
   "source_links": [

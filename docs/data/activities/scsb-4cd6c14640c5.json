@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-4cd6c14640c5",
   "bank_id": "scsb",
   "title": "KKday全站消費刷上海商銀卡，滿額最高折500!",
@@ -76,10 +76,44 @@
         "start": 556,
         "end": 719,
         "quote": "本活動優惠不適用於Xpark、香港迪士尼、東京迪士尼、環球影城、JR PASS系列、機票、團旅商品、台灣餐券/票券及部分票券商品，於結帳時輸入指定折扣碼後，若該筆交 易符合優惠資格，即可立即折抵訂單金額，以KKday商品頁顯示是否適用本折價券為準。若系統無立即折抵訂單金額，請洽 KKday 客服確認該筆交易是否符合優惠資格。"
+      },
+      {
+        "id": "65eba8e9aba84b07b1f4a05d",
+        "field": "offer_condition",
+        "document_hash": "ca0a92344505d93d3e3ca68e1fcdb3153c15b1ec8ffeb4231ebbe092ae849a7a",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5365",
+        "start": 195,
+        "end": 245,
+        "quote": "優惠一：購買Wifi/eSIM不限金額輸入折扣碼『SCSB2026Q41』享85折 (上限100元)"
+      },
+      {
+        "id": "6414abb106a98979d6a3c6ac",
+        "field": "offer_condition",
+        "document_hash": "ca0a92344505d93d3e3ca68e1fcdb3153c15b1ec8ffeb4231ebbe092ae849a7a",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5365",
+        "start": 285,
+        "end": 341,
+        "quote": "優惠三：全站購買行程/體驗滿NT$1,000以上，輸入折扣碼『SCSB2026Q43』享93折 (上限150元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "65eba8e9aba84b07b1f4a05d"
+      },
+      {
+        "fields": [
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "6414abb106a98979d6a3c6ac"
+      }
     ]
   },
   "source_links": [],

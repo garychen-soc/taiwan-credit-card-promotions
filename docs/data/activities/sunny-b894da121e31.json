@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-b894da121e31",
   "bank_id": "sunny",
   "title": "旅遊就刷陽信JCB晶緻卡 全球訂房/機票享現折優惠",
@@ -98,11 +98,45 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "cfe4309d545e301108089e68",
+        "field": "offer_condition",
+        "document_hash": "83eeb958482ad342ca6f3c4bc22a43d685e014dac94ab20fa93595fa62d13758",
+        "url": "https://www.sunnybank.com.tw/activityevent/HotelBooking/web.html",
+        "start": 261,
+        "end": 279,
+        "quote": "每筆訂單折扣金額上限為 USD 30"
+      },
+      {
+        "id": "a509650eb27a4715715c7cdc",
+        "field": "offer_condition",
+        "document_hash": "83eeb958482ad342ca6f3c4bc22a43d685e014dac94ab20fa93595fa62d13758",
+        "url": "https://www.sunnybank.com.tw/activityevent/HotelBooking/web.html",
+        "start": 1409,
+        "end": 1460,
+        "quote": "※優惠碼數量及名額有限,將依序折抵至額滿為止,若活動期間已達優惠上限,活動將提早結束並於JCB官網公告"
+      }
+    ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "cfe4309d545e301108089e68"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "a509650eb27a4715715c7cdc"
+      }
     ]
   },
   "source_links": [],

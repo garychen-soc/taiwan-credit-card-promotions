@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-5d533202eccc",
   "bank_id": "esun",
   "title": "傑仕堡有氧酒店",
@@ -76,10 +76,57 @@
         "start": 1302,
         "end": 1317,
         "quote": "※ 本活動不適用一般電話訂房。"
+      },
+      {
+        "id": "50102c46519c7759327c40ff",
+        "field": "offer_condition",
+        "document_hash": "b38485b0560fa431ee7a5e228cbf056489d85ff48ef49e5c68028bd2cc3d2ce8",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3275",
+        "start": 1274,
+        "end": 1283,
+        "quote": "入住一晚享9折優惠"
+      },
+      {
+        "id": "a4a29f15f49c4c4df3b50215",
+        "field": "offer_condition",
+        "document_hash": "b38485b0560fa431ee7a5e228cbf056489d85ff48ef49e5c68028bd2cc3d2ce8",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3275",
+        "start": 1285,
+        "end": 1300,
+        "quote": "同房型連續入住兩晚享85折優惠"
+      },
+      {
+        "id": "0d93dd4524b03ed6274f18a0",
+        "field": "offer_condition",
+        "document_hash": "b38485b0560fa431ee7a5e228cbf056489d85ff48ef49e5c68028bd2cc3d2ce8",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3275",
+        "start": 1440,
+        "end": 1494,
+        "quote": "本活動需刷同一張玉山信用卡或簽帳金融卡支付全額款項，不得與其他優惠活動同時合併使用，亦不得要求折抵現金或退款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "50102c46519c7759327c40ff"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "a4a29f15f49c4c4df3b50215"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0d93dd4524b03ed6274f18a0"
+      }
     ]
   },
   "source_links": [

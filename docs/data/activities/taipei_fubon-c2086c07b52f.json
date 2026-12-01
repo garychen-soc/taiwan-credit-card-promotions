@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-c2086c07b52f",
   "bank_id": "taipei_fubon",
   "title": "日本大賀藥局享15%優惠",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2027-12-31",
+      "verification": "supported",
+      "evidence_id": "a9b168243c86b34af38562c0"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2027-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -64,6 +64,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "a9b168243c86b34af38562c0",
+        "field": "spend_period",
+        "document_hash": "d75799c0c0e9614c7220a3149b4a1d2a74fb42f840ce7d3692829e3c8aa2c2a0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000133",
+        "start": 97,
+        "end": 118,
+        "quote": "2026/01/01~2027/12/31"
+      },
       {
         "id": "dffc9a2b97a9a7ca1488eeaf",
         "field": "eligibility",
@@ -85,7 +94,8 @@
     ],
     "issues": [
       "offer_conditions_unconfirmed"
-    ]
+    ],
+    "condition_clauses": []
   },
   "source_links": [],
   "source_headings": [

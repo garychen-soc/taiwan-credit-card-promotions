@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-9d987ad98723",
   "bank_id": "taishin",
   "title": "屈臣氏最高回饋3.3%，天天刷Richart卡",
@@ -48,7 +48,15 @@
       "evidence_id": "504e225636f292e23b7c6a86"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【屈臣氏最高回饋3.3%，天天刷Richart卡】",
+        "unit": "percent",
+        "evidence_id": "17c45454690c269ecf6cfcaf"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -80,10 +88,43 @@
         "start": 58,
         "end": 157,
         "quote": "➡️活動內容：台新Richart卡於屈臣氏消費(含實體門市(百貨商場門市不適用)+網路商店/APP)消費，並切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋！詳台新Richart卡網頁"
+      },
+      {
+        "id": "17c45454690c269ecf6cfcaf",
+        "field": "offer_condition",
+        "document_hash": "b2a4812bd5f90daf19ecdfd7d22bbc788aa2ac1cfb67fc8efe3e92fe50964961",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251201151211372",
+        "start": 0,
+        "end": 25,
+        "quote": "【屈臣氏最高回饋3.3%，天天刷Richart卡】"
+      },
+      {
+        "id": "91e1078d2f2829fa17d49e09",
+        "field": "offer_condition",
+        "document_hash": "b2a4812bd5f90daf19ecdfd7d22bbc788aa2ac1cfb67fc8efe3e92fe50964961",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251201151211372",
+        "start": 58,
+        "end": 157,
+        "quote": "➡️活動內容：台新Richart卡於屈臣氏消費(含實體門市(百貨商場門市不適用)+網路商店/APP)消費，並切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋！詳台新Richart卡網頁"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "17c45454690c269ecf6cfcaf"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "91e1078d2f2829fa17d49e09"
+      }
     ]
   },
   "source_links": [

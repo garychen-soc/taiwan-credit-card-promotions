@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-0e0d1746df51",
   "bank_id": "ubot",
   "title": "iPASS MONEY",
@@ -44,7 +44,15 @@
       "evidence_id": "afad4dbd1f3603c3d88e8512"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "(每人每月回饋上限50點，每月總回饋上限25萬點)",
+        "unit": "points",
+        "evidence_id": "ea84c86711736ac30c40800e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -85,10 +93,254 @@
         "start": 151,
         "end": 176,
         "quote": "(每人每月回饋上限50點，每月總回饋上限25萬點)"
+      },
+      {
+        "id": "2b36c56e24d11f049d20fd8f",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 40,
+        "end": 55,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "ad5e41c45e71e2118bc54906",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 105,
+        "end": 128,
+        "quote": "iPASS MONEY APP 綁定聯邦信用卡"
+      },
+      {
+        "id": "9c8fbf055a69bb3f789a243b",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 129,
+        "end": 150,
+        "quote": "單筆消費滿200元\n享10%一卡通綠點回饋"
+      },
+      {
+        "id": "ea84c86711736ac30c40800e",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 151,
+        "end": 176,
+        "quote": "(每人每月回饋上限50點，每月總回饋上限25萬點)"
+      },
+      {
+        "id": "474dfcba98024c10bbbd0678",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 202,
+        "end": 273,
+        "quote": "APP綁定聯邦卡付款，並以聯邦信用卡正卡持人為參加活動之名義人，不含Visa金融卡、商務卡(個人商務卡之交易仍得參加本活動)、採購卡所為之交易"
+      },
+      {
+        "id": "6aba861b2241ee7459fe3a58",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 358,
+        "end": 426,
+        "quote": "APP綁定聯邦信用卡消費金額乘以10%計算後四捨五入至小數點第一位入點，每人每月限回饋50點一卡通綠點，每月總回饋上限25萬點，贈完即止"
+      },
+      {
+        "id": "17cfaf6274622fd6a609d6b6",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 456,
+        "end": 555,
+        "quote": "APP首頁中的「一卡通綠點」專區中完成「同意加入綠點」，至遲須於綁定聯邦信用卡消費當月底前同意加入一卡通綠點回饋計畫，若未同意加入一卡通綠點回饋計畫恕不符合回饋資格，將無法獲得回饋點數，點數亦不補發"
+      },
+      {
+        "id": "93d03f9639bcf6c68c3cb5fe",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 607,
+        "end": 660,
+        "quote": "本活動所贈送之一卡通綠點由一卡通公司提供，詳細使用方式、範圍、限制及額滿公告請依一卡通官網與APP公告為準"
+      },
+      {
+        "id": "4d1ece2697c835f37b8690c6",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 707,
+        "end": 720,
+        "quote": "➌ 點擊【立即綁定信用卡】"
+      },
+      {
+        "id": "83b2fa22c390a6f28c730bf4",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 760,
+        "end": 804,
+        "quote": "商店結帳櫃檯有擺放TWQR立牌的主掃交易商店(除立牌上註明“限綁定金融卡/帳戶使用”外)"
+      },
+      {
+        "id": "14dba1e112efb13d31760e4b",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 1232,
+        "end": 1275,
+        "quote": "本活動所贈送之一卡通綠點由一卡通公司提供，詳細使用方式、範圍及限制依一卡通官網公告為準"
+      },
+      {
+        "id": "6e7e3ba314799bda77606680",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 1658,
+        "end": 1708,
+        "quote": "APP綁定聯邦信用卡付款共累積消費1,510元，則A用戶可於115/8/30獲得一卡通綠點50點回饋"
+      },
+      {
+        "id": "e9873165666d7830deb43f6c",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 1735,
+        "end": 1809,
+        "quote": "APP綁定聯邦信用卡付款，且共累積消費584元，並於115/8/15同意加入一卡通綠點回饋計畫，則B用戶可於115/9/30獲得一卡通綠點50點回饋"
+      },
+      {
+        "id": "b870a865f74287247824ce6c",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 1837,
+        "end": 2027,
+        "quote": "APP綁定聯邦信用卡付款，並於115/9/25至「一卡通綠點」專區中完成「同意一卡通綠點相關條款」，該用戶於115/7/20消費666元，因當時未於消費當月同意加入一卡通綠點回饋計劃，故無法獲得115/7之一卡通綠點回饋，另該用戶115/9/1-9/30期間累積消費368元，因已於消費當月同意加入一卡通綠點，故可於115/10/30獲得12月消費所獲得的一卡通綠點36.8點回饋"
+      },
+      {
+        "id": "c2e89728c56ce8523a018a52",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 2032,
+        "end": 2115,
+        "quote": "活動回饋前，必須維持 iPASS MONEY 帳戶為正常使用且聯邦信用卡未解除綁定之狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格"
+      },
+      {
+        "id": "137c5a350bde209e335b62d0",
+        "field": "offer_condition",
+        "document_hash": "1cb148eddf320a1d6cc456d9ac8487c0ff08fb8d2314a549adf3607c043902ca",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+        "start": 2636,
+        "end": 2766,
+        "quote": "凡於活動期間及回饋前後，信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，如已回饋者，將於次期帳單扣回等值金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2b36c56e24d11f049d20fd8f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ad5e41c45e71e2118bc54906"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "9c8fbf055a69bb3f789a243b"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "ea84c86711736ac30c40800e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "474dfcba98024c10bbbd0678"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "6aba861b2241ee7459fe3a58"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "17cfaf6274622fd6a609d6b6"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "93d03f9639bcf6c68c3cb5fe"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4d1ece2697c835f37b8690c6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "83b2fa22c390a6f28c730bf4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "14dba1e112efb13d31760e4b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6e7e3ba314799bda77606680"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e9873165666d7830deb43f6c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b870a865f74287247824ce6c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c2e89728c56ce8523a018a52"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "137c5a350bde209e335b62d0"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-a15577510268",
   "bank_id": "esun",
   "title": "momo購物12月網購活動｜活動二 雙12購物節，最高享4,355元回饋",
@@ -39,18 +39,26 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-15",
+      "verification": "supported",
+      "evidence_id": "a27fda71917523323a9e6aa5"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 2400,
+        "conditions": "※ 限量登錄1,500名，限正卡人登錄，正、附卡消費合併計算，每歸戶擇優回饋1次，最高回饋上限2,400點玉山e point",
+        "unit": "points",
+        "evidence_id": "24ad47899874a46c27c3fe99"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-15",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -65,6 +73,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "a27fda71917523323a9e6aa5",
+        "field": "spend_period",
+        "document_hash": "fb5e9005289a760062f492aff00c35dec91d1c52f7d95b1fc6aa8a77712da497",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 29,
+        "end": 49,
+        "quote": "2026/12/1~2026/12/15"
+      },
       {
         "id": "41a6fcb85ede5e30261502e7",
         "field": "eligibility",
@@ -91,10 +108,58 @@
         "start": 161,
         "end": 223,
         "quote": "※ 限量登錄1,500名，限正卡人登錄，正、附卡消費合併計算，每歸戶擇優回饋1次，最高回饋上限2,400點玉山e point"
+      },
+      {
+        "id": "cb32d23397dcecb6ae7095ec",
+        "field": "offer_condition",
+        "document_hash": "fb5e9005289a760062f492aff00c35dec91d1c52f7d95b1fc6aa8a77712da497",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 50,
+        "end": 87,
+        "quote": "單筆分期滿18,000元以上，享1,200點玉山e point，1點＝1元"
+      },
+      {
+        "id": "6a49d592fde403a0f43c5390",
+        "field": "offer_condition",
+        "document_hash": "fb5e9005289a760062f492aff00c35dec91d1c52f7d95b1fc6aa8a77712da497",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 89,
+        "end": 126,
+        "quote": "單筆分期滿33,000元以上，享2,400點玉山e point，1點＝1元"
+      },
+      {
+        "id": "24ad47899874a46c27c3fe99",
+        "field": "offer_condition",
+        "document_hash": "fb5e9005289a760062f492aff00c35dec91d1c52f7d95b1fc6aa8a77712da497",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 161,
+        "end": 223,
+        "quote": "※ 限量登錄1,500名，限正卡人登錄，正、附卡消費合併計算，每歸戶擇優回饋1次，最高回饋上限2,400點玉山e point"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "cb32d23397dcecb6ae7095ec"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "6a49d592fde403a0f43c5390"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "24ad47899874a46c27c3fe99"
+      }
     ]
   },
   "source_links": [

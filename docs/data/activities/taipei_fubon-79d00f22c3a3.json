@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-79d00f22c3a3",
   "bank_id": "taipei_fubon",
   "title": "礁溪寒沐酒店",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-30",
+      "verification": "supported",
+      "evidence_id": "b64c6f28fc9c6fc4d9e2047f"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-30",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -79,6 +79,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "b64c6f28fc9c6fc4d9e2047f",
+        "field": "spend_period",
+        "document_hash": "db67d0ac212aa1d2074a3d6e4934508c3acea6c027e7d2e27263001ca5d3b602",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000033",
+        "start": 77,
+        "end": 98,
+        "quote": "2026/01/01~2026/12/30"
+      },
       {
         "id": "8084e16efbb1a201b51c74f4",
         "field": "eligibility",
@@ -123,10 +132,42 @@
         "start": 700,
         "end": 763,
         "quote": "8.本優惠不得與其他優惠合併使用，亦不適用餐廳之特殊專案（特殊專案內容，請洽各餐廳）；若餐廳有基本低消限制，請依餐廳規定為準。"
+      },
+      {
+        "id": "e713816ff141c8e913e41072",
+        "field": "offer_condition",
+        "document_hash": "db67d0ac212aa1d2074a3d6e4934508c3acea6c027e7d2e27263001ca5d3b602",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000033",
+        "start": 67,
+        "end": 76,
+        "quote": "指定餐廳享9折優惠"
+      },
+      {
+        "id": "3b2684aee89c034cd5e120bb",
+        "field": "offer_condition",
+        "document_hash": "db67d0ac212aa1d2074a3d6e4934508c3acea6c027e7d2e27263001ca5d3b602",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000033",
+        "start": 99,
+        "end": 139,
+        "quote": "活動期間至寒沐酒店MU TABLE 自助餐廳，用餐並以富邦信用卡結帳，享9折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e713816ff141c8e913e41072"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3b2684aee89c034cd5e120bb"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-dc04eca6dfa2",
   "bank_id": "taishin",
   "title": "2027台新女子路跑，刷台新卡報名最高8折",
@@ -63,10 +63,57 @@
         "start": 215,
         "end": 241,
         "quote": "活動期間\n2026-11-10~2027-02-25"
+      },
+      {
+        "id": "dc5eda882265b68980809602",
+        "field": "offer_condition",
+        "document_hash": "64085fc895405cfc014489671a8f0190dba986e68cc938dd47dd24d839a5b779",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
+        "start": 309,
+        "end": 371,
+        "quote": "持台新Richart卡/全家Richart卡/Richart簽帳金融卡，報名21K/10K/3K組，享8折優惠，限額300人"
+      },
+      {
+        "id": "8ec1cb64fe64767d85f94b78",
+        "field": "offer_condition",
+        "document_hash": "64085fc895405cfc014489671a8f0190dba986e68cc938dd47dd24d839a5b779",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
+        "start": 373,
+        "end": 414,
+        "quote": "台新卡(含簽帳金融卡)全卡友，報名21K/10K/3K組，享9折優惠，限額400人"
+      },
+      {
+        "id": "6d7c2aa82526afaf80a971a7",
+        "field": "offer_condition",
+        "document_hash": "64085fc895405cfc014489671a8f0190dba986e68cc938dd47dd24d839a5b779",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
+        "start": 533,
+        "end": 578,
+        "quote": "本活動僅限線上報名使用台新卡(含簽帳金融卡)全卡友支付全額款始得享有，亦不得折抵現金、退款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "dc5eda882265b68980809602"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8ec1cb64fe64767d85f94b78"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6d7c2aa82526afaf80a971a7"
+      }
     ]
   },
   "source_links": [

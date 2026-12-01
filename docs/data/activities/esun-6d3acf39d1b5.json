@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-6d3acf39d1b5",
   "bank_id": "esun",
   "title": "遠通電收 / uTagGo APP 會員專屬活動",
@@ -53,10 +53,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "706d4f32060603a24ae7018e",
+        "field": "offer_condition",
+        "document_hash": "4ac53ae645c39f53f58c19d4c033f722d612a8a746b65566cb0af6feadc0cfbe",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8108",
+        "start": 1527,
+        "end": 1557,
+        "quote": "指定通路新申辦eTag及使用玉山信用卡綁定自動儲值享加碼回饋"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "706d4f32060603a24ae7018e"
+      }
     ]
   },
   "source_links": [

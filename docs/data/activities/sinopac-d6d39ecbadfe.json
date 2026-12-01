@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-d6d39ecbadfe",
   "bank_id": "sinopac",
   "title": "超值出國eSIM/SIM卡 73折優惠",
@@ -84,10 +84,73 @@
         "start": 42,
         "end": 58,
         "quote": "二、活動對象 : 永豐銀行信用卡"
+      },
+      {
+        "id": "6535f1a478ccb30a8314c930",
+        "field": "offer_condition",
+        "document_hash": "8f8845d718419fcdfb48d0406bcac9603c79448b552eac0a2d7256dc43584cdd",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 42,
+        "end": 58,
+        "quote": "二、活動對象 : 永豐銀行信用卡"
+      },
+      {
+        "id": "0ee159921e962558a3dc3a04",
+        "field": "offer_condition",
+        "document_hash": "8f8845d718419fcdfb48d0406bcac9603c79448b552eac0a2d7256dc43584cdd",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 59,
+        "end": 122,
+        "quote": "三、活動方式 : 活動期間使用永豐銀行信用卡於「173一起上網」（173WIFI）專屬網頁訂購享eSIM/SIM卡享73折優惠"
+      },
+      {
+        "id": "590bf967e78ad9ae773519bd",
+        "field": "offer_condition",
+        "document_hash": "8f8845d718419fcdfb48d0406bcac9603c79448b552eac0a2d7256dc43584cdd",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 124,
+        "end": 175,
+        "quote": "*本優惠須透過永豐信用卡專屬「173一起上網」網頁訂購，且須使用永豐信用卡刷卡完成線上訂購始得享有優惠"
+      },
+      {
+        "id": "2eccc8ec4a2d195153fca5c0",
+        "field": "offer_condition",
+        "document_hash": "8f8845d718419fcdfb48d0406bcac9603c79448b552eac0a2d7256dc43584cdd",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 216,
+        "end": 252,
+        "quote": "步驟三：於使用優惠代碼欄位輸入永豐信用卡「卡號前六碼」點選套用後前往結帳"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6535f1a478ccb30a8314c930"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "0ee159921e962558a3dc3a04"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "590bf967e78ad9ae773519bd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2eccc8ec4a2d195153fca5c0"
+      }
     ]
   },
   "source_links": [

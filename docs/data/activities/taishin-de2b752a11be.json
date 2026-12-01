@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-de2b752a11be",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "Klook享最高11%折扣，Richart卡再享3.3%回饋｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-de2b752a11be",
     "campaign_id": "taishin-d958d7874f31",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "Klook享最高11%折扣，Richart卡再享3.3%回饋｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
@@ -47,7 +47,15 @@
       "evidence_id": "7ea0ff0ff6a7cadd3b67c119"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "台新Richart卡「玩旅刷」，Klook再享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "18354a5ff96682b96fc20491"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -64,10 +72,47 @@
         "start": 0,
         "end": 26,
         "quote": "活動期間\n2026-10-01~2026-12-31"
+      },
+      {
+        "id": "dd67c5cc539ab5665ccfcde7",
+        "field": "offer_condition",
+        "document_hash": "1b62585ae90879778864c5217caf5e7f1e97cbb090d885fffd4748dcb0b533a4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+        "start": 69,
+        "end": 92,
+        "quote": "刷台新信用卡、或輸入指定活動優惠碼，盡享優惠！"
+      },
+      {
+        "id": "18354a5ff96682b96fc20491",
+        "field": "offer_condition",
+        "document_hash": "1b62585ae90879778864c5217caf5e7f1e97cbb090d885fffd4748dcb0b533a4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+        "start": 110,
+        "end": 142,
+        "quote": "台新Richart卡「玩旅刷」，Klook再享最高3.3%回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "Klook享最高11%折扣，Richart卡再享3.3%回饋",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+      "content_hash": "a9d1c173b70a805d51b728a94cc8d92008d748a1a677ff001aee236715e1d63e"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dd67c5cc539ab5665ccfcde7"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "18354a5ff96682b96fc20491"
+      }
     ]
   },
   "source_links": [

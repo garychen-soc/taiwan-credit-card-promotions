@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-cda65cafc1ad",
   "bank_id": "sunny",
   "title": "115年小北百貨 陽信卡友日 單筆滿300元贈30元刷卡金",
@@ -130,9 +130,87 @@
         "extraction_hash": "ca7b731cb8dd8bd11cfc128043cc5d15f13851625628c95fd391c7987db80907",
         "image_sha256": "c8ce412ddf317ced50b0368638cd9dc6f9e95a306cd608b290215e08474bedd9",
         "ocr_sha256": "94d5542b42583e585166f249af0b3c70f60f04eed60d928dd4b5e4e5d31bf3e2"
+      },
+      {
+        "id": "6e37448f261875887e8c60b4",
+        "field": "offer_condition",
+        "document_hash": "7ab0185361605ed8e2165646f29e85ccaedb58176b8ddee234df03ea07e6c1b0",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1939",
+        "start": 0,
+        "end": 29,
+        "quote": "115年小北百貨 陽信卡友日 單筆滿300元贈30元刷卡金"
+      },
+      {
+        "id": "bf415621d5811e531c78379b",
+        "field": "offer_condition",
+        "document_hash": "7ab0185361605ed8e2165646f29e85ccaedb58176b8ddee234df03ea07e6c1b0",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1939",
+        "start": 132,
+        "end": 146,
+        "quote": "刷陽信信用卡或Visa金融卡"
+      },
+      {
+        "id": "99c11e86137cb8b496a9a3be",
+        "field": "offer_condition",
+        "document_hash": "7ab0185361605ed8e2165646f29e85ccaedb58176b8ddee234df03ea07e6c1b0",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1939",
+        "start": 169,
+        "end": 178,
+        "quote": "即贈30元刷卡金!"
+      },
+      {
+        "id": "0d2db355a7625385f5d64fec",
+        "field": "offer_condition",
+        "document_hash": "7ab0185361605ed8e2165646f29e85ccaedb58176b8ddee234df03ea07e6c1b0",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1939",
+        "start": 238,
+        "end": 255,
+        "quote": "次30元,每月各限回饋上限120元"
+      },
+      {
+        "id": "d2e20def0f34e7ac0f6902d7",
+        "field": "offer_condition",
+        "document_hash": "7ab0185361605ed8e2165646f29e85ccaedb58176b8ddee234df03ea07e6c1b0",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1939",
+        "start": 408,
+        "end": 455,
+        "quote": "5.若持卡人終止信用卡、掛失不補發、到期不續卡或遭銀行停止使用信用卡權利、延遲繳款或其他達反信"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "6e37448f261875887e8c60b4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bf415621d5811e531c78379b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "99c11e86137cb8b496a9a3be"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "0d2db355a7625385f5d64fec"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d2e20def0f34e7ac0f6902d7"
+      }
+    ]
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-f18c56392942",
   "bank_id": "ubot",
   "title": "聯邦萬事達卡世界卡",
@@ -64,10 +64,42 @@
         "start": 10,
         "end": 31,
         "quote": "活動期間：115/4/1-116/3/31"
+      },
+      {
+        "id": "e36093d7556f5359136e5b88",
+        "field": "offer_condition",
+        "document_hash": "9658e1ea53a7a6f566a98153d09d1b01e9b182bae0e363372378405bd0ea9a60",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026agoda/index.htm",
+        "start": 73,
+        "end": 85,
+        "quote": "刷聯邦萬事達卡世界卡訂房"
+      },
+      {
+        "id": "95ca28d658dfd2b95f5e622f",
+        "field": "offer_condition",
+        "document_hash": "9658e1ea53a7a6f566a98153d09d1b01e9b182bae0e363372378405bd0ea9a60",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026agoda/index.htm",
+        "start": 86,
+        "end": 96,
+        "quote": "享稅前房價最高88折"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e36093d7556f5359136e5b88"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "95ca28d658dfd2b95f5e622f"
+      }
     ]
   },
   "source_links": [],

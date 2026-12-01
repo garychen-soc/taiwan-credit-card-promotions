@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-bce5bd6fcc4e",
   "bank_id": "esun",
   "title": "玉山熊本熊卡新卡禮最高贈HAPPY GO點數500點！｜玉山熊本熊卡新卡禮",
@@ -114,9 +114,42 @@
         "start": 237,
         "end": 245,
         "quote": "回饋上限500點"
+      },
+      {
+        "id": "6ec043a4b6b26ba270052b7a",
+        "field": "offer_condition",
+        "document_hash": "20d0fcaf6ee87c63a803ac27664b8d6ea3fafa54bb6409f52ebeab589919c2a5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8039",
+        "start": 168,
+        "end": 245,
+        "quote": "活動期間透過HAPPY GO專屬連結線上申辦玉山熊本熊卡正卡且核卡，於核卡後30天內新增一般消費不限金額始符合回饋資格，每歸戶限回饋1次，回饋上限500點"
+      },
+      {
+        "id": "ec3be2f1d0e067ce491b9ce6",
+        "field": "offer_condition",
+        "document_hash": "20d0fcaf6ee87c63a803ac27664b8d6ea3fafa54bb6409f52ebeab589919c2a5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8039",
+        "start": 309,
+        "end": 320,
+        "quote": "活動期間每人限回饋1次"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "6ec043a4b6b26ba270052b7a"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "ec3be2f1d0e067ce491b9ce6"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-f25c1169b76e",
   "bank_id": "taipei_fubon",
   "title": "Trip.com",
@@ -108,10 +108,72 @@
         "start": 1088,
         "end": 1198,
         "quote": "參加活動前請詳閱說明，部分商品不適用優惠，其他相關注意事項之款項及細則，如有未盡事宜以說明為主，如有疑義或爭議台北富邦銀行擁有最終解釋權及決定權；亦對本活動之參加資格、兌換資格等，保留最後審核權及修正、暫停與終止之權利。"
+      },
+      {
+        "id": "d4e6fea80702e6fbd5510cce",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 182,
+        "end": 203,
+        "quote": "訂單滿NT$10,000享NT$200折扣"
+      },
+      {
+        "id": "f9563fce56b41c9495ac3996",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 204,
+        "end": 226,
+        "quote": "訂單滿NT$13,000享NT$300折扣，"
+      },
+      {
+        "id": "838fe38942eb311be2c616a5",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 227,
+        "end": 248,
+        "quote": "訂單滿NT$16,000享NT$400折扣"
+      },
+      {
+        "id": "e6b0cf914e18ab1552f19201",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 852,
+        "end": 893,
+        "quote": "每張訂單只可以使用一個優惠代碼，並以台北富邦銀行合資格信用卡以新台幣（NT$）付款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d4e6fea80702e6fbd5510cce"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f9563fce56b41c9495ac3996"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "838fe38942eb311be2c616a5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e6b0cf914e18ab1552f19201"
+      }
     ]
   },
   "source_links": [],

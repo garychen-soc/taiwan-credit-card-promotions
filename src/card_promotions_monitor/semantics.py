@@ -32,6 +32,8 @@ def reward_claims(text: str) -> list[dict]:
                            "end": clause.start() + match.end(), "quote": match.group(),
                            "context": value.strip()})
         patterns = (
+            r"(?:LINE POINTS|小樹點|玉山e point)\s*([\d,]+)\s*點",
+            r"(?:回饋|獲得|加碼|享|送|贈)\s*(?:新臺幣|NT\$)?\s*([\d,]+)\s*(?:元)?刷卡金",
             r"(?:最高(?:可)?(?:再)?(?:享|贈|回饋)?|加贈|贈|送|享)\s*(?:賞利點|現金紅利點數|全聯福利點數)?\s*(?:NT\$|\$)?\s*([\d,]+)\s*(?:元|點|mo幣|(?=刷卡金))(?:刷卡金|現折|回饋|玉山)?",
             r"(?:回饋上限|刷卡金|現折)\s*(?:為|新臺幣|新台幣)?\s*(?:NT\$|\$)?\s*([\d,]+)(?![\d,.%％])\s*元?",
         )
@@ -55,6 +57,10 @@ def reward_claims(text: str) -> list[dict]:
             value=float(match.group(1)) if kind=='percent' else int(match.group(1).replace(',',''))
             if value>0 and (kind!='percent' or value<=100):
                 claims.append({'kind':kind,'value':value,'start':match.start(1),'end':match.end(1),'quote':match.group(1),'context':match.group()})
+    for match in re.finditer(r"交易方式\n刷卡金額\n刷卡金回饋\n[^\n]+\n[\d,]+元\n([\d,.]+)(%|元)\n登錄時間[^\n]+", text):
+        claims.append({"kind": "percent" if match[2] == "%" else "amount",
+                       "value": float(match[1].replace(",", "")), "start": match.start(1),
+                       "end": match.end(2), "quote": match[1] + match[2], "context": match[0]})
     unique = {(item["kind"], item["start"], item["end"]): item for item in claims}
     return list(unique.values())
 

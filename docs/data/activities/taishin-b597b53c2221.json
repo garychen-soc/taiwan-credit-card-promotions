@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-b597b53c2221",
   "bank_id": "taishin",
   "title": "【foodpanda新戶享3折】",
@@ -81,10 +81,120 @@
         "start": 43,
         "end": 59,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "6af6bd82f1e76399db944ce7",
+        "field": "offer_condition",
+        "document_hash": "598993a1cc54640ec366ff1916538872994fd753fc82a10e3428657af970ee2c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 0,
+        "end": 16,
+        "quote": "【foodpanda新戶享3折】"
+      },
+      {
+        "id": "fb467a08079ea34420f13c90",
+        "field": "offer_condition",
+        "document_hash": "598993a1cc54640ec366ff1916538872994fd753fc82a10e3428657af970ee2c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 43,
+        "end": 59,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "7b99d5ca3333c2dcb69f3cf0",
+        "field": "offer_condition",
+        "document_hash": "598993a1cc54640ec366ff1916538872994fd753fc82a10e3428657af970ee2c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 60,
+        "end": 81,
+        "quote": "適用對象：首次於foodpanda平台消費"
+      },
+      {
+        "id": "e50a94d820ee54b0ddc05faa",
+        "field": "offer_condition",
+        "document_hash": "598993a1cc54640ec366ff1916538872994fd753fc82a10e3428657af970ee2c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 82,
+        "end": 113,
+        "quote": "於foodpanda平台，首購綁定台新信用卡/簽帳金融卡消費，"
+      },
+      {
+        "id": "a94565e4849abdeae2a39924",
+        "field": "offer_condition",
+        "document_hash": "598993a1cc54640ec366ff1916538872994fd753fc82a10e3428657af970ee2c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 145,
+        "end": 170,
+        "quote": "美食外送消費滿99元，享3折優惠（最高折200元）"
+      },
+      {
+        "id": "b9db47ea9920e125a62ac11b",
+        "field": "offer_condition",
+        "document_hash": "598993a1cc54640ec366ff1916538872994fd753fc82a10e3428657af970ee2c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 171,
+        "end": 196,
+        "quote": "外帶自取消費滿99元，享3折優惠（最高折200元）"
+      },
+      {
+        "id": "4ab48f69d315fe40372c10ef",
+        "field": "offer_condition",
+        "document_hash": "598993a1cc54640ec366ff1916538872994fd753fc82a10e3428657af970ee2c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 197,
+        "end": 223,
+        "quote": "生鮮雜貨消費滿300元，享3折優惠（最高折250元）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6af6bd82f1e76399db944ce7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fb467a08079ea34420f13c90"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7b99d5ca3333c2dcb69f3cf0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e50a94d820ee54b0ddc05faa"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "a94565e4849abdeae2a39924"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "b9db47ea9920e125a62ac11b"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "4ab48f69d315fe40372c10ef"
+      }
     ]
   },
   "source_links": [

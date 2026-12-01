@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-7243b8203b6f",
   "bank_id": "first",
   "title": "Focus百貨放鬆購",
@@ -38,7 +38,22 @@
       "evidence_id": "2a9db3e64d6bfaf67508050f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "台灣Pay享20%回饋",
+        "unit": "percent",
+        "evidence_id": "18b6074de138c10c56fdb0d3"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "活動期間至活動地點出示「台灣Pay」付款碼(金融卡/帳戶/信用卡)進行消費，單筆消費金額滿新臺幣(以下同)500元(含)以上可享20%現金回饋(非即時回饋，小數點後無條件捨去)，單筆交易回饋金最高以400元為限",
+        "unit": "percent",
+        "evidence_id": "978af079e96fd22004ee9c9e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-06-05",
@@ -79,10 +94,87 @@
         "start": 267,
         "end": 372,
         "quote": "活動期間至活動地點出示「台灣Pay」付款碼(金融卡/帳戶/信用卡)進行消費，單筆消費金額滿新臺幣(以下同)500元(含)以上可享20%現金回饋(非即時回饋，小數點後無條件捨去)，單筆交易回饋金最高以400元為限"
+      },
+      {
+        "id": "18b6074de138c10c56fdb0d3",
+        "field": "offer_condition",
+        "document_hash": "712ef95ec06953ef73614e7f4cfb9c7a112c16def7026dc8bbd966ee8edac61d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712325665",
+        "start": 36,
+        "end": 47,
+        "quote": "台灣Pay享20%回饋"
+      },
+      {
+        "id": "978af079e96fd22004ee9c9e",
+        "field": "offer_condition",
+        "document_hash": "712ef95ec06953ef73614e7f4cfb9c7a112c16def7026dc8bbd966ee8edac61d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712325665",
+        "start": 267,
+        "end": 372,
+        "quote": "活動期間至活動地點出示「台灣Pay」付款碼(金融卡/帳戶/信用卡)進行消費，單筆消費金額滿新臺幣(以下同)500元(含)以上可享20%現金回饋(非即時回饋，小數點後無條件捨去)，單筆交易回饋金最高以400元為限"
+      },
+      {
+        "id": "99650bd9e145524b04dddb13",
+        "field": "offer_condition",
+        "document_hash": "712ef95ec06953ef73614e7f4cfb9c7a112c16def7026dc8bbd966ee8edac61d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712325665",
+        "start": 373,
+        "end": 405,
+        "quote": "本活動回饋總金額以55萬元為上限，額滿為止，並公告於兆豐銀行官網"
+      },
+      {
+        "id": "d4b3c246b4bc034e0cad764e",
+        "field": "offer_condition",
+        "document_hash": "712ef95ec06953ef73614e7f4cfb9c7a112c16def7026dc8bbd966ee8edac61d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712325665",
+        "start": 493,
+        "end": 572,
+        "quote": "(用戶若使用「數位券」折抵消費金額者，將依折抵後之付款金額核算回饋資格)如經主辦單位確認已達本活動回饋總金額上限，即停止回饋，並公告於兆豐銀行官網，不另行通知"
+      },
+      {
+        "id": "866c275523d3a329ffeb7bc2",
+        "field": "offer_condition",
+        "document_hash": "712ef95ec06953ef73614e7f4cfb9c7a112c16def7026dc8bbd966ee8edac61d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712325665",
+        "start": 724,
+        "end": 842,
+        "quote": "回饋金撥入用戶之金融卡/帳戶/信用卡，倘持卡人有停卡（含信用卡強制停用、申請停用、掛失不補發）、無效卡、延滯繳款、到期不續卡、取消交易、帳戶已結清銷戶、警示戶、違反與參與金融機構間契約或其他因素致無法撥入等情事者，視同用戶放棄其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "18b6074de138c10c56fdb0d3"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "978af079e96fd22004ee9c9e"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "99650bd9e145524b04dddb13"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "d4b3c246b4bc034e0cad764e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "866c275523d3a329ffeb7bc2"
+      }
     ]
   },
   "source_links": [],

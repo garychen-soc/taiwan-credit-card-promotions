@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f08c70e6bd64",
   "bank_id": "taishin",
   "title": "活動一、台新卡獨享8折，及最高現折200元等優惠",
@@ -74,10 +74,72 @@
         "start": 179,
         "end": 206,
         "quote": "滿額禮：單筆滿1,000元以上，現折200元(不累折)"
+      },
+      {
+        "id": "dd0a8d6ffc44277ae8d5825e",
+        "field": "offer_condition",
+        "document_hash": "084faf2015131cf6655de8f3d84425a97d6e60b44586b8e0525a3d15c85c0c46",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260421180739333",
+        "start": 0,
+        "end": 24,
+        "quote": "活動一、台新卡獨享8折，及最高現折200元等優惠"
+      },
+      {
+        "id": "567f42aa11824fa72ab545bd",
+        "field": "offer_condition",
+        "document_hash": "084faf2015131cf6655de8f3d84425a97d6e60b44586b8e0525a3d15c85c0c46",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260421180739333",
+        "start": 98,
+        "end": 111,
+        "quote": "台新卡友獨享：指定商品8折"
+      },
+      {
+        "id": "12aedbc127e2e64c10492609",
+        "field": "offer_condition",
+        "document_hash": "084faf2015131cf6655de8f3d84425a97d6e60b44586b8e0525a3d15c85c0c46",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260421180739333",
+        "start": 140,
+        "end": 178,
+        "quote": "下單禮：單筆滿500元，加贈「妍萃茉莉緊緻試用包」(價值599元)(不累贈)"
+      },
+      {
+        "id": "5aa075ab4f36bcd213aaa76f",
+        "field": "offer_condition",
+        "document_hash": "084faf2015131cf6655de8f3d84425a97d6e60b44586b8e0525a3d15c85c0c46",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260421180739333",
+        "start": 179,
+        "end": 206,
+        "quote": "滿額禮：單筆滿1,000元以上，現折200元(不累折)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "dd0a8d6ffc44277ae8d5825e"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "567f42aa11824fa72ab545bd"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "12aedbc127e2e64c10492609"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "5aa075ab4f36bcd213aaa76f"
+      }
     ]
   },
   "source_links": [

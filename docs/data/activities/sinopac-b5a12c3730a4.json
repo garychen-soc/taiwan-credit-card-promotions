@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-b5a12c3730a4",
   "bank_id": "sinopac",
   "title": "永豐隨意分期",
@@ -88,11 +88,73 @@
         "start": 585,
         "end": 627,
         "quote": "永豐信用卡UP2.0隨意分期不適用永豐八通卡、公司卡、配銷卡、承銷卡、Debit卡。"
+      },
+      {
+        "id": "b925968395a2840b22916431",
+        "field": "offer_condition",
+        "document_hash": "b5f71ee74ddb1ba4b89d1061ffb2627820cb776cec50a9261b0894ef43c0845d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/845537577.html",
+        "start": 16,
+        "end": 34,
+        "quote": "Q1.永豐隨意分期僅限永豐信用卡嗎?"
+      },
+      {
+        "id": "a2d5834d19b541f3a8571a81",
+        "field": "offer_condition",
+        "document_hash": "b5f71ee74ddb1ba4b89d1061ffb2627820cb776cec50a9261b0894ef43c0845d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/845537577.html",
+        "start": 233,
+        "end": 260,
+        "quote": "惟持卡人信用卡原額度之可使用餘額，需大於當次消費總金額"
+      },
+      {
+        "id": "b75f55987de3357bb3fca162",
+        "field": "offer_condition",
+        "document_hash": "b5f71ee74ddb1ba4b89d1061ffb2627820cb776cec50a9261b0894ef43c0845d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/845537577.html",
+        "start": 455,
+        "end": 583,
+        "quote": "永豐商業銀行於特約商店分期付款交易中，並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽特約商店尋求解決，如仍無法解決，持卡人得於國際信用卡組織規定之期限內 ，通知永豐商業銀行就該筆交易以「帳款疑義之處理程序」辦理"
+      },
+      {
+        "id": "16a5c668ac59563b3cf4d322",
+        "field": "offer_condition",
+        "document_hash": "b5f71ee74ddb1ba4b89d1061ffb2627820cb776cec50a9261b0894ef43c0845d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/845537577.html",
+        "start": 989,
+        "end": 1016,
+        "quote": "永豐商業銀行保留最終核准持卡人信用卡分期付款與否之權利"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b925968395a2840b22916431"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a2d5834d19b541f3a8571a81"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b75f55987de3357bb3fca162"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "16a5c668ac59563b3cf4d322"
+      }
     ]
   },
   "source_links": [

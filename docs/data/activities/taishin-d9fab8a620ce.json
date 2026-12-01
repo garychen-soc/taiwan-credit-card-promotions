@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-d9fab8a620ce",
   "bank_id": "taishin",
   "title": "可樂旅遊，指定行程享最高5%",
@@ -90,12 +90,104 @@
         "start": 258,
         "end": 281,
         "quote": "適用卡別：台新信用卡(不含簽帳金融卡及企業卡)"
+      },
+      {
+        "id": "07c95d856aff9c6c909c3aaf",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 60,
+        "end": 75,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "f041d68e5689d2d532d62a13",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 133,
+        "end": 161,
+        "quote": "1.「國內外自由行」，享5%折扣(單筆上限1,500元)"
+      },
+      {
+        "id": "cdbffebdd000e610d91972b1",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 193,
+        "end": 217,
+        "quote": "3.「票券商品」，享2%折扣(單筆上限200元)"
+      },
+      {
+        "id": "2684ef2d12b5147a74dd9fe1",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 258,
+        "end": 281,
+        "quote": "適用卡別：台新信用卡(不含簽帳金融卡及企業卡)"
+      },
+      {
+        "id": "25051377ade38e024f2c2f76",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 282,
+        "end": 336,
+        "quote": "於可樂旅遊線上訂購「高鐵假期系列商品」，輸入優惠代碼【TSB2026】，並刷台新信用卡支付全額，享10%折扣"
+      },
+      {
+        "id": "7596b5232b37c280310cc6ee",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 413,
+        "end": 474,
+        "quote": "於可樂旅遊線上訂購指定「Club Med」系列商品，輸入優惠代碼【TSBCM2026】，並刷台新信用卡支付全額，享5%折扣"
       }
     ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "07c95d856aff9c6c909c3aaf"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f041d68e5689d2d532d62a13"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "cdbffebdd000e610d91972b1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2684ef2d12b5147a74dd9fe1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "25051377ade38e024f2c2f76"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7596b5232b37c280310cc6ee"
+      }
     ]
   },
   "source_links": [

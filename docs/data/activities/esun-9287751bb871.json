@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-9287751bb871",
   "bank_id": "esun",
   "title": "玉山悠遊聯名卡通勤、購物最優惠｜玉山悠遊聯名卡 | 全聯福利中心",
@@ -122,9 +122,58 @@
         "start": 1007,
         "end": 1075,
         "quote": "本活動相關注意事項，如有疑義或爭議，玉山銀行與悠遊卡公司有最終解釋權及決定權，且保留對本活動之交易訂單、參加資格、回饋資格等最後審核權。"
+      },
+      {
+        "id": "7b925ec62788cf1fca526e2c",
+        "field": "offer_condition",
+        "document_hash": "28afc1c6f1feb19d459863f09d555653a3de732a4740a6c2604664e3cbd0d01d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8010",
+        "start": 43,
+        "end": 158,
+        "quote": "活動期間持附加悠遊卡功能之玉山信用卡至全聯福利中心 (不含大全聯)，以悠遊卡功能單筆消費金額達300元 (含) 以上且消費當下需同時出示全聯福利卡 (包含實體卡或全聯App)，加贈全聯福利點200點 (以下稱1份)，單筆消費不累計"
+      },
+      {
+        "id": "2afb36c27bde853ad1d5670e",
+        "field": "offer_condition",
+        "document_hash": "28afc1c6f1feb19d459863f09d555653a3de732a4740a6c2604664e3cbd0d01d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8010",
+        "start": 223,
+        "end": 249,
+        "quote": "※ 活動額滿將於悠遊付APP、悠遊卡官網活動內容公告"
+      },
+      {
+        "id": "b70342acacafd0abc302f2a3",
+        "field": "offer_condition",
+        "document_hash": "28afc1c6f1feb19d459863f09d555653a3de732a4740a6c2604664e3cbd0d01d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8010",
+        "start": 300,
+        "end": 408,
+        "quote": "活動期間持附加悠遊卡功能之玉山信用卡於全聯福利中心以悠遊卡功能單筆消費滿指定金額之持卡人，視同參加本活動，為活動參加人，即同意接受本活動之活動辦法及注意事項，如有違反，悠遊卡公司及本活動通路店家得取消其參加或回饋資格"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "7b925ec62788cf1fca526e2c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2afb36c27bde853ad1d5670e"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "b70342acacafd0abc302f2a3"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

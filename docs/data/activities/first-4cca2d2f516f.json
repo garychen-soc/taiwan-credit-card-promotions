@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-4cca2d2f516f",
   "bank_id": "first",
   "title": "義式屋古拉爵",
@@ -91,10 +91,42 @@
         "start": 41,
         "end": 68,
         "quote": "於義式屋古拉爵單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "88553c21190d550b40fea00d",
+        "field": "offer_condition",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 41,
+        "end": 68,
+        "quote": "於義式屋古拉爵單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "f8873c22e724d5393a408d72",
+        "field": "offer_condition",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 69,
+        "end": 106,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "88553c21190d550b40fea00d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f8873c22e724d5393a408d72"
+      }
     ]
   },
   "source_links": [],

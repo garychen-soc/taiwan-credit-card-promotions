@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-188866c1ef6d",
   "bank_id": "first",
   "title": "北捷感應 輕鬆回饋",
@@ -43,7 +43,22 @@
       "evidence_id": "85bc829756e1ba7206f46a1b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "【限時體驗優惠】感應乘車享5%回饋",
+        "unit": "percent",
+        "evidence_id": "e944f9d14ab0ca1b033a651a"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "於活動期間持一銀卡(含綁定國際支付)感應乘車登錄享5%回饋；活動期間每戶最高回饋50元，限量15,000名",
+        "unit": "percent",
+        "evidence_id": "fb71038b5e721b0d09aca764"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -69,11 +84,119 @@
         "start": 202,
         "end": 272,
         "quote": "參加本活動之持卡人於活動期間僅需登錄一次，完成登錄後始享有回饋資格（活動期間每戶回饋上限50元，限量15,000名，登錄關閉即表示名額已滿）"
+      },
+      {
+        "id": "e944f9d14ab0ca1b033a651a",
+        "field": "offer_condition",
+        "document_hash": "f31599d6b4375a4e21d5760b91c0e82b8f41d1cb0ac06852e93d3c8578af481a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+        "start": 36,
+        "end": 53,
+        "quote": "【限時體驗優惠】感應乘車享5%回饋"
+      },
+      {
+        "id": "fb71038b5e721b0d09aca764",
+        "field": "offer_condition",
+        "document_hash": "f31599d6b4375a4e21d5760b91c0e82b8f41d1cb0ac06852e93d3c8578af481a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+        "start": 66,
+        "end": 119,
+        "quote": "於活動期間持一銀卡(含綁定國際支付)感應乘車登錄享5%回饋；活動期間每戶最高回饋50元，限量15,000名"
+      },
+      {
+        "id": "9aa3eaf8b7851ee728ba2420",
+        "field": "offer_condition",
+        "document_hash": "f31599d6b4375a4e21d5760b91c0e82b8f41d1cb0ac06852e93d3c8578af481a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+        "start": 202,
+        "end": 301,
+        "quote": "參加本活動之持卡人於活動期間僅需登錄一次，完成登錄後始享有回饋資格（活動期間每戶回饋上限50元，限量15,000名，登錄關閉即表示名額已滿）；逾期未登錄或活動名額額滿致無法完成登錄者，恕無法補登參加"
+      },
+      {
+        "id": "c6f95e9eb1104e03f7381dce",
+        "field": "offer_condition",
+        "document_hash": "f31599d6b4375a4e21d5760b91c0e82b8f41d1cb0ac06852e93d3c8578af481a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+        "start": 303,
+        "end": 403,
+        "quote": "本活動交易金額以正附卡合併計算，並依實際搭乘票價計算回饋金，名下持多卡者將以加總趟次與金額計算回饋，活動期間每戶回饋上限總計新臺幣50元，回饋之刷卡金計算至新臺幣元為止，元以下之小數點第一位無條件捨去"
+      },
+      {
+        "id": "8ed0c0ad686117c5cacdb593",
+        "field": "offer_condition",
+        "document_hash": "f31599d6b4375a4e21d5760b91c0e82b8f41d1cb0ac06852e93d3c8578af481a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+        "start": 405,
+        "end": 454,
+        "quote": "搭乘臺北捷運時，進站與出站務必使用同一手機裝置綁定同一張信用卡進行感應交易，以利正確累積及計算趟次"
+      },
+      {
+        "id": "c1a8139dd24fca9619623d7f",
+        "field": "offer_condition",
+        "document_hash": "f31599d6b4375a4e21d5760b91c0e82b8f41d1cb0ac06852e93d3c8578af481a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+        "start": 480,
+        "end": 529,
+        "quote": "預計於2027/02/28前回饋，回饋作業以實際第一銀行作業時間為準，以刷卡金回饋至客戶信用卡帳戶"
+      },
+      {
+        "id": "137f830a177a6ce752189936",
+        "field": "offer_condition",
+        "document_hash": "f31599d6b4375a4e21d5760b91c0e82b8f41d1cb0ac06852e93d3c8578af481a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+        "start": 750,
+        "end": 855,
+        "quote": "如參加活動後持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡會員約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e944f9d14ab0ca1b033a651a"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "fb71038b5e721b0d09aca764"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "9aa3eaf8b7851ee728ba2420"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "c6f95e9eb1104e03f7381dce"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8ed0c0ad686117c5cacdb593"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c1a8139dd24fca9619623d7f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "137f830a177a6ce752189936"
+      }
     ]
   },
   "source_links": [

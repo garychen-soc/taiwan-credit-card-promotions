@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "hncb-ff9eb2032f20",
   "bank_id": "hncb",
   "title": "新卡首刷 紅利滿滿",
@@ -53,7 +53,15 @@
       "evidence_id": "f4816b92083378c9b2531cc2"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "夢時代現場點位或線上申辦且申請電子帳單之全新卡友，於核卡日起45天內，任刷一般消費3筆888元或累積消費3,888元，可獲得紅利點數6,000點；符合回饋門檻且首次綁定本行LINE個人化服務再加碼送1,000點紅利",
+        "unit": "points",
+        "evidence_id": "26058e0cf6e89cfcfadd0e7e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -99,10 +107,72 @@
         "start": 51,
         "end": 97,
         "quote": "對象：全新卡友【美饌遨遊世界卡、Rich+富家卡及115年全新發行卡別不適用本首刷禮活動】。"
+      },
+      {
+        "id": "68d8fd2421f23315f522063f",
+        "field": "offer_condition",
+        "document_hash": "82904938b75c51a21e631d3d6f85e314af11472094f9101db1719d481a19b8b8",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/11401-newnew",
+        "start": 46,
+        "end": 50,
+        "quote": "活動對象"
+      },
+      {
+        "id": "2985228bc1575a13482e99a9",
+        "field": "offer_condition",
+        "document_hash": "82904938b75c51a21e631d3d6f85e314af11472094f9101db1719d481a19b8b8",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/11401-newnew",
+        "start": 98,
+        "end": 130,
+        "quote": "※全新卡友指正卡持卡人於核卡日前12個月內未曾持本行信用卡正卡者"
+      },
+      {
+        "id": "26058e0cf6e89cfcfadd0e7e",
+        "field": "offer_condition",
+        "document_hash": "82904938b75c51a21e631d3d6f85e314af11472094f9101db1719d481a19b8b8",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/11401-newnew",
+        "start": 227,
+        "end": 334,
+        "quote": "夢時代現場點位或線上申辦且申請電子帳單之全新卡友，於核卡日起45天內，任刷一般消費3筆888元或累積消費3,888元，可獲得紅利點數6,000點；符合回饋門檻且首次綁定本行LINE個人化服務再加碼送1,000點紅利"
+      },
+      {
+        "id": "48a0288f7c4d8c25ca57ba75",
+        "field": "offer_condition",
+        "document_hash": "82904938b75c51a21e631d3d6f85e314af11472094f9101db1719d481a19b8b8",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/11401-newnew",
+        "start": 100,
+        "end": 130,
+        "quote": "新卡友指正卡持卡人於核卡日前12個月內未曾持本行信用卡正卡者"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "68d8fd2421f23315f522063f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2985228bc1575a13482e99a9"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "26058e0cf6e89cfcfadd0e7e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "48a0288f7c4d8c25ca57ba75"
+      }
     ]
   },
   "source_links": [],

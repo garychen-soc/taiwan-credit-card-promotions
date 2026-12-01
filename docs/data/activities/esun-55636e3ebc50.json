@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-55636e3ebc50",
   "bank_id": "esun",
   "title": "百貨週年慶",
@@ -44,7 +44,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.5,
+        "conditions": "● 指定卡化妝品滿10,000元再享5.5%回饋",
+        "unit": "percent",
+        "evidence_id": "3c74a56adf380028efd80500"
+      },
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "● 單筆分期10,000元享4%回饋",
+        "unit": "percent",
+        "evidence_id": "cf01aee3fac08f604ba73e25"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -81,11 +96,58 @@
         "start": 1117,
         "end": 1169,
         "quote": "同筆消費無法同時辦理分期付款與點數折抵；部分商品及專櫃不適用分期付款與點數折抵，詳情以各店現場公告為準。"
+      },
+      {
+        "id": "3c74a56adf380028efd80500",
+        "field": "offer_condition",
+        "document_hash": "8fab4e5b3c769648e253abf282acb546d95123cc7d1092b881a40b32c6fdc0d5",
+        "url": "https://event.esunbank.com.tw/credit/1080718de/index.html",
+        "start": 83,
+        "end": 107,
+        "quote": "● 指定卡化妝品滿10,000元再享5.5%回饋"
+      },
+      {
+        "id": "cf01aee3fac08f604ba73e25",
+        "field": "offer_condition",
+        "document_hash": "8fab4e5b3c769648e253abf282acb546d95123cc7d1092b881a40b32c6fdc0d5",
+        "url": "https://event.esunbank.com.tw/credit/1080718de/index.html",
+        "start": 216,
+        "end": 234,
+        "quote": "● 單筆分期10,000元享4%回饋"
+      },
+      {
+        "id": "af1f8550fb12c9ea953718ea",
+        "field": "offer_condition",
+        "document_hash": "8fab4e5b3c769648e253abf282acb546d95123cc7d1092b881a40b32c6fdc0d5",
+        "url": "https://event.esunbank.com.tw/credit/1080718de/index.html",
+        "start": 425,
+        "end": 439,
+        "quote": "指定百貨單筆滿8,000元享"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3c74a56adf380028efd80500"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "cf01aee3fac08f604ba73e25"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "af1f8550fb12c9ea953718ea"
+      }
     ]
   },
   "source_links": [],

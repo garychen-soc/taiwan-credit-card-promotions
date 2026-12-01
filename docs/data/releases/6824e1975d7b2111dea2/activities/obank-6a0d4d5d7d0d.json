@@ -1,0 +1,121 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-01T12:13:11+08:00",
+  "activity_id": "obank-6a0d4d5d7d0d",
+  "bank_id": "obank",
+  "title": "刷王道 Visa 卡，暢遊韓國、日本，度假趣！",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "活動對象：本行Visa簽帳金融卡之持卡人 活動一、Visa卡友享韓國多重活動優惠，輕鬆走進精彩的 K‑文化之旅！ 活動日期：2026/04/02起至2026/12/31止 活動二、日本各式餐飲/購物/體驗Visa卡友專屬禮遇 活動日期：2026/01/14起至2026/12/31止 活動詳情>>",
+  "terms_sections": {
+    "period": "活動日期：2026/04/02起至2026/12/31止 活動二、日本各式餐飲/購物/體驗Visa卡友專屬禮遇\n活動日期：2026/01/14起至2026/12/31止 活動詳情>>",
+    "overview": "活動對象：本行Visa簽帳金融卡之持卡人 活動一、Visa卡友享韓國多重活動優惠，輕鬆走進精彩的 K‑文化之旅！"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-6a0d4d5d7d0d",
+    "campaign_id": "obank-6a0d4d5d7d0d",
+    "bank_id": "obank",
+    "title": "刷王道 Visa 卡，暢遊韓國、日本，度假趣！",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231",
+      "text_hash": "25d1646f2a9c0eea457f82ccc4b6776bc908d9f8b98fd83a83aff7055ed651ef",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "442a2baebb10dfc25b392d67dd9ab5de4b2dea7f665d61f7c01b79cff90e4eb3",
+        "fetched_at": "2026-11-30T16:35:18.808498+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動對象：本行Visa簽帳金融卡之持卡人 活動一、Visa卡友享韓國多重活動優惠，輕鬆走進精彩的 K‑文化之旅！ 活動日期：2026/04/02起至2026/12/31止 活動二、日本各式餐飲/購物/體驗Visa卡友專屬禮遇 活動日期：2026/01/14起至2026/12/31止 活動詳情>>",
+        "evidence_id": "7aeb44a137b29d8a6731e9c4"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "7aeb44a137b29d8a6731e9c4",
+        "field": "eligibility",
+        "document_hash": "25d1646f2a9c0eea457f82ccc4b6776bc908d9f8b98fd83a83aff7055ed651ef",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231",
+        "start": 0,
+        "end": 148,
+        "quote": "活動對象：本行Visa簽帳金融卡之持卡人 活動一、Visa卡友享韓國多重活動優惠，輕鬆走進精彩的 K‑文化之旅！ 活動日期：2026/04/02起至2026/12/31止 活動二、日本各式餐飲/購物/體驗Visa卡友專屬禮遇 活動日期：2026/01/14起至2026/12/31止 活動詳情>>"
+      },
+      {
+        "id": "554c6b1b484b5d1d00246f65",
+        "field": "offer_condition",
+        "document_hash": "25d1646f2a9c0eea457f82ccc4b6776bc908d9f8b98fd83a83aff7055ed651ef",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231",
+        "start": 0,
+        "end": 148,
+        "quote": "活動對象：本行Visa簽帳金融卡之持卡人 活動一、Visa卡友享韓國多重活動優惠，輕鬆走進精彩的 K‑文化之旅！ 活動日期：2026/04/02起至2026/12/31止 活動二、日本各式餐飲/購物/體驗Visa卡友專屬禮遇 活動日期：2026/01/14起至2026/12/31止 活動詳情>>"
+      }
+    ],
+    "issues": [
+      "ambiguous_offer_scope",
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "刷王道 Visa 卡，暢遊韓國、日本，度假趣！",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231",
+      "content_hash": "442a2baebb10dfc25b392d67dd9ab5de4b2dea7f665d61f7c01b79cff90e4eb3"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "554c6b1b484b5d1d00246f65"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "刷王道 Visa 卡，暢遊韓國、日本，度假趣！",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "442a2baebb10dfc25b392d67dd9ab5de4b2dea7f665d61f7c01b79cff90e4eb3",
+    "fetched_at": "2026-11-30T16:35:18.808498+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

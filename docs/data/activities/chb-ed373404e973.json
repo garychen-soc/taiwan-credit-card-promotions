@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-ed373404e973",
   "bank_id": "chb",
   "title": "【百貨購物】百貨檔期刷彰銀卡最優惠 當日最高享54,000元回饋",
@@ -74,11 +74,28 @@
         "start": 413,
         "end": 439,
         "quote": "其他館內不適用累積消費之櫃位，依各百貨現場公告為主。"
+      },
+      {
+        "id": "ef39a130db8c2e3891b57f8a",
+        "field": "offer_condition",
+        "document_hash": "057ad2903b67f0d0debac28ded28980f1f859ea7cd2058c5d2c53a9beab289ff",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3750",
+        "start": 39,
+        "end": 158,
+        "quote": "相關活動限彰銀信用卡持卡人參加，贈品兌換請攜帶百貨公司同館當日消費之簽單、同卡號之彰銀信用卡及其他所需憑證(以百貨公司現場公告為主)，至現場告示之指定地點兌換，每卡每日限兌換一次，正、附卡分開計算，不得跨等級重複兌換，超過之金額亦不能累積"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ef39a130db8c2e3891b57f8a"
+      }
     ]
   },
   "source_links": [

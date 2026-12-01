@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-25cb0fb365da",
   "bank_id": "sinopac",
   "title": "特店分期享雙重好禮",
@@ -53,7 +53,22 @@
       "evidence_id": "ad245870c421d8f09367e5b3"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "不限通路、不限金額，刷永豐信用卡，分期消費(限分3期、6期、12期)並完成登錄，享最高回饋2%刷卡金",
+        "unit": "percent",
+        "evidence_id": "375213e247ed56e2a45c042c"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "不限通路，刷永豐信用卡，單月分期消費滿3筆（限分6期含以上）且每筆消費須滿3,000元並完成登錄，加碼再送100元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "dfc331d062b428367cc60615"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -122,11 +137,122 @@
         "start": 130,
         "end": 154,
         "quote": "（每卡號回饋上限100元，每戶回饋上限300元）"
+      },
+      {
+        "id": "fd1db641437d0c218d0b76ef",
+        "field": "offer_condition",
+        "document_hash": "71bf8eced7d98fa430e709719322f210da0ca319b7f265dedc33c95503200fe1",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 36,
+        "end": 71,
+        "quote": "活動內容：刷永豐信用卡，於通路辦理特店分期消費並完成登錄，享雙重好禮!"
+      },
+      {
+        "id": "375213e247ed56e2a45c042c",
+        "field": "offer_condition",
+        "document_hash": "71bf8eced7d98fa430e709719322f210da0ca319b7f265dedc33c95503200fe1",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 79,
+        "end": 129,
+        "quote": "不限通路、不限金額，刷永豐信用卡，分期消費(限分3期、6期、12期)並完成登錄，享最高回饋2%刷卡金"
+      },
+      {
+        "id": "ad066b7d95e9ac15ddd2aa84",
+        "field": "offer_condition",
+        "document_hash": "71bf8eced7d98fa430e709719322f210da0ca319b7f265dedc33c95503200fe1",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 130,
+        "end": 154,
+        "quote": "（每卡號回饋上限100元，每戶回饋上限300元）"
+      },
+      {
+        "id": "dfc331d062b428367cc60615",
+        "field": "offer_condition",
+        "document_hash": "71bf8eced7d98fa430e709719322f210da0ca319b7f265dedc33c95503200fe1",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 162,
+        "end": 222,
+        "quote": "不限通路，刷永豐信用卡，單月分期消費滿3筆（限分6期含以上）且每筆消費須滿3,000元並完成登錄，加碼再送100元刷卡金"
+      },
+      {
+        "id": "5229d63a4bcc6969986975a1",
+        "field": "offer_condition",
+        "document_hash": "71bf8eced7d98fa430e709719322f210da0ca319b7f265dedc33c95503200fe1",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 223,
+        "end": 235,
+        "quote": "（每戶回饋上限300元）"
+      },
+      {
+        "id": "dfbda6205dfdc87e0e06280f",
+        "field": "offer_condition",
+        "document_hash": "71bf8eced7d98fa430e709719322f210da0ca319b7f265dedc33c95503200fe1",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 953,
+        "end": 1144,
+        "quote": "活動期間每卡戶（正附卡合計）合併計算消費金額（以總金額計，不以逐筆金額各別計算後加總）與回饋資格，活動期間每卡戶回饋好禮第1重每卡上限100元、每戶回饋上限300元、好禮第2重每戶上限300元，若同時符合2活動之條件及資格則回饋上限600元，回饋對象為有效之正卡持卡人，贈送之刷卡金將於2027年3月起陸續回饋，本活動贈送之「刷卡金」僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
+      },
+      {
+        "id": "c6e86d4990f6d5c7dccaef94",
+        "field": "offer_condition",
+        "document_hash": "71bf8eced7d98fa430e709719322f210da0ca319b7f265dedc33c95503200fe1",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 1228,
+        "end": 1309,
+        "quote": "持卡人因任何理由退還刷卡買受之貨品、服務或因簽帳爭議及其他原因而退還刷卡消費款項時，持卡人原先已取得之刷卡金回饋，本行得不需通知逕行於信用卡帳單扣除已回饋之刷卡金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fd1db641437d0c218d0b76ef"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "375213e247ed56e2a45c042c"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "ad066b7d95e9ac15ddd2aa84"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "dfc331d062b428367cc60615"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "5229d63a4bcc6969986975a1"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "dfbda6205dfdc87e0e06280f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c6e86d4990f6d5c7dccaef94"
+      }
     ]
   },
   "source_links": [

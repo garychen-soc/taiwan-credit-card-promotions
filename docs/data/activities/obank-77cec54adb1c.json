@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "obank-77cec54adb1c",
   "bank_id": "obank",
   "title": "王道刷保費 最高享3.5%現金回饋",
@@ -24,7 +24,14 @@
       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
       "text_hash": "eec54c049c8ea904eec10bac7622a59b132c345fbcab4106ffde914b29c54f90",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_4",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "56968cd04ea0438c65c94a2b7796cd7804f1e049336813e14e8558b50b114a47",
+        "fetched_at": "2026-11-30T16:35:19.663834+00:00"
+      },
       "listing": {},
       "extraction": {},
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
@@ -36,7 +43,36 @@
       "evidence_id": "c6cdf14e1db8049a989ef692"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動期間：2026/09/10~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容： 於活動期間內，持王道銀行簽帳金融卡成功扣繳保費，當月累積達新台幣3,000元(含)以上並完成活動登錄，即享加碼2%現金回饋，每人每月加碼回饋上限新台幣1,688元",
+        "unit": "percent",
+        "evidence_id": "04d897536421997e9e175b92"
+      },
+      {
+        "kind": "percent",
+        "value": 3.5,
+        "conditions": "(持王道財富無限卡客戶免登錄) ※ 回饋加碼最高3.5%：無限卡卡友國內基本回饋1.5%（無上限）+王道刷保費活動加碼2% ※ 本活動不適用綁定行動支付之交易",
+        "unit": "percent",
+        "evidence_id": "d64e4b3118f0ae823bc19f66"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "(持王道財富無限卡客戶免登錄) ※ 回饋加碼最高3.5%：無限卡卡友國內基本回饋1.5%（無上限）+王道刷保費活動加碼2% ※ 本活動不適用綁定行動支付之交易",
+        "unit": "percent",
+        "evidence_id": "d64e4b3118f0ae823bc19f66"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "(持王道財富無限卡客戶免登錄) ※ 回饋加碼最高3.5%：無限卡卡友國內基本回饋1.5%（無上限）+王道刷保費活動加碼2% ※ 本活動不適用綁定行動支付之交易",
+        "unit": "percent",
+        "evidence_id": "d64e4b3118f0ae823bc19f66"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-10",
@@ -77,15 +113,71 @@
         "start": 0,
         "end": 132,
         "quote": "活動期間：2026/09/10~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容： 於活動期間內，持王道銀行簽帳金融卡成功扣繳保費，當月累積達新台幣3,000元(含)以上並完成活動登錄，即享加碼2%現金回饋，每人每月加碼回饋上限新台幣1,688元"
+      },
+      {
+        "id": "04d897536421997e9e175b92",
+        "field": "offer_condition",
+        "document_hash": "eec54c049c8ea904eec10bac7622a59b132c345fbcab4106ffde914b29c54f90",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
+        "start": 0,
+        "end": 132,
+        "quote": "活動期間：2026/09/10~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容： 於活動期間內，持王道銀行簽帳金融卡成功扣繳保費，當月累積達新台幣3,000元(含)以上並完成活動登錄，即享加碼2%現金回饋，每人每月加碼回饋上限新台幣1,688元"
+      },
+      {
+        "id": "d64e4b3118f0ae823bc19f66",
+        "field": "offer_condition",
+        "document_hash": "eec54c049c8ea904eec10bac7622a59b132c345fbcab4106ffde914b29c54f90",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
+        "start": 164,
+        "end": 243,
+        "quote": "(持王道財富無限卡客戶免登錄) ※ 回饋加碼最高3.5%：無限卡卡友國內基本回饋1.5%（無上限）+王道刷保費活動加碼2% ※ 本活動不適用綁定行動支付之交易"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "王道刷保費 最高享3.5%現金回饋",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_4",
+      "content_hash": "56968cd04ea0438c65c94a2b7796cd7804f1e049336813e14e8558b50b114a47"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "04d897536421997e9e175b92"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "d64e4b3118f0ae823bc19f66"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "王道刷保費 最高享3.5%現金回饋",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_4",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "56968cd04ea0438c65c94a2b7796cd7804f1e049336813e14e8558b50b114a47",
+    "fetched_at": "2026-11-30T16:35:19.663834+00:00"
+  },
   "source_listing": {},
   "source_extraction": {},
   "source_aliases": [],

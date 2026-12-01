@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-7731a3453969",
   "bank_id": "yuanta",
   "title": "新戶申辦鑽金智富卡或分享黑啤卡消費達檻登錄享刷卡金新臺幣777元",
@@ -80,7 +80,22 @@
         "calendar_uid": "8fa457ee089f424ddc99a22e@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 777,
+        "conditions": "新戶申辦鑽金智富卡或分享黑啤卡消費達檻登錄享刷卡金新臺幣777元",
+        "unit": "TWD",
+        "evidence_id": "0d3c06f9b0d47eb230e8992d"
+      },
+      {
+        "kind": "amount",
+        "value": 777,
+        "conditions": "新戶於活動期間申辦鑽金智富卡或分享黑啤卡正卡，於核卡日起45天內任刷1筆新臺幣500元（含）以上一般消費並於指定時間內完成官網登錄贈「刷卡金新臺幣777元回饋」",
+        "unit": "TWD",
+        "evidence_id": "94571f74edd6c8f4daab6359"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -97,10 +112,103 @@
         "start": 105,
         "end": 153,
         "quote": "活動時間：2026/10/1–2026/12/31（登錄期限至2027/1/31 23:59止）"
+      },
+      {
+        "id": "0d3c06f9b0d47eb230e8992d",
+        "field": "offer_condition",
+        "document_hash": "e04f3182ec426bd65e8abf0f51040836b516efddc12524dae5758e0b39ea521a",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4c11f3af6e000002bf89",
+        "start": 0,
+        "end": 32,
+        "quote": "新戶申辦鑽金智富卡或分享黑啤卡消費達檻登錄享刷卡金新臺幣777元"
+      },
+      {
+        "id": "94571f74edd6c8f4daab6359",
+        "field": "offer_condition",
+        "document_hash": "e04f3182ec426bd65e8abf0f51040836b516efddc12524dae5758e0b39ea521a",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4c11f3af6e000002bf89",
+        "start": 154,
+        "end": 234,
+        "quote": "新戶於活動期間申辦鑽金智富卡或分享黑啤卡正卡，於核卡日起45天內任刷1筆新臺幣500元（含）以上一般消費並於指定時間內完成官網登錄贈「刷卡金新臺幣777元回饋」"
+      },
+      {
+        "id": "e41018df515ee811e4ac3176",
+        "field": "offer_condition",
+        "document_hash": "e04f3182ec426bd65e8abf0f51040836b516efddc12524dae5758e0b39ea521a",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4c11f3af6e000002bf89",
+        "start": 241,
+        "end": 270,
+        "quote": "*新戶定義係指核卡日前6個月以內未持有元大銀行信用卡正卡者"
+      },
+      {
+        "id": "b06eab6ce113ac3bda7c2951",
+        "field": "offer_condition",
+        "document_hash": "e04f3182ec426bd65e8abf0f51040836b516efddc12524dae5758e0b39ea521a",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4c11f3af6e000002bf89",
+        "start": 293,
+        "end": 406,
+        "quote": "1.「新戶」係指核卡日前6個月內，未持有元大銀行任一信用卡正卡者；本活動不限通路於2026/10/1至2026/12/31進件申辦指定鑽金智富卡或分享黑啤卡正卡且須於2027/1/31前完成核卡（核卡日以元大銀行系統資料為準）"
+      },
+      {
+        "id": "778c453746def4a7af08f2ae",
+        "field": "offer_condition",
+        "document_hash": "e04f3182ec426bd65e8abf0f51040836b516efddc12524dae5758e0b39ea521a",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4c11f3af6e000002bf89",
+        "start": 840,
+        "end": 910,
+        "quote": "5.刷卡金統一回饋至正卡持卡人信用卡帳單，將自動折抵當期帳單之一般消費金額，未折抵完之刷卡金，將會於次期繼續抵扣，恕不得要求轉讓、提領或兌現"
+      },
+      {
+        "id": "2fe748485029d3b8078abe11",
+        "field": "offer_condition",
+        "document_hash": "e04f3182ec426bd65e8abf0f51040836b516efddc12524dae5758e0b39ea521a",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4c11f3af6e000002bf89",
+        "start": 1179,
+        "end": 1292,
+        "quote": "元大銀行有權檢視是否涉嫌人為操作、違反元大銀行信用卡約定條款、詐欺、以任何其他不正當的方式進行交易，且元大銀行保有取消贈禮資格之權利，持卡人並同意元大銀行得逕行以持卡人所有之信用卡收取相當於元大銀行已回饋之首刷禮點數等額之金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0d3c06f9b0d47eb230e8992d"
+      },
+      {
+        "fields": [
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "94571f74edd6c8f4daab6359"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e41018df515ee811e4ac3176"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b06eab6ce113ac3bda7c2951"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "778c453746def4a7af08f2ae"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2fe748485029d3b8078abe11"
+      }
     ]
   },
   "source_links": [

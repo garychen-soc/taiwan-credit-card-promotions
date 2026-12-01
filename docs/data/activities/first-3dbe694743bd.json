@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-3dbe694743bd",
   "bank_id": "first",
   "title": "綠色信用卡台灣農遊9折暢遊",
@@ -68,10 +68,28 @@
         "start": 49,
         "end": 98,
         "quote": "活動對象於農遊超市刷綠色信用卡購買票券並於結帳前輸入第一銀行專屬折扣碼FCB2026，享9折優惠。"
+      },
+      {
+        "id": "02dcffd61c74e9899e3ac1bd",
+        "field": "offer_condition",
+        "document_hash": "4dad25e5f2889b58cf1ca46a1e68be5e6abf28c15cb8cff133a593491e8bb3c5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711923730",
+        "start": 49,
+        "end": 97,
+        "quote": "活動對象於農遊超市刷綠色信用卡購買票券並於結帳前輸入第一銀行專屬折扣碼FCB2026，享9折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "02dcffd61c74e9899e3ac1bd"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-81a36dfe2407",
   "bank_id": "taipei_fubon",
   "title": "JR東日本大飯店 台北",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-02",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "28a96f4c8f7791643fec78db"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-02",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -68,6 +68,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "28a96f4c8f7791643fec78db",
+        "field": "spend_period",
+        "document_hash": "c95b22aa427259bf70cf9b73fc9283621ac9b23a7fe2c3ac2c0c595cb37ca7ec",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000042",
+        "start": 83,
+        "end": 104,
+        "quote": "2026/01/02~2026/12/31"
+      },
       {
         "id": "2573378ac8465de4cd632f03",
         "field": "eligibility",
@@ -94,10 +103,27 @@
         "start": 490,
         "end": 619,
         "quote": "3.本優惠專案適用單點及套餐與包廂(需達餐廳之包廂達包廂低消可使用此優惠專案)；優惠不適用於酒水飲料(包含酒精性及非酒精性飲品)、商業午餐、特價商品、禮盒餐劵、外帶、宴會廳、會議、喜宴、客房餐飲服務、大型宴會、年菜、春酒尾牙、特殊專案活動及非餐飲之其他消費。"
+      },
+      {
+        "id": "3f8e64c11e436e82b1f32171",
+        "field": "offer_condition",
+        "document_hash": "c95b22aa427259bf70cf9b73fc9283621ac9b23a7fe2c3ac2c0c595cb37ca7ec",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000042",
+        "start": 105,
+        "end": 189,
+        "quote": "於指定餐廳(日本料理「HAYASE」、中華料理「凱華樓」、全日餐廳「鉑麗安」、一樓大廳酒吧「月台町」、一樓烘焙坊「品頌坊」、三樓「THE BAR」)，刷富邦卡享9折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3f8e64c11e436e82b1f32171"
+      }
     ]
   },
   "source_links": [],

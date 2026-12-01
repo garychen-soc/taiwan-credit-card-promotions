@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-17cb4e028177",
   "bank_id": "ubot",
   "title": "太平洋旅行社",
@@ -91,10 +91,57 @@
         "start": 243,
         "end": 304,
         "quote": "活動不適用旅展或其他特惠活動行程、售價；不適用自組、客製、特殊、聯營團體行程；不適用於機票；不適用於 2 歲以下嬰兒參團。"
+      },
+      {
+        "id": "9b0343826cb1e24b8c839c15",
+        "field": "offer_condition",
+        "document_hash": "73747785a0d4ce83182f053d308435fdee4c2a3d2c6a88fde15b7af4411ea457",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/pac_group/index.htm",
+        "start": 67,
+        "end": 71,
+        "quote": "活動對象"
+      },
+      {
+        "id": "c98f3cc7ad0cc8e4c5bb3b25",
+        "field": "offer_condition",
+        "document_hash": "73747785a0d4ce83182f053d308435fdee4c2a3d2c6a88fde15b7af4411ea457",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/pac_group/index.htm",
+        "start": 88,
+        "end": 168,
+        "quote": "太平洋旅行社刷聯邦信用卡支付訂單全額費用，持卡人本人及同行親友可享日本旅遊行程團費每人 NT$1,000 元折扣、歐美旅遊行程團費每人 NT$2,000 元折扣"
+      },
+      {
+        "id": "070ab4f072d5d7295d006d19",
+        "field": "offer_condition",
+        "document_hash": "73747785a0d4ce83182f053d308435fdee4c2a3d2c6a88fde15b7af4411ea457",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/pac_group/index.htm",
+        "start": 175,
+        "end": 241,
+        "quote": "本活動需於訂購前主動告知太平洋旅遊業務人員欲使用「聯邦銀行信用卡優惠」，並由太平洋旅遊業務人員聯繫確認後進行優惠使用，恕無法事後追溯"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9b0343826cb1e24b8c839c15"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c98f3cc7ad0cc8e4c5bb3b25"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "070ab4f072d5d7295d006d19"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-23132b0e122e",
   "bank_id": "sinopac",
   "title": "鳳凰旅遊 精選行程最高現折2,000元",
@@ -85,10 +85,58 @@
         "start": 266,
         "end": 333,
         "quote": "本優惠不得折抵現金或退款，可與當團既有優惠併用。優惠恕不適用公司團、嬰兒(未滿兩歲)參團、自組團、同業轉報名，優惠名額有限，售完為止。"
+      },
+      {
+        "id": "03dba87152c97529bc189e2a",
+        "field": "offer_condition",
+        "document_hash": "e7692c9bd0f68e08dafa47562e7dc354a76123ad07226cf236b6b1abdcd40d8e",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 42,
+        "end": 115,
+        "quote": "二、活動內容：鳳凰旅遊精選行程(不限出團日期)全額團費以永豐信用卡結帳，享現折NT$2,000，同行者限一人亦可享NT$2,000折價優惠(限量)"
+      },
+      {
+        "id": "849ffe4101550f15fb65afb6",
+        "field": "offer_condition",
+        "document_hash": "e7692c9bd0f68e08dafa47562e7dc354a76123ad07226cf236b6b1abdcd40d8e",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 184,
+        "end": 226,
+        "quote": "※本活動請於購買前「主動」告知鳳凰旅遊業務欲刷永豐信用卡，如未主動告知恕無法提供折扣"
+      },
+      {
+        "id": "fed3bfdf38ecb071298013a5",
+        "field": "offer_condition",
+        "document_hash": "e7692c9bd0f68e08dafa47562e7dc354a76123ad07226cf236b6b1abdcd40d8e",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 366,
+        "end": 397,
+        "quote": "團費需全額使用永豐信用卡結帳，結帳時若無特別註明均以新台幣計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "03dba87152c97529bc189e2a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "849ffe4101550f15fb65afb6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fed3bfdf38ecb071298013a5"
+      }
     ]
   },
   "source_links": [

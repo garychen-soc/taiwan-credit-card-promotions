@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-ebbf8c034a1d",
   "bank_id": "first",
   "title": "YAYOI彌生軒",
@@ -91,10 +91,42 @@
         "start": 43,
         "end": 72,
         "quote": "於YAYOI彌生軒單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "6f02f96e09d93b57d53dad2b",
+        "field": "offer_condition",
+        "document_hash": "13bdfa85c36bf6da9f6175b1192b468929656b39862e2472452b12ba1acadd0d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 43,
+        "end": 72,
+        "quote": "於YAYOI彌生軒單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "07109aecfe500fd77c03d334",
+        "field": "offer_condition",
+        "document_hash": "13bdfa85c36bf6da9f6175b1192b468929656b39862e2472452b12ba1acadd0d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 73,
+        "end": 110,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "6f02f96e09d93b57d53dad2b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "07109aecfe500fd77c03d334"
+      }
     ]
   },
   "source_links": [],

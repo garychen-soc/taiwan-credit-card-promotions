@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-4f6ff6e143bc",
   "bank_id": "megabank",
   "title": "(好評加碼)「利多御璽卡」刷遍世界拿利多・回饋最高6%｜最高3.1%現金回饋 活動，合併最高可享 9.1%",
@@ -50,7 +50,36 @@
       "evidence_id": "38937150a628f5bb8bbe36bc"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.1,
+        "conditions": "【最高3.1%現金回饋】活動，合併最高可享 9.1%",
+        "unit": "percent",
+        "evidence_id": "76670ceb7443388b5d939df6"
+      },
+      {
+        "kind": "percent",
+        "value": 3.1,
+        "conditions": "「國外消費最高3.1%回饋」活動網站說明＞＞",
+        "unit": "percent",
+        "evidence_id": "cd484efbcc7e3433b9632d62"
+      },
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "(好評加碼)「刷遍世界拿利多・回饋最高6%」 注意事項",
+        "unit": "percent",
+        "evidence_id": "d5082966bacbe418ac52bea4"
+      },
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "(好評加碼)「刷遍世界拿利多・回饋最高6%」活動登錄",
+        "unit": "percent",
+        "evidence_id": "3e9b81b8060bcb43c7bbe886"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-23",
@@ -67,11 +96,133 @@
         "start": 83,
         "end": 105,
         "quote": "活動期間：115年10月23日至12月31日"
+      },
+      {
+        "id": "76670ceb7443388b5d939df6",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 0,
+        "end": 26,
+        "quote": "【最高3.1%現金回饋】活動，合併最高可享 9.1%"
+      },
+      {
+        "id": "cd484efbcc7e3433b9632d62",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 32,
+        "end": 54,
+        "quote": "「國外消費最高3.1%回饋」活動網站說明＞＞"
+      },
+      {
+        "id": "d5082966bacbe418ac52bea4",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 55,
+        "end": 82,
+        "quote": "(好評加碼)「刷遍世界拿利多・回饋最高6%」 注意事項"
+      },
+      {
+        "id": "0475313f528bebe63583a5ee",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 107,
+        "end": 133,
+        "quote": "持利多御璽卡新增國外一般消費方可納入累積消費金額計算"
+      },
+      {
+        "id": "310f68bce39ea01ce4b699f8",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 135,
+        "end": 181,
+        "quote": "如持利多御璽卡於國外進行退稅或各類退貨等交易，將依實際換算等值新台幣之負項金額進行正負向扣抵"
+      },
+      {
+        "id": "9d85fe90b586681554a75a46",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 219,
+        "end": 269,
+        "quote": "本活動需成功登錄乙次(毋須重複登錄)，並限利多御璽卡正卡持卡人登錄(如以附卡持卡人資訊登錄則為無效)"
+      },
+      {
+        "id": "4e2c0d9ec180abe5553c802c",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 954,
+        "end": 1065,
+        "quote": "回饋時正卡持卡人須持有有效之利多御璽卡，如卡片(不分正、附卡)有遭強制停用、非流通卡、退貨致刷卡消費不足活動門檻、延滯各項帳款(消費款、年費及各類利息費用等)或違反信用卡相關條約者，本行得取消其回饋資格或保留追回回饋之權利"
+      },
+      {
+        "id": "3e9b81b8060bcb43c7bbe886",
+        "field": "offer_condition",
+        "document_hash": "eb1a857de70c4a61a993cb0bfc5e5358fd0a48071dd5581294a27e606e9abe53",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+        "start": 1191,
+        "end": 1217,
+        "quote": "(好評加碼)「刷遍世界拿利多・回饋最高6%」活動登錄"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "76670ceb7443388b5d939df6"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "cd484efbcc7e3433b9632d62"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d5082966bacbe418ac52bea4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0475313f528bebe63583a5ee"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "310f68bce39ea01ce4b699f8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9d85fe90b586681554a75a46"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4e2c0d9ec180abe5553c802c"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3e9b81b8060bcb43c7bbe886"
+      }
     ]
   },
   "source_links": [

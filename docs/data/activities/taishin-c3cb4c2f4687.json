@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c3cb4c2f4687",
   "bank_id": "taishin",
   "title": "北投晶泉丰旅，湯屋75折起，Richart卡再享3.3%回饋",
@@ -46,7 +46,36 @@
       "evidence_id": "8ff3fa166d421a977abb39de"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "北投晶泉丰旅，湯屋75折起，Richart卡再享3.3%回饋 ： 台新銀行",
+        "unit": "percent",
+        "evidence_id": "6faa6450eb0dd006c77ee1a5"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "北投晶泉丰旅，湯屋75折起，Richart卡再享3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "e1edc0a2200cd2ce11408e38"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡「好饗刷」，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "807f6c99d680d75389915029"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡切換「好饗刷」，北投晶泉丰旅，享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "6efd7d500030f4bb4dc9fde0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -97,10 +126,237 @@
         "start": 1570,
         "end": 1653,
         "quote": "活動平假日皆適用，平假日定義及特殊節日規定，依飯店公告為準，不適用日期2026/12/24~12/25、12/31，飯店保有優惠內容變更之權利，如有異動飯店說明為準。"
+      },
+      {
+        "id": "6faa6450eb0dd006c77ee1a5",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 0,
+        "end": 37,
+        "quote": "北投晶泉丰旅，湯屋75折起，Richart卡再享3.3%回饋 ： 台新銀行"
+      },
+      {
+        "id": "e1edc0a2200cd2ce11408e38",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 0,
+        "end": 30,
+        "quote": "北投晶泉丰旅，湯屋75折起，Richart卡再享3.3%回饋"
+      },
+      {
+        "id": "aa11f15bea8740015d9e7dd6",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 305,
+        "end": 324,
+        "quote": "【雙人私湯禮遇】刷台新卡，尊享75折起"
+      },
+      {
+        "id": "807f6c99d680d75389915029",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 326,
+        "end": 350,
+        "quote": "Richart卡「好饗刷」，再享最高3.3%回饋"
+      },
+      {
+        "id": "4659088b7e7c39297554ea6d",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 365,
+        "end": 378,
+        "quote": "5坪泉月湯屋：平假日75折"
+      },
+      {
+        "id": "104eefd12f9e5716875f671c",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 379,
+        "end": 391,
+        "quote": "7坪望月湯屋：平假日8折"
+      },
+      {
+        "id": "ce1b13294485abc7ac752833",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 398,
+        "end": 426,
+        "quote": "5坪泉月湯屋（定價2,500元）：平日75折｜假日85折"
+      },
+      {
+        "id": "0d15ed39de492b512d00cea2",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 427,
+        "end": 454,
+        "quote": "7坪望月湯屋（定價3,000元）：平日85折｜假日9折"
+      },
+      {
+        "id": "7a31eefb4bbe09656dbae7b7",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 479,
+        "end": 497,
+        "quote": "5坪泉月湯屋：平日75折｜假日85折"
+      },
+      {
+        "id": "6525f97d00ec544511680c80",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 498,
+        "end": 515,
+        "quote": "7坪望月湯屋：平日9折｜假日95折"
+      },
+      {
+        "id": "baa8aa29253a9a3ed23e3ac2",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 700,
+        "end": 719,
+        "quote": "沐蘭SPA全療程：平日9折｜假日95折"
+      },
+      {
+        "id": "6efd7d500030f4bb4dc9fde0",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 1169,
+        "end": 1201,
+        "quote": "Richart卡切換「好饗刷」，北投晶泉丰旅，享最高3.3%回饋"
+      },
+      {
+        "id": "12ce026448f77b5943884921",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 1237,
+        "end": 1311,
+        "quote": "本活動限正、附卡持卡人，以台新信用卡/簽帳金融卡 ，支付全額款項始得享有，折扣不得與飯店館內其他優惠、餐券、抵用券同時併用，亦不得要求折抵現金、退款"
+      },
+      {
+        "id": "69de97e2aa9c2d8bbc85e35d",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 1313,
+        "end": 1367,
+        "quote": "本活動限於飯店官網或電話預訂，非於飯店付款之通路(如訂房網站、旅行社、團購網…等通路)，恕無法取得本活動優惠"
+      },
+      {
+        "id": "8b8d06696e5944fdd7b26928",
+        "field": "offer_condition",
+        "document_hash": "12154067439a1a165a8031081ccb539c0a335563e9b0025a61c413568ef0f39b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260320151526999",
+        "start": 1654,
+        "end": 1716,
+        "quote": "本活動之使用時間限制、營業時間、固定休館日、例行維修日、最低入場年齡、身高限制、淡旺季、平假日定義，依飯店現場或官網公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6faa6450eb0dd006c77ee1a5"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e1edc0a2200cd2ce11408e38"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "aa11f15bea8740015d9e7dd6"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "807f6c99d680d75389915029"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4659088b7e7c39297554ea6d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "104eefd12f9e5716875f671c"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ce1b13294485abc7ac752833"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0d15ed39de492b512d00cea2"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7a31eefb4bbe09656dbae7b7"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6525f97d00ec544511680c80"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "baa8aa29253a9a3ed23e3ac2"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6efd7d500030f4bb4dc9fde0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "12ce026448f77b5943884921"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "69de97e2aa9c2d8bbc85e35d"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8b8d06696e5944fdd7b26928"
+      }
     ]
   },
   "source_links": [

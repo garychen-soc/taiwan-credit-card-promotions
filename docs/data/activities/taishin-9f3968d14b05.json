@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-9f3968d14b05",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "大丸百貨福岡天神店，享免稅10%+5%回饋+指定櫃位現折5%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-9f3968d14b05",
     "campaign_id": "taishin-7f948056e018",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "大丸百貨福岡天神店，享免稅10%+5%回饋+指定櫃位現折5%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
@@ -47,7 +47,15 @@
       "evidence_id": "7f7bd45e030fea21bb09b2fb"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "搭配Richart卡「玩旅刷」，再享最高3.3%回饋!(適用2026/7/1-2027/12/31消費，詳官網",
+        "unit": "percent",
+        "evidence_id": "aeb5a8f22d4e60a8a0c273a3"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-01",
@@ -64,10 +72,47 @@
         "start": 0,
         "end": 26,
         "quote": "活動期間\n2026-02-01~2027-01-31"
+      },
+      {
+        "id": "61cc9c12f436ac62869de6de",
+        "field": "offer_condition",
+        "document_hash": "b33f8ace62e0dfb65db330ae7c16cd4405c2bb4b64a7398faf7d2a1e8de33d55",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 32,
+        "end": 70,
+        "quote": "日本大丸百貨福岡天神店刷台新卡，享最高免稅10%+優惠5%+指定專櫃現折5%"
+      },
+      {
+        "id": "aeb5a8f22d4e60a8a0c273a3",
+        "field": "offer_condition",
+        "document_hash": "b33f8ace62e0dfb65db330ae7c16cd4405c2bb4b64a7398faf7d2a1e8de33d55",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 71,
+        "end": 126,
+        "quote": "搭配Richart卡「玩旅刷」，再享最高3.3%回饋!(適用2026/7/1-2027/12/31消費，詳官網"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "大丸百貨福岡天神店，享免稅10%+5%回饋+指定櫃位現折5%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+      "content_hash": "b1d09b21c263d22afc21e42afb429d5f6a293f4090ab0d47c1a77e34f21dba02"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "61cc9c12f436ac62869de6de"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "aeb5a8f22d4e60a8a0c273a3"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-7c02bc81813d",
   "bank_id": "taipei_fubon",
   "title": "《遇見胡桃鉗》",
@@ -52,9 +52,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "d58e29764f789ac2a8d89d8a",
+        "field": "offer_condition",
+        "document_hash": "9eabfea92fe1d292289eca6b82753cdd63914348a39bf866b33bcc0edff38270",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000181",
+        "start": 181,
+        "end": 201,
+        "quote": "優惠內容： 富邦信用卡友購票享95折優惠"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d58e29764f789ac2a8d89d8a"
+      }
     ]
   },
   "source_links": [],

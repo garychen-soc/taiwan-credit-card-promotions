@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-e68498a04a4d",
   "bank_id": "esun",
   "title": "台灣高鐵購票新攻略",
@@ -81,12 +81,75 @@
         "start": 2707,
         "end": 2779,
         "quote": "※ 指定售票用通：台灣高鐵車站售票窗口（感應式交易不適用）、台灣高鐵網路訂票系統「信用卡優惠專區」、手機T-EX行動購票App「信用卡優惠專區」"
+      },
+      {
+        "id": "a4a49f617f7c236a473fed94",
+        "field": "offer_condition",
+        "document_hash": "6609dac1bd5c08029015c3b34f265c617c00ce68311c3b51d6c6cbda0203a2a3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7009",
+        "start": 2506,
+        "end": 2558,
+        "quote": "使用指定玉山信用卡至指定售票通路購票，享標準車廂票價額外支付「玉山e point或優惠價」升等商務車廂！"
+      },
+      {
+        "id": "0077860e6cbdceadbcb83c09",
+        "field": "offer_condition",
+        "document_hash": "6609dac1bd5c08029015c3b34f265c617c00ce68311c3b51d6c6cbda0203a2a3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7009",
+        "start": 2652,
+        "end": 2706,
+        "quote": "※ 適用卡別：玉山世界卡、醫師尊榮無限卡、牙醫師無限卡、中醫師無限卡、會計師無限卡、建築師無限卡、藥師無限卡"
+      },
+      {
+        "id": "f56cec792d8e2027509946fd",
+        "field": "offer_condition",
+        "document_hash": "6609dac1bd5c08029015c3b34f265c617c00ce68311c3b51d6c6cbda0203a2a3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7009",
+        "start": 2828,
+        "end": 2866,
+        "quote": "「高鐵假期」全系列商品，結帳使用專屬優惠碼「ESUN2026」，享9折優惠！"
+      },
+      {
+        "id": "66df3376f4b76c636f5349b2",
+        "field": "offer_condition",
+        "document_hash": "6609dac1bd5c08029015c3b34f265c617c00ce68311c3b51d6c6cbda0203a2a3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7009",
+        "start": 2969,
+        "end": 3010,
+        "quote": "高鐵假期消費滿5,000元，並輸入折扣碼【THSR500】，享每卡現折500元優惠"
       }
     ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "a4a49f617f7c236a473fed94"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0077860e6cbdceadbcb83c09"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f56cec792d8e2027509946fd"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "66df3376f4b76c636f5349b2"
+      }
     ]
   },
   "source_links": [

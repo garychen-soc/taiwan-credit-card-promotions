@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-33009a3e671f",
   "bank_id": "scsb",
   "title": "【綁定全支付】 首綁滿額送50全點，筆筆消費最高5%全點回饋｜活動一 首綁滿額就送50全點：於",
@@ -54,10 +54,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "f2e48455d99c5af846932627",
+        "field": "offer_condition",
+        "document_hash": "3d0ae5cc8c4a38703088b44cfa9c47ab5f8c8667937b4c811c721b79b21bb17c",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+        "start": 0,
+        "end": 78,
+        "quote": "【活動一】首綁滿額就送50全點：於活動期間內，首次以本行信用卡綁定全支付，並於首次綁定全支付所有適用通路完成一筆NT$299元(含)以上之交易始符合回饋資格"
+      },
+      {
+        "id": "d468a537c941f8af4ae25b68",
+        "field": "offer_condition",
+        "document_hash": "3d0ae5cc8c4a38703088b44cfa9c47ab5f8c8667937b4c811c721b79b21bb17c",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+        "start": 79,
+        "end": 216,
+        "quote": "若於活動開始前即綁定過任一本行信用卡，即無法參與本活動；相關活動規範請參考：全支付首綁活動網頁為準(https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=98)"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "f2e48455d99c5af846932627"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d468a537c941f8af4ae25b68"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-40f19f156f8d",
   "bank_id": "yuanta",
   "title": "元大卡 x icash Pay 7-11實體門巿消費10%活動",
@@ -53,7 +53,36 @@
       "evidence_id": "f4c997e18aae79db884ce054"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動期間持元大銀行信用卡綁定icash pay於7-11實體門市單筆消費150元(含)以上享OPEN POINT點數10%回饋，正附卡消費金額及回饋分開計算，每戶每月回饋上限100點",
+        "unit": "percent",
+        "evidence_id": "9fd975f36669cee6fc1d4d0b"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間持元大銀行信用卡綁定icash pay於7-11實體門市單筆消費150元(含)以上享OPEN POINT點數10%回饋，正附卡消費金額及回饋分開計算，每戶每月回饋上限100點",
+        "unit": "points",
+        "evidence_id": "9fd975f36669cee6fc1d4d0b"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "2.本活動限7-ELEVEN實體門市適用，10%回饋於採事後贈點，於消費月份結束後，贈點至icash Pay帳戶對應之OPENPOINT帳號，並計算至小數點後第二位(依小數點後第三位四捨五入計算) ，另每icash Pay帳戶每月回饋上限100點OPEN POINT；活動贈點資格依消費順序計算，並依icash Pay交易之時間順序為準判定符合資格，每月活動總回饋上限12萬點，如活動已達每月活動總回饋上限，當月即停止回饋，本行不另行公告或通知，請以愛金卡公司網站公告為準，惟回饋額滿之揭露時間並不等同本活動回饋實際額滿之時間，參加者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與",
+        "unit": "percent",
+        "evidence_id": "59c341bd96256aa4d34bd4a5"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "2.本活動限7-ELEVEN實體門市適用，10%回饋於採事後贈點，於消費月份結束後，贈點至icash Pay帳戶對應之OPENPOINT帳號，並計算至小數點後第二位(依小數點後第三位四捨五入計算) ，另每icash Pay帳戶每月回饋上限100點OPEN POINT；活動贈點資格依消費順序計算，並依icash Pay交易之時間順序為準判定符合資格，每月活動總回饋上限12萬點，如活動已達每月活動總回饋上限，當月即停止回饋，本行不另行公告或通知，請以愛金卡公司網站公告為準，惟回饋額滿之揭露時間並不等同本活動回饋實際額滿之時間，參加者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與",
+        "unit": "points",
+        "evidence_id": "59c341bd96256aa4d34bd4a5"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -136,10 +165,77 @@
         "start": 87,
         "end": 178,
         "quote": "活動期間持元大銀行信用卡綁定icash pay於7-11實體門市單筆消費150元(含)以上享OPEN POINT點數10%回饋，正附卡消費金額及回饋分開計算，每戶每月回饋上限100點"
+      },
+      {
+        "id": "9fd975f36669cee6fc1d4d0b",
+        "field": "offer_condition",
+        "document_hash": "352984b4f5f1132f2982f849c9b3c190043de6ba5db553ab329b36f36b695712",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=54f81bc8fe0000014301",
+        "start": 87,
+        "end": 178,
+        "quote": "活動期間持元大銀行信用卡綁定icash pay於7-11實體門市單筆消費150元(含)以上享OPEN POINT點數10%回饋，正附卡消費金額及回饋分開計算，每戶每月回饋上限100點"
+      },
+      {
+        "id": "34dd5c71c1867e1676bb3dcc",
+        "field": "offer_condition",
+        "document_hash": "352984b4f5f1132f2982f849c9b3c190043de6ba5db553ab329b36f36b695712",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=54f81bc8fe0000014301",
+        "start": 205,
+        "end": 369,
+        "quote": "1.本活動須以icash Pay綁定元大銀行發行之信用卡，正、附卡消費金額及回饋分開計算，正、附卡持卡人之icash Pay帳戶需分別註冊及綁定，一般商品交易消費達活動門檻，且須為單筆全額使用icash Pay支付，方可獲得本活動OPEN POINT加贈點數，如部份消費非以icash Pay支付或缺額支付、條件不符者，恕不加贈"
+      },
+      {
+        "id": "59c341bd96256aa4d34bd4a5",
+        "field": "offer_condition",
+        "document_hash": "352984b4f5f1132f2982f849c9b3c190043de6ba5db553ab329b36f36b695712",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=54f81bc8fe0000014301",
+        "start": 371,
+        "end": 670,
+        "quote": "2.本活動限7-ELEVEN實體門市適用，10%回饋於採事後贈點，於消費月份結束後，贈點至icash Pay帳戶對應之OPENPOINT帳號，並計算至小數點後第二位(依小數點後第三位四捨五入計算) ，另每icash Pay帳戶每月回饋上限100點OPEN POINT；活動贈點資格依消費順序計算，並依icash Pay交易之時間順序為準判定符合資格，每月活動總回饋上限12萬點，如活動已達每月活動總回饋上限，當月即停止回饋，本行不另行公告或通知，請以愛金卡公司網站公告為準，惟回饋額滿之揭露時間並不等同本活動回饋實際額滿之時間，參加者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與"
+      },
+      {
+        "id": "4e02a13ba2ec7adcad172fa2",
+        "field": "offer_condition",
+        "document_hash": "352984b4f5f1132f2982f849c9b3c190043de6ba5db553ab329b36f36b695712",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=54f81bc8fe0000014301",
+        "start": 945,
+        "end": 1020,
+        "quote": "如通路門市於部份百貨或商場內之icash Pay交易資訊無法判斷為該通路類型，則該筆交易不適用本活動，依icash Pay交易紀錄內顯示之通路資訊為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "9fd975f36669cee6fc1d4d0b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "34dd5c71c1867e1676bb3dcc"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "59c341bd96256aa4d34bd4a5"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "4e02a13ba2ec7adcad172fa2"
+      }
     ]
   },
   "source_links": [

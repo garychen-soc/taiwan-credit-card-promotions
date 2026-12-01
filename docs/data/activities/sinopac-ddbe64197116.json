@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-ddbe64197116",
   "bank_id": "sinopac",
   "title": "Google Pay享回饋",
@@ -79,7 +79,22 @@
         "calendar_uid": "1cc6f6a090615f3e418747a9@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "永豐JCB卡綁定Google Pay刷卡滿額享100元刷卡金回饋！",
+        "unit": "TWD",
+        "evidence_id": "2dedc4ea74a4704a70c00bc2"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間，使用永豐JCB信用卡綁定Google Pay於國內外消費累計滿1,000元(含)以上，可享100元刷卡金回饋！(限量登錄)",
+        "unit": "TWD",
+        "evidence_id": "f2a76a7674e540663c8cff3d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -129,10 +144,95 @@
         "start": 338,
         "end": 464,
         "quote": "國外消費金額依外幣換算為新臺幣計算，每卡戶正附卡合併計算累計消費金額，活動期間每卡戶回饋上限100元，活動回饋刷卡金將於活動結束之次次月(2027/2)起陸續回饋於正卡人信用卡帳上，本活動贈送之「刷卡金」僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
+      },
+      {
+        "id": "2dedc4ea74a4704a70c00bc2",
+        "field": "offer_condition",
+        "document_hash": "0fc9726a7f1af4f790b40e59512abe4dfc8925f9296d71ad47b4fb8cbde35f7d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/556758267.html",
+        "start": 6,
+        "end": 39,
+        "quote": "永豐JCB卡綁定Google Pay刷卡滿額享100元刷卡金回饋！"
+      },
+      {
+        "id": "f2a76a7674e540663c8cff3d",
+        "field": "offer_condition",
+        "document_hash": "0fc9726a7f1af4f790b40e59512abe4dfc8925f9296d71ad47b4fb8cbde35f7d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/556758267.html",
+        "start": 66,
+        "end": 132,
+        "quote": "活動期間，使用永豐JCB信用卡綁定Google Pay於國內外消費累計滿1,000元(含)以上，可享100元刷卡金回饋！(限量登錄)"
+      },
+      {
+        "id": "9456d6199231c6108c37c74c",
+        "field": "offer_condition",
+        "document_hash": "0fc9726a7f1af4f790b40e59512abe4dfc8925f9296d71ad47b4fb8cbde35f7d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/556758267.html",
+        "start": 338,
+        "end": 464,
+        "quote": "國外消費金額依外幣換算為新臺幣計算，每卡戶正附卡合併計算累計消費金額，活動期間每卡戶回饋上限100元，活動回饋刷卡金將於活動結束之次次月(2027/2)起陸續回饋於正卡人信用卡帳上，本活動贈送之「刷卡金」僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
+      },
+      {
+        "id": "eee3172d09ad9b844b074c8a",
+        "field": "offer_condition",
+        "document_hash": "0fc9726a7f1af4f790b40e59512abe4dfc8925f9296d71ad47b4fb8cbde35f7d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/556758267.html",
+        "start": 649,
+        "end": 689,
+        "quote": "本活動之消費係以消費日為準，並限以JCB信用卡綁定Google Pay之刷卡交易"
+      },
+      {
+        "id": "c4f126e3e2a37f2716bf4846",
+        "field": "offer_condition",
+        "document_hash": "0fc9726a7f1af4f790b40e59512abe4dfc8925f9296d71ad47b4fb8cbde35f7d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/556758267.html",
+        "start": 1109,
+        "end": 1190,
+        "quote": "持卡人因任何理由退還刷卡買受之貨品、服務或因簽帳爭議及其他原因而退還刷卡消費款項時，持卡人原先已取得之刷卡金回饋，本行得不需通知逕行於信用卡帳單扣除已回饋之刷卡金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "Google Pay享回饋",
+      "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/556758267.html",
+      "content_hash": "219443e98f3dd487b511b34cfca3b95f7c2c84d32880c2bd5fbd919b0a50f85a"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2dedc4ea74a4704a70c00bc2"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "f2a76a7674e540663c8cff3d"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "9456d6199231c6108c37c74c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "eee3172d09ad9b844b074c8a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c4f126e3e2a37f2716bf4846"
+      }
     ]
   },
   "source_links": [

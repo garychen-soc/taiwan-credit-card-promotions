@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-55aba31c9b08",
   "bank_id": "ubot",
   "title": "卡友推薦-注意事項",
@@ -47,7 +47,15 @@
       "evidence_id": "156eade694925b59e0cd7657"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "被推薦人(限新戶)需於115年4月22日至116年4月30日前以卡友專屬推薦連結進件申請，且於116年5月31日前核卡，被推薦人於核卡後30日內持聯邦MaiCoin聯名卡任刷一筆不限金額之一般消費則為成功推薦，每成功推薦一名新戶享刷卡金300元",
+        "unit": "TWD",
+        "evidence_id": "54e9b8318c430a7354603eca"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-04-22",
@@ -64,10 +72,58 @@
         "start": 13,
         "end": 35,
         "quote": "活動期間：115/4/22-116/4/30"
+      },
+      {
+        "id": "3bda16f349ddcf6bf7824ab4",
+        "field": "offer_condition",
+        "document_hash": "98dc6d8796e57992c21f339ab105f51639436fff0783699a5bb2f0744e5068e6",
+        "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+        "start": 40,
+        "end": 63,
+        "quote": "新戶定義為核卡前六個月內未持有聯邦任一信用卡者"
+      },
+      {
+        "id": "54e9b8318c430a7354603eca",
+        "field": "offer_condition",
+        "document_hash": "98dc6d8796e57992c21f339ab105f51639436fff0783699a5bb2f0744e5068e6",
+        "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+        "start": 177,
+        "end": 299,
+        "quote": "被推薦人(限新戶)需於115年4月22日至116年4月30日前以卡友專屬推薦連結進件申請，且於116年5月31日前核卡，被推薦人於核卡後30日內持聯邦MaiCoin聯名卡任刷一筆不限金額之一般消費則為成功推薦，每成功推薦一名新戶享刷卡金300元"
+      },
+      {
+        "id": "32b993920b5e735a881b7f05",
+        "field": "offer_condition",
+        "document_hash": "98dc6d8796e57992c21f339ab105f51639436fff0783699a5bb2f0744e5068e6",
+        "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+        "start": 780,
+        "end": 813,
+        "quote": "本活動詳細內容、注意事項及限制條件，請依聯邦銀行信用卡網站公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3bda16f349ddcf6bf7824ab4"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "54e9b8318c430a7354603eca"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "32b993920b5e735a881b7f05"
+      }
     ]
   },
   "source_links": [],

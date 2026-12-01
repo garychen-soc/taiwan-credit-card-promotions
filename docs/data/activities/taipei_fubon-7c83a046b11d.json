@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-7c83a046b11d",
   "bank_id": "taipei_fubon",
   "title": "tokuyo刷悍勇享95折",
@@ -76,10 +76,58 @@
         "start": 190,
         "end": 237,
         "quote": "本活動不適用「福利品特賣」品項，且折扣碼無法折抵訂金、物流費、運費、手續費、加價購品項等費用。"
+      },
+      {
+        "id": "ee8c62388b92fd9e336829ed",
+        "field": "offer_condition",
+        "document_hash": "60e29f7273dcdc28c887161e15f9a5eb625cedc85a6874c17b567c1599c351d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000142",
+        "start": 0,
+        "end": 21,
+        "quote": "富邦信用卡 - tokuyo刷悍勇享95折"
+      },
+      {
+        "id": "b6cad1b80ca9bb3e8fee064e",
+        "field": "offer_condition",
+        "document_hash": "60e29f7273dcdc28c887161e15f9a5eb625cedc85a6874c17b567c1599c351d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000142",
+        "start": 8,
+        "end": 21,
+        "quote": "tokuyo刷悍勇享95折"
+      },
+      {
+        "id": "3ddd3c61beea67489e9f5ac7",
+        "field": "offer_condition",
+        "document_hash": "60e29f7273dcdc28c887161e15f9a5eb625cedc85a6874c17b567c1599c351d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000142",
+        "start": 117,
+        "end": 184,
+        "quote": "於tokuyo官網購買運動健身類品項，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)付款，結帳時輸入折扣碼「2026FBGB」享95折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ee8c62388b92fd9e336829ed"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b6cad1b80ca9bb3e8fee064e"
+      },
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "3ddd3c61beea67489e9f5ac7"
+      }
     ]
   },
   "source_links": [],

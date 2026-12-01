@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-a5abe649ad90",
   "bank_id": "taishin",
   "title": "台新Richart卡，「Pay著刷」方案，享最高3.8%回饋",
@@ -48,7 +48,15 @@
       "evidence_id": "bf80f41ee3880f7e3bdd1da7"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "【台新Richart卡，「Pay著刷」方案，享最高3.8%回饋】",
+        "unit": "percent",
+        "evidence_id": "2835a7122b8263d551fdf7ba"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -65,10 +73,42 @@
         "start": 33,
         "end": 57,
         "quote": "活動期間：2026/7/1-2027/12/31"
+      },
+      {
+        "id": "2835a7122b8263d551fdf7ba",
+        "field": "offer_condition",
+        "document_hash": "6cf026c76daaf169437df76ff1ce4b7df0eaade7c21916213f8f37fab2778746",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261014085854416",
+        "start": 0,
+        "end": 32,
+        "quote": "【台新Richart卡，「Pay著刷」方案，享最高3.8%回饋】"
+      },
+      {
+        "id": "5f91b2f03abfa1c4ca82e509",
+        "field": "offer_condition",
+        "document_hash": "6cf026c76daaf169437df76ff1ce4b7df0eaade7c21916213f8f37fab2778746",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261014085854416",
+        "start": 63,
+        "end": 115,
+        "quote": "台新Pay綁定台新Richart卡，切換「Pay著刷」方案，享最高3.8%台新Point(信用卡)回饋!"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2835a7122b8263d551fdf7ba"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5f91b2f03abfa1c4ca82e509"
+      }
     ]
   },
   "source_links": [

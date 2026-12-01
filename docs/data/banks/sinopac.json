@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "bank_id": "sinopac",
   "bank_name": "永豐銀行",
   "activity_count": 67,
@@ -34,11 +34,36 @@
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-07-01",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-09-04",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-10-01",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 500,
+      "reward_label": "單筆金額達5千元，回饋100元刷卡金",
       "featured": false,
       "tags": [
         "消費分期優惠",
@@ -56,20 +81,20 @@
       "verification": {
         "version": 2,
         "scope": "supported",
-        "registration_requirement": "unknown",
+        "registration_requirement": "required",
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-2d56800e496c.json"
@@ -103,11 +128,36 @@
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-07-01",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-09-04",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-10-01",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 400,
+      "reward_label": "單筆分期金額達5千元，回饋100元刷卡金",
       "featured": false,
       "tags": [
         "消費分期優惠",
@@ -125,20 +175,20 @@
       "verification": {
         "version": 2,
         "scope": "supported",
-        "registration_requirement": "unknown",
+        "registration_requirement": "required",
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-e64eb1b0a9d2.json"
@@ -158,7 +208,7 @@
       ],
       "start_date": "2026-08-01",
       "end_date": "2026-10-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "【夏日大作戰】達成任務，加碼最高回饋2%刷卡金！",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
       "registration_required": true,
       "parent_activity_id": "sinopac-effa8fb207fc",
@@ -174,9 +224,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 2.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "【夏日大作戰】達成任務，加碼最高回饋2%刷卡金！",
       "featured": false,
       "tags": [
         "費用代繳輕鬆享回饋",
@@ -198,7 +248,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -251,8 +301,8 @@
       ],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 100,
+      "reward_label": "永豐JCB卡綁定Google Pay刷卡滿額享100元刷卡金回饋！",
       "featured": false,
       "tags": [
         "Google Pay享回饋",
@@ -273,7 +323,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "supported",
@@ -282,7 +332,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-ddbe64197116.json"
@@ -352,7 +402,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-78b2ed46b888.json"
     },
@@ -421,7 +471,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-0bcd2ee35f6d.json"
     },
@@ -488,7 +538,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-212dc55c62d9.json"
     },
@@ -521,11 +571,36 @@
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-10-01",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-10-05",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-11-04",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 2.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "分期享筆筆2%刷卡金回饋",
       "featured": false,
       "tags": [
         "消費分期優惠",
@@ -543,20 +618,20 @@
       "verification": {
         "version": 2,
         "scope": "supported",
-        "registration_requirement": "unknown",
+        "registration_requirement": "required",
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-2cb8268d7b98.json"
@@ -590,7 +665,16 @@
       "reward_tiers": [],
       "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-09-15",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
       "max_reward_amount_twd": null,
@@ -619,14 +703,14 @@
         "reward": "unknown",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed",
           "registration_without_local_evidence"
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-f9206b784352.json"
     },
@@ -645,7 +729,7 @@
       ],
       "start_date": "2026-07-01",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "學費代繳享三重優惠，回饋最高500元刷卡金",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
       "registration_required": true,
       "parent_activity_id": "sinopac-effa8fb207fc",
@@ -662,8 +746,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 500,
+      "reward_label": "學費代繳享三重優惠，回饋最高500元刷卡金",
       "featured": false,
       "tags": [
         "費用代繳輕鬆享回饋",
@@ -685,7 +769,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -695,7 +779,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-d6274ff9ae80.json"
     },
@@ -730,8 +814,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 200,
+      "reward_label": "活動期間，完成登錄後使用指定支付刷永豐信用卡，每月累計消費達指定門檻，最高享200元刷卡金回饋",
       "featured": false,
       "tags": [
         "支付綁定 有PAY賺回饋",
@@ -752,7 +836,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -762,7 +846,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-68251b76f6ad.json"
@@ -799,9 +883,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 50.0,
+      "max_reward_amount_twd": 300,
+      "reward_label": "交通：使用JCB卡感應支付日本指定大眾交通工具，最高享 50% 現金回饋（至2026/06/30）",
       "featured": false,
       "tags": [
         "棒球全面應援",
@@ -824,8 +908,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
@@ -928,7 +1012,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-7d471b4a34d9.json"
@@ -964,9 +1048,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 2.0,
+      "max_reward_amount_twd": 100,
+      "reward_label": "不限通路、不限金額，刷永豐信用卡，分期消費(限分3期、6期、12期)並完成登錄，享最高回饋2%刷卡金",
       "featured": false,
       "tags": [
         "消費分期優惠",
@@ -988,7 +1072,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -998,7 +1082,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-25cb0fb365da.json"
@@ -1017,7 +1101,7 @@
       ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "特選家具通路單筆分期滿額 最高送1,800元刷卡金",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
       "registration_required": true,
       "parent_activity_id": "sinopac-a416e4255b5a",
@@ -1034,8 +1118,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 1800,
+      "reward_label": "特選家具通路單筆分期滿額 最高送1,800元刷卡金",
       "featured": false,
       "tags": [
         "量販/居家/有機商店優惠",
@@ -1056,7 +1140,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -1066,7 +1150,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-635cff86b8fc.json"
     },
@@ -1102,8 +1186,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 10000,
+      "reward_label": "旅遊刷永豐，單月最高享10,000元刷卡金",
       "featured": false,
       "tags": [
         "旅遊優惠輕鬆享",
@@ -1125,7 +1209,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -1134,7 +1218,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-4f0913e09f28.json"
@@ -1170,9 +1254,9 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 10.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "三、活動內容：生日當月於海外實體餐廳刷永豐信用卡消費(交易商店之國別非台灣且幣別非台幣)並完成登錄，享10%回饋(回饋上限新台幣300元)",
       "featured": false,
       "tags": [
         "旅遊優惠輕鬆享",
@@ -1194,8 +1278,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
@@ -1204,7 +1288,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-2ab37e7eda86.json"
@@ -1274,7 +1358,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-551726e1e0d8.json"
@@ -1294,7 +1378,7 @@
       ],
       "start_date": "2026-01-01",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "【首扣優惠】雙重回饋，最高回饋300元刷卡金！",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
       "registration_required": true,
       "parent_activity_id": "sinopac-effa8fb207fc",
@@ -1311,8 +1395,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 300,
+      "reward_label": "【首扣優惠】雙重回饋，最高回饋300元刷卡金！",
       "featured": false,
       "tags": [
         "費用代繳輕鬆享回饋",
@@ -1334,7 +1418,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -1413,7 +1497,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-3f94353e1d77.json"
@@ -1432,7 +1516,7 @@
       ],
       "start_date": "",
       "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "獎項：刷卡金5,000元",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
       "registration_required": true,
       "parent_activity_id": "sinopac-ec744f47c2b8",
@@ -1443,8 +1527,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 5000,
+      "reward_label": "獎項：刷卡金5,000元",
       "featured": false,
       "tags": [
         "簽署我同意 享抽刷卡金",
@@ -1465,7 +1549,7 @@
         "spend_period": "unknown",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -1478,7 +1562,7 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-062ed2968ccf.json"
     },
@@ -1546,7 +1630,7 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-50cb61dc30a2.json"
     },
@@ -1564,7 +1648,7 @@
       ],
       "start_date": "",
       "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "2026年首次自扣繳卡費享500元刷卡金",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
       "registration_required": true,
       "parent_activity_id": "",
@@ -1575,8 +1659,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 500,
+      "reward_label": "2026年首次自扣繳卡費享500元刷卡金",
       "featured": false,
       "tags": [
         "永豐帳戶扣繳卡費活動",
@@ -1597,7 +1681,7 @@
         "spend_period": "unknown",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -1610,7 +1694,7 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-ed46d0cbd16b.json"
     },
@@ -1742,7 +1826,7 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-6107d1d27b2b.json"
     },
@@ -1808,7 +1892,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-a03eb833f7c7.json"
     },
@@ -1842,9 +1926,9 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 100.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "【捷運任你乘 最高享100%回饋】",
       "featured": false,
       "tags": [
         "ApplePay綁定 萬元驚喜抽",
@@ -1865,7 +1949,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -1977,7 +2061,7 @@
       "registration_timing_contracts": [],
       "max_reward_percent": null,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "以PX Pay、PX Pay Plus支付方式，活動期間每週六和週日全聯APP會員單筆消費滿1,300元贈780點福利點",
       "featured": false,
       "tags": [
         "量販/居家/有機商店優惠",
@@ -1998,7 +2082,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -2007,7 +2091,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-16ea40c63e2a.json"
@@ -2074,7 +2158,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-b962d8a78cf9.json"
     },
@@ -2144,7 +2228,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-64d4640f1dad.json"
     },
@@ -2212,7 +2296,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-9351f480145d.json"
     },
@@ -2280,7 +2364,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-e5796a8cfa1a.json"
     },
@@ -2348,7 +2432,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-659f95dfe721.json"
     },
@@ -2416,7 +2500,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-95a193f004a0.json"
     },
@@ -2484,7 +2568,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-1132200b0bf6.json"
     },
@@ -2519,8 +2603,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 300,
+      "reward_label": "【優惠一】新戶獨享行動支付加碼贈300元刷卡金",
       "featured": false,
       "tags": [
         "新戶好禮/揪友送好康",
@@ -2541,7 +2625,7 @@
         "spend_period": "not_applicable",
         "period_kind": "application",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -2550,7 +2634,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-54ce6d8fec18.json"
@@ -2619,7 +2703,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-84c63a3f5e2a.json"
     },
@@ -2893,7 +2977,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-ae77128ed286.json"
     },
@@ -2961,7 +3045,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-8754a06a76e6.json"
     },
@@ -3029,7 +3113,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-6d1c15fd4ba8.json"
     },
@@ -3097,7 +3181,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-25efb0c26a98.json"
     },
@@ -3165,7 +3249,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-2cbeaf196f5c.json"
     },
@@ -3233,7 +3317,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-f8b8c60517fe.json"
     },
@@ -3301,7 +3385,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-55750cda50e8.json"
     },
@@ -3369,7 +3453,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-9036f2ce433a.json"
@@ -3438,7 +3522,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-c9f0cb76bc98.json"
@@ -3474,8 +3558,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 100,
+      "reward_label": "二、活動內容：活動期間，於以下精選綠色飲食商店之實體門市或網路商店，刷永豐信用卡，單筆消費滿2,000元享100元刷卡金",
       "featured": false,
       "tags": [
         "量販/居家/有機商店優惠",
@@ -3496,7 +3580,7 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -3505,7 +3589,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true
       },
       "detail_ref": "activities/sinopac-16bd99df571a.json"
@@ -3524,7 +3608,7 @@
       ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "王品瘋美食「瘋Pay」綁定永豐信用卡，最高享6%回饋!",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
       "registration_required": false,
       "parent_activity_id": "sinopac-52f8c07009f3",
@@ -3540,9 +3624,9 @@
       "registration_url_kind": "unknown",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 6.0,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "王品瘋美食「瘋Pay」綁定永豐信用卡，最高享6%回饋!",
       "featured": false,
       "tags": [
         "支付綁定 有PAY賺回饋",
@@ -3563,8 +3647,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "points",
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
@@ -3572,7 +3656,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-948a99e0f2e9.json"
     },
@@ -3590,7 +3674,7 @@
       ],
       "start_date": "2026-07-01",
       "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "summary": "推薦人於活動期間內成功推薦(詳注意事項成功推薦之定義)新戶申辦指定信用卡，即享每卡300元刷卡金，成功推薦第6卡(含)以上每卡享500元刷卡金",
       "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
       "registration_required": false,
       "parent_activity_id": "sinopac-cf5ab0782234",
@@ -3607,8 +3691,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 500,
+      "reward_label": "推薦人於活動期間內成功推薦(詳注意事項成功推薦之定義)新戶申辦指定信用卡，即享每卡300元刷卡金，成功推薦第6卡(含)以上每卡享500元刷卡金",
       "featured": false,
       "tags": [
         "新戶好禮/揪友送好康",
@@ -3629,7 +3713,7 @@
         "spend_period": "not_applicable",
         "period_kind": "application",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",
@@ -3638,7 +3722,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-6b761fd294e2.json"
     },
@@ -3774,7 +3858,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-6ae0b8add595.json"
     },
@@ -3842,7 +3926,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-d6d39ecbadfe.json"
     },
@@ -3910,7 +3994,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-f04bf19a4b9e.json"
     },
@@ -3976,7 +4060,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-c307ce7a4fe8.json"
     },
@@ -4044,7 +4128,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-23132b0e122e.json"
     },
@@ -4112,7 +4196,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-52f9cd94ede8.json"
     },
@@ -4174,7 +4258,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。"
       },
@@ -4238,7 +4322,7 @@
         ],
         "detail_checked_at": "2026-12-01T00:19:14+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。"
       },
@@ -4366,7 +4450,7 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only"
+        "title": "supported"
       },
       "detail_ref": "activities/sinopac-c5524c56729d.json"
     },
@@ -4461,8 +4545,8 @@
       "registration_windows": [],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_amount_twd": 100,
+      "reward_label": "正附卡合併計算，每卡戶每月總回饋上限100元刷卡金，並於代繳成功之次次月陸續回饋(例: 7月繳納將於9月回饋、8月繳納將於10月回饋，依此類推)，將回饋至有效正卡人之信用卡帳單",
       "featured": false,
       "tags": [
         "費用代繳輕鬆享回饋",
@@ -4484,7 +4568,7 @@
         "spend_period": "unknown",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
+        "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
         "registration": "unknown",

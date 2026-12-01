@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-0fd028f5273c",
   "bank_id": "ubot",
   "title": "頂級饗宴",
@@ -77,10 +77,57 @@
         "start": 68,
         "end": 72,
         "quote": "活動對象"
+      },
+      {
+        "id": "5e04cdeaa374a6c960680059",
+        "field": "offer_condition",
+        "document_hash": "5fe978356020b2a00e484b90b4729a7debb3ad64d8051235cd49f6b9fcc43ce4",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa/food/index.htm",
+        "start": 68,
+        "end": 72,
+        "quote": "活動對象"
+      },
+      {
+        "id": "8092a1c451bc3b6363585852",
+        "field": "offer_condition",
+        "document_hash": "5fe978356020b2a00e484b90b4729a7debb3ad64d8051235cd49f6b9fcc43ce4",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa/food/index.htm",
+        "start": 91,
+        "end": 147,
+        "quote": "於專屬網站預訂頂級饗宴餐廳並以聯邦Visa御璽卡付款可立享兩人同行8折優惠 (不含10%服務費)，每月限量50組"
+      },
+      {
+        "id": "2f40bde5841ff55597ddd919",
+        "field": "offer_condition",
+        "document_hash": "5fe978356020b2a00e484b90b4729a7debb3ad64d8051235cd49f6b9fcc43ce4",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa/food/index.htm",
+        "start": 560,
+        "end": 598,
+        "quote": "每戶每卡每年限使用Visa御璽卡頂級饗宴限量優惠4次，使用次數以每戶合併計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5e04cdeaa374a6c960680059"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8092a1c451bc3b6363585852"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2f40bde5841ff55597ddd919"
+      }
     ]
   },
   "source_links": [],

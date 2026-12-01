@@ -1,15 +1,15 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ctbc-e4525fba59b0",
   "bank_id": "ctbc",
   "title": "找體驗",
   "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
   "registration_text": "",
   "registration_windows": [],
-  "terms_raw": "LINE Pay支付 找體驗享最高LINE POINTS 18% 2026/10/1~2026/12/31 限綁定卡片並使用LINE Pay支付 (需以LINE Pay APP進入活動頁面) 活動詳情",
+  "terms_raw": "找體驗\n2026/10/1~2026/12/31\n最高LINE POINTS 18%\n限綁定卡片並使用LINE Pay支付",
   "terms_sections": {
-    "overview": "LINE Pay支付 找體驗享最高LINE POINTS 18% 2026/10/1~2026/12/31 限綁定卡片並使用LINE Pay支付 (需以LINE Pay APP進入活動頁面) 活動詳情"
+    "overview": "找體驗\n2026/10/1~2026/12/31\n最高LINE POINTS 18%\n限綁定卡片並使用LINE Pay支付"
   },
   "offer_v2": {
     "schema_version": 2,
@@ -21,38 +21,132 @@
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-      "text_hash": "81f1bd0f10432ffc1d36c316b11d002a8e9762fc6e50bb011625cd40a70558e6",
+      "text_hash": "963fc58e1621acc3adc3dfe2353977cfb045b23c56bbc1761e5d0bf4e4c6da8b",
       "listing_aliases": [],
       "document": {
         "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
         "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "ade48dd8c73b01d23c0b0577679fe26c189f1044accd1115c709634218daa5f7",
-        "fetched_at": "2026-11-30T16:19:56.542116+00:00"
+        "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+        "fetched_at": "2026-11-30T16:35:11.546710+00:00"
       },
       "listing": {},
-      "extraction": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+          "fetched_at": "2026-11-30T16:35:11.546710+00:00"
+        },
+        "text": "找體驗\n2026/10/1~2026/12/31\n最高LINE POINTS 18%\n限綁定卡片並使用LINE Pay支付",
+        "card_title": "找體驗",
+        "period": "2026/10/1~2026/12/31",
+        "headline": "最高LINE POINTS 18%",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/1~2026/12/31",
+          "reward_excerpts": [
+            "最高LINE POINTS 18%"
+          ]
+        }
+      },
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "954ac2ebf8691ec9e723475f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 18.0,
+        "conditions": "最高LINE POINTS 18%",
+        "evidence_id": "322122cb3d24fc7b42ebd3c0",
+        "unit": "percent"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
-    "issues": [
-      "offer_conditions_unconfirmed"
+    "evidence": [
+      {
+        "id": "954ac2ebf8691ec9e723475f",
+        "field": "spend_period",
+        "document_hash": "963fc58e1621acc3adc3dfe2353977cfb045b23c56bbc1761e5d0bf4e4c6da8b",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 4,
+        "end": 24,
+        "quote": "2026/10/1~2026/12/31"
+      },
+      {
+        "id": "322122cb3d24fc7b42ebd3c0",
+        "field": "reward",
+        "document_hash": "963fc58e1621acc3adc3dfe2353977cfb045b23c56bbc1761e5d0bf4e4c6da8b",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 25,
+        "end": 42,
+        "quote": "最高LINE POINTS 18%"
+      },
+      {
+        "id": "75c84e081b846603499f6edb",
+        "field": "offer_condition",
+        "document_hash": "963fc58e1621acc3adc3dfe2353977cfb045b23c56bbc1761e5d0bf4e4c6da8b",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 0,
+        "end": 3,
+        "quote": "找體驗"
+      },
+      {
+        "id": "59c72f3958e820c87b470b0d",
+        "field": "offer_condition",
+        "document_hash": "963fc58e1621acc3adc3dfe2353977cfb045b23c56bbc1761e5d0bf4e4c6da8b",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 25,
+        "end": 42,
+        "quote": "最高LINE POINTS 18%"
+      },
+      {
+        "id": "d46f01c97b64095ac2b5c221",
+        "field": "offer_condition",
+        "document_hash": "963fc58e1621acc3adc3dfe2353977cfb045b23c56bbc1761e5d0bf4e4c6da8b",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+        "start": 43,
+        "end": 61,
+        "quote": "限綁定卡片並使用LINE Pay支付"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "75c84e081b846603499f6edb"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "59c72f3958e820c87b470b0d"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "d46f01c97b64095ac2b5c221"
+      }
     ]
   },
   "source_links": [
@@ -121,11 +215,33 @@
     "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "ade48dd8c73b01d23c0b0577679fe26c189f1044accd1115c709634218daa5f7",
-    "fetched_at": "2026-11-30T16:19:56.542116+00:00"
+    "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+    "fetched_at": "2026-11-30T16:35:11.546710+00:00"
   },
   "source_listing": {},
-  "source_extraction": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "11ff3fba03c7b2c43e74e9fceb449ca6e1d1823106b7e2838d6af3074b73e322",
+      "fetched_at": "2026-11-30T16:35:11.546710+00:00"
+    },
+    "text": "找體驗\n2026/10/1~2026/12/31\n最高LINE POINTS 18%\n限綁定卡片並使用LINE Pay支付",
+    "card_title": "找體驗",
+    "period": "2026/10/1~2026/12/31",
+    "headline": "最高LINE POINTS 18%",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/1~2026/12/31",
+      "reward_excerpts": [
+        "最高LINE POINTS 18%"
+      ]
+    }
+  },
   "source_aliases": [],
   "source_alternate_evidence": []
 }

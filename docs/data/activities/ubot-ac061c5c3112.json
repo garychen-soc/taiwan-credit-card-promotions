@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-ac061c5c3112",
   "bank_id": "ubot",
   "title": "大立大樂聯名卡首刷禮",
@@ -45,7 +45,29 @@
       "evidence_id": "3f6d4c82e704a8a5e8af1e1c"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "刷卡金300元",
+        "unit": "TWD",
+        "evidence_id": "bfc31ca7f8e4fbe9a6d89941"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一",
+        "unit": "TWD",
+        "evidence_id": "a53d52194bd4794804ecdb03"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "刷卡金300元：於核卡後次次月底前確認回饋資格，於確認符合回饋資格之次月1號將刷卡金回饋至正卡人信用卡帳戶",
+        "unit": "TWD",
+        "evidence_id": "a834e1c3ace80191c7d89971"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -86,10 +108,119 @@
         "start": 489,
         "end": 555,
         "quote": "符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一"
+      },
+      {
+        "id": "d0ac0c07e654872336d050ea",
+        "field": "offer_condition",
+        "document_hash": "93e452989831e360c4312531997949b6b53b641ef244e931649efeb36e3268ae",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+        "start": 47,
+        "end": 88,
+        "quote": "新戶核卡後30日內消費累積滿1,288元(含)以上，享新戶首刷好禮(歸戶限領乙份)"
+      },
+      {
+        "id": "bfc31ca7f8e4fbe9a6d89941",
+        "field": "offer_condition",
+        "document_hash": "93e452989831e360c4312531997949b6b53b641ef244e931649efeb36e3268ae",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+        "start": 93,
+        "end": 100,
+        "quote": "刷卡金300元"
+      },
+      {
+        "id": "b10f694f5d7d28719c1f8fc9",
+        "field": "offer_condition",
+        "document_hash": "93e452989831e360c4312531997949b6b53b641ef244e931649efeb36e3268ae",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+        "start": 247,
+        "end": 275,
+        "quote": "活動適用卡別：大立一卡通白金卡、大樂一卡通白金卡/晶緻卡"
+      },
+      {
+        "id": "d3bd17d0887a278d54168b4c",
+        "field": "offer_condition",
+        "document_hash": "93e452989831e360c4312531997949b6b53b641ef244e931649efeb36e3268ae",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+        "start": 301,
+        "end": 325,
+        "quote": "新戶定義：核卡前6個月內未曾持有任一聯邦信用卡者"
+      },
+      {
+        "id": "a53d52194bd4794804ecdb03",
+        "field": "offer_condition",
+        "document_hash": "93e452989831e360c4312531997949b6b53b641ef244e931649efeb36e3268ae",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+        "start": 489,
+        "end": 555,
+        "quote": "符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一"
+      },
+      {
+        "id": "a834e1c3ace80191c7d89971",
+        "field": "offer_condition",
+        "document_hash": "93e452989831e360c4312531997949b6b53b641ef244e931649efeb36e3268ae",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+        "start": 568,
+        "end": 621,
+        "quote": "刷卡金300元：於核卡後次次月底前確認回饋資格，於確認符合回饋資格之次月1號將刷卡金回饋至正卡人信用卡帳戶"
+      },
+      {
+        "id": "2a63a362a67a967228561ea1",
+        "field": "offer_condition",
+        "document_hash": "93e452989831e360c4312531997949b6b53b641ef244e931649efeb36e3268ae",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+        "start": 930,
+        "end": 988,
+        "quote": "申請人於活動期間同時參與本行其它卡別新戶首刷優惠活動，則以本行優先核發信用卡所適用之回饋活動為準(依本行核卡日為準)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d0ac0c07e654872336d050ea"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "bfc31ca7f8e4fbe9a6d89941"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b10f694f5d7d28719c1f8fc9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d3bd17d0887a278d54168b4c"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "a53d52194bd4794804ecdb03"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "a834e1c3ace80191c7d89971"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2a63a362a67a967228561ea1"
+      }
     ]
   },
   "source_links": [],

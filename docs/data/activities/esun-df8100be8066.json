@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-df8100be8066",
   "bank_id": "esun",
   "title": "全國電子｜全國電子消費攻略 買家電，最高享等值4,200元回饋！",
@@ -48,7 +48,15 @@
       "evidence_id": "51c66ea68d7eb165c3a0816c"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.25,
+        "conditions": "刷「玉山Unicard」於全國電子單筆分期消費滿8萬元，最多可獲得1,400點全國電子點數+玉山e point 2,800點 (UP選方案百大指定消費加碼3.5%上限5,000點)，合計為4,200點，相當於5.25%回饋",
+        "unit": "percent",
+        "evidence_id": "b3150513d9227bc47b00390b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -65,10 +73,44 @@
         "start": 29,
         "end": 54,
         "quote": "活動期間：2026/12/1~2026/12/31"
+      },
+      {
+        "id": "b3150513d9227bc47b00390b",
+        "field": "offer_condition",
+        "document_hash": "dc4d47db63f730743c982335f2d14c92ea9911f325cc69eb8c3cc9c5f1863bdf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0014",
+        "start": 55,
+        "end": 166,
+        "quote": "刷「玉山Unicard」於全國電子單筆分期消費滿8萬元，最多可獲得1,400點全國電子點數+玉山e point 2,800點 (UP選方案百大指定消費加碼3.5%上限5,000點)，合計為4,200點，相當於5.25%回饋"
+      },
+      {
+        "id": "18d1340ce5b25102da48fafe",
+        "field": "offer_condition",
+        "document_hash": "dc4d47db63f730743c982335f2d14c92ea9911f325cc69eb8c3cc9c5f1863bdf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0014",
+        "start": 275,
+        "end": 304,
+        "quote": "【UP選】方案-加碼 3.5% (歸戶月上限5,000點)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b3150513d9227bc47b00390b"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "18d1340ce5b25102da48fafe"
+      }
     ]
   },
   "source_links": [

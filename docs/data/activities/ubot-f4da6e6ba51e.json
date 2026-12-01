@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-f4da6e6ba51e",
   "bank_id": "ubot",
   "title": "王品瘋Pay享6%回饋",
@@ -44,7 +44,36 @@
       "evidence_id": "644c40ee4e1ccae16f84b7d4"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告",
+        "unit": "percent",
+        "evidence_id": "76e1c3aca1dc5e52a3ca93ba"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告",
+        "unit": "percent",
+        "evidence_id": "76e1c3aca1dc5e52a3ca93ba"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告",
+        "unit": "percent",
+        "evidence_id": "76e1c3aca1dc5e52a3ca93ba"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "Step2：於適用餐廳消費，主動出示王品瘋美食會員卡，即可依單筆消費發票金額之3%贈與會員瘋點數，瘋點數依四捨五入計算；若於活動指定日期付款使用「瘋Pay」電子錢包並綁聯邦信用卡再回饋3%瘋點數，瘋點數依四捨五入計算",
+        "unit": "percent",
+        "evidence_id": "f047de6e914c3c8628582329"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -174,10 +203,134 @@
         "start": 1546,
         "end": 1619,
         "quote": "如發現有註冊多重會員帳號、重複參加活動或偽造、盜用他人資料註冊或其他異常狀況者，主辦單位王品集團有權取消回饋，且可不經通知直接取消持卡人參加資格。"
+      },
+      {
+        "id": "1bfbef1c1ba41484bffc1168",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 45,
+        "end": 60,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "b84019a5b2508015174ad927",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 75,
+        "end": 94,
+        "quote": "活動期間使用「瘋Pay」綁定聯邦信用卡"
+      },
+      {
+        "id": "76e1c3aca1dc5e52a3ca93ba",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 116,
+        "end": 168,
+        "quote": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告"
+      },
+      {
+        "id": "f047de6e914c3c8628582329",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 662,
+        "end": 770,
+        "quote": "Step2：於適用餐廳消費，主動出示王品瘋美食會員卡，即可依單筆消費發票金額之3%贈與會員瘋點數，瘋點數依四捨五入計算；若於活動指定日期付款使用「瘋Pay」電子錢包並綁聯邦信用卡再回饋3%瘋點數，瘋點數依四捨五入計算"
+      },
+      {
+        "id": "87315f0b99c0612fee9b2144",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 955,
+        "end": 979,
+        "quote": "使用銀行信用卡折扣活動，不得與瘋點數折抵合併使用"
+      },
+      {
+        "id": "cde7cc2f9f860efc47ff7c64",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 1252,
+        "end": 1275,
+        "quote": "不適用卡別為：VISA 金融卡、商務卡、採購卡"
+      },
+      {
+        "id": "46ac1724f7315a24a3f52b32",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 1277,
+        "end": 1397,
+        "quote": "瘋點數回饋至王品瘋美食會員帳戶前，持卡人若於瘋Pay有取消綁卡紀錄或所綁定之卡片有失效、停卡(含信用卡強制停用、申請停用、掛失不補發、到期不續卡)、延滯繳款或未繳納、取消交易或違反信用卡約定條款等情事者，即視為不符合本活動之資格，則不予回饋"
+      },
+      {
+        "id": "01e1a6130dd7a5ffc8a25b0a",
+        "field": "offer_condition",
+        "document_hash": "fcd9ae9384c189814c4da5b73bbf303cc82b0d18d41dee2e2926724670f486a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+        "start": 1754,
+        "end": 1884,
+        "quote": "凡於活動期間及回饋前後，信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，如已回饋者，將於次期帳單扣回等值金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1bfbef1c1ba41484bffc1168"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b84019a5b2508015174ad927"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "76e1c3aca1dc5e52a3ca93ba"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "f047de6e914c3c8628582329"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "87315f0b99c0612fee9b2144"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cde7cc2f9f860efc47ff7c64"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "46ac1724f7315a24a3f52b32"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "01e1a6130dd7a5ffc8a25b0a"
+      }
     ]
   },
   "source_links": [],

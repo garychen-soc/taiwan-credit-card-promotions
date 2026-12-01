@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-cbfa511cd5dd",
   "bank_id": "esun",
   "title": "台灣樂天市場12月網購活動",
@@ -46,7 +46,71 @@
       "evidence_id": "42df180b9a65e29516f58f45"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 23.0,
+        "conditions": "玉山U Bear信用卡最高享23%回饋",
+        "unit": "percent",
+        "evidence_id": "b02b8707f8c6a91c803c614a"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "不分新舊戶，活動期間內透過樂天市場專屬連結首次申辦玉山U Bear信用卡正卡，於核卡後30天內於樂天市場消費累積滿999元，享200元刷卡金回饋 (等同於20%回饋)",
+        "unit": "percent",
+        "evidence_id": "1dc87bf229ae7f0488efe7ce"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "不分新舊戶，活動期間內透過樂天市場專屬連結首次申辦玉山U Bear信用卡正卡，於核卡後30天內於樂天市場消費累積滿999元，享200元刷卡金回饋 (等同於20%回饋)",
+        "unit": "TWD",
+        "evidence_id": "1dc87bf229ae7f0488efe7ce"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "2027/2/28前消費享基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) 及網路消費加碼2%現金回饋 (需綁定帳單e化)，每期回饋上限150元",
+        "unit": "percent",
+        "evidence_id": "dc432687e9918eddbf9ce6d9"
+      },
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "2027/2/28前消費享基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) 及網路消費加碼2%現金回饋 (需綁定帳單e化)，每期回饋上限150元",
+        "unit": "percent",
+        "evidence_id": "dc432687e9918eddbf9ce6d9"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "2027/2/28前消費享基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) 及網路消費加碼2%現金回饋 (需綁定帳單e化)，每期回饋上限150元",
+        "unit": "percent",
+        "evidence_id": "dc432687e9918eddbf9ce6d9"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "2027/2/28前消費享基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) 及網路消費加碼2%現金回饋 (需綁定帳單e化)，每期回饋上限150元",
+        "unit": "percent",
+        "evidence_id": "dc432687e9918eddbf9ce6d9"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "樂天點數加碼3%回饋",
+        "unit": "percent",
+        "evidence_id": "4fb2b1046804853a1328772a"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "玉山U Bear信用卡於樂天市場享首刷禮20%回饋",
+        "unit": "percent",
+        "evidence_id": "565ff6e5579d63ee33e2b3fb"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -115,10 +179,301 @@
         "start": 1529,
         "end": 1612,
         "quote": "不分新舊戶，活動期間內透過樂天市場專屬連結首次申辦玉山U Bear信用卡正卡，於核卡後30天內於樂天市場消費累積滿999元，享200元刷卡金回饋 (等同於20%回饋)"
+      },
+      {
+        "id": "60f67cde5bf558d8be89111d",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1276,
+        "end": 1310,
+        "quote": "使用樂天APP購物，刷玉山信用卡享加碼3%樂天點數 (上限300點)"
+      },
+      {
+        "id": "b02b8707f8c6a91c803c614a",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1472,
+        "end": 1491,
+        "quote": "玉山U Bear信用卡最高享23%回饋"
+      },
+      {
+        "id": "1dc87bf229ae7f0488efe7ce",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1529,
+        "end": 1612,
+        "quote": "不分新舊戶，活動期間內透過樂天市場專屬連結首次申辦玉山U Bear信用卡正卡，於核卡後30天內於樂天市場消費累積滿999元，享200元刷卡金回饋 (等同於20%回饋)"
+      },
+      {
+        "id": "dc432687e9918eddbf9ce6d9",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1627,
+        "end": 1730,
+        "quote": "2027/2/28前消費享基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) 及網路消費加碼2%現金回饋 (需綁定帳單e化)，每期回饋上限150元"
+      },
+      {
+        "id": "1b35729e695b81cf8919ad7a",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1732,
+        "end": 1781,
+        "quote": "※ 限透過樂天市場專屬連結首次申辦玉山U Bear信用卡正卡，若透過其他管道申辦，恕不符合回饋資格"
+      },
+      {
+        "id": "5e86dbe8679df26451c94618",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1809,
+        "end": 1822,
+        "quote": "※ 適用通路：台灣樂天市場"
+      },
+      {
+        "id": "4fb2b1046804853a1328772a",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1846,
+        "end": 1856,
+        "quote": "樂天點數加碼3%回饋"
+      },
+      {
+        "id": "0b8d49e4340da69d7e65d44d",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 2068,
+        "end": 2104,
+        "quote": "須於活動期間使用玉山銀行信用卡刷卡付款完成之有效訂單，方符合額外贈點資格"
+      },
+      {
+        "id": "25ad96512ad31089cfae2ab2",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 2188,
+        "end": 2249,
+        "quote": "刷卡消費之玉山銀行信用卡於點數贈送當時須為有效卡，若遭限制或停止使用、延遲繳款或其他違反信用卡契約之情事，將喪失本活動資格"
+      },
+      {
+        "id": "2eecb9b79f38992aafa651d9",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 2424,
+        "end": 2583,
+        "quote": "樂天會員樂小姐持玉山銀行信用卡透過樂天APP下單消費，2026/12/1在A店家購物單筆刷卡850元，2026/12/10於B店家購物單筆刷卡750元，樂小姐除了享有樂天市場贈與之原有點數外，樂天市場將額外贈送樂小姐45點樂天點數[ (800×3%＝24點、700×3%＝21點，24點＋21點＝45點) 的點數回饋]"
+      },
+      {
+        "id": "565ff6e5579d63ee33e2b3fb",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 2634,
+        "end": 2659,
+        "quote": "玉山U Bear信用卡於樂天市場享首刷禮20%回饋"
+      },
+      {
+        "id": "95ceab9cc872c8670a2329d5",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 1734,
+        "end": 1781,
+        "quote": "限透過樂天市場專屬連結首次申辦玉山U Bear信用卡正卡，若透過其他管道申辦，恕不符合回饋資格"
+      },
+      {
+        "id": "d1916ce10b0baad491942935",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 2709,
+        "end": 2792,
+        "quote": "【樂天市場限定首刷禮享20%】須於2026/12/31前首次申辦玉山U Bear信用卡正卡，並於核卡後30天內於樂天市場消費新增一般消費累積滿999元，始符合回饋資格"
+      },
+      {
+        "id": "26cc2970b69cd7e16f2fd4c6",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 2793,
+        "end": 2810,
+        "quote": "每歸戶限回饋1次，回饋上限200元"
+      },
+      {
+        "id": "823fa93eb1d461f1d652684a",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 2903,
+        "end": 3024,
+        "quote": "回饋時須持有有效之玉山U Bear信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消其首刷禮資格或保留追回回饋之權利"
+      },
+      {
+        "id": "e72e6810358843e3c6f5a248",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 3026,
+        "end": 3105,
+        "quote": "使用第三方支付或電子支付綁定信用卡支付非一般消費性款項 (包含玉山電子支付於海外實體通路之消費) 不提供消費回饋；一般消費不包含之項目詳見非一般消費公告與聲明"
+      },
+      {
+        "id": "ac679c4953a07fb84276810a",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 3428,
+        "end": 3458,
+        "quote": "需分期者請於結帳時使用信用卡分期付款方式結帳，不接受事後設定"
+      },
+      {
+        "id": "55a8e762ba5fb6403875f7bc",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 3674,
+        "end": 3766,
+        "quote": "現金回饋、刷卡金回饋、點數回饋時須為有效卡，如有停卡 (正卡人終止信用卡、掛失不補發、到期不續卡或遭銀行停止使用信用卡權利)、延滯繳款或其他違反信用卡契約之情事者，本行得取消其回饋資格"
+      },
+      {
+        "id": "7ee3ad5d6001531e99740ac6",
+        "field": "offer_condition",
+        "document_hash": "42c68ee42ef614e860d7597151d0244a42c9a5840e055f049925b3ebc24aeb01",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2012_12",
+        "start": 3768,
+        "end": 3807,
+        "quote": "回饋之現金回饋或刷卡金僅限抵扣信用卡消費帳款，恕不得要求折現或以溢繳款方式領回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "60f67cde5bf558d8be89111d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b02b8707f8c6a91c803c614a"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "1dc87bf229ae7f0488efe7ce"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "dc432687e9918eddbf9ce6d9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1b35729e695b81cf8919ad7a"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5e86dbe8679df26451c94618"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "4fb2b1046804853a1328772a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0b8d49e4340da69d7e65d44d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "25ad96512ad31089cfae2ab2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2eecb9b79f38992aafa651d9"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "565ff6e5579d63ee33e2b3fb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "95ceab9cc872c8670a2329d5"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d1916ce10b0baad491942935"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "26cc2970b69cd7e16f2fd4c6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "823fa93eb1d461f1d652684a"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "e72e6810358843e3c6f5a248"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ac679c4953a07fb84276810a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "55a8e762ba5fb6403875f7bc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7ee3ad5d6001531e99740ac6"
+      }
     ]
   },
   "source_links": [

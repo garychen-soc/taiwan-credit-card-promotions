@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-511ef574079d",
   "bank_id": "sunny",
   "title": "開箱囉!網購刷陽信卡 天天都是購物節｜週日 momo購物網",
@@ -391,9 +391,71 @@
         "extraction_hash": "6ce32fa6aba28c794d6efbfc68fbdbd958c4944ebee48dd763d8a916e06ed9b0",
         "image_sha256": "862f48e76832db89b894d162cd357b0050ba05c01c05d39301b2662514a931a6",
         "ocr_sha256": "f8553a42c0ff09d61da871c852375d4a8351decf9864a9abc7518be2e189edef"
+      },
+      {
+        "id": "1ac171216d6af6806a762314",
+        "field": "offer_condition",
+        "document_hash": "42c969382933b06572cd70d84b71594b21e2f42d126174db9d897295751baee7",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 64,
+        "end": 72,
+        "quote": "送100元刷卡金"
+      },
+      {
+        "id": "278e0d2581a474df31bd7432",
+        "field": "offer_condition",
+        "document_hash": "42c969382933b06572cd70d84b71594b21e2f42d126174db9d897295751baee7",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 111,
+        "end": 147,
+        "quote": "※上述活動皆不限一次付清或分期,VISA金融卡及信用卡正卡持卡人皆可登錄"
+      },
+      {
+        "id": "4eb01b79864d386812839e25",
+        "field": "offer_condition",
+        "document_hash": "42c969382933b06572cd70d84b71594b21e2f42d126174db9d897295751baee7",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 935,
+        "end": 974,
+        "quote": "6.贈送之刷卡金將於次次月底前回饋,本活動贈送之「刷卡金」僅限折抵信用卡消費款"
+      },
+      {
+        "id": "9902440b3710ddc6b5311ba7",
+        "field": "offer_condition",
+        "document_hash": "42c969382933b06572cd70d84b71594b21e2f42d126174db9d897295751baee7",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 1148,
+        "end": 1194,
+        "quote": "8.本活動之消費係以消費日為準,限於指定通路之刷卡交易,消費金額以實際刷卡金額計算,分期付款"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1ac171216d6af6806a762314"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "278e0d2581a474df31bd7432"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4eb01b79864d386812839e25"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "9902440b3710ddc6b5311ba7"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

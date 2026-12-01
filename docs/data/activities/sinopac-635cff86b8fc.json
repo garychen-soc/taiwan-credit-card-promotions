@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-635cff86b8fc",
   "bank_id": "sinopac",
   "title": "特選家具通路單筆分期滿額 最高送1,800元刷卡金",
@@ -53,7 +53,36 @@
       "evidence_id": "1c27db077564324272b00cce"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1800,
+        "conditions": "特選家具通路單筆分期滿額 最高送1,800元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "18d7457bdaf6623e4ba70fd5"
+      },
+      {
+        "kind": "amount",
+        "value": 400,
+        "conditions": "單筆分期滿2萬元享400元刷卡金（限量300名）",
+        "unit": "TWD",
+        "evidence_id": "51efe20f92aaee895802d065"
+      },
+      {
+        "kind": "amount",
+        "value": 800,
+        "conditions": "單筆分期滿4萬元享800元刷卡金（限量150名）",
+        "unit": "TWD",
+        "evidence_id": "7ff3dd33052d2c8fa4493777"
+      },
+      {
+        "kind": "amount",
+        "value": 1800,
+        "conditions": "單筆分期滿8萬元享1,800元刷卡金（限量20名）",
+        "unit": "TWD",
+        "evidence_id": "d929491bb5c70ef2005aad56"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -155,11 +184,167 @@
         "start": 1817,
         "end": 1946,
         "quote": "本活動注意事項載明於活動網頁中，持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，本行得取消其參加資格，並對於任何破壞本活動之行為保留相關權利(包含但不限於使用惡意程式登錄本行活動，將可能涉及《刑法》妨害電腦使用罪責)。"
+      },
+      {
+        "id": "18d7457bdaf6623e4ba70fd5",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 0,
+        "end": 25,
+        "quote": "特選家具通路單筆分期滿額 最高送1,800元刷卡金"
+      },
+      {
+        "id": "05e7d7932ff175c25e59580f",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 26,
+        "end": 42,
+        "quote": "一、活動對象：永豐銀行信用卡卡友"
+      },
+      {
+        "id": "373602ec8f0de0e99c3fc29d",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 193,
+        "end": 234,
+        "quote": "四、活動內容：於上述特選家具通路刷永豐信用卡，單筆分期滿額並完成登錄，享刷卡金回饋"
+      },
+      {
+        "id": "51efe20f92aaee895802d065",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 236,
+        "end": 260,
+        "quote": "單筆分期滿2萬元享400元刷卡金（限量300名）"
+      },
+      {
+        "id": "7ff3dd33052d2c8fa4493777",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 261,
+        "end": 285,
+        "quote": "單筆分期滿4萬元享800元刷卡金（限量150名）"
+      },
+      {
+        "id": "d929491bb5c70ef2005aad56",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 286,
+        "end": 311,
+        "quote": "單筆分期滿8萬元享1,800元刷卡金（限量20名）"
+      },
+      {
+        "id": "dc4abe57ef23de2e53c809b8",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 312,
+        "end": 344,
+        "quote": "※詳細活動辦法、限制條件及不適用卡別等，請詳閱本活動【注意事項】"
+      },
+      {
+        "id": "695190cebfb57d006e824ee9",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 668,
+        "end": 884,
+        "quote": "本活動之消費係以消費日為準，並限於指定通路之刷卡交易，消費金額以實際刷卡金額計算，消費方式限分期；分期付款消費限刷卡交易並同時於該特店辦理分期交易者（刷卡後再向本行申請分期包括但不限於APP、來電、網站或行動銀行…等、永豐購物卡分期、消費自動分期、分期自由選及豐富卡分期不適用），以該筆分期交易總金額計算，分期交易消費日期需介於活動期間內，且消費店家已完成請款入帳者（不含退貨、取消交易），若因特店未請款導致消費未計算，恕與本行無涉"
+      },
+      {
+        "id": "38e7b169f393209308a9cf67",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 1081,
+        "end": 1254,
+        "quote": "本優惠活動回饋限適用活動列示特選家具通路之商店交易，且該筆消費於信用卡帳單明細有明確顯示該商店名稱，位於百貨公司或商場內商店交易若因帳單明細未顯示該商店名稱恕不適用本優惠活動，又如透過綁定其他型態支付工具（包含但不限於: LINE Pay、街口支付、Pi錢包、歐付寶、悠遊付、OPEN錢包等）消費交易，若因帳單明細未顯示該商店名稱亦恕不適用本活動"
+      },
+      {
+        "id": "ab22034c7eedaf1e395354b9",
+        "field": "offer_condition",
+        "document_hash": "4830d42d8a490dfacb272312dc1cc499b606b18124341ca581466f0702852863",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 1331,
+        "end": 1379,
+        "quote": "本活動贈送之「刷卡金」金額以元以下四捨五入計算，僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "18d7457bdaf6623e4ba70fd5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "05e7d7932ff175c25e59580f"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "373602ec8f0de0e99c3fc29d"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "51efe20f92aaee895802d065"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "7ff3dd33052d2c8fa4493777"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "d929491bb5c70ef2005aad56"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dc4abe57ef23de2e53c809b8"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "695190cebfb57d006e824ee9"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "38e7b169f393209308a9cf67"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ab22034c7eedaf1e395354b9"
+      }
     ]
   },
   "source_links": [

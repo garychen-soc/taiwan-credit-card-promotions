@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e71e8ebf8b16",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "費思特/安緹雅SPA1,099元起，Richart卡再享2%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223135657837",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-e71e8ebf8b16",
     "campaign_id": "taishin-1e17e8e58a36",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "費思特/安緹雅SPA1,099元起，Richart卡再享2%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223135657837",
@@ -47,7 +47,15 @@
       "evidence_id": "28e6c9e05a652f6ed9ac0585"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "台新Richart卡，節假日切換『假日刷』，再享最高2%回饋！",
+        "unit": "percent",
+        "evidence_id": "709f03a2301a56cdfbd3bf46"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-03-01",
@@ -64,10 +72,32 @@
         "start": 5,
         "end": 31,
         "quote": "活動期間\n2026-03-01~2026-12-31"
+      },
+      {
+        "id": "709f03a2301a56cdfbd3bf46",
+        "field": "offer_condition",
+        "document_hash": "b3a95881eacd29032300af23288d045dc91d7a5393ed372105e1fd8ddcedab8f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223135657837",
+        "start": 60,
+        "end": 91,
+        "quote": "台新Richart卡，節假日切換『假日刷』，再享最高2%回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "費思特/安緹雅SPA1,099元起，Richart卡再享2%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223135657837",
+      "content_hash": "934331b96520299f075faed203ec7302718e8280622f3e35d7ee43e4118f4eac"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "709f03a2301a56cdfbd3bf46"
+      }
     ]
   },
   "source_links": [

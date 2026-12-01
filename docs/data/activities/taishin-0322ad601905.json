@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-0322ad601905",
   "bank_id": "taishin",
   "title": "看電影刷台新，喜樂時代影城平日最低６折",
@@ -78,10 +78,105 @@
         "start": 657,
         "end": 702,
         "quote": "行動支付(Apple Pay/Samsung Pay/ Google Pay) 恕不適用。"
+      },
+      {
+        "id": "7c01c4e5aa50043041556f7a",
+        "field": "offer_condition",
+        "document_hash": "8cc327f6e1f21c91adc9422fbc178123d1fd66672eae6bc348abfe54260d6278",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+        "start": 0,
+        "end": 26,
+        "quote": "看電影刷台新，喜樂時代影城平日最低６折 ： 台新銀行"
+      },
+      {
+        "id": "acdd3cc35451932a7bd58754",
+        "field": "offer_condition",
+        "document_hash": "8cc327f6e1f21c91adc9422fbc178123d1fd66672eae6bc348abfe54260d6278",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+        "start": 0,
+        "end": 19,
+        "quote": "看電影刷台新，喜樂時代影城平日最低６折"
+      },
+      {
+        "id": "0e68b98290863bfb02d0528a",
+        "field": "offer_condition",
+        "document_hash": "8cc327f6e1f21c91adc9422fbc178123d1fd66672eae6bc348abfe54260d6278",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+        "start": 219,
+        "end": 251,
+        "quote": "刷比漾聯名卡，於比漾廣場喜樂時代影城，現場臨櫃購票平日最低6折!"
+      },
+      {
+        "id": "742d4e98fe3a89943b200c69",
+        "field": "offer_condition",
+        "document_hash": "8cc327f6e1f21c91adc9422fbc178123d1fd66672eae6bc348abfe54260d6278",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+        "start": 252,
+        "end": 270,
+        "quote": "【比漾聯名卡專屬優惠，平日最低6折】"
+      },
+      {
+        "id": "3cfb5a24bbbe9df95c96f7f9",
+        "field": "offer_condition",
+        "document_hash": "8cc327f6e1f21c91adc9422fbc178123d1fd66672eae6bc348abfe54260d6278",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+        "start": 302,
+        "end": 335,
+        "quote": "【週一至週五】享票價6折優惠(限購買當日同場次，每卡每日上限2張)"
+      },
+      {
+        "id": "24b494302cf81873a65e5bc8",
+        "field": "offer_condition",
+        "document_hash": "8cc327f6e1f21c91adc9422fbc178123d1fd66672eae6bc348abfe54260d6278",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+        "start": 337,
+        "end": 370,
+        "quote": "【週六至週日】享票價8折優惠(限購買當日同場次，每卡每日上限2張)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7c01c4e5aa50043041556f7a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "acdd3cc35451932a7bd58754"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "0e68b98290863bfb02d0528a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "742d4e98fe3a89943b200c69"
+      },
+      {
+        "fields": [
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "3cfb5a24bbbe9df95c96f7f9"
+      },
+      {
+        "fields": [
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "24b494302cf81873a65e5bc8"
+      }
     ]
   },
   "source_links": [

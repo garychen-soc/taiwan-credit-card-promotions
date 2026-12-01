@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-353dc19117f5",
   "bank_id": "kgi",
   "title": "《Do Re Mi 喜咧兜？》票券85折優惠",
@@ -69,10 +69,43 @@
         "start": 63,
         "end": 86,
         "quote": "活動期間：115/11/16~116/1/10"
+      },
+      {
+        "id": "919b0bf30cc3eb1f2c8f84b9",
+        "field": "offer_condition",
+        "document_hash": "4dd36c55c9c6583e2db327be13a99902024a490b3a6d195d7b0515c1aae7e02f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/doremi",
+        "start": 87,
+        "end": 149,
+        "quote": "於OPENTIX兩廳院文化生活購買《Do Re Mi 喜咧兜？》指定票區900元~2,000元票券，刷凱基信用卡享85折優惠"
+      },
+      {
+        "id": "3ee0f8e724b8a393112fd940",
+        "field": "offer_condition",
+        "document_hash": "4dd36c55c9c6583e2db327be13a99902024a490b3a6d195d7b0515c1aae7e02f",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/doremi",
+        "start": 436,
+        "end": 495,
+        "quote": "本活動優惠僅限於OPENTIX兩廳院文化生活及OPENTIX兩廳院文化生活售票服務據點，使用凱基信用卡購票始可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "919b0bf30cc3eb1f2c8f84b9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3ee0f8e724b8a393112fd940"
+      }
     ]
   },
   "source_links": [

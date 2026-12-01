@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-926f8eb9ec7d",
   "bank_id": "esun",
   "title": "蘭城晶英酒店",
@@ -76,10 +76,42 @@
         "start": 1487,
         "end": 1536,
         "quote": "國定假日、連續假日、特殊節慶不適用本優惠方案，如農曆春節等。假期定義依飯店現場或官網公告內容為準。"
+      },
+      {
+        "id": "bcddafcc6c6680fca1e63849",
+        "field": "offer_condition",
+        "document_hash": "985b608505f6c6745e73cd8f878fa66faf1214fe0e6a2dc130d35a181a11c80c",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3225",
+        "start": 1261,
+        "end": 1295,
+        "quote": "依官網公告當季專案價，週一至週四入住享92折、週五至週日入住享93折"
+      },
+      {
+        "id": "84955db957eb5c647798b77f",
+        "field": "offer_condition",
+        "document_hash": "985b608505f6c6745e73cd8f878fa66faf1214fe0e6a2dc130d35a181a11c80c",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3225",
+        "start": 1397,
+        "end": 1485,
+        "quote": "以上優惠須另加收折扣後一成服務費，使用本活動優惠方案，必須事前預約並告知使用玉山銀行信用卡優惠方案，且於使用及結帳時出示玉山銀行信用卡始能享有，未經預約恕不得適用本活動優惠方案"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bcddafcc6c6680fca1e63849"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "84955db957eb5c647798b77f"
+      }
     ]
   },
   "source_links": [

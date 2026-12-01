@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-9487e27b6b96",
   "bank_id": "esun",
   "title": "PChome線上購物12月網購活動｜活動五 戶外休閒品類加碼，最高享7,000元回饋！",
@@ -42,18 +42,47 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "154e4a7c5db72afb62654772"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 7000,
+        "conditions": "使用玉山信用卡於PChome休閒館，單筆分期 (限10、30期)，滿60,000元以上，享7,000元回饋 (5,000點玉山e point＋2,000 P幣)",
+        "unit": "points",
+        "evidence_id": "64f9bb5768acec26dad01276"
+      },
+      {
+        "kind": "amount",
+        "value": 5000,
+        "conditions": "期間若有多筆符合不同門檻之交易，每歸戶僅限擇優回饋1次，全月最高回饋上限5,000點玉山e point+2,000 P幣",
+        "unit": "points",
+        "evidence_id": "0980111fa0109a33e281c14a"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※ 玉山U Bear信用卡網購最高享3%刷卡金，分期消費享2%刷卡金回饋 (上限150元)",
+        "unit": "percent",
+        "evidence_id": "480c18b11a4f0be302b6506f"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※ 玉山U Bear信用卡網購最高享3%刷卡金，分期消費享2%刷卡金回饋 (上限150元)",
+        "unit": "percent",
+        "evidence_id": "480c18b11a4f0be302b6506f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -68,6 +97,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "154e4a7c5db72afb62654772",
+        "field": "spend_period",
+        "document_hash": "3b5bdfc3ba8d3b1b96af6e1384ea53eb69eb91fdcfe90581500107e4ca523dc0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 32,
+        "end": 52,
+        "quote": "2026/12/1~2026/12/31"
+      },
       {
         "id": "4382b2ae5fed22eb20112ae4",
         "field": "registration_destination",
@@ -104,10 +142,61 @@
         "start": 53,
         "end": 133,
         "quote": "使用玉山信用卡於PChome休閒館，單筆分期 (限10、30期)，滿60,000元以上，享7,000元回饋 (5,000點玉山e point＋2,000 P幣)"
+      },
+      {
+        "id": "64f9bb5768acec26dad01276",
+        "field": "offer_condition",
+        "document_hash": "3b5bdfc3ba8d3b1b96af6e1384ea53eb69eb91fdcfe90581500107e4ca523dc0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 53,
+        "end": 133,
+        "quote": "使用玉山信用卡於PChome休閒館，單筆分期 (限10、30期)，滿60,000元以上，享7,000元回饋 (5,000點玉山e point＋2,000 P幣)"
+      },
+      {
+        "id": "0980111fa0109a33e281c14a",
+        "field": "offer_condition",
+        "document_hash": "3b5bdfc3ba8d3b1b96af6e1384ea53eb69eb91fdcfe90581500107e4ca523dc0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 230,
+        "end": 290,
+        "quote": "期間若有多筆符合不同門檻之交易，每歸戶僅限擇優回饋1次，全月最高回饋上限5,000點玉山e point+2,000 P幣"
+      },
+      {
+        "id": "480c18b11a4f0be302b6506f",
+        "field": "offer_condition",
+        "document_hash": "3b5bdfc3ba8d3b1b96af6e1384ea53eb69eb91fdcfe90581500107e4ca523dc0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 292,
+        "end": 337,
+        "quote": "※ 玉山U Bear信用卡網購最高享3%刷卡金，分期消費享2%刷卡金回饋 (上限150元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "64f9bb5768acec26dad01276"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "0980111fa0109a33e281c14a"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "480c18b11a4f0be302b6506f"
+      }
     ]
   },
   "source_links": [

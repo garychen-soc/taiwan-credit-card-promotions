@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-16d47cec58f4",
   "bank_id": "esun",
   "title": "長榮酒店",
@@ -160,10 +160,57 @@
         "start": 2201,
         "end": 2237,
         "quote": "※ 農曆春節期間 (2026/2/16~2026/2/19) 恕不適用。"
+      },
+      {
+        "id": "3958864e73430aa09df71f1f",
+        "field": "offer_condition",
+        "document_hash": "9b92526983e3d74ea83e27b6fd065dd979d21d66da9e92b83d68e61a7a55b3fa",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3240",
+        "start": 1891,
+        "end": 1910,
+        "quote": "平日入住各式房型定價6折 (免服務費)"
+      },
+      {
+        "id": "4bb5505217505fcf94df5b02",
+        "field": "offer_condition",
+        "document_hash": "9b92526983e3d74ea83e27b6fd065dd979d21d66da9e92b83d68e61a7a55b3fa",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3240",
+        "start": 2107,
+        "end": 2159,
+        "quote": "平日入住各式房型定價7折 (另加定價10%服務費)，依房型付費人數提供早午餐 (Brunch) 及岩盤浴"
+      },
+      {
+        "id": "f0a12f467b36e6963c6a71ad",
+        "field": "offer_condition",
+        "document_hash": "9b92526983e3d74ea83e27b6fd065dd979d21d66da9e92b83d68e61a7a55b3fa",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3240",
+        "start": 2619,
+        "end": 2650,
+        "quote": "持卡人需於辦理退房時以銀行所發行之信用卡刷卡消費，方得享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3958864e73430aa09df71f1f"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4bb5505217505fcf94df5b02"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f0a12f467b36e6963c6a71ad"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-165f48278c7d",
   "bank_id": "taishin",
   "title": "礁溪山形閣",
@@ -80,10 +80,42 @@
         "start": 28,
         "end": 38,
         "quote": "適用卡別：台新信用卡"
+      },
+      {
+        "id": "3051a3be0240fea18446f1c9",
+        "field": "offer_condition",
+        "document_hash": "507a2c51469a9ffe02c0e2c46191d342f8dbb960e3b42773f97f427e7bcf20d1",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 28,
+        "end": 38,
+        "quote": "適用卡別：台新信用卡"
+      },
+      {
+        "id": "d88222697891afa4fdbfc8bd",
+        "field": "offer_condition",
+        "document_hash": "507a2c51469a9ffe02c0e2c46191d342f8dbb960e3b42773f97f427e7bcf20d1",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 39,
+        "end": 66,
+        "quote": "山形雙泉四季享 週一至週四平日9折 (使用時間2小時)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3051a3be0240fea18446f1c9"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d88222697891afa4fdbfc8bd"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-0b280bea9535",
   "bank_id": "kgi",
   "title": "品嚐柴燒慢釀醬油 門市刷凱基卡享95折優惠",
@@ -69,10 +69,63 @@
         "start": 60,
         "end": 83,
         "quote": "活動期間：115/1/20~115/12/31"
+      },
+      {
+        "id": "50fe1127bb96cc6c9c9dff43",
+        "field": "offer_condition",
+        "document_hash": "21c5ed88fa6ab29551ad72c8f2b75b2924df5dcf6c6ff2ff03c5190256b8e2ac",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/soysauce",
+        "start": 24,
+        "end": 36,
+        "quote": "門市刷凱基卡享95折優惠"
+      },
+      {
+        "id": "048ffd7a4e312f9921b183c4",
+        "field": "offer_condition",
+        "document_hash": "21c5ed88fa6ab29551ad72c8f2b75b2924df5dcf6c6ff2ff03c5190256b8e2ac",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/soysauce",
+        "start": 84,
+        "end": 121,
+        "quote": "御鼎興雲林西螺門市購買任一產品，並以凱基信用卡結帳，不限金額享95折優惠！"
+      },
+      {
+        "id": "9e22009fdd09f9c1bc92245d",
+        "field": "offer_condition",
+        "document_hash": "21c5ed88fa6ab29551ad72c8f2b75b2924df5dcf6c6ff2ff03c5190256b8e2ac",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/soysauce",
+        "start": 174,
+        "end": 223,
+        "quote": "本活動免登錄，御鼎興門市刷凱基信用卡商品95折優惠每結帳商品限折抵乙次，恕不與門市其他折扣活動併用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "品嚐柴燒慢釀醬油門市刷凱基卡享95折優惠",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/soysauce",
+      "content_hash": "26745042faf225e9bd1ae9dc45cc9855a57cd69763297082f7ac00fc76fdc1a4"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "50fe1127bb96cc6c9c9dff43"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "048ffd7a4e312f9921b183c4"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "9e22009fdd09f9c1bc92245d"
+      }
     ]
   },
   "source_links": [

@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-97393237810d",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "看電影刷台新，平日最低6折｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-97393237810d",
     "campaign_id": "taishin-cee02bdbd016",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "看電影刷台新，平日最低6折｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
@@ -47,7 +47,15 @@
       "evidence_id": "11d7df6e9fe4219ca2ede326"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡，切換「假日刷」，再享最高2%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "8e7168b71a2ef41dac700cfc"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +72,47 @@
         "start": 0,
         "end": 26,
         "quote": "活動期間\n2026-01-01~2026-12-31"
+      },
+      {
+        "id": "024ece9e17ccc184f78e8539",
+        "field": "offer_condition",
+        "document_hash": "4f820fc1c3d3199009470380ea206f2607a2b24e677cf1c222a9435f41d0189a",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+        "start": 32,
+        "end": 51,
+        "quote": "四大影城看電影刷台新，平日最低6折起！"
+      },
+      {
+        "id": "8e7168b71a2ef41dac700cfc",
+        "field": "offer_condition",
+        "document_hash": "4f820fc1c3d3199009470380ea206f2607a2b24e677cf1c222a9435f41d0189a",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+        "start": 52,
+        "end": 83,
+        "quote": "Richart卡，切換「假日刷」，再享最高2%回饋!(詳官網)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "看電影刷台新，平日最低6折",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+      "content_hash": "64113a2da5017e858d096e54857a4c5e3054e304f3cf8e345ff3da62a72ee787"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "024ece9e17ccc184f78e8539"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8e7168b71a2ef41dac700cfc"
+      }
     ]
   },
   "source_links": [

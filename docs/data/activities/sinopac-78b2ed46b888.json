@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-78b2ed46b888",
   "bank_id": "sinopac",
   "title": "【2026數位通路專屬優惠】分期滿額抽萬元禮券！",
@@ -156,11 +156,59 @@
         "start": 1670,
         "end": 1821,
         "quote": "永豐銀行保留審核參加者於本活動參加資格、擴大更改活動截止日期、更換贈(獎)品及處理任何未頒發之贈(獎)品之權利，如有未盡事宜，以活動網站公告為主，恕不另行通知。如有任何爭議，永豐銀行保留最終解釋、處理及決定之權利；如遇不可抗力或不可歸責之事由，永豐銀行保留隨時修改、變更、取消、終止或暫停本活動之權利。"
+      },
+      {
+        "id": "a2a4fe7e2c7c99e807bf1cbc",
+        "field": "offer_condition",
+        "document_hash": "0ad410146d3588b5d7b19a9d19d3bc74ee3cc20b29edbde0868cb9a98e792948",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 52,
+        "end": 75,
+        "quote": "活動對象：永豐信用卡之正卡持卡人且為本國自然人"
+      },
+      {
+        "id": "8309829657043bc3d6cf9be2",
+        "field": "offer_condition",
+        "document_hash": "0ad410146d3588b5d7b19a9d19d3bc74ee3cc20b29edbde0868cb9a98e792948",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 77,
+        "end": 149,
+        "quote": "活動內容：永豐信用卡卡友活動期間內於數位通路申辦單筆消費分期或帳單分期並登錄活動，單筆申請金額達10,000元，即可抽10,000元SOGO禮券"
+      },
+      {
+        "id": "6ee59773ebdeeb789e6b6f5f",
+        "field": "offer_condition",
+        "document_hash": "0ad410146d3588b5d7b19a9d19d3bc74ee3cc20b29edbde0868cb9a98e792948",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+        "start": 246,
+        "end": 277,
+        "quote": "* 排除卡別：公司卡、承銷卡、配銷卡、Debit卡不適用本活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a2a4fe7e2c7c99e807bf1cbc"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "8309829657043bc3d6cf9be2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6ee59773ebdeeb789e6b6f5f"
+      }
     ]
   },
   "source_links": [

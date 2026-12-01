@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "hncb-a665c1c8e151",
   "bank_id": "hncb",
   "title": "【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋",
@@ -49,7 +49,22 @@
       "evidence_id": "b2deae5481eae41fedfd5fb8"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "24e5f45746cd1c02abd37f8c"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間之週一~週四持華南銀行Visa熊Q卡實體卡於夢時代購物中心/統一時代百貨高雄店指定用餐店櫃消費，享交易金額之5%刷卡金回饋，每月每戶回饋上限新臺幣(下同)200元刷卡金，每月回饋限量5,500名",
+        "unit": "percent",
+        "evidence_id": "954dae71baed15f7e7db5a78"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -90,11 +105,105 @@
         "start": 68,
         "end": 169,
         "quote": "活動期間之週一~週四持華南銀行Visa熊Q卡實體卡於夢時代購物中心/統一時代百貨高雄店指定用餐店櫃消費，享交易金額之5%刷卡金回饋，每月每戶回饋上限新臺幣(下同)200元刷卡金，每月回饋限量5,500名"
+      },
+      {
+        "id": "24e5f45746cd1c02abd37f8c",
+        "field": "offer_condition",
+        "document_hash": "98c50a2c38da1f5f207d428c0bd24c90b5479942922eceb3a78b4561b7ca4d50",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/cash_feedback_card/BearQcard2026",
+        "start": 0,
+        "end": 30,
+        "quote": "【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋"
+      },
+      {
+        "id": "954dae71baed15f7e7db5a78",
+        "field": "offer_condition",
+        "document_hash": "98c50a2c38da1f5f207d428c0bd24c90b5479942922eceb3a78b4561b7ca4d50",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/cash_feedback_card/BearQcard2026",
+        "start": 68,
+        "end": 169,
+        "quote": "活動期間之週一~週四持華南銀行Visa熊Q卡實體卡於夢時代購物中心/統一時代百貨高雄店指定用餐店櫃消費，享交易金額之5%刷卡金回饋，每月每戶回饋上限新臺幣(下同)200元刷卡金，每月回饋限量5,500名"
+      },
+      {
+        "id": "c90c8a5ab21a06c5ae903a3f",
+        "field": "offer_condition",
+        "document_hash": "98c50a2c38da1f5f207d428c0bd24c90b5479942922eceb3a78b4561b7ca4d50",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/cash_feedback_card/BearQcard2026",
+        "start": 527,
+        "end": 683,
+        "quote": "以下為重要訊息正卡持卡人須每月於華南銀行網站>信用卡>活動登錄入口>選擇本活動，並完成活動登錄，始符合當月活動參加資格；每戶每月須完成登錄以取得當月活動參加資格，每月登錄限量名額為5,500名，登錄額滿為止；若登錄額滿，將公告於活動網頁，惟活動網頁公告時間不等同於登錄額滿時間，實際登錄額滿情形以系統登錄結果為準"
+      },
+      {
+        "id": "99dfdb018b3b5d02b155d961",
+        "field": "offer_condition",
+        "document_hash": "98c50a2c38da1f5f207d428c0bd24c90b5479942922eceb3a78b4561b7ca4d50",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/cash_feedback_card/BearQcard2026",
+        "start": 685,
+        "end": 751,
+        "quote": "本活動為正、附卡消費合併計算，統一回饋予正卡持卡人，每戶每月回饋上限200元刷卡金，回饋之刷卡金計算至元為止，小數點第一位無條件捨去"
+      },
+      {
+        "id": "ef2f31d321bf0a86f36086be",
+        "field": "offer_condition",
+        "document_hash": "98c50a2c38da1f5f207d428c0bd24c90b5479942922eceb3a78b4561b7ca4d50",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/cash_feedback_card/BearQcard2026",
+        "start": 778,
+        "end": 908,
+        "quote": "符合回饋資格者，本行將於每月活動期間結束後2個月內回饋至正卡持卡人信用卡帳戶，即115年10月份符合回饋資格者最遲將於115年12月底前回饋，115年11月份符合回饋資格者最遲將於116年1月底前回饋，115年12月份符合回饋資格者最遲將於116年2月底前回饋"
+      },
+      {
+        "id": "aa4c0820217e567083ed6f53",
+        "field": "offer_condition",
+        "document_hash": "98c50a2c38da1f5f207d428c0bd24c90b5479942922eceb3a78b4561b7ca4d50",
+        "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/cash_feedback_card/BearQcard2026",
+        "start": 1139,
+        "end": 1178,
+        "quote": "本活動內容或限制條件如有變更或其他未盡事宜，將於華南銀行信用卡網站最新消息公告"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "24e5f45746cd1c02abd37f8c"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "954dae71baed15f7e7db5a78"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c90c8a5ab21a06c5ae903a3f"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "99dfdb018b3b5d02b155d961"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ef2f31d321bf0a86f36086be"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aa4c0820217e567083ed6f53"
+      }
     ]
   },
   "source_links": [

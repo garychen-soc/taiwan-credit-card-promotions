@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-55b713505fcd",
   "bank_id": "chb",
   "title": "【行動支付】台灣行動支付APP x彰銀信用卡感應購物2%回饋",
@@ -54,7 +54,22 @@
       "evidence_id": "93e38879f076398986a20606"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "【行動支付】台灣行動支付APP x彰銀信用卡感應購物2%回饋",
+        "unit": "percent",
+        "evidence_id": "a34e2941f94ea3eb12fb4f08"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動期間以「台灣行動支付APP」信用卡(含Visa金融卡)感應購物享2%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "baf5af55f5815771f5bd4365"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -109,10 +124,102 @@
         "start": 124,
         "end": 171,
         "quote": "每實體卡每月回饋上限100元，每月回饋總金額上限60萬元，達當月活動回饋總金額上限，即停止回饋"
+      },
+      {
+        "id": "a34e2941f94ea3eb12fb4f08",
+        "field": "offer_condition",
+        "document_hash": "9ec27ab51abbab9e9f503c1c63d17d79e9f9e8b39ee7f2efdebd4e1b6162437a",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3420",
+        "start": 0,
+        "end": 30,
+        "quote": "【行動支付】台灣行動支付APP x彰銀信用卡感應購物2%回饋"
+      },
+      {
+        "id": "9802481b3c006b810207c4d1",
+        "field": "offer_condition",
+        "document_hash": "9ec27ab51abbab9e9f503c1c63d17d79e9f9e8b39ee7f2efdebd4e1b6162437a",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3420",
+        "start": 57,
+        "end": 75,
+        "quote": "適用卡別：\n彰銀手機信用卡(HCE)"
+      },
+      {
+        "id": "baf5af55f5815771f5bd4365",
+        "field": "offer_condition",
+        "document_hash": "9ec27ab51abbab9e9f503c1c63d17d79e9f9e8b39ee7f2efdebd4e1b6162437a",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3420",
+        "start": 82,
+        "end": 123,
+        "quote": "活動期間以「台灣行動支付APP」信用卡(含Visa金融卡)感應購物享2%刷卡金回饋"
+      },
+      {
+        "id": "2ba0e71838ff83059a525a18",
+        "field": "offer_condition",
+        "document_hash": "9ec27ab51abbab9e9f503c1c63d17d79e9f9e8b39ee7f2efdebd4e1b6162437a",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3420",
+        "start": 124,
+        "end": 171,
+        "quote": "每實體卡每月回饋上限100元，每月回饋總金額上限60萬元，達當月活動回饋總金額上限，即停止回饋"
+      },
+      {
+        "id": "4b522e877ca7a6bba578e7b6",
+        "field": "offer_condition",
+        "document_hash": "9ec27ab51abbab9e9f503c1c63d17d79e9f9e8b39ee7f2efdebd4e1b6162437a",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3420",
+        "start": 294,
+        "end": 561,
+        "quote": "本活動消費購物僅限國內一般消費(含台、澎、金馬地區之信用卡消費交易)，另現場交易狀況依各店家(商家)現場刷卡機、POS機設備回傳資料為準，且不含國外交易(指註冊地在國外之特店、交易幣別非新台幣，或是被收取「國外交易服務費」之交易)；或購買商品禮券、加值卡類、遊戲點數、代收售商品及預授權交易；或繳納稅款、信用卡費、學費、醫療費、公用事業費用、各行政機關規費或罰鍰、燃料費、保費、代扣基金等非消費款項；或透過「聯合信用卡處理中心」提供之信用卡小額支付特約商店(如停車場、餐飲店、販賣機等)或其它經臺灣行動支付股份有限公司公告不回饋之項目"
+      },
+      {
+        "id": "2806171cd7dd7088f2d6d07e",
+        "field": "offer_condition",
+        "document_hash": "9ec27ab51abbab9e9f503c1c63d17d79e9f9e8b39ee7f2efdebd4e1b6162437a",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3420",
+        "start": 750,
+        "end": 791,
+        "quote": "刷卡金限折抵信用卡刷卡消費金額，無法要求領現或溢繳領回、兌換其他商品或轉讓予第三人"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a34e2941f94ea3eb12fb4f08"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9802481b3c006b810207c4d1"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "baf5af55f5815771f5bd4365"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "2ba0e71838ff83059a525a18"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4b522e877ca7a6bba578e7b6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2806171cd7dd7088f2d6d07e"
+      }
     ]
   },
   "source_links": [

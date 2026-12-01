@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-99b9c175e030",
   "bank_id": "ubot",
   "title": "真航空刷聯邦JCB卡",
@@ -119,10 +119,57 @@
         "start": 580,
         "end": 608,
         "quote": "本優惠恕無法轉讓他人或折現，部分商品與服務不適用本活動。"
+      },
+      {
+        "id": "df5451b236b93c5752d37018",
+        "field": "offer_condition",
+        "document_hash": "5245900a9da2cf9cc9ff3a7c4714be7aa5b138101978410ee3bee47550d8080c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/jinair/index.htm",
+        "start": 77,
+        "end": 81,
+        "quote": "活動對象"
+      },
+      {
+        "id": "677b407d5dd72464bdfb98e3",
+        "field": "offer_condition",
+        "document_hash": "5245900a9da2cf9cc9ff3a7c4714be7aa5b138101978410ee3bee47550d8080c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/jinair/index.htm",
+        "start": 97,
+        "end": 189,
+        "quote": "活動期間透過真航空（Jin Air）官方網站或APP購買從台灣飛往韓國的直飛航班之來回機票，於台灣機場出境之報到櫃台出示聯邦JCB卡，即可享韓國返台時免費行李託運重量上限20kg之額度"
+      },
+      {
+        "id": "c37f526553c6afc6776cecdc",
+        "field": "offer_condition",
+        "document_hash": "5245900a9da2cf9cc9ff3a7c4714be7aa5b138101978410ee3bee47550d8080c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/jinair/index.htm",
+        "start": 547,
+        "end": 578,
+        "quote": "若無法出示實體卡(如出示手機綁定信用卡畫面等)，恕不適用此優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "df5451b236b93c5752d37018"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "677b407d5dd72464bdfb98e3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c37f526553c6afc6776cecdc"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-d12119e9e651",
   "bank_id": "ubot",
   "title": "iPASS MONEY",
@@ -44,7 +44,15 @@
       "evidence_id": "e1cb478cc06ae22f138a99da"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "(每人每月回饋上限200點，活動期間總回饋上限1,500萬點)",
+        "unit": "points",
+        "evidence_id": "49269c1ffab5352fe5be7be7"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-06-17",
@@ -85,10 +93,163 @@
         "start": 132,
         "end": 163,
         "quote": "(每人每月回饋上限200點，活動期間總回饋上限1,500萬點)"
+      },
+      {
+        "id": "47916452de92725f36bac09b",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 63,
+        "end": 78,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "49269c1ffab5352fe5be7be7",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 132,
+        "end": 163,
+        "quote": "(每人每月回饋上限200點，活動期間總回饋上限1,500萬點)"
+      },
+      {
+        "id": "34444044ab3c594fa372b5b6",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 202,
+        "end": 276,
+        "quote": "於活動期間內每月使用iPASS MONEY成功繳納任1筆聯邦信用卡費並綁定任1張聯邦信用卡（無須於活動期間綁定，之前已綁定聯邦信用卡即符合活動資格）"
+      },
+      {
+        "id": "2b64d8042ec2275ef117afc4",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 334,
+        "end": 430,
+        "quote": "7/31，其餘月份以此類推，本活動回饋點數以「該月聯邦信用卡費累積繳費金額x1%」計算後四捨五入至小數點第一位入點，每人每月限回饋200點一卡通綠點，活動期間總回饋上限1,500萬點，贈完即止"
+      },
+      {
+        "id": "090ce242d4a6230bbba207d2",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 617,
+        "end": 658,
+        "quote": "本活動總回饋上限 1,500 萬點，額滿將公告於此活動網頁及iPASS MONEY"
+      },
+      {
+        "id": "93d3cccfaa918ce13a04dcac",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 677,
+        "end": 730,
+        "quote": "本活動所贈送之一卡通綠點由一卡通公司提供，詳細使用方式、範圍、限制及額滿公告請依一卡通官網與APP公告為準"
+      },
+      {
+        "id": "ee23706402d0094d01f8dcc4",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 1062,
+        "end": 1075,
+        "quote": "➌ 點擊【立即綁定信用卡】"
+      },
+      {
+        "id": "d4414ecee604a6f3c08217af",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 1134,
+        "end": 1211,
+        "quote": "本活動於活動期間內每月使用iPASS MONEY成功繳納任1筆聯邦信用卡費並綁定任1張聯邦信用卡（無須於活動期間綁定，之前已綁定聯邦信用卡即符合活動資格）"
+      },
+      {
+        "id": "1a37603d1edaab424a1d5c36",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 1960,
+        "end": 2043,
+        "quote": "活動回饋前，必須維持 iPASS MONEY 帳戶為正常使用且聯邦信用卡未解除綁定之狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格"
+      },
+      {
+        "id": "9cdba33a2e5c8a2b525c0327",
+        "field": "offer_condition",
+        "document_hash": "7adf80283f026d3f1ca7bc162dffb5ee8e104878ebfa3ddaa28a626faeec2f73",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+        "start": 2274,
+        "end": 2404,
+        "quote": "凡於活動期間及回饋前後，信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，如已回饋者，將於次期帳單扣回等值金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "47916452de92725f36bac09b"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "49269c1ffab5352fe5be7be7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "34444044ab3c594fa372b5b6"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "2b64d8042ec2275ef117afc4"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "090ce242d4a6230bbba207d2"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "93d3cccfaa918ce13a04dcac"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ee23706402d0094d01f8dcc4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d4414ecee604a6f3c08217af"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1a37603d1edaab424a1d5c36"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9cdba33a2e5c8a2b525c0327"
+      }
     ]
   },
   "source_links": [],

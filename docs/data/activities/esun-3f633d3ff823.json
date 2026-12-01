@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-3f633d3ff823",
   "bank_id": "esun",
   "title": "雄獅旅遊｜【獨家】ClubMed享95折，滿額再贈陶板屋套餐券＋藝文導覽1次",
@@ -95,9 +95,41 @@
         "start": 46,
         "end": 66,
         "quote": "2026/3/20~2026/12/31"
+      },
+      {
+        "id": "aed1185d5aa5142b2675811b",
+        "field": "offer_condition",
+        "document_hash": "c3fa7bae1400a7cc574c04f06a8af7c0a0f337b24a1ef59de03bae4b526ff2b0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3112",
+        "start": 0,
+        "end": 33,
+        "quote": "【獨家】ClubMed享95折，滿額再贈陶板屋套餐券＋藝文導覽1次"
+      },
+      {
+        "id": "a464fc80d51cd98a31cb1b3b",
+        "field": "offer_condition",
+        "document_hash": "c3fa7bae1400a7cc574c04f06a8af7c0a0f337b24a1ef59de03bae4b526ff2b0",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3112",
+        "start": 67,
+        "end": 119,
+        "quote": "刷玉山卡購買ClubMed行程，享95折優惠，滿8萬加碼贈【陶板屋和風創作料理套餐券1張＋藝文導覽1次】"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "aed1185d5aa5142b2675811b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "a464fc80d51cd98a31cb1b3b"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

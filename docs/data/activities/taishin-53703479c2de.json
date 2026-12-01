@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-53703479c2de",
   "bank_id": "taishin",
   "title": "【紐澳行程，享1,000元折扣】",
@@ -80,10 +80,42 @@
         "start": 37,
         "end": 60,
         "quote": "適用卡別：台新信用卡(不含簽帳金融卡及企業卡)"
+      },
+      {
+        "id": "19fdc36bc810e51c93542d4a",
+        "field": "offer_condition",
+        "document_hash": "8aae8198bf4b6981f3e175078926d5103867f121afc69474f46833cb2df86c12",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 37,
+        "end": 60,
+        "quote": "適用卡別：台新信用卡(不含簽帳金融卡及企業卡)"
+      },
+      {
+        "id": "cb76fc07f1385b1457dbfc77",
+        "field": "offer_condition",
+        "document_hash": "8aae8198bf4b6981f3e175078926d5103867f121afc69474f46833cb2df86c12",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 61,
+        "end": 99,
+        "quote": "參加雄獅旅遊指定「紐澳行程」，刷台新信用卡，並支付全額，享每人折1,000元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "19fdc36bc810e51c93542d4a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cb76fc07f1385b1457dbfc77"
+      }
     ]
   },
   "source_links": [

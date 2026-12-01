@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-5a327b14d671",
   "bank_id": "first",
   "title": "藍皮解憂號全系列/鳴日號",
@@ -110,10 +110,42 @@
         "start": 52,
         "end": 102,
         "quote": "雄獅旅遊刷一銀卡報名藍皮解憂號全系列，單筆滿3,000元(含)以上，回饋100元(每月限量100名)"
+      },
+      {
+        "id": "078e47c9ce7964f845ef7aac",
+        "field": "offer_condition",
+        "document_hash": "3f5c65c7fd15a2b33ca7d717421771c83597197aba30ba44a3349a1ec22a4f7a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565693904327",
+        "start": 52,
+        "end": 102,
+        "quote": "雄獅旅遊刷一銀卡報名藍皮解憂號全系列，單筆滿3,000元(含)以上，回饋100元(每月限量100名)"
+      },
+      {
+        "id": "dd4da5e004f11f92eac6e3bf",
+        "field": "offer_condition",
+        "document_hash": "3f5c65c7fd15a2b33ca7d717421771c83597197aba30ba44a3349a1ec22a4f7a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565693904327",
+        "start": 108,
+        "end": 158,
+        "quote": "雄獅旅遊刷一銀卡報名鳴日號行程，單筆滿30,000元(含)以上，回饋1,000元(每月限量100名)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "078e47c9ce7964f845ef7aac"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "dd4da5e004f11f92eac6e3bf"
+      }
     ]
   },
   "source_links": [],

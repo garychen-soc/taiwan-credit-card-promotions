@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-349a1e797e84",
   "bank_id": "ubot",
   "title": "五福旅遊",
@@ -77,10 +77,42 @@
         "start": 78,
         "end": 82,
         "quote": "活動對象"
+      },
+      {
+        "id": "f603d4c440b533f3d12942e4",
+        "field": "offer_condition",
+        "document_hash": "5d198ce185c80f30b8c353b065daff7e514bee1e9b6834b859f35230940987b6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/lifetour/index.htm",
+        "start": 78,
+        "end": 82,
+        "quote": "活動對象"
+      },
+      {
+        "id": "a176b1932e6f93f4e47224a6",
+        "field": "offer_condition",
+        "document_hash": "5d198ce185c80f30b8c353b065daff7e514bee1e9b6834b859f35230940987b6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/lifetour/index.htm",
+        "start": 152,
+        "end": 216,
+        "quote": "本活動需於訂購前主動告知五福旅遊業務人員欲使用「聯邦銀行信用卡優惠」，並由五福旅遊業務人員聯繫確認後進行優惠使用，恕無法事後追溯"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f603d4c440b533f3d12942e4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a176b1932e6f93f4e47224a6"
+      }
     ]
   },
   "source_links": [],

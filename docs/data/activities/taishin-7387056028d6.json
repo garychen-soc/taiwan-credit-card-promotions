@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-7387056028d6",
   "bank_id": "taishin",
   "title": "博海旅行社刷賓士卡，享最高3%回饋，指定海島行程贈消費金",
@@ -47,7 +47,43 @@
       "evidence_id": "0a78752abbf4af696f8c64e0"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "博海旅行社刷賓士卡，享最高3%回饋，指定海島行程贈消費金 ： 台新銀行",
+        "unit": "percent",
+        "evidence_id": "d07232425259b71009eef544"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "博海旅行社刷賓士卡，享最高3%回饋，指定海島行程贈消費金",
+        "unit": "percent",
+        "evidence_id": "f3688c5fa9dc50dad3525aaf"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "刷指定Mercedes-Benz信用卡最高3%回饋",
+        "unit": "percent",
+        "evidence_id": "99a701a2a6a7e5087a388f07"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "●博海旅行社刷台新Mercedes-Benz無限卡最高3%回饋",
+        "unit": "percent",
+        "evidence_id": "f3072da267b6e46734f0ee38"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "●博海旅行社刷台新Mercedes-Benz御璽卡最高1.5%回饋",
+        "unit": "percent",
+        "evidence_id": "bfb8ffb2adb368a37b1f071f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -79,10 +115,164 @@
         "start": 356,
         "end": 396,
         "quote": "適用卡別：台新Mercedes-Benz無限卡/Mercedes-Benz御璽卡"
+      },
+      {
+        "id": "d07232425259b71009eef544",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 0,
+        "end": 35,
+        "quote": "博海旅行社刷賓士卡，享最高3%回饋，指定海島行程贈消費金 ： 台新銀行"
+      },
+      {
+        "id": "f3688c5fa9dc50dad3525aaf",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 0,
+        "end": 28,
+        "quote": "博海旅行社刷賓士卡，享最高3%回饋，指定海島行程贈消費金"
+      },
+      {
+        "id": "99a701a2a6a7e5087a388f07",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 295,
+        "end": 320,
+        "quote": "刷指定Mercedes-Benz信用卡最高3%回饋"
+      },
+      {
+        "id": "e56694130f806ed71c517779",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 356,
+        "end": 396,
+        "quote": "適用卡別：台新Mercedes-Benz無限卡/Mercedes-Benz御璽卡"
+      },
+      {
+        "id": "27d7d057e4e79f295191b1d8",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 620,
+        "end": 644,
+        "quote": "如未事先表明欲使用賓士信用卡參加，恕無法事後調整"
+      },
+      {
+        "id": "d8b30e38779099a9da8e014b",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 697,
+        "end": 710,
+        "quote": "刷指定賓士信用卡 尊享優惠"
+      },
+      {
+        "id": "f3072da267b6e46734f0ee38",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 744,
+        "end": 775,
+        "quote": "●博海旅行社刷台新Mercedes-Benz無限卡最高3%回饋"
+      },
+      {
+        "id": "c89d5db6e6024de0578e4797",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 776,
+        "end": 823,
+        "quote": "(適用2026/1/1~2027/1/31結帳帳單，回饋上限及權益詳情，請以台新官網公告為準)"
+      },
+      {
+        "id": "bfb8ffb2adb368a37b1f071f",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 824,
+        "end": 857,
+        "quote": "●博海旅行社刷台新Mercedes-Benz御璽卡最高1.5%回饋"
+      },
+      {
+        "id": "65fae089b9f49e20ed97a97b",
+        "field": "offer_condition",
+        "document_hash": "8689e891be3a2596986efde85adaf82a0238e1af5baaed8eb328538bb9d5ce73",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184843968",
+        "start": 911,
+        "end": 944,
+        "quote": "本活動限台新Mercedes-Benz無限卡/御璽卡持卡人參加適用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d07232425259b71009eef544"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f3688c5fa9dc50dad3525aaf"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "99a701a2a6a7e5087a388f07"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e56694130f806ed71c517779"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "27d7d057e4e79f295191b1d8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d8b30e38779099a9da8e014b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f3072da267b6e46734f0ee38"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c89d5db6e6024de0578e4797"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "bfb8ffb2adb368a37b1f071f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "65fae089b9f49e20ed97a97b"
+      }
     ]
   },
   "source_links": [

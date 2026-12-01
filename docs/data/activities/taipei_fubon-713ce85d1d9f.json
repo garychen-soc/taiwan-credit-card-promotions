@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-713ce85d1d9f",
   "bank_id": "taipei_fubon",
   "title": "傑仕堡有氧酒店",
@@ -51,9 +51,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "89561c3d5681f9b59b9d4ec9",
+        "field": "offer_condition",
+        "document_hash": "d9fe46880480343af7b577dc68f1a5d1d9d6b29a0b3573216605129eecb6018c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000039",
+        "start": 97,
+        "end": 143,
+        "quote": "富邦信用卡友於傑仕堡有氧酒店官網訂房，享全房型一般訂房價格9折優惠，並依入住人數提供隔日早餐"
+      },
+      {
+        "id": "20da400ba4e758f2538f5cbd",
+        "field": "offer_condition",
+        "document_hash": "d9fe46880480343af7b577dc68f1a5d1d9d6b29a0b3573216605129eecb6018c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000039",
+        "start": 155,
+        "end": 207,
+        "quote": "1.優惠活動需刷台北富邦銀行信用卡支付全額款項，不得與其他優惠活動同時合併使用，亦不得要求折抵現金或退款"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "89561c3d5681f9b59b9d4ec9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "20da400ba4e758f2538f5cbd"
+      }
     ]
   },
   "source_links": [],

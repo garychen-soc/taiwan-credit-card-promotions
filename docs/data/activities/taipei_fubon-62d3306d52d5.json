@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-62d3306d52d5",
   "bank_id": "taipei_fubon",
   "title": "Honda分期送好禮",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2027-02-20",
+      "verification": "supported",
+      "evidence_id": "55bb2e9e0724bb01fd5e646f"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2027-02-20",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -59,6 +59,15 @@
     ],
     "evidence": [
       {
+        "id": "55bb2e9e0724bb01fd5e646f",
+        "field": "spend_period",
+        "document_hash": "59e8076195dae8d9798ceab19865ca70e1b92a911529e2a6eae12c75542fa80e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000325",
+        "start": 87,
+        "end": 108,
+        "quote": "2026/12/01~2027/02/20"
+      },
+      {
         "id": "b791375fd881994d6429a76f",
         "field": "eligibility",
         "document_hash": "59e8076195dae8d9798ceab19865ca70e1b92a911529e2a6eae12c75542fa80e",
@@ -66,10 +75,27 @@
         "start": 328,
         "end": 383,
         "quote": "3.簽帳金融卡不適用分期付款優惠。以上活動之分期消費不含單筆消費(有息)分期，適用商品與期數依各商店規範為準。"
+      },
+      {
+        "id": "62ac086f0dcdf3158fc6bce3",
+        "field": "offer_condition",
+        "document_hash": "59e8076195dae8d9798ceab19865ca70e1b92a911529e2a6eae12c75542fa80e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000325",
+        "start": 146,
+        "end": 198,
+        "quote": "另單筆分期滿NT$7,000(含)以上， 送『掌廚可樂膳 輕量不銹鋼防燙馬克杯』乙份(限量2,000份)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "62ac086f0dcdf3158fc6bce3"
+      }
     ]
   },
   "source_links": [],

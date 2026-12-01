@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-49b5e72ff0a4",
   "bank_id": "ubot",
   "title": "暢遊尊饗禮遇",
@@ -65,10 +65,72 @@
         "start": 7,
         "end": 30,
         "quote": "活動期間：115/4/10-115/12/31"
+      },
+      {
+        "id": "5c9ad39afe3293a01a1146dd",
+        "field": "offer_condition",
+        "document_hash": "fa4ed763c9cf2f7996f9d2a0318ad27eb3f9f824bf61b34f52d0b8ca86a05574",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 39,
+        "end": 53,
+        "quote": "預定可享平日兩人最優65折起"
+      },
+      {
+        "id": "419b272ceb7f2af823ba89e6",
+        "field": "offer_condition",
+        "document_hash": "fa4ed763c9cf2f7996f9d2a0318ad27eb3f9f824bf61b34f52d0b8ca86a05574",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 76,
+        "end": 85,
+        "quote": "平日2人午餐65折"
+      },
+      {
+        "id": "ee98c2a159d9cc6b986cd759",
+        "field": "offer_condition",
+        "document_hash": "fa4ed763c9cf2f7996f9d2a0318ad27eb3f9f824bf61b34f52d0b8ca86a05574",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 160,
+        "end": 169,
+        "quote": "平日2人午餐75折"
+      },
+      {
+        "id": "defd746159a145db314e6fc0",
+        "field": "offer_condition",
+        "document_hash": "fa4ed763c9cf2f7996f9d2a0318ad27eb3f9f824bf61b34f52d0b8ca86a05574",
+        "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+        "start": 1364,
+        "end": 1368,
+        "quote": "活動通路"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5c9ad39afe3293a01a1146dd"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "419b272ceb7f2af823ba89e6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ee98c2a159d9cc6b986cd759"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "defd746159a145db314e6fc0"
+      }
     ]
   },
   "source_links": [

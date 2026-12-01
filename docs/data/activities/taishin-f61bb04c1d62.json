@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f61bb04c1d62",
   "bank_id": "taishin",
   "title": "OwlJourney訂房，享最高現折8%",
@@ -46,7 +46,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "2. OwlJourney全站訂房刷Richart卡，切換「假日刷」，國內節假日再享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "878ef70f637dc497dc09ee51"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡假日刷，再享最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "b52fadc517b864d86ea1c432"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -69,10 +84,196 @@
         "start": 1256,
         "end": 1321,
         "quote": "優惠碼適用於OwlJourney奧丁丁揪你訂房官網/奧丁丁揪你體驗APP（限旅宿），奧丁丁市集、新聞、氣象等其餘APP平台不適用。"
+      },
+      {
+        "id": "35c890d839631e4393d2ab01",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 0,
+        "end": 27,
+        "quote": "OwlJourney訂房，享最高現折8% ： 台新銀行"
+      },
+      {
+        "id": "9d63b069b8a1b95c364c71d1",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 0,
+        "end": 20,
+        "quote": "OwlJourney訂房，享最高現折8%"
+      },
+      {
+        "id": "76c607ba5ce0194b3b61bcf6",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 243,
+        "end": 280,
+        "quote": "1. OwlJourney訂房刷Richart卡，輸入優惠碼享最高現折8%"
+      },
+      {
+        "id": "878ef70f637dc497dc09ee51",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 281,
+        "end": 329,
+        "quote": "2. OwlJourney全站訂房刷Richart卡，切換「假日刷」，國內節假日再享最高2%回饋"
+      },
+      {
+        "id": "6eb7c2902db7d4a203db9c82",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 330,
+        "end": 359,
+        "quote": "OwlJourney訂房刷Richart卡，享最高現折8%"
+      },
+      {
+        "id": "3c84445c3420551019a0734b",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 409,
+        "end": 502,
+        "quote": "於OwlJourney奧丁丁揪你訂房官網/奧丁丁揪你體驗APP（限旅宿），預訂精選旅宿刷台新Richart卡，並輸入優惠碼TSB8OWJ，享最高現折8%(單筆最高可折抵NT$1,500)"
+      },
+      {
+        "id": "f3484edbf217254984577f50",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 576,
+        "end": 604,
+        "quote": "OwlJourney全站訂房，刷台新信用卡享最高現折6%"
+      },
+      {
+        "id": "f57108ef487db72fb8a270c9",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 654,
+        "end": 729,
+        "quote": "於OwlJourney奧丁丁揪你訂房官網/奧丁丁揪你體驗APP（限旅宿），全站訂房刷台新信用卡/簽帳金融卡，並輸入優惠碼TSB6OWJ，享最高現折6%"
+      },
+      {
+        "id": "b52fadc517b864d86ea1c432",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 803,
+        "end": 823,
+        "quote": "Richart卡假日刷，再享最高2%回饋"
+      },
+      {
+        "id": "32029203db30197cd838d7e8",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 851,
+        "end": 909,
+        "quote": "OwlJourney全站訂房刷Richart卡，切換「假日刷」國內節假日，再享最高2%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "0466d5cdb28e594ac38d3dc0",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 957,
+        "end": 997,
+        "quote": "1.至OwlJourney奧丁丁揪你訂房官網或下載奧丁丁揪你體驗APP（限旅宿）"
+      },
+      {
+        "id": "2e63e2791360031dfd92208d",
+        "field": "offer_condition",
+        "document_hash": "477fd4554bf51a94f24422f5b6b6b0d8a3a2d974506edcac20f333315906a1f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226121413083",
+        "start": 1256,
+        "end": 1320,
+        "quote": "優惠碼適用於OwlJourney奧丁丁揪你訂房官網/奧丁丁揪你體驗APP（限旅宿），奧丁丁市集、新聞、氣象等其餘APP平台不適用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "35c890d839631e4393d2ab01"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9d63b069b8a1b95c364c71d1"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "76c607ba5ce0194b3b61bcf6"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "878ef70f637dc497dc09ee51"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6eb7c2902db7d4a203db9c82"
+      },
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "3c84445c3420551019a0734b"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "f3484edbf217254984577f50"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "f57108ef487db72fb8a270c9"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b52fadc517b864d86ea1c432"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "32029203db30197cd838d7e8"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "0466d5cdb28e594ac38d3dc0"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2e63e2791360031dfd92208d"
+      }
     ]
   },
   "source_links": [

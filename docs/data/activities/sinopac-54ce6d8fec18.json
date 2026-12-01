@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-54ce6d8fec18",
   "bank_id": "sinopac",
   "title": "【優惠一】新戶獨享行動支付加碼贈300元刷卡金",
@@ -53,7 +53,22 @@
       "evidence_id": "ea1ee7969cb08054f85e1cd7"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "【優惠一】新戶獨享行動支付加碼贈300元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "0460f5e3769ef1e0611599af"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "四、活動內容：永豐薪轉客戶於活動期間內申辦指定信用卡，新戶除享各指定卡別新戶首刷禮外，於核卡後30日內綁定特選行動支付，一般消費累積滿600元，獨享加碼贈300元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "cfbae4d7f442be83a4b42799"
+      }
+    ],
     "offer_period": {
       "kind": "application",
       "start": "2026-07-01",
@@ -150,10 +165,224 @@
         "start": 177,
         "end": 261,
         "quote": "四、活動內容：永豐薪轉客戶於活動期間內申辦指定信用卡，新戶除享各指定卡別新戶首刷禮外，於核卡後30日內綁定特選行動支付，一般消費累積滿600元，獨享加碼贈300元刷卡金"
+      },
+      {
+        "id": "0460f5e3769ef1e0611599af",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 0,
+        "end": 23,
+        "quote": "【優惠一】新戶獨享行動支付加碼贈300元刷卡金"
+      },
+      {
+        "id": "a003c11fddfede309c4eb11c",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 46,
+        "end": 69,
+        "quote": "二.活動對象：限永豐薪轉客戶且為本行信用卡新戶"
+      },
+      {
+        "id": "647dabb72b0f204e51277ef9",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 70,
+        "end": 176,
+        "quote": "三.指定卡別：永富世界卡、DAWHO卡、DAWAY卡、幣倍卡、保倍卡、現金回饋GREEN卡、現金回饋JCB卡、永豐美安聯名卡、永豐MITSUI OUTLET PARK聯名卡、永豐55688聯名卡、永豐美麗華聯名卡"
+      },
+      {
+        "id": "cfbae4d7f442be83a4b42799",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 177,
+        "end": 261,
+        "quote": "四、活動內容：永豐薪轉客戶於活動期間內申辦指定信用卡，新戶除享各指定卡別新戶首刷禮外，於核卡後30日內綁定特選行動支付，一般消費累積滿600元，獨享加碼贈300元刷卡金"
+      },
+      {
+        "id": "6a6c7efe3631836ead21e832",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 270,
+        "end": 307,
+        "quote": "信用卡新戶定義：係指從未持有永豐銀行信用卡或停卡已滿6個月(含)以上之客戶"
+      },
+      {
+        "id": "bcef36a7055bcc6b8d18aae8",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 525,
+        "end": 582,
+        "quote": "二、本活動限2026/7/1~12/31申請指定信用卡正卡進件(以本行收件日為準)，並於2027/1/15前核卡者"
+      },
+      {
+        "id": "86eef1549727f3a9c9ae07fd",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 632,
+        "end": 669,
+        "quote": "四、信用卡新戶定義：從未持有永豐銀行信用卡或停卡已滿6個月(含)以上之客戶"
+      },
+      {
+        "id": "c9bec12072b554300a715fe8",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 671,
+        "end": 827,
+        "quote": "五、特選行動支付消費定義：係指透過LINE Pay、Apple Pay、Google Pay、Samsung Pay(JCB卡別不適用)、全支付、55688 APP、Mitsui Shopping Park Pay綁定永豐信用卡刷一般消費，且信用卡帳單明細須有明確顯示指定支付名稱，始符合指定行動支付消費認定資格"
+      },
+      {
+        "id": "8dfef2b3ad0dbd37efa48c1a",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1038,
+        "end": 1131,
+        "quote": "一、本活動之消費限以申辦之指定信用卡消費始列入計算，並以消費日為準，交易消費日期需介於活動期間內，且店家已完成請款入帳者(不含退貨、取消交易)，若因店家未請款導致消費未計算，恕與本行無涉"
+      },
+      {
+        "id": "fa861260c91a08d622a69353",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1210,
+        "end": 1245,
+        "quote": "本活動贈送之「刷卡金」僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
+      },
+      {
+        "id": "218daa51c63cb18812d5b03c",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1434,
+        "end": 1515,
+        "quote": "持卡人因任何理由退還刷卡買受之貨品、服務或因簽帳爭議及其他原因而退還刷卡消費款項時，持卡人原先已取得之刷卡金回饋，本行得不需通知逕行於信用卡帳單扣除已回饋之刷卡金"
+      },
+      {
+        "id": "a1d2ae00a473f6b08b764bf8",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1582,
+        "end": 1618,
+        "quote": "第三條 指定卡別之新戶首刷禮活動內容及注意事項，請詳永豐銀行官網公告為準"
+      },
+      {
+        "id": "8229a94f2988ca6f57d33ff4",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1790,
+        "end": 1857,
+        "quote": "三、倘因特約商店/合作廠商歇業、更名、系統異常等不可歸責於永豐銀行之因素，致無法提供原定服務或回饋時，相關異動將即時公告於永豐銀行官網"
+      },
+      {
+        "id": "aa6aafb31b8721b1712e08bf",
+        "field": "offer_condition",
+        "document_hash": "08d740d80fed6f8097c6952734dbbd732fa07ce0c46c86add86e1a16a6aab747",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1859,
+        "end": 1927,
+        "quote": "四、永豐銀行若因前項及其他不可歸責事由須修改、變更或終止本活動，將於60日前以書面或事先與持卡人約定之方式通知，並於官網公告相關調整事宜"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0460f5e3769ef1e0611599af"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a003c11fddfede309c4eb11c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "647dabb72b0f204e51277ef9"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "cfbae4d7f442be83a4b42799"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6a6c7efe3631836ead21e832"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bcef36a7055bcc6b8d18aae8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "86eef1549727f3a9c9ae07fd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c9bec12072b554300a715fe8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8dfef2b3ad0dbd37efa48c1a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fa861260c91a08d622a69353"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "218daa51c63cb18812d5b03c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a1d2ae00a473f6b08b764bf8"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8229a94f2988ca6f57d33ff4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "aa6aafb31b8721b1712e08bf"
+      }
     ]
   },
   "source_links": [

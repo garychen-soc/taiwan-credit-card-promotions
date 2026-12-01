@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-39c0bf978322",
   "bank_id": "esun",
   "title": "玉山Mastercard海外學費優惠",
@@ -129,9 +129,26 @@
         "quote": "參加資格：優惠名額有限,額滿為止. 本活動適用於使用台灣發卡機構所發行之所有萬事達卡信用卡及Debit簽帳金融卡進行的海外交易.",
         "source_document_hash": "2a13423c0c8915a6612f3bbd42f3224cc720ac458859f70e8822487aa0cd4888",
         "extraction_method": "structured_external"
+      },
+      {
+        "id": "f28377c376ade971819a2af8",
+        "field": "offer_condition",
+        "document_hash": "55c931c6f544f532e5222501fb36bbb9469ebdcb8c35e98e400ae31a700636eb",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+        "start": 248,
+        "end": 312,
+        "quote": "參加資格：優惠名額有限,額滿為止. 本活動適用於使用台灣發卡機構所發行之所有萬事達卡信用卡及Debit簽帳金融卡進行的海外交易."
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f28377c376ade971819a2af8"
+      }
+    ]
   },
   "source_links": [
     {

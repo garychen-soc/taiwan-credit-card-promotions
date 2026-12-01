@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-a1a19df08886",
   "bank_id": "esun",
   "title": "日本COSMOS藥妝店｜指定五店優惠券",
@@ -108,9 +108,58 @@
         "start": 432,
         "end": 469,
         "quote": "菸草、酒類、預付卡以及其他部分指定商品不適用，請諮詢店員或依店家公告為準。"
+      },
+      {
+        "id": "41d31596f89d2207422eeb9b",
+        "field": "offer_condition",
+        "document_hash": "d3b04797f15e7b8d1c03019676310ee4587ad3008ad6d266ebc43851fb3c4a10",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3295",
+        "start": 25,
+        "end": 90,
+        "quote": "玉山卡於日本COSMOS藥妝店指定門市，出示專屬優惠券最高可享9%折扣＋10%免稅優惠，刷玉山Unicard最高再享4.5%回饋！"
+      },
+      {
+        "id": "623a95aaf205e286f8530382",
+        "field": "offer_condition",
+        "document_hash": "d3b04797f15e7b8d1c03019676310ee4587ad3008ad6d266ebc43851fb3c4a10",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3295",
+        "start": 105,
+        "end": 186,
+        "quote": "活動期間刷玉山Unicard於日本COSMOS藥妝店指定門市，消費滿50,000日圓以上 (不含稅)，享免稅10%＋優惠9%＋玉山Unicard最高4.5%回饋！"
+      },
+      {
+        "id": "4e113eba3313fcd25351b9f9",
+        "field": "offer_condition",
+        "document_hash": "d3b04797f15e7b8d1c03019676310ee4587ad3008ad6d266ebc43851fb3c4a10",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3295",
+        "start": 187,
+        "end": 260,
+        "quote": "活動期間刷玉山熊本熊卡於日本COSMOS藥妝店指定門市，消費滿50,000日圓以上 (不含稅)，享免稅10%＋優惠9%＋玉山熊本熊卡2.5%回饋！"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "41d31596f89d2207422eeb9b"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "623a95aaf205e286f8530382"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "4e113eba3313fcd25351b9f9"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

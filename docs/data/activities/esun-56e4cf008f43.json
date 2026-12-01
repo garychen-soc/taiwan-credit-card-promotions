@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-56e4cf008f43",
   "bank_id": "esun",
   "title": "喜鴻假期｜東南亞 / 港澳 / 國內旅遊行程 最高折3,000元",
@@ -139,9 +139,41 @@
         "start": 399,
         "end": 486,
         "quote": "促銷特惠團不適用，不得與其他折扣合併使用，如：旅展優惠、企業優惠、同業優惠、優惠折扣 (如：早鳥優惠、第二人折扣、LINE旅遊) 等不適用。下單時請主動告知喜鴻假期業務人員。"
+      },
+      {
+        "id": "a148c3dd2e30565ef4c37e30",
+        "field": "offer_condition",
+        "document_hash": "f714d4e95054cdb03f4f1c1460002b065c325cff0eea01e8061872a428b075b9",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3176",
+        "start": 78,
+        "end": 88,
+        "quote": "適用卡別：玉山全卡友"
+      },
+      {
+        "id": "b9a3c3b4a166f1173abe2add",
+        "field": "offer_condition",
+        "document_hash": "f714d4e95054cdb03f4f1c1460002b065c325cff0eea01e8061872a428b075b9",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3176",
+        "start": 275,
+        "end": 302,
+        "quote": "※ 請於報名及結帳前主動告知業務人員使用玉山信用卡優惠"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a148c3dd2e30565ef4c37e30"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b9a3c3b4a166f1173abe2add"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

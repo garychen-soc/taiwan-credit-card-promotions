@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-519f1b12b27b",
   "bank_id": "taipei_fubon",
   "title": "和逸飯店 桃園館",
@@ -94,10 +94,58 @@
         "start": 748,
         "end": 788,
         "quote": "5.特殊商品及季節性商品不適用優惠活動，不適用優惠活動之品項由現場保留調整權益。"
+      },
+      {
+        "id": "1dbf9d1a1e4dbc8f291eb0d5",
+        "field": "offer_condition",
+        "document_hash": "a42d0ee4656d0228bd19fc871aad14d4b3f90e4b8a7a087eff1082546a2cf53f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000154",
+        "start": 99,
+        "end": 158,
+        "quote": "Cozzi Market 逸．市集：刷富邦世界卡/無限卡，周一至周四午/晚餐，第二位大人 75 折；全卡友享95折優惠"
+      },
+      {
+        "id": "4050d7f99701598225ad6938",
+        "field": "offer_condition",
+        "document_hash": "a42d0ee4656d0228bd19fc871aad14d4b3f90e4b8a7a087eff1082546a2cf53f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000154",
+        "start": 159,
+        "end": 173,
+        "quote": "逸薈軒：刷富邦卡用餐享95折"
+      },
+      {
+        "id": "b6a63b453b6f3a367abe78e7",
+        "field": "offer_condition",
+        "document_hash": "a42d0ee4656d0228bd19fc871aad14d4b3f90e4b8a7a087eff1082546a2cf53f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000154",
+        "start": 895,
+        "end": 1017,
+        "quote": "9.使用此信用卡優惠的貴賓恕無法同時合併於和逸飯店使用國泰飯店觀光事業 AMAZZING CLUB、亞洲萬里通、LINE 會員等優惠折扣與獎勵積點，以及於台北慕軒飯店，臻品之選使用萬豪旅享家Marriott Bonvoy 會員優惠與累積會員點數"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "1dbf9d1a1e4dbc8f291eb0d5"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4050d7f99701598225ad6938"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b6a63b453b6f3a367abe78e7"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-505b40d339f1",
   "bank_id": "kgi",
   "title": "寵愛毛孩 輕鬆守護 享最高5%回饋+3期0利率",
@@ -52,7 +52,22 @@
       "evidence_id": "6d5d1fd720f87e5aa133c0e7"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "活動加碼4%刷卡金無上限",
+        "unit": "percent",
+        "evidence_id": "b5110d3d13b4ac6939d884fd"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "凱基人壽卡、幣享卡刷保費再享1%回饋(卡片原權益)",
+        "unit": "percent",
+        "evidence_id": "2cbc8223ea634378c0f584ca"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -84,10 +99,107 @@
         "start": 731,
         "end": 767,
         "quote": "可分期金額限於信用卡永久額度內辦理，臨時額度、超出永久額度交易均不適用。"
+      },
+      {
+        "id": "b5110d3d13b4ac6939d884fd",
+        "field": "offer_condition",
+        "document_hash": "d8b1505a33214fd363d4ccd4ba7169be6198db7611fb527f0b981cd18949c358",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
+        "start": 381,
+        "end": 393,
+        "quote": "活動加碼4%刷卡金無上限"
+      },
+      {
+        "id": "2cbc8223ea634378c0f584ca",
+        "field": "offer_condition",
+        "document_hash": "d8b1505a33214fd363d4ccd4ba7169be6198db7611fb527f0b981cd18949c358",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
+        "start": 394,
+        "end": 419,
+        "quote": "凱基人壽卡、幣享卡刷保費再享1%回饋(卡片原權益)"
+      },
+      {
+        "id": "e3887614488ede34dd15a305",
+        "field": "offer_condition",
+        "document_hash": "d8b1505a33214fd363d4ccd4ba7169be6198db7611fb527f0b981cd18949c358",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
+        "start": 505,
+        "end": 567,
+        "quote": "本活動限使用凱基信用卡刷卡扣繳新安東京海上產險保費，刷卡交易日須於活動期間內且保單須於116/1/15前生效，始符合回饋資格"
+      },
+      {
+        "id": "23568c240753378a0968f6ea",
+        "field": "offer_condition",
+        "document_hash": "d8b1505a33214fd363d4ccd4ba7169be6198db7611fb527f0b981cd18949c358",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
+        "start": 687,
+        "end": 729,
+        "quote": "刷卡金預計於116年2月底前回饋至正卡人信用卡帳戶，實際回饋時間將依本行作業時間為準"
+      },
+      {
+        "id": "03ecb0939c7709db2121c528",
+        "field": "offer_condition",
+        "document_hash": "d8b1505a33214fd363d4ccd4ba7169be6198db7611fb527f0b981cd18949c358",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
+        "start": 731,
+        "end": 766,
+        "quote": "可分期金額限於信用卡永久額度內辦理，臨時額度、超出永久額度交易均不適用"
+      },
+      {
+        "id": "e3e60a134126645ee8d32400",
+        "field": "offer_condition",
+        "document_hash": "d8b1505a33214fd363d4ccd4ba7169be6198db7611fb527f0b981cd18949c358",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
+        "start": 918,
+        "end": 979,
+        "quote": "回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "寵愛毛孩 輕鬆守護享最高5%回饋+3期0利率",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pet-insurance",
+      "content_hash": "0696de0fffc80ff66a2779ca704323218b307c7d03a9ea977486f7a2c94a04c1"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b5110d3d13b4ac6939d884fd"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2cbc8223ea634378c0f584ca"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e3887614488ede34dd15a305"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "23568c240753378a0968f6ea"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "03ecb0939c7709db2121c528"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e3e60a134126645ee8d32400"
+      }
     ]
   },
   "source_links": [

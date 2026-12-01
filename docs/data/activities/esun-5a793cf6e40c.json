@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-5a793cf6e40c",
   "bank_id": "esun",
   "title": "momo購物12月網購活動｜玉山Unicard｜momo專屬活動 新申辦最高享12.5%",
@@ -43,7 +43,15 @@
       "evidence_id": "987c11ed2103c2d2ccc4470e"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 12.5,
+        "conditions": "透過momo專屬連結首次申辦玉山Unicard正卡，不分新舊戶，核卡後30天內持該卡於momo通路消費享加碼8%玉山e point (上限300點)，加上原卡片權益-UP選方案4.5%，最高享12.5%回饋，1點＝1元",
+        "unit": "percent",
+        "evidence_id": "c4d3d01ecb214b6a909c683f"
+      }
+    ],
     "offer_period": {
       "kind": "application",
       "start": "2026-12-01",
@@ -69,10 +77,29 @@
         "start": 58,
         "end": 167,
         "quote": "透過momo專屬連結首次申辦玉山Unicard正卡，不分新舊戶，核卡後30天內持該卡於momo通路消費享加碼8%玉山e point (上限300點)，加上原卡片權益-UP選方案4.5%，最高享12.5%回饋，1點＝1元"
+      },
+      {
+        "id": "c4d3d01ecb214b6a909c683f",
+        "field": "offer_condition",
+        "document_hash": "f6e1b1df5e390067fc58e2cb329f390cd4dcdd35b5f6f173757e3f62468526a2",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 58,
+        "end": 167,
+        "quote": "透過momo專屬連結首次申辦玉山Unicard正卡，不分新舊戶，核卡後30天內持該卡於momo通路消費享加碼8%玉山e point (上限300點)，加上原卡片權益-UP選方案4.5%，最高享12.5%回饋，1點＝1元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "c4d3d01ecb214b6a909c683f"
+      }
     ]
   },
   "source_links": [

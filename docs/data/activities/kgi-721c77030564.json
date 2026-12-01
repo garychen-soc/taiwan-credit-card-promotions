@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-721c77030564",
   "bank_id": "kgi",
   "title": "《達克比出任務：樂園怪蛋事件》票券85折優惠",
@@ -69,10 +69,43 @@
         "start": 63,
         "end": 86,
         "quote": "活動期間：115/11/16~116/1/17"
+      },
+      {
+        "id": "aa8013d66f448bc3b8fdd0cd",
+        "field": "offer_condition",
+        "document_hash": "37dc565e22444d008d976398b0edfdf0fb58adf65612eaba3ddef98883d8bd1e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/duckbill",
+        "start": 87,
+        "end": 165,
+        "quote": "於OPENTIX兩廳院文化生活購買米特動物樂園 X 動物警探達克比《達克比出任務：樂園怪蛋事件》指定票區900元~2,000元票券，刷凱基信用卡享85折優惠"
+      },
+      {
+        "id": "9c1995a2482f3ced4de91ef5",
+        "field": "offer_condition",
+        "document_hash": "37dc565e22444d008d976398b0edfdf0fb58adf65612eaba3ddef98883d8bd1e",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/duckbill",
+        "start": 286,
+        "end": 345,
+        "quote": "本活動優惠僅限於OPENTIX兩廳院文化生活及OPENTIX兩廳院文化生活售票服務據點，使用凱基信用卡購票始可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "aa8013d66f448bc3b8fdd0cd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9c1995a2482f3ced4de91ef5"
+      }
     ]
   },
   "source_links": [

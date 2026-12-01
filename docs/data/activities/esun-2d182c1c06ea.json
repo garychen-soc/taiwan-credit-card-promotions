@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-2d182c1c06ea",
   "bank_id": "esun",
   "title": "高鐵聯票",
@@ -114,10 +114,73 @@
         "start": 1240,
         "end": 1293,
         "quote": "於活動期間購買高鐵國旅聯票，結帳輸入【esun180】並刷玉山信用卡，單筆訂單滿3,000元，現折180元"
+      },
+      {
+        "id": "43ece674fc08c987bf205621",
+        "field": "offer_condition",
+        "document_hash": "0390503fece6b925b37237f7dd16d9456d00e8a56f1a3aca4f149a45096de95d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3239",
+        "start": 1240,
+        "end": 1293,
+        "quote": "於活動期間購買高鐵國旅聯票，結帳輸入【esun180】並刷玉山信用卡，單筆訂單滿3,000元，現折180元"
+      },
+      {
+        "id": "a369bddae62ad512bbf3ee39",
+        "field": "offer_condition",
+        "document_hash": "0390503fece6b925b37237f7dd16d9456d00e8a56f1a3aca4f149a45096de95d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3239",
+        "start": 1308,
+        "end": 1320,
+        "quote": "※ 適用卡別：玉山全卡友"
+      },
+      {
+        "id": "cf1fe8e9daa685b37ffef3fa",
+        "field": "offer_condition",
+        "document_hash": "0390503fece6b925b37237f7dd16d9456d00e8a56f1a3aca4f149a45096de95d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3239",
+        "start": 1420,
+        "end": 1480,
+        "quote": "※ 需於易遊網線上付款且需訂單商品總金額全額刷玉山信用卡方可使用折扣碼，行動支付如LINE Pay、國際Pay等恕不適用"
+      },
+      {
+        "id": "90fb13c65d6a65abfb7fbb90",
+        "field": "offer_condition",
+        "document_hash": "0390503fece6b925b37237f7dd16d9456d00e8a56f1a3aca4f149a45096de95d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3239",
+        "start": 1574,
+        "end": 1624,
+        "quote": "限制說明：折扣碼數量有限，領取完畢提早結束，活動期間每會員限領5次，結帳全額刷玉山銀行信用卡方可折抵"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "43ece674fc08c987bf205621"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a369bddae62ad512bbf3ee39"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cf1fe8e9daa685b37ffef3fa"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "90fb13c65d6a65abfb7fbb90"
+      }
     ]
   },
   "source_links": [

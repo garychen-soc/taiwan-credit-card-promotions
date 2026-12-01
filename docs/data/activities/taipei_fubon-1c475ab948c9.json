@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-1c475ab948c9",
   "bank_id": "taipei_fubon",
   "title": "碳佐麻里精品燒肉",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "d1ca29a72e889066ee655f7e"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "d1ca29a72e889066ee655f7e",
+        "field": "spend_period",
+        "document_hash": "60a8f75096e984deac66ad37dcb5e8b13542ae7529e9266f0c70be66af644e1f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000167",
+        "start": 81,
+        "end": 102,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
         "id": "a66e51fc2ab8356570b7c45a",
         "field": "eligibility",
         "document_hash": "60a8f75096e984deac66ad37dcb5e8b13542ae7529e9266f0c70be66af644e1f",
@@ -67,10 +76,43 @@
         "start": 769,
         "end": 806,
         "quote": "不適用日期：115/2/13-3/1 期間，其餘不適用日期依店家公告為主。"
+      },
+      {
+        "id": "bb672e3394795ffa66890676",
+        "field": "offer_condition",
+        "document_hash": "60a8f75096e984deac66ad37dcb5e8b13542ae7529e9266f0c70be66af644e1f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000167",
+        "start": 103,
+        "end": 149,
+        "quote": "活動期間至碳佐麻里精品燒肉餐廳門市消費，刷富邦信用卡/簽帳金融卡享「上選手切梅花排」買一送一"
+      },
+      {
+        "id": "e62e6a299f2ca3acd0a2d487",
+        "field": "offer_condition",
+        "document_hash": "60a8f75096e984deac66ad37dcb5e8b13542ae7529e9266f0c70be66af644e1f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000167",
+        "start": 638,
+        "end": 657,
+        "quote": "需使用富邦信用卡消費結帳方得享有本優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "bb672e3394795ffa66890676"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e62e6a299f2ca3acd0a2d487"
+      }
     ]
   },
   "source_links": [],

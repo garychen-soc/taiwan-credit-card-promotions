@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-131655e9cc98",
   "bank_id": "taipei_fubon",
   "title": "舞台劇《明星養老院》2.0",
@@ -80,10 +80,27 @@
         "start": 609,
         "end": 638,
         "quote": "◎ 各項購票優惠不適用於800元票區，各優惠不得合併使用。"
+      },
+      {
+        "id": "8771d159a2cc9a6cbc706330",
+        "field": "offer_condition",
+        "document_hash": "c5ac1cb38454fc79175c5856b97b6c83d04ad9174bd0b9724dc184e07523a137",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000081",
+        "start": 347,
+        "end": 357,
+        "quote": "優惠折扣：購票享9折"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8771d159a2cc9a6cbc706330"
+      }
     ]
   },
   "source_links": [],

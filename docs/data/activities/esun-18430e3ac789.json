@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-18430e3ac789",
   "bank_id": "esun",
   "title": "日本愛電王消費享優惠",
@@ -47,7 +47,15 @@
       "evidence_id": "0162ce6048a00aa541861a28"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.5,
+        "conditions": "玉山卡於日本愛電王指定門市消費，出示專屬優惠券指定商品最高享7%折扣＋10%免稅優惠，刷玉山Unicard最高再享4.5%回饋！",
+        "unit": "percent",
+        "evidence_id": "e7d3ee7699a6a05f91150e6b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -64,10 +72,28 @@
         "start": 52,
         "end": 77,
         "quote": "活動期間：2026/12/1~2027/12/31"
+      },
+      {
+        "id": "e7d3ee7699a6a05f91150e6b",
+        "field": "offer_condition",
+        "document_hash": "8b4922e6954643c29d9575c802d7448c3dab1f4a3693699e04a53bbed5a35d19",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3123",
+        "start": 78,
+        "end": 142,
+        "quote": "玉山卡於日本愛電王指定門市消費，出示專屬優惠券指定商品最高享7%折扣＋10%免稅優惠，刷玉山Unicard最高再享4.5%回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "e7d3ee7699a6a05f91150e6b"
+      }
     ]
   },
   "source_links": [

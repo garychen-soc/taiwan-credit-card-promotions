@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "dbs-05b85d7044c8",
   "bank_id": "dbs",
   "title": "蝦皮購物信用卡優惠",
@@ -46,7 +46,50 @@
       "evidence_id": "16fb6bccd069ec60f900e058"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "單筆分期達NT$6,000\n送刷卡金NT$500",
+        "unit": "TWD",
+        "evidence_id": "68ca5f64dfbcecb27aa7d0d4"
+      },
+      {
+        "kind": "amount",
+        "value": 3000,
+        "conditions": "單筆分期達NT$36,000\n送刷卡金NT$3,000",
+        "unit": "TWD",
+        "evidence_id": "0aa277d156a39f1bc133a9cd"
+      },
+      {
+        "kind": "amount",
+        "value": 250,
+        "conditions": "單筆分期滿NT$1,000\n送刷卡金NT$250",
+        "unit": "TWD",
+        "evidence_id": "c43edf52d6576acd2b0c045b"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "單筆分期滿NT$20,000\n送刷卡金NT$2,000",
+        "unit": "TWD",
+        "evidence_id": "6dd6b63a084699a81a517ec7"
+      },
+      {
+        "kind": "amount",
+        "value": 2500,
+        "conditions": "單筆分期滿NT$25,000\n送刷卡金NT$2,500",
+        "unit": "TWD",
+        "evidence_id": "c5d180d67ca40421339f836f"
+      },
+      {
+        "kind": "amount",
+        "value": 5000,
+        "conditions": "限於蝦皮汽機車館單筆分6期以上滿NT$60,000\n送刷卡金NT$5,000",
+        "unit": "TWD",
+        "evidence_id": "e8cd0f75a19107aee1113c31"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -120,10 +163,408 @@
         "start": 4226,
         "end": 4331,
         "quote": "相關活動辦法、未盡事宜或變更，依本行網站或特約商店公告為準。持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，本行得取消其參加資格，並對於任何破壞本活動之行為保留相關權利。"
+      },
+      {
+        "id": "71d42ea2d1b308fa86637d61",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 0,
+        "end": 18,
+        "quote": "蝦皮購物信用卡優惠 | 台灣星展銀行"
+      },
+      {
+        "id": "68ca5f64dfbcecb27aa7d0d4",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 434,
+        "end": 458,
+        "quote": "單筆分期達NT$6,000\n送刷卡金NT$500"
+      },
+      {
+        "id": "0aa277d156a39f1bc133a9cd",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 469,
+        "end": 496,
+        "quote": "單筆分期達NT$36,000\n送刷卡金NT$3,000"
+      },
+      {
+        "id": "c43edf52d6576acd2b0c045b",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 567,
+        "end": 591,
+        "quote": "單筆分期滿NT$1,000\n送刷卡金NT$250"
+      },
+      {
+        "id": "6dd6b63a084699a81a517ec7",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 602,
+        "end": 629,
+        "quote": "單筆分期滿NT$20,000\n送刷卡金NT$2,000"
+      },
+      {
+        "id": "c5d180d67ca40421339f836f",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 694,
+        "end": 721,
+        "quote": "單筆分期滿NT$25,000\n送刷卡金NT$2,500"
+      },
+      {
+        "id": "e8cd0f75a19107aee1113c31",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 786,
+        "end": 824,
+        "quote": "限於蝦皮汽機車館單筆分6期以上滿NT$60,000\n送刷卡金NT$5,000"
+      },
+      {
+        "id": "e71a663283bf08458850a8a3",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 981,
+        "end": 996,
+        "quote": "全站券分期滿 NT$2,000"
+      },
+      {
+        "id": "f2d49a32ad21bb4816ec8293",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 997,
+        "end": 1002,
+        "quote": "享9折優惠"
+      },
+      {
+        "id": "a9557fade0f22ee963ca2f24",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1033,
+        "end": 1045,
+        "quote": "分期滿NT$80,000"
+      },
+      {
+        "id": "0d4b9033db1cff01a1cb67f6",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1085,
+        "end": 1098,
+        "quote": "分期滿NT$150,000"
+      },
+      {
+        "id": "062e10dd746da238a9f619dc",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1146,
+        "end": 1160,
+        "quote": "單筆分期滿 NT$2,000"
+      },
+      {
+        "id": "74d75a81d4bd709bd94504c3",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1407,
+        "end": 1420,
+        "quote": "單筆分期滿NT$2,000"
+      },
+      {
+        "id": "062bd6b6c63bc6b2bba82c2c",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1511,
+        "end": 1526,
+        "quote": "商城券分期滿 NT$2,000"
+      },
+      {
+        "id": "0fa75fc2d581c23f4f161599",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1527,
+        "end": 1533,
+        "quote": "享88折優惠"
+      },
+      {
+        "id": "b16a27b83c10937d99930c72",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1564,
+        "end": 1576,
+        "quote": "單筆滿 NT$3,000"
+      },
+      {
+        "id": "94350810206b02cdfea044af",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1618,
+        "end": 1630,
+        "quote": "單筆滿 NT$4,800"
+      },
+      {
+        "id": "35b4a491f880fc8aa2911778",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1898,
+        "end": 1913,
+        "quote": "單筆分期滿 NT$15,000"
+      },
+      {
+        "id": "1c77b83b82e2deb804a1336c",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1938,
+        "end": 1945,
+        "quote": "使用星展信用卡"
+      },
+      {
+        "id": "d203b3bf5728f2618389fdce",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 1946,
+        "end": 1961,
+        "quote": "單筆分期滿 NT$45,000"
+      },
+      {
+        "id": "64b59b0f438fb23bbbf50350",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 2135,
+        "end": 2150,
+        "quote": "單筆分期滿 NT$40,000"
+      },
+      {
+        "id": "046da2a3b72aa5cb7acecae8",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 2184,
+        "end": 2199,
+        "quote": "單筆分期滿 NT$50,000"
+      },
+      {
+        "id": "c696adc4f22f5d30039f484c",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 2419,
+        "end": 2466,
+        "quote": "本活動限於蝦皮購物刷星展信用卡消費達指定門檻及期數，於指定期間內完成登錄成功，即可享刷卡金回饋"
+      },
+      {
+        "id": "85e727553db046792e6157b9",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 2486,
+        "end": 2538,
+        "quote": "本活動限星展銀行（台灣）發行之星展信用卡正卡持卡人參加，星展信用卡持卡人，其正卡名下附卡交易金額亦可計入"
+      },
+      {
+        "id": "4f827f1439af370c459aa16a",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 2646,
+        "end": 2674,
+        "quote": "星展銀行將於次次月底前將刷卡金回饋至正卡持卡人信用卡帳戶"
+      },
+      {
+        "id": "5489aedbef8c32ca3daf4bbc",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 3671,
+        "end": 3715,
+        "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行得取消其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "71d42ea2d1b308fa86637d61"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "68ca5f64dfbcecb27aa7d0d4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "0aa277d156a39f1bc133a9cd"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "c43edf52d6576acd2b0c045b"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "6dd6b63a084699a81a517ec7"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "c5d180d67ca40421339f836f"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "e8cd0f75a19107aee1113c31"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "e71a663283bf08458850a8a3"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f2d49a32ad21bb4816ec8293"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "a9557fade0f22ee963ca2f24"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0d4b9033db1cff01a1cb67f6"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "062e10dd746da238a9f619dc"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "74d75a81d4bd709bd94504c3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "062bd6b6c63bc6b2bba82c2c"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0fa75fc2d581c23f4f161599"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "b16a27b83c10937d99930c72"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "94350810206b02cdfea044af"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "35b4a491f880fc8aa2911778"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1c77b83b82e2deb804a1336c"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d203b3bf5728f2618389fdce"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "64b59b0f438fb23bbbf50350"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "046da2a3b72aa5cb7acecae8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c696adc4f22f5d30039f484c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "85e727553db046792e6157b9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4f827f1439af370c459aa16a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5489aedbef8c32ca3daf4bbc"
+      }
     ]
   },
   "source_links": [

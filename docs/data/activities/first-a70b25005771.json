@@ -1,12 +1,26 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-a70b25005771",
   "bank_id": "first",
   "title": "學費滿額贈",
   "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
   "registration_text": "登錄期間：2026.1.1～2026.12.31",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "label": "活動登錄期間（時間未確認）",
+      "source_text": "登錄期間：2026.1.1～2026.12.31",
+      "reminder_minutes": 10,
+      "precision": "date",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "c0626de615a1bceebaa24ebc",
+      "action_id": "d0aac925e96239969884f4a4",
+      "calendar_uid": ""
+    }
+  ],
   "terms_raw": "學費滿額贈\n活動期間：2026.1.1～2026.12.31\n登錄期間：2026.1.1～2026.12.31\n一銀卡繳學費刷卡金輕鬆入袋",
   "terms_sections": {
     "period": "活動期間：2026.1.1～2026.12.31",
@@ -47,7 +61,19 @@
       "verification": "supported",
       "evidence_id": "6f10f608d72f534c1c290a3b"
     },
-    "registration_actions": [],
+    "registration_actions": [
+      {
+        "id": "d0aac925e96239969884f4a4",
+        "offer_id": "first-a70b25005771",
+        "kind": "open",
+        "opens_at": "2026-01-01",
+        "closes_at": "2026-12-31",
+        "precision": "date",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "c0626de615a1bceebaa24ebc"
+      }
+    ],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
@@ -65,11 +91,21 @@
         "start": 6,
         "end": 30,
         "quote": "活動期間：2026.1.1～2026.12.31"
+      },
+      {
+        "id": "c0626de615a1bceebaa24ebc",
+        "field": "registration",
+        "document_hash": "c767b5b5653e7673af13a8d8243fdc9219a50d5645978b418db0927e1d92af84",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+        "start": 31,
+        "end": 55,
+        "quote": "登錄期間：2026.1.1～2026.12.31"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
-    ]
+    ],
+    "condition_clauses": []
   },
   "source_links": [
     {

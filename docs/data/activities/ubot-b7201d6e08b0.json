@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-b7201d6e08b0",
   "bank_id": "ubot",
   "title": "紅利換Hi點",
@@ -76,10 +76,42 @@
         "start": 31,
         "end": 74,
         "quote": "活動對象：聯邦銀行信用卡持卡人(需有萊爾富Hi-Life VIP APP會員方可兌換)"
+      },
+      {
+        "id": "db0035a2db1e7b345c9bee7e",
+        "field": "offer_condition",
+        "document_hash": "1532ab651acfe68c9a9407f2213f64688cf0ae6690656aa09cad2ac8592e689f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026HiPoint/index.htm",
+        "start": 31,
+        "end": 74,
+        "quote": "活動對象：聯邦銀行信用卡持卡人(需有萊爾富Hi-Life VIP APP會員方可兌換)"
+      },
+      {
+        "id": "646f965c6ee7a70937183678",
+        "field": "offer_condition",
+        "document_hash": "1532ab651acfe68c9a9407f2213f64688cf0ae6690656aa09cad2ac8592e689f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026HiPoint/index.htm",
+        "start": 149,
+        "end": 174,
+        "quote": "Hi點可折抵萊爾富消費，每300點折抵結帳金額1元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "db0035a2db1e7b345c9bee7e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "646f965c6ee7a70937183678"
+      }
     ]
   },
   "source_links": [],

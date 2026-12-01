@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-295fe4973a62",
   "bank_id": "esun",
   "title": "加油優惠｜山隆加油站",
@@ -109,9 +109,72 @@
         "start": 457,
         "end": 587,
         "quote": "限使用實體信用卡或綁定山隆PAY刷卡消費，如使用簽帳金融卡、行動支付 (如Apple Pay、Samsung Pay、Google Pay等)、第三方支付及電子支付交易 (例如：Pi 拍錢包、LINE Pay、街口支付、悠遊付等) 恕不適用山隆加油站降價優惠。"
+      },
+      {
+        "id": "3ff7ef47a57b4d90e032fde4",
+        "field": "offer_condition",
+        "document_hash": "32e89cc20d0165c14f6520cc3554cad3ab7738080102b28aafdb7761e5077a87",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7013",
+        "start": 31,
+        "end": 43,
+        "quote": "於山隆加油站刷玉山信用卡"
+      },
+      {
+        "id": "5c75ccbc18f41c5096ce9069",
+        "field": "offer_condition",
+        "document_hash": "32e89cc20d0165c14f6520cc3554cad3ab7738080102b28aafdb7761e5077a87",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7013",
+        "start": 171,
+        "end": 201,
+        "quote": "※ 單筆汽油刷滿201元 (含) 以上始可享當次刷卡降價優惠"
+      },
+      {
+        "id": "753cf4df49fc68637fdc0f9c",
+        "field": "offer_condition",
+        "document_hash": "32e89cc20d0165c14f6520cc3554cad3ab7738080102b28aafdb7761e5077a87",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7013",
+        "start": 387,
+        "end": 455,
+        "quote": "持山隆優油鈦金卡 / 玉山信用卡需單筆汽油刷滿201元 (含) 以上始可享當次刷卡降價優惠，相關加油降價回饋方式依山隆加油站作業辦法為準"
+      },
+      {
+        "id": "fc0ad2f2e641af9609296708",
+        "field": "offer_condition",
+        "document_hash": "32e89cc20d0165c14f6520cc3554cad3ab7738080102b28aafdb7761e5077a87",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7013",
+        "start": 777,
+        "end": 857,
+        "quote": "如因持卡人所持本行信用卡之卡片 (號) 毀損、手機或行動載具感應失效而無法判別或遇刷卡設備故障、網路斷線或系統當機等因素而導致無法享有降價優惠，恕不賠償任何損失"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3ff7ef47a57b4d90e032fde4"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "5c75ccbc18f41c5096ce9069"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "753cf4df49fc68637fdc0f9c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fc0ad2f2e641af9609296708"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

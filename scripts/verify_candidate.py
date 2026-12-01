@@ -203,9 +203,27 @@ def verify(candidate_path: Path, data_root: Path, baseline_path: Path, captures:
                 require((ROOT/'data/source_media'/(image_hash+'.image')).read_bytes() == image_bytes, 'archived image differs from API')
                 transcript = ROOT/'data/source_ocr'/(image_hash+'.json')
                 require(hashlib.sha256(transcript.read_bytes()).hexdigest() == extraction['ocr_sha256'], 'API image OCR changed')
-                require(normalize_ocr(read(transcript)['text']) == extraction['text'] and digest(extraction['text']) == extraction['text_hash'], 'API OCR text differs')
+                ocr_text = normalize_ocr(read(transcript)['text'])
+                reviewed = read(ROOT/'config/source_poster_reviews.json').get(image_hash, {})
+                if reviewed:
+                    require(reviewed['offer_id'] == activity['id'] and digest(ocr_text) == reviewed['ocr_text_hash'], 'poster review binding differs')
+                expected_text = reviewed.get('reviewed_transcript', ocr_text)
+                require(expected_text == extraction['text'] and digest(expected_text) == extraction['text_hash'], 'API poster text differs')
             policy = read(ROOT/'config/source_document_reviews.json').get(activity['id'])
-            if policy and not policy['review'].get('sections') and (not policy.get('extraction_method') or policy['extraction_method']==extraction.get('method')):
+            if extraction.get('method') == 'api_image_ocr':
+                policy = read(ROOT/'config/source_poster_reviews.json').get(extraction['image_sha256'], policy)
+            if extraction.get('method') == 'reviewed_revision':
+                revision = read(ROOT/'config/source_campaign_revisions.json')[activity['id']]
+                require(revision['url'] == activity['source_url'] and revision['sections'] == extraction['sections'], 'revised campaign does not match source sections')
+                if revision.get('document_hash'):
+                    require(receipt['content_hash'] == revision['document_hash'], 'revised issuer document changed')
+                    original = parse_page(document_cache[receipt['content_hash']]['body'], activity['source_url']).text
+                else:
+                    original = next(r['terms_raw'] for r in capture['activities'] if r['id'] == activity['id'])
+                    require(digest(original) == revision['raw_hash'], 'original campaign terms changed')
+                require(all(s in original for s in revision['sections']), 'revised section absent from official response')
+                policy = None
+            if policy and extraction and extraction.get('method') != 'unresolved_scope' and not policy['review'].get('sections') and (not policy.get('extraction_method') or policy['extraction_method']==extraction.get('method')):
                 require(policy['text_hash'] == digest(activity['terms_raw']), 'document semantic review changed')
             if extraction.get("method") == "image_ocr":
                 policy = read(ROOT / "config/source_image_reviews.json")[activity["source_url"]]

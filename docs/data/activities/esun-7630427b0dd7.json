@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-7630427b0dd7",
   "bank_id": "esun",
   "title": "PChome線上購物12月網購活動｜電玩館 玉山U Bear信用卡加碼，最高享1,000元回饋！",
@@ -74,7 +74,36 @@
         "calendar_uid": "99af6d74a378b571cebca2e3@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "使用玉山U Bear信用卡於PChome電玩館，單筆消費滿15,000元 (含) 以上，享1,000元回饋 (每歸戶上限800元刷卡金＋200 P幣)",
+        "unit": "TWD",
+        "evidence_id": "96cef65fd580434d0dedc346"
+      },
+      {
+        "kind": "amount",
+        "value": 800,
+        "conditions": "正、附卡消費合併計算，每歸戶最高回饋上限800元刷卡金＋200 P幣",
+        "unit": "TWD",
+        "evidence_id": "dd0f68b0d961fcd0b50e2232"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※ 玉山U Bear信用卡網購最高享3%刷卡金，分期消費享2%刷卡金回饋 (上限150元)",
+        "unit": "percent",
+        "evidence_id": "03824b7564c7cdbcc0bb4dcc"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※ 玉山U Bear信用卡網購最高享3%刷卡金，分期消費享2%刷卡金回饋 (上限150元)",
+        "unit": "percent",
+        "evidence_id": "03824b7564c7cdbcc0bb4dcc"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -148,10 +177,77 @@
         "start": 58,
         "end": 133,
         "quote": "使用玉山U Bear信用卡於PChome電玩館，單筆消費滿15,000元 (含) 以上，享1,000元回饋 (每歸戶上限800元刷卡金＋200 P幣)"
+      },
+      {
+        "id": "96cef65fd580434d0dedc346",
+        "field": "offer_condition",
+        "document_hash": "13062a0d4dc7e49fa2bcb457b5063458b071e9044d80501d1a080cb4c8571a28",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 58,
+        "end": 133,
+        "quote": "使用玉山U Bear信用卡於PChome電玩館，單筆消費滿15,000元 (含) 以上，享1,000元回饋 (每歸戶上限800元刷卡金＋200 P幣)"
+      },
+      {
+        "id": "8c4c95f0e000c2bc3be35888",
+        "field": "offer_condition",
+        "document_hash": "13062a0d4dc7e49fa2bcb457b5063458b071e9044d80501d1a080cb4c8571a28",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 135,
+        "end": 209,
+        "quote": "※ 本活動限刷玉山U Bear信用卡享有，且限電玩娛樂指定商品適用，需於PChome指定網頁及連結登錄，限量登錄1,000名，限正卡人登錄，額滿為止"
+      },
+      {
+        "id": "dd0f68b0d961fcd0b50e2232",
+        "field": "offer_condition",
+        "document_hash": "13062a0d4dc7e49fa2bcb457b5063458b071e9044d80501d1a080cb4c8571a28",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 225,
+        "end": 259,
+        "quote": "正、附卡消費合併計算，每歸戶最高回饋上限800元刷卡金＋200 P幣"
+      },
+      {
+        "id": "03824b7564c7cdbcc0bb4dcc",
+        "field": "offer_condition",
+        "document_hash": "13062a0d4dc7e49fa2bcb457b5063458b071e9044d80501d1a080cb4c8571a28",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2006_12",
+        "start": 295,
+        "end": 340,
+        "quote": "※ 玉山U Bear信用卡網購最高享3%刷卡金，分期消費享2%刷卡金回饋 (上限150元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "96cef65fd580434d0dedc346"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8c4c95f0e000c2bc3be35888"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "dd0f68b0d961fcd0b50e2232"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "03824b7564c7cdbcc0bb4dcc"
+      }
     ]
   },
   "source_links": [

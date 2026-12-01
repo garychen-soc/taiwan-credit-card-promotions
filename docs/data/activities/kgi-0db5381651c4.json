@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-0db5381651c4",
   "bank_id": "kgi",
   "title": "支持永續農業 滿額享9折優惠",
@@ -69,10 +69,49 @@
         "start": 53,
         "end": 76,
         "quote": "活動期間：115/1/20~115/12/31"
+      },
+      {
+        "id": "293277ca96944cf2724628bf",
+        "field": "offer_condition",
+        "document_hash": "c5fbf2bff7077e02c02b0f9c71de7c5d18b82f280f6f772654fcab501d86605c",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/minimarket",
+        "start": 22,
+        "end": 29,
+        "quote": "滿額享9折優惠"
+      },
+      {
+        "id": "a8c5167b7f7bda756f3dfa53",
+        "field": "offer_condition",
+        "document_hash": "c5fbf2bff7077e02c02b0f9c71de7c5d18b82f280f6f772654fcab501d86605c",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/minimarket",
+        "start": 77,
+        "end": 129,
+        "quote": "於三小市集官網全館消費刷凱基卡，滿500元結帳輸入凱基專屬折扣碼【KGIBANK99】可享商品9折優惠！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "支持永續農業滿額享9折優惠",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/minimarket",
+      "content_hash": "5f18762c20129e2fbf0ac6fccca2a56e5d2b7cd8a92dcfe3e48efc921f72d55a"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "293277ca96944cf2724628bf"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "a8c5167b7f7bda756f3dfa53"
+      }
     ]
   },
   "source_links": [

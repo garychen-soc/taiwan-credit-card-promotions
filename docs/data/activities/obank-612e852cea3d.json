@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "obank-612e852cea3d",
   "bank_id": "obank",
   "title": "王道x薰衣草森林 用王道卡體驗薰衣草森林的各種美好 最高享85折優惠",
@@ -24,7 +24,14 @@
       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
       "text_hash": "45994047e3a5e2f55404013701ae913de38327e5a96a8c07c6fb844302f568fc",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "64c1a2ec3a4ce908d279d3c3843250c064484f66e6ce0fa5fd5e9723b53c251f",
+        "fetched_at": "2026-11-30T16:35:21.056989+00:00"
+      },
       "listing": {},
       "extraction": {},
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
@@ -68,15 +75,46 @@
         "start": 0,
         "end": 107,
         "quote": "活動時間：2026/07/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容：持王道銀行簽帳金融卡至薰衣草森林集團服務據點消費可享有專屬優惠折扣；綁定行動支付之交易不適用本活動。 活動詳情>>"
+      },
+      {
+        "id": "671248e9dcd91534c7c906c3",
+        "field": "offer_condition",
+        "document_hash": "45994047e3a5e2f55404013701ae913de38327e5a96a8c07c6fb844302f568fc",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+        "start": 0,
+        "end": 99,
+        "quote": "活動時間：2026/07/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容：持王道銀行簽帳金融卡至薰衣草森林集團服務據點消費可享有專屬優惠折扣；綁定行動支付之交易不適用本活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "671248e9dcd91534c7c906c3"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "64c1a2ec3a4ce908d279d3c3843250c064484f66e6ce0fa5fd5e9723b53c251f",
+    "fetched_at": "2026-11-30T16:35:21.056989+00:00"
+  },
   "source_listing": {},
   "source_extraction": {},
   "source_aliases": [],

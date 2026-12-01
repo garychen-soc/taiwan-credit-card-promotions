@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-f339a70bb6ce",
   "bank_id": "taipei_fubon",
   "title": "可樂旅遊 Club Med",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "c183051d4656e75891cd6f2c"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "c183051d4656e75891cd6f2c",
+        "field": "spend_period",
+        "document_hash": "e2eee31c052ef87aa040cde63699d0b55ed74785f894d0d7e4e0cd6f85b41652",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000163",
+        "start": 90,
+        "end": 111,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
         "id": "3ade8a8174ed011f8eb0dabc",
         "field": "eligibility",
         "document_hash": "e2eee31c052ef87aa040cde63699d0b55ed74785f894d0d7e4e0cd6f85b41652",
@@ -67,10 +76,43 @@
         "start": 476,
         "end": 916,
         "quote": "本活動排除商品與限制為：(1) 限Club Med系列商品適用折扣，部分特價商品恕不適用本優惠方案。(2) 本活動限成人、小孩旅客適用折扣優惠，若旅客符合優待身分者(如：嬰兒)，或透過旅行社同業報名、Join tour(定點跟團)等恕不適用此優惠方案。(3) 本優惠行程請依網站訂購之價格顯示為準，優惠恕不追溯，亦不接受出發後再提折扣。(4) 不得與可樂旅遊官網信用卡活動、企業優惠(如:國泰憑證、各式禮券)、其他優惠折扣(如:早鳥優惠、LINE旅遊、旅展優惠、旅遊兌換券、旅遊抵用券、兌換憑證)等合併適用，並排除使用行動支付(如:Google Pay、Apple Pay)及第三方支付平台付款之交易(如:LINE Pay/街口支付)。(5) 優惠代碼須於預訂時使用，若於預訂流程中未成功使用優惠代碼，不得於交易完成後要求折抵。如未於期限內付款及更改訂單而造成訂單取消之情形，恕不保留訂單商品。(6) 本活動適用或不適用之詳細優惠商品悉依可樂旅遊官網說明與本活動服務專員回答為準。"
+      },
+      {
+        "id": "fee8ba3e89fd579f9c614ba9",
+        "field": "offer_condition",
+        "document_hash": "e2eee31c052ef87aa040cde63699d0b55ed74785f894d0d7e4e0cd6f85b41652",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000163",
+        "start": 112,
+        "end": 185,
+        "quote": "活動期間訂購Club Med自由行全系列商品，訂單輸入指定優惠代碼『FUBONCM2026』並刷富邦信用卡/簽帳金融卡全額付款，享限時95折優惠！"
+      },
+      {
+        "id": "7d5b64309040fe671a09452a",
+        "field": "offer_condition",
+        "document_hash": "e2eee31c052ef87aa040cde63699d0b55ed74785f894d0d7e4e0cd6f85b41652",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000163",
+        "start": 367,
+        "end": 429,
+        "quote": "本優惠行程限台北富邦信用卡/簽帳金融卡持卡人(包含正、附卡持卡人)適用，須以指定信用卡刷付本人及同行者之訂單全額費用方可享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "fee8ba3e89fd579f9c614ba9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7d5b64309040fe671a09452a"
+      }
     ]
   },
   "source_links": [],

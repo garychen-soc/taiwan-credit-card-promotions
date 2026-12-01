@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-42aea5c00661",
   "bank_id": "cathay",
   "title": "OPEN錢包｜刷國泰世華卡滿額享10% OPENPOINT回饋",
@@ -189,9 +189,104 @@
         "start": 700,
         "end": 824,
         "quote": "本活動消費金額計算限一般消費，排除代收、代售業務、菸品、其他儲值(如雲端開心卡、隨取卡、星巴克儲值等)、7-ELEVEN線上購物中心網路購物取貨等金額。部分商店不適用OPENPOINT APP綁卡交易，請依各現場服務與7-ELEVEN官網說明為準。"
+      },
+      {
+        "id": "94ce7d44c19eb3995f98e143",
+        "field": "offer_condition",
+        "document_hash": "e7e676d29dc3bb3797923d4ef667613fa36fec63d29664b0d8d697fdd2e3a1a3",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 29,
+        "end": 55,
+        "quote": "【刷國泰世華卡滿額享10% OPENPOINT回饋】"
+      },
+      {
+        "id": "857b1af4f22f151d085dc8e5",
+        "field": "offer_condition",
+        "document_hash": "e7e676d29dc3bb3797923d4ef667613fa36fec63d29664b0d8d697fdd2e3a1a3",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 99,
+        "end": 170,
+        "quote": "OPEN錢包綁定國泰世華卡，至「7-ELEVEN實體門市」及OPEN錢包指定通路消費，單筆刷卡滿NT$300，享10% OPENPOINT回饋"
+      },
+      {
+        "id": "e0ce910f29932aed7a3dbc9b",
+        "field": "offer_condition",
+        "document_hash": "e7e676d29dc3bb3797923d4ef667613fa36fec63d29664b0d8d697fdd2e3a1a3",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 172,
+        "end": 204,
+        "quote": "※每一uniopen會員，每月回饋上限80 點OPENPOINT"
+      },
+      {
+        "id": "ab9e82fb0b9c12562de97fcd",
+        "field": "offer_condition",
+        "document_hash": "e7e676d29dc3bb3797923d4ef667613fa36fec63d29664b0d8d697fdd2e3a1a3",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 340,
+        "end": 397,
+        "quote": "每 uniopen會員每月回饋上限80點 OPENPOINT點數，本活動每月限量22.2萬點OPENPOINT點數"
+      },
+      {
+        "id": "c424604756d6cccf8a0201c6",
+        "field": "offer_condition",
+        "document_hash": "e7e676d29dc3bb3797923d4ef667613fa36fec63d29664b0d8d697fdd2e3a1a3",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 399,
+        "end": 536,
+        "quote": "消費回饋活動之OPENPOINT點數回饋為即時贈點，且為限量回饋，若當月回饋點數達每月總回饋上限，即提前結束當月活動，並於將於國泰世華銀行官網活動頁面、OPEN錢包活動網頁／OPENPOINT APP公布額滿訊息，恕不另行公告通知，惟額滿之公告時間並不等同活動實際額滿之時間"
+      },
+      {
+        "id": "647d1ff9dd493a0229e93e9b",
+        "field": "offer_condition",
+        "document_hash": "e7e676d29dc3bb3797923d4ef667613fa36fec63d29664b0d8d697fdd2e3a1a3",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/OPENPOINT2026Q4.html",
+        "start": 944,
+        "end": 1045,
+        "quote": "持卡人於入點時須持有符合本活動資格消費之有效卡，且上一期無逾期未繳款之紀錄，若綁定之卡片終止、掛失、到期、遭本行停止使用信用卡權利、延滯繳款、或違反本行信用卡、簽帳金融卡約定條款等情事時，即自動喪失資格"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "94ce7d44c19eb3995f98e143"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "857b1af4f22f151d085dc8e5"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "e0ce910f29932aed7a3dbc9b"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "ab9e82fb0b9c12562de97fcd"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c424604756d6cccf8a0201c6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "647d1ff9dd493a0229e93e9b"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

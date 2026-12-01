@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-94950f94d05d",
   "bank_id": "taipei_fubon",
   "title": "Victoria最高15%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "verification": "supported",
+      "evidence_id": "89849bece76dbc5e86d639d6"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "89849bece76dbc5e86d639d6",
+        "field": "spend_period",
+        "document_hash": "5af0c19be7dce617d782fddeebdec9aed91732c56fe816a3b594761116be7e8f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000200",
+        "start": 96,
+        "end": 117,
+        "quote": "2026/04/01~2027/03/31"
+      },
+      {
         "id": "a7ccbdf4168b471a7e33366f",
         "field": "eligibility",
         "document_hash": "5af0c19be7dce617d782fddeebdec9aed91732c56fe816a3b594761116be7e8f",
@@ -67,10 +76,42 @@
         "start": 848,
         "end": 887,
         "quote": "優惠辦法或不適用商品請依各品牌規定辦理，活動商家保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "3dc2f80915bf6698e24f2fd9",
+        "field": "offer_condition",
+        "document_hash": "5af0c19be7dce617d782fddeebdec9aed91732c56fe816a3b594761116be7e8f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000200",
+        "start": 118,
+        "end": 210,
+        "quote": "【活動辦法】活動期間到 Victoria旗下分店，消費滿日幣5千元(未稅)，刷富邦信用卡結帳同時出示優惠券(手機畫面或列印出)，享最高5%指定商品優惠，及10%退稅(需出示非日本護照)"
+      },
+      {
+        "id": "c587cba6721add0762612dbb",
+        "field": "offer_condition",
+        "document_hash": "5af0c19be7dce617d782fddeebdec9aed91732c56fe816a3b594761116be7e8f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000200",
+        "start": 645,
+        "end": 685,
+        "quote": "優惠僅限各品牌指定門市使用，本優惠不可與店內其他優惠併用，詳細以現場店員公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3dc2f80915bf6698e24f2fd9"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c587cba6721add0762612dbb"
+      }
     ]
   },
   "source_links": [],

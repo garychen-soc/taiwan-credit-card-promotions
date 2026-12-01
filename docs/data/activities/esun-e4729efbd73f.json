@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-e4729efbd73f",
   "bank_id": "esun",
   "title": "宜蘭礁溪福朋喜來登酒店",
@@ -132,10 +132,58 @@
         "start": 2380,
         "end": 2717,
         "quote": "本優惠不適用連假日期：元旦期間 (2026/1/1)、農曆春節期間 (2026/2/14~2026/2/20)、和平紀念日 (2026/2/27~2026/3/1)、清明節 (2026/4/3~2026/4/6)、勞動節 (2026/5/1~2026/5/3)、母親節 (2026/5/9~2026/5/10)、端午節 (2026/6/19~2026/6/21)、父親節 (2026/8/8~2026/8/9) 、教師節&中秋節 (2026/9/25~2026/9/28)、雙十國慶 (2026/10/9~2026/10/11)、光復節 (2026/10/24~2026/10/26)、聖誕節(2026/12/25~2026/12/27)、跨年期間(2026/12/31)。"
+      },
+      {
+        "id": "9d37b4c3cc2f81a1aea2d49b",
+        "field": "offer_condition",
+        "document_hash": "cdc87a916bae14579523461369e76538d621fa699ade2d07b3431b9cf923c5bf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3020",
+        "start": 1291,
+        "end": 1384,
+        "quote": "入住指定高級客房 / 經典客房 / 豪華客房，於Marriott.com官網輸入優惠代碼「D15」，即可享標準房價 (含早餐) 平旺日92折優惠 / 假日95折優惠 (服務費及稅金另計)"
+      },
+      {
+        "id": "fa48e4cba951976f8a1564e9",
+        "field": "offer_condition",
+        "document_hash": "cdc87a916bae14579523461369e76538d621fa699ade2d07b3431b9cf923c5bf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3020",
+        "start": 1857,
+        "end": 1956,
+        "quote": "本優惠限刷玉山信用卡、簽帳金融卡結帳始享優惠，恕不得與其他優惠合併使用；透過街口支付、LINEPay、ApplePay、GooglePay、SamsungPay或其他第三方支付結帳者恕無法參加本活動"
+      },
+      {
+        "id": "623825d429bc16c605df6604",
+        "field": "offer_condition",
+        "document_hash": "cdc87a916bae14579523461369e76538d621fa699ade2d07b3431b9cf923c5bf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3020",
+        "start": 2126,
+        "end": 2169,
+        "quote": "使用優惠須於訂位或用餐前主動告知使用玉山信用卡、簽帳金融卡優惠，如結帳後告知恕無法退費"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "9d37b4c3cc2f81a1aea2d49b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fa48e4cba951976f8a1564e9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "623825d429bc16c605df6604"
+      }
     ]
   },
   "source_links": [

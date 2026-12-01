@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-1c7405c3fae5",
   "bank_id": "ubot",
   "title": "屈臣氏｜網購折扣碼",
@@ -144,9 +144,71 @@
         "start": 738,
         "end": 794,
         "quote": "本活動認定之刷卡消費，須於信用卡帳單明細有明確顯示交易名稱，若因帳單明細未顯示本行認定之交易名稱恕不適用本活動。"
+      },
+      {
+        "id": "cd726a93bef9304181ec4917",
+        "field": "offer_condition",
+        "document_hash": "af421adc090ade2a38ad681996eebf0c7812b0bf745e0780dc978c6cdb7e03ed",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm",
+        "start": 32,
+        "end": 43,
+        "quote": "網路商店單筆滿880元"
+      },
+      {
+        "id": "f46fc0a72d5b24368ddaef4a",
+        "field": "offer_condition",
+        "document_hash": "af421adc090ade2a38ad681996eebf0c7812b0bf745e0780dc978c6cdb7e03ed",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm",
+        "start": 604,
+        "end": 733,
+        "quote": "本活動不適用Visa金融卡、商務差旅卡(個人商務卡仍得參加本活動)、採購卡所為之交易及於交易種類為退貨交易及退貨之原請款交易、爭議款、該交易經取消、非持卡人本人所為之交易、違反信用卡約定條款之交易、非真實之融資性交易或其他不實交易，違反國際組織相關規範之交易"
+      },
+      {
+        "id": "fab453b050dd437c47f89b75",
+        "field": "offer_condition",
+        "document_hash": "af421adc090ade2a38ad681996eebf0c7812b0bf745e0780dc978c6cdb7e03ed",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm",
+        "start": 738,
+        "end": 793,
+        "quote": "本活動認定之刷卡消費，須於信用卡帳單明細有明確顯示交易名稱，若因帳單明細未顯示本行認定之交易名稱恕不適用本活動"
+      },
+      {
+        "id": "c1661ba0f7a2a29df6cf0c30",
+        "field": "offer_condition",
+        "document_hash": "af421adc090ade2a38ad681996eebf0c7812b0bf745e0780dc978c6cdb7e03ed",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm",
+        "start": 948,
+        "end": 1085,
+        "quote": "凡於活動期間及刷卡金回饋前後，信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、到期不續卡者、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，如已回饋刷卡金者，將於次期帳單扣回等值金額"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "cd726a93bef9304181ec4917"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f46fc0a72d5b24368ddaef4a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fab453b050dd437c47f89b75"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c1661ba0f7a2a29df6cf0c30"
+      }
+    ]
   },
   "source_links": [
     {

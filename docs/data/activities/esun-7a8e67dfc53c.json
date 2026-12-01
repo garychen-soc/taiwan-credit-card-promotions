@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-7a8e67dfc53c",
   "bank_id": "esun",
   "title": "國家兩廳院",
@@ -61,10 +61,57 @@
         "start": 1209,
         "end": 1233,
         "quote": "活動期間：2026/1/1~2026/12/31"
+      },
+      {
+        "id": "8d32b3d3d905b7f5eda33b3e",
+        "field": "offer_condition",
+        "document_hash": "d123962869ed887cee740ef487a1883df054c8fa1b997053fe0a8295cb8cb119",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9112",
+        "start": 1234,
+        "end": 1270,
+        "quote": "玉山信用卡卡友購買國家兩廳院優惠折扣適用節目，正式啟售後享購票95折優惠"
+      },
+      {
+        "id": "09bda4398bf33d0384779389",
+        "field": "offer_condition",
+        "document_hash": "d123962869ed887cee740ef487a1883df054c8fa1b997053fe0a8295cb8cb119",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9112",
+        "start": 1296,
+        "end": 1375,
+        "quote": "※ 本活動優惠僅限主辦為「國家表演藝術中心國家兩廳院」於OPENTIX兩廳院文化生活及OPENTIX兩廳院文化生活售票服務據點，使用玉山信用卡購買始可享有優惠"
+      },
+      {
+        "id": "1107b2b29ef32ebd7447112b",
+        "field": "offer_condition",
+        "document_hash": "d123962869ed887cee740ef487a1883df054c8fa1b997053fe0a8295cb8cb119",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9112",
+        "start": 1419,
+        "end": 1478,
+        "quote": "本活動優惠僅限於OPENTIX兩廳院文化生活及OPENTIX兩廳院文化生活售票服務據點，使用玉山信用卡購買始可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8d32b3d3d905b7f5eda33b3e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "09bda4398bf33d0384779389"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1107b2b29ef32ebd7447112b"
+      }
     ]
   },
   "source_links": [

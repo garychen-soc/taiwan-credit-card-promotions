@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-d3e51b727311",
   "bank_id": "kgi",
   "title": "新辦萬事達卡 7-11/全家/全聯最高10%回饋",
@@ -52,7 +52,29 @@
       "evidence_id": "0b3ec8be49f2de98ac8e5032"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "7-11/全家/全聯 最高10%回饋",
+        "unit": "percent",
+        "evidence_id": "0c7a031b085b9cffca0e94c7"
+      },
+      {
+        "kind": "amount",
+        "value": 150,
+        "conditions": "每戶限回饋乙次，正附卡歸戶合併計算，每戶最高回饋150元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "2be0eff37f6299de8060588a"
+      },
+      {
+        "kind": "amount",
+        "value": 150,
+        "conditions": "每戶限回饋乙次，正附卡歸戶合併計算，每戶最高回饋150元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "2be0eff37f6299de8060588a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-17",
@@ -98,10 +120,73 @@
         "start": 373,
         "end": 434,
         "quote": "本活動指定實體門市消費不適用信用卡權益回饋，紅利點數、現金點、刷卡金、哩程點、幣享點回饋，詳依凱基銀行各卡片權益說明為準。"
+      },
+      {
+        "id": "0c7a031b085b9cffca0e94c7",
+        "field": "offer_condition",
+        "document_hash": "c4f395a623153606c35e4ddc76db0c32bf17d63799f694f89d5af224c535b363",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mcnewcard",
+        "start": 15,
+        "end": 33,
+        "quote": "7-11/全家/全聯 最高10%回饋"
+      },
+      {
+        "id": "2be0eff37f6299de8060588a",
+        "field": "offer_condition",
+        "document_hash": "c4f395a623153606c35e4ddc76db0c32bf17d63799f694f89d5af224c535b363",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mcnewcard",
+        "start": 234,
+        "end": 265,
+        "quote": "每戶限回饋乙次，正附卡歸戶合併計算，每戶最高回饋150元刷卡金"
+      },
+      {
+        "id": "e0b3dd300185e96b61c2f98a",
+        "field": "offer_condition",
+        "document_hash": "c4f395a623153606c35e4ddc76db0c32bf17d63799f694f89d5af224c535b363",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mcnewcard",
+        "start": 278,
+        "end": 341,
+        "quote": "新申辦萬事達卡(限正卡)需115/12/31前完成送件申辦(以本行系統收件日為準)，核卡後30天內於指定通路消費方符合回饋資格"
+      },
+      {
+        "id": "0306c7e456946f4ab974f0b1",
+        "field": "offer_condition",
+        "document_hash": "c4f395a623153606c35e4ddc76db0c32bf17d63799f694f89d5af224c535b363",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mcnewcard",
+        "start": 343,
+        "end": 371,
+        "quote": "活動刷卡金預計於核卡後次次月月底前回饋至正卡人信用卡帳戶"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "0c7a031b085b9cffca0e94c7"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "2be0eff37f6299de8060588a"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "e0b3dd300185e96b61c2f98a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0306c7e456946f4ab974f0b1"
+      }
     ]
   },
   "source_links": [

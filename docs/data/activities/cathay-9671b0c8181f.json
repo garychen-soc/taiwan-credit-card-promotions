@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-9671b0c8181f",
   "bank_id": "cathay",
   "title": "蝦皮購物12月購物嘉年華 (12/01~12/15)｜活動四：國泰世華全卡友12/25蝦皮商城汽機車商品加碼活動 12/25當日以國泰世華銀行信用卡消費蝦皮商城汽機車商品/車用商品，單筆(含一次付清或分期)滿NT$50,000且於指定期間至蝦皮汽機車館完成登錄，即可享加碼回饋500蝦幣 (名",
@@ -24,7 +24,14 @@
       "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
       "text_hash": "29283f30b8c8e19052f7fd11916dd2065b20827d26a3a0c8f4eda8a14dfddeb8",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1",
+        "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "567c4b874523163d80c82ad1862ec22823d564054ed335c69ef592981239a8bc",
+        "fetched_at": "2026-11-30T16:35:08.990063+00:00"
+      },
       "listing": {},
       "extraction": {
         "method": "text_context",
@@ -63,16 +70,57 @@
         "start": 184,
         "end": 613,
         "quote": "活動一與活動二~活動四每位用戶可同時參加，活動二~四擇優回饋一次，最高回饋8,500蝦幣。 本活動需於指定登錄期間至蝦皮購物登錄，名額有限。 本活動不適用簽帳金融卡、商務卡、LINE Pay、街口支付等行動支付。 回饋順序依蝦皮購物登錄時間為準，並以實際成功訂單計算。若訂單取消、退貨、部分退款，該筆訂單金額將不列入本活動計算範圍。 完成訂單和登錄需為同一蝦皮帳號；同一帳號/同一人限回饋一次，不重複回饋。 符合活動一及活動二~四回饋資格者，蝦皮購物將於2027/01/31前將蝦幣回饋至蝦皮帳戶內(活動一回饋之蝦幣將分為兩筆各4,000及4,000蝦幣派發，共8,000蝦幣)，未符合資格恕不另行通知。 蝦皮購物保留修改、變更或終止一部或全部本活動內容之權，並對本活動之所有事宜有權做出最終解釋及決定。如有未盡事宜，悉依蝦皮購物相關規定或解釋辦理 。 參加活動即表示已詳閱並同意本活動辦法與注意事項之內容，如有任何疑問請洽詢蝦皮購物客服或見蝦皮購物官網 。"
+      },
+      {
+        "id": "a3247cb8fd6c3ba106cf50bf",
+        "field": "offer_condition",
+        "document_hash": "29283f30b8c8e19052f7fd11916dd2065b20827d26a3a0c8f4eda8a14dfddeb8",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+        "start": 0,
+        "end": 125,
+        "quote": "【活動四：國泰世華全卡友12/25蝦皮商城汽機車商品加碼活動】 12/25當日以國泰世華銀行信用卡消費蝦皮商城汽機車商品/車用商品，單筆(含一次付清或分期)滿NT$50,000且於指定期間至蝦皮汽機車館完成登錄，即可享加碼回饋500蝦幣 (名額有限)"
+      },
+      {
+        "id": "9f1d34188a0a8166258eca0a",
+        "field": "offer_condition",
+        "document_hash": "29283f30b8c8e19052f7fd11916dd2065b20827d26a3a0c8f4eda8a14dfddeb8",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+        "start": 184,
+        "end": 228,
+        "quote": "活動一與活動二~活動四每位用戶可同時參加，活動二~四擇優回饋一次，最高回饋8,500蝦幣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "a3247cb8fd6c3ba106cf50bf"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "9f1d34188a0a8166258eca0a"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "蝦皮購物2026/12_12月購物嘉年華"
+  ],
+  "source_document": {
+    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1",
+    "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "567c4b874523163d80c82ad1862ec22823d564054ed335c69ef592981239a8bc",
+    "fetched_at": "2026-11-30T16:35:08.990063+00:00"
+  },
   "source_listing": {},
   "source_extraction": {
     "method": "text_context",

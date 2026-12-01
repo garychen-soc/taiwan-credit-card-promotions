@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-4b42b37f0f11",
   "bank_id": "esun",
   "title": "可樂旅遊",
@@ -104,10 +104,42 @@
         "start": 2034,
         "end": 2077,
         "quote": "(6) 本活動適用或不適用之詳細優惠商品悉依可樂旅遊官網說明與本活動服務專員回答為準。"
+      },
+      {
+        "id": "c31bea78e38bbebfbf0ae50c",
+        "field": "offer_condition",
+        "document_hash": "2611d3585e7c30314e11e9ea7f0fa422790f83d23f28bb855acd482f27051506",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3113",
+        "start": 1291,
+        "end": 1354,
+        "quote": "活動期間內於可樂旅遊訂購【Club Med】精緻全包式假期系列商品，訂單輸入指定優惠代碼並刷玉山卡全額付款，享專屬95折優惠！"
+      },
+      {
+        "id": "11b9003548979484202fbe1e",
+        "field": "offer_condition",
+        "document_hash": "2611d3585e7c30314e11e9ea7f0fa422790f83d23f28bb855acd482f27051506",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3113",
+        "start": 1503,
+        "end": 1565,
+        "quote": "本優惠行程限玉山銀行信用卡/簽帳金融卡持卡人(包含正、附卡持卡人)適用，須以指定信用卡刷付本人及同行者之訂單全額費用方可享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "c31bea78e38bbebfbf0ae50c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "11b9003548979484202fbe1e"
+      }
     ]
   },
   "source_links": [

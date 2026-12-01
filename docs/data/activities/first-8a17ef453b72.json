@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-8a17ef453b72",
   "bank_id": "first",
   "title": "金色三麥",
@@ -91,10 +91,42 @@
         "start": 39,
         "end": 64,
         "quote": "於金色三麥單筆消費滿3,000元，享現折250元！"
+      },
+      {
+        "id": "f76db745fd0fbb9a8a49d5b9",
+        "field": "offer_condition",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 39,
+        "end": 64,
+        "quote": "於金色三麥單筆消費滿3,000元，享現折250元！"
+      },
+      {
+        "id": "44da29d2b0595e99fb46c747",
+        "field": "offer_condition",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 65,
+        "end": 102,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f76db745fd0fbb9a8a49d5b9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "44da29d2b0595e99fb46c747"
+      }
     ]
   },
   "source_links": [],

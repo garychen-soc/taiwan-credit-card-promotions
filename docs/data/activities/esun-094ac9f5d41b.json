@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-094ac9f5d41b",
   "bank_id": "esun",
   "title": "Klook｜優惠一：全站商品單筆滿3,000元享94折",
@@ -153,9 +153,59 @@
         "start": 849,
         "end": 921,
         "quote": "上述優惠碼數量有限換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。"
+      },
+      {
+        "id": "252b014e41bbad3637dd966e",
+        "field": "offer_condition",
+        "document_hash": "0d211e3f656ba31f52306d09529256f0438e20e4ad8d6e1c79fccbf8311fc1a4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 0,
+        "end": 21,
+        "quote": "優惠一：全站商品單筆滿3,000元享94折"
+      },
+      {
+        "id": "3476d45ce66d00cdaf9d13af",
+        "field": "offer_condition",
+        "document_hash": "0d211e3f656ba31f52306d09529256f0438e20e4ad8d6e1c79fccbf8311fc1a4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 47,
+        "end": 109,
+        "quote": "於專屬網頁單筆消費綁定玉山公務人員國民旅遊卡並全額付款，結帳輸入指定優惠碼方可適用【全站商品單筆滿3,000元享94折】優惠"
+      },
+      {
+        "id": "4b21101a59e850d51c0bbd6d",
+        "field": "offer_condition",
+        "document_hash": "0d211e3f656ba31f52306d09529256f0438e20e4ad8d6e1c79fccbf8311fc1a4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 144,
+        "end": 158,
+        "quote": "單筆滿3,000元\n享94折"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "252b014e41bbad3637dd966e"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "3476d45ce66d00cdaf9d13af"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "4b21101a59e850d51c0bbd6d"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

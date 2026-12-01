@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-3fb0d8017dc8",
   "bank_id": "ubot",
   "title": "日本精品名牌",
@@ -77,10 +77,117 @@
         "start": 66,
         "end": 70,
         "quote": "活動對象"
+      },
+      {
+        "id": "97e991f7917fcdee9ea189ce",
+        "field": "offer_condition",
+        "document_hash": "de599ac5bf18314bc600c637a4fcc158e25f098f98fb2becdec2eff86a69e6dc",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/boutique/index.htm",
+        "start": 66,
+        "end": 70,
+        "quote": "活動對象"
+      },
+      {
+        "id": "dcd1e0206ced13a8b6d2d96c",
+        "field": "offer_condition",
+        "document_hash": "de599ac5bf18314bc600c637a4fcc158e25f098f98fb2becdec2eff86a69e6dc",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/boutique/index.htm",
+        "start": 89,
+        "end": 153,
+        "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，報名成功後即可獲得活動專屬券碼，並享以下優惠"
+      },
+      {
+        "id": "aaaa4009cfdac596fdf3ddd0",
+        "field": "offer_condition",
+        "document_hash": "de599ac5bf18314bc600c637a4fcc158e25f098f98fb2becdec2eff86a69e6dc",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/boutique/index.htm",
+        "start": 237,
+        "end": 277,
+        "quote": "a. 指定國際高奢品牌的單筆滿100,000日元(不含稅)回饋10,000日元；"
+      },
+      {
+        "id": "d2a2832a2b33ea6e538eb839",
+        "field": "offer_condition",
+        "document_hash": "de599ac5bf18314bc600c637a4fcc158e25f098f98fb2becdec2eff86a69e6dc",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/boutique/index.htm",
+        "start": 278,
+        "end": 316,
+        "quote": "b. 指定國際潮奢品牌的單筆滿50,000日元(不含稅)回饋5,000日元；"
+      },
+      {
+        "id": "2a332f9c43873c6200b799be",
+        "field": "offer_condition",
+        "document_hash": "de599ac5bf18314bc600c637a4fcc158e25f098f98fb2becdec2eff86a69e6dc",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/boutique/index.htm",
+        "start": 317,
+        "end": 358,
+        "quote": "c. 指定美妝服飾戶外母嬰品牌的單筆滿20,000日元(不含稅)回饋2,000日元"
+      },
+      {
+        "id": "463bdef822c5b3aadfd404d4",
+        "field": "offer_condition",
+        "document_hash": "de599ac5bf18314bc600c637a4fcc158e25f098f98fb2becdec2eff86a69e6dc",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/boutique/index.htm",
+        "start": 320,
+        "end": 358,
+        "quote": "指定美妝服飾戶外母嬰品牌的單筆滿20,000日元(不含稅)回饋2,000日元"
+      },
+      {
+        "id": "57a92165fa9de65921a23e0b",
+        "field": "offer_condition",
+        "document_hash": "de599ac5bf18314bc600c637a4fcc158e25f098f98fb2becdec2eff86a69e6dc",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/boutique/index.htm",
+        "start": 542,
+        "end": 640,
+        "quote": "本活動報名成功的持卡人須在結帳時向店員展示活動門店對應的專屬券碼，並使用報名時綁定的Visa卡進行實體刷卡結帳(不含Apple Pay、Google Pay 等行動支付或其他第三方及電子錢包支付)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "97e991f7917fcdee9ea189ce"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dcd1e0206ced13a8b6d2d96c"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "aaaa4009cfdac596fdf3ddd0"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d2a2832a2b33ea6e538eb839"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "2a332f9c43873c6200b799be"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "463bdef822c5b3aadfd404d4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "57a92165fa9de65921a23e0b"
+      }
     ]
   },
   "source_links": [],

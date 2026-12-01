@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-468802d48528",
   "bank_id": "esun",
   "title": "台中商旅",
@@ -118,10 +118,72 @@
         "start": 1703,
         "end": 1760,
         "quote": "餐飲優惠不適用日期：父親節2026/8/8、聖誕節2026/12/24~2026/12/25，依台中商旅規範為準。"
+      },
+      {
+        "id": "78ea039480c851acd02ddbe4",
+        "field": "offer_condition",
+        "document_hash": "1c731f0f33fc49b6ad1c5aada9ffbc57615eee7b3de0306531ad08eedb479011",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3221",
+        "start": 1232,
+        "end": 1259,
+        "quote": "持玉山信用卡或簽帳金融卡至台中商旅刷卡消費，享以下優惠"
+      },
+      {
+        "id": "3491d47aa26fe197d10659c6",
+        "field": "offer_condition",
+        "document_hash": "1c731f0f33fc49b6ad1c5aada9ffbc57615eee7b3de0306531ad08eedb479011",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3221",
+        "start": 1261,
+        "end": 1322,
+        "quote": "住宿優惠：入住菁英套房、景觀套房依定價享平日4.8折、假日5.2折優惠；入住行政套房依訂價享平日4.3折、假日4.8折優惠"
+      },
+      {
+        "id": "863f32f8d0b124f0cddbd23a",
+        "field": "offer_condition",
+        "document_hash": "1c731f0f33fc49b6ad1c5aada9ffbc57615eee7b3de0306531ad08eedb479011",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3221",
+        "start": 1324,
+        "end": 1365,
+        "quote": "餐飲優惠：台中商旅1樓CHEZ HUNG餐廳 點餐 (單點 / 套餐) 享9折優惠"
+      },
+      {
+        "id": "5091566d196ffa9c36cd0152",
+        "field": "offer_condition",
+        "document_hash": "1c731f0f33fc49b6ad1c5aada9ffbc57615eee7b3de0306531ad08eedb479011",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3221",
+        "start": 1415,
+        "end": 1476,
+        "quote": "優惠須預先預約並主動告知使用玉山信用卡或簽帳金融卡優惠，限持卡人本人消費且使用該卡支付始能享有，未經預約恕不適用此活動優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "78ea039480c851acd02ddbe4"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3491d47aa26fe197d10659c6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "863f32f8d0b124f0cddbd23a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5091566d196ffa9c36cd0152"
+      }
     ]
   },
   "source_links": [

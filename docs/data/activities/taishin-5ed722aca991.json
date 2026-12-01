@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-5ed722aca991",
   "bank_id": "taishin",
   "title": "Expedia滿額現折10%。Richart卡享最高3.3%",
@@ -47,7 +47,29 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "💳Expedia刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "a9d56157136183fa7c6d4b2d"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡玩旅刷，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "311f50a2c05667f0e47dcc45"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Expedia x 台新Richart卡專屬網頁，預訂中華航空/長榮航空/國泰航空/聯合航空/達美航空機票，同享玩旅刷3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "a9a94cfb81e1b286e809b193"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -131,10 +153,210 @@
         "start": 1930,
         "end": 2119,
         "quote": "本優惠活動僅適用於完成線上立即付款之刷卡交易(現場入住付款怒不適用)。本優惠活動適用之指定飯店及房型依Expedia公告為準，訂房額滿恕不再提供折扣優惠；不適用優惠活動之飯店將由Expedia不定期更新於活動網頁 (http://www.expedia.com.tw/lp/b/pm-coupon-hotelexclusion)，參與本優惠活動的飯店名單若有異動，恕不另行通知。"
+      },
+      {
+        "id": "4f3cdde589d37283f2dda37b",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 0,
+        "end": 14,
+        "quote": "Expedia滿額現折10%"
+      },
+      {
+        "id": "5a1b6c7161e0f76a8267faa4",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 283,
+        "end": 318,
+        "quote": "🏠Expedia台新專屬網頁，訂房刷台新Richart卡最高現折10%"
+      },
+      {
+        "id": "a9d56157136183fa7c6d4b2d",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 319,
+        "end": 356,
+        "quote": "💳Expedia刷Richart卡，切換「玩旅刷」，再享最高3.3%回饋！"
+      },
+      {
+        "id": "dc8987d894ac37e88b508bb4",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 357,
+        "end": 385,
+        "quote": "Expedia訂房刷Richart卡，滿額最高現折10%"
+      },
+      {
+        "id": "25b30660c52f502680aa841e",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 435,
+        "end": 450,
+        "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "c73e32a78505fd8d4c09041a",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 451,
+        "end": 539,
+        "quote": "於Expedia x 台新Richart卡專屬網頁，刷台新Richart卡預訂指定飯店，單筆金額達NT 6,000元(含)以上，並輸入優惠碼RICHART10，享最高現折10%"
+      },
+      {
+        "id": "ef8eb1889f06cdd31b3e01bf",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 578,
+        "end": 600,
+        "quote": "Expedia訂房刷台新信用卡，最高現折8%"
+      },
+      {
+        "id": "8aafa579b489a95690e23c75",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 666,
+        "end": 716,
+        "quote": "於Expedia x 台新專屬網頁，刷台新信用卡預訂指定飯店，並輸入優惠碼TSBK8，享最高現折8%"
+      },
+      {
+        "id": "311f50a2c05667f0e47dcc45",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 746,
+        "end": 768,
+        "quote": "Richart卡玩旅刷，再享最高3.3%回饋"
+      },
+      {
+        "id": "a9a94cfb81e1b286e809b193",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 890,
+        "end": 956,
+        "quote": "Expedia x 台新Richart卡專屬網頁，預訂中華航空/長榮航空/國泰航空/聯合航空/達美航空機票，同享玩旅刷3.3%回饋！"
+      },
+      {
+        "id": "2a1d5687c528a06c5db98b17",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 1161,
+        "end": 1197,
+        "quote": "輸入訂房者姓名、電話、e-mail、持卡人姓名、台新銀行信用卡等訂房資訊"
+      },
+      {
+        "id": "31d53f28c0ec6a0bb609ee57",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 1408,
+        "end": 1553,
+        "quote": "本活動須透過指定Expedia x 台新專屬網頁(https://www.expedia.com.tw/taishin)預訂，並以台新信用卡(不含簽帳金融卡)線上全額立即付款或達指定金額，並輸入優惠代碼，方可享有折扣優惠，並於入住時出示並使用與線上訂房交易相同之台新銀行信用卡付款，方得適用"
+      },
+      {
+        "id": "85b5e07a98b0d6a44a4035fe",
+        "field": "offer_condition",
+        "document_hash": "851008919fc7c144b40cee2bcbbe7342b28fa8c611e3bce0ba572ebfd07ee77b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155443429",
+        "start": 1663,
+        "end": 1755,
+        "quote": "本活動僅適用於線上立即付款的飯店訂房(「機 + 酒」或與飯店一併預訂之套裝行程均不適用)，預訂時選擇【立即付款】且輸入優惠碼，並刷台新信用卡立即支付全額房費，每次交易只可使用優惠碼一次"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4f3cdde589d37283f2dda37b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5a1b6c7161e0f76a8267faa4"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a9d56157136183fa7c6d4b2d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "dc8987d894ac37e88b508bb4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "25b30660c52f502680aa841e"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "c73e32a78505fd8d4c09041a"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "ef8eb1889f06cdd31b3e01bf"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "8aafa579b489a95690e23c75"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "311f50a2c05667f0e47dcc45"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a9a94cfb81e1b286e809b193"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2a1d5687c528a06c5db98b17"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "31d53f28c0ec6a0bb609ee57"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "85b5e07a98b0d6a44a4035fe"
+      }
     ]
   },
   "source_links": [

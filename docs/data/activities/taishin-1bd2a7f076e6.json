@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-1bd2a7f076e6",
   "bank_id": "taishin",
   "title": "威秀影城刷台新，平日7折起",
@@ -46,7 +46,15 @@
       "evidence_id": "3be3a35a3259e38ed7171c03"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡，切換「假日刷」，國內節假日消費再享最高2%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "6df4c5cbbe2420aa406abd03"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -153,10 +161,102 @@
         "start": 1045,
         "end": 1101,
         "quote": "小爆米花+中杯可樂優惠價80元(不適用MUVIE CINEMAS)不限購票加價，持台新卡於全台威秀影城臨櫃購買。"
+      },
+      {
+        "id": "f62757687f133674a16205ea",
+        "field": "offer_condition",
+        "document_hash": "6928ac8e75c8497898885b1f32706f6ad2d010406c370a1b1d871e00d314bd6b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211124164228348",
+        "start": 0,
+        "end": 20,
+        "quote": "威秀影城刷台新，平日7折起 ： 台新銀行"
+      },
+      {
+        "id": "8d0c19c66952a5c0b63c9bf9",
+        "field": "offer_condition",
+        "document_hash": "6928ac8e75c8497898885b1f32706f6ad2d010406c370a1b1d871e00d314bd6b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211124164228348",
+        "start": 0,
+        "end": 13,
+        "quote": "威秀影城刷台新，平日7折起"
+      },
+      {
+        "id": "1d39296e0322550fe7e18f21",
+        "field": "offer_condition",
+        "document_hash": "6928ac8e75c8497898885b1f32706f6ad2d010406c370a1b1d871e00d314bd6b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211124164228348",
+        "start": 220,
+        "end": 245,
+        "quote": "看電影刷台新! 至全臺威秀影城購票刷台新卡享7折！"
+      },
+      {
+        "id": "6df4c5cbbe2420aa406abd03",
+        "field": "offer_condition",
+        "document_hash": "6928ac8e75c8497898885b1f32706f6ad2d010406c370a1b1d871e00d314bd6b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211124164228348",
+        "start": 273,
+        "end": 311,
+        "quote": "Richart卡，切換「假日刷」，國內節假日消費再享最高2%回饋!(詳官網)"
+      },
+      {
+        "id": "5468098c1bf6ca866e563c11",
+        "field": "offer_condition",
+        "document_hash": "6928ac8e75c8497898885b1f32706f6ad2d010406c370a1b1d871e00d314bd6b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211124164228348",
+        "start": 648,
+        "end": 717,
+        "quote": "本活動限刷實體信用卡，行動支付(Apple Pay/Samsung Pay/ Google錢包等)、NFC手機信用卡及虛擬卡恕不適用本活動"
+      },
+      {
+        "id": "6920409b689885898e1c5945",
+        "field": "offer_condition",
+        "document_hash": "6928ac8e75c8497898885b1f32706f6ad2d010406c370a1b1d871e00d314bd6b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211124164228348",
+        "start": 932,
+        "end": 1043,
+        "quote": "(已額滿)購票加價35元享「小爆米花+中杯可樂」套餐優惠，不適用MUVIE CINEMAS，須於全台威秀影城臨櫃現場售票窗口以台新卡購買電影票同時加價購買；如欲於威秀官網/APP購買，限週一~週四搭配2D電影票7折優惠加購"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f62757687f133674a16205ea"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8d0c19c66952a5c0b63c9bf9"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "1d39296e0322550fe7e18f21"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "6df4c5cbbe2420aa406abd03"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5468098c1bf6ca866e563c11"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6920409b689885898e1c5945"
+      }
     ]
   },
   "source_links": [

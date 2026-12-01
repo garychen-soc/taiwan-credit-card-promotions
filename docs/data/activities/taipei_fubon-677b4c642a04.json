@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-677b4c642a04",
   "bank_id": "taipei_fubon",
   "title": "KKday單筆滿額享75折",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-05-15",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "838c2a9e533ffd2618534b4f"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-05-15",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -59,6 +59,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "838c2a9e533ffd2618534b4f",
+        "field": "spend_period",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 99,
+        "end": 120,
+        "quote": "2026/05/15~2026/12/31"
+      },
       {
         "id": "97560fc3b153fac1fea427f3",
         "field": "eligibility",
@@ -76,10 +85,223 @@
         "start": 633,
         "end": 714,
         "quote": "期間限定加碼：全球指定票券商品輸入指定折扣碼【FUBON300H2】，享單筆滿 3,000 元現折 320元，每會員於活動期間限用 2 次，活動限量共 300 組"
+      },
+      {
+        "id": "39bf79bfd6d11555d4e28179",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 0,
+        "end": 21,
+        "quote": "富邦信用卡 - KKday單筆滿額享75折"
+      },
+      {
+        "id": "51c45e85a0bce8c61993359b",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 8,
+        "end": 21,
+        "quote": "KKday單筆滿額享75折"
+      },
+      {
+        "id": "0f1b236e3c021b794e08474d",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 155,
+        "end": 179,
+        "quote": "1. 全球票券商品單筆滿 $3,000折$320"
+      },
+      {
+        "id": "c5da471352e4ddadedf7697a",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 197,
+        "end": 220,
+        "quote": "2. 包車機場接送單筆滿$1,200折$100"
+      },
+      {
+        "id": "e9752be2a96f1acfb31eea6e",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 240,
+        "end": 286,
+        "quote": "3. 全球指定運動類別商品（包含滑雪/水上活動/其他熱門運動等）：單筆滿$1,000享75折"
+      },
+      {
+        "id": "49c4bf6d4d4063ff82ab9c7b",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 383,
+        "end": 410,
+        "quote": "6. 歐美加紐澳長線商品：單筆滿$3,000折$300"
+      },
+      {
+        "id": "e6207e2f2d4734eb3db5b32b",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 428,
+        "end": 450,
+        "quote": "7. 全日本商品單筆滿$1,500折$450"
+      },
+      {
+        "id": "81873287c4f4dcfd22e424f9",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 468,
+        "end": 536,
+        "quote": "※折扣碼或優惠使用次數使用每月均有限量，為悍將勇士聯名信用卡及悍將勇士簽帳金融卡共同使用，詳下方注意事項或本行官網，並依本行官網公告為準"
+      },
+      {
+        "id": "d6a1716bd29e5bf452ba6ed3",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 633,
+        "end": 714,
+        "quote": "期間限定加碼：全球指定票券商品輸入指定折扣碼【FUBON300H2】，享單筆滿 3,000 元現折 320元，每會員於活動期間限用 2 次，活動限量共 300 組"
+      },
+      {
+        "id": "1ae4f2556ccc6b12b1908e3f",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 716,
+        "end": 801,
+        "quote": "期間限定加碼：全球包車機場接送商品輸入指定折扣碼【FUBONAIRPORT】，享單筆滿 1,200 元現折 100元，每會員於活動期間限用 2 次，活動限量共 400 組"
+      },
+      {
+        "id": "832f14c1a2d66d217635b394",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 803,
+        "end": 968,
+        "quote": "KKday 全球指定運動類別商品（包含運動賽事 / 跳傘 / 滑雪 & 冰上活動 / 健行 / 飛行傘 / 露營 / 水上活動 / 極限運動 / 高爾夫等）單筆滿 NT$1,000元輸入專屬折扣券「FUBONSP7510」享 75 折（單筆商品最高折抵 NT$500 ; 部分商品除外），活動限量540名，每名會員活動期間限用2次"
+      },
+      {
+        "id": "a0d904d8022b680f206dbe33",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 1198,
+        "end": 1281,
+        "quote": "KKday 歐美加紐澳長線商品單筆消費輸入專屬折扣券「FUBONLH500」單筆滿 NT$3,000折NT$300優惠，活動限量 900 名，每名會員活動期間限用2次"
+      },
+      {
+        "id": "0cc00265f1b265dd7c6cc464",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 1283,
+        "end": 1352,
+        "quote": "日本商品輸入指定折扣碼【FUBONTOKYO】，享單筆滿 1,500 元折 450 元優惠，活動限量667組，每會員於活動期間限用 6 次"
+      },
+      {
+        "id": "008d1c092cc27ee66aefdd3b",
+        "field": "offer_condition",
+        "document_hash": "7f533b8454b7cbe9fd3bf267a72a91db5749f06fde9f35017b31f371702815be",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000121",
+        "start": 2435,
+        "end": 2527,
+        "quote": "若以 Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付等行動支付或第三方支付綁定台北富邦銀行信用卡正、附卡方式結帳，不符合本次活動的支付方式"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "39bf79bfd6d11555d4e28179"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "51c45e85a0bce8c61993359b"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0f1b236e3c021b794e08474d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c5da471352e4ddadedf7697a"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "e9752be2a96f1acfb31eea6e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "49c4bf6d4d4063ff82ab9c7b"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "e6207e2f2d4734eb3db5b32b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "81873287c4f4dcfd22e424f9"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d6a1716bd29e5bf452ba6ed3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "1ae4f2556ccc6b12b1908e3f"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "832f14c1a2d66d217635b394"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "a0d904d8022b680f206dbe33"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0cc00265f1b265dd7c6cc464"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "008d1c092cc27ee66aefdd3b"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-dedc9d6c7eaa",
   "bank_id": "taishin",
   "title": "APP限定優惠",
@@ -48,7 +48,36 @@
       "evidence_id": "fa143e7d061ec8098b02255a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 30.0,
+        "conditions": "1.札幌美食之旅 享最高30%現金回饋",
+        "unit": "percent",
+        "evidence_id": "488d5522c12f2a403ae32c75"
+      },
+      {
+        "kind": "percent",
+        "value": 30.0,
+        "conditions": "透過「My Japan+ by JCB」APP於指定期間完成事前登錄，並於指定消費期間內於札幌指定商店刷JCB卡消費，享最高5,000日圓事後現金回饋 (最高30%回饋)",
+        "unit": "percent",
+        "evidence_id": "4a3bfc57b2f408d6ea14895b"
+      },
+      {
+        "kind": "percent",
+        "value": 30.0,
+        "conditions": "2.博多美食之旅 享最高30%現金回饋",
+        "unit": "percent",
+        "evidence_id": "f26e7fc663b7029d561dc7f2"
+      },
+      {
+        "kind": "percent",
+        "value": 30.0,
+        "conditions": "透過「My Japan+ by JCB」APP於指定期間完成事前登錄，並於指定消費期間內於博多指定商店刷JCB卡消費，享最高5,000日圓事後現金回饋 (最高30%回饋)",
+        "unit": "percent",
+        "evidence_id": "bcfa8f56bb32d6412e127e84"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-15",
@@ -65,10 +94,87 @@
         "start": 30,
         "end": 50,
         "quote": "活動期間：2026/9/15-12/31"
+      },
+      {
+        "id": "488d5522c12f2a403ae32c75",
+        "field": "offer_condition",
+        "document_hash": "654cb8ac0ea80eb85b2d78be0b4aaee98c6c205141f16dcd920ffd0d85c51652",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261006162345538",
+        "start": 10,
+        "end": 29,
+        "quote": "1.札幌美食之旅 享最高30%現金回饋"
+      },
+      {
+        "id": "4a3bfc57b2f408d6ea14895b",
+        "field": "offer_condition",
+        "document_hash": "654cb8ac0ea80eb85b2d78be0b4aaee98c6c205141f16dcd920ffd0d85c51652",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261006162345538",
+        "start": 51,
+        "end": 136,
+        "quote": "透過「My Japan+ by JCB」APP於指定期間完成事前登錄，並於指定消費期間內於札幌指定商店刷JCB卡消費，享最高5,000日圓事後現金回饋 (最高30%回饋)"
+      },
+      {
+        "id": "f26e7fc663b7029d561dc7f2",
+        "field": "offer_condition",
+        "document_hash": "654cb8ac0ea80eb85b2d78be0b4aaee98c6c205141f16dcd920ffd0d85c51652",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261006162345538",
+        "start": 138,
+        "end": 157,
+        "quote": "2.博多美食之旅 享最高30%現金回饋"
+      },
+      {
+        "id": "bcfa8f56bb32d6412e127e84",
+        "field": "offer_condition",
+        "document_hash": "654cb8ac0ea80eb85b2d78be0b4aaee98c6c205141f16dcd920ffd0d85c51652",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261006162345538",
+        "start": 179,
+        "end": 264,
+        "quote": "透過「My Japan+ by JCB」APP於指定期間完成事前登錄，並於指定消費期間內於博多指定商店刷JCB卡消費，享最高5,000日圓事後現金回饋 (最高30%回饋)"
+      },
+      {
+        "id": "19f23819b4a2c8fe51835f3f",
+        "field": "offer_condition",
+        "document_hash": "654cb8ac0ea80eb85b2d78be0b4aaee98c6c205141f16dcd920ffd0d85c51652",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261006162345538",
+        "start": 521,
+        "end": 565,
+        "quote": "台新Richart卡切換「玩旅刷」，海外消費最高享3.3%台新Point(信用卡)回饋!"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "488d5522c12f2a403ae32c75"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "4a3bfc57b2f408d6ea14895b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f26e7fc663b7029d561dc7f2"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "bcfa8f56bb32d6412e127e84"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "19f23819b4a2c8fe51835f3f"
+      }
     ]
   },
   "source_links": [

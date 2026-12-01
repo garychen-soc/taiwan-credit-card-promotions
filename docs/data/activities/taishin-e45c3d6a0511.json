@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e45c3d6a0511",
   "bank_id": "taishin",
   "title": "賓士聯名卡卡友入住台南晶英酒店，最優享一泊二食7999元",
@@ -144,12 +144,74 @@
         "start": 1343,
         "end": 1440,
         "quote": "本活動專案不得折抵現金、退款或轉讓；本專案亦不得與其他優惠、其他信用卡專屬優惠、住宿券、專案合併使用；不得累計飯店推行之常客積點計畫；不適用於政府補助振興方案系列優惠；亦不適用團體或旅行社訂房。"
+      },
+      {
+        "id": "792073cca1ac3903691c325d",
+        "field": "offer_condition",
+        "document_hash": "229a8b5ffa9a2c1f91daac0040752cfe87d6b2a1687e19f1558f6a48de664945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
+        "start": 425,
+        "end": 467,
+        "quote": "平日入住且刷台新Mercedes-Benz信用卡，尊享一泊二食專案優惠價7,999元"
+      },
+      {
+        "id": "e3d1ec4750bdfc532bacbe89",
+        "field": "offer_condition",
+        "document_hash": "229a8b5ffa9a2c1f91daac0040752cfe87d6b2a1687e19f1558f6a48de664945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
+        "start": 1082,
+        "end": 1187,
+        "quote": "本活動限正、附卡持卡人以台新Mercedes-Benz信用卡支付全額款項始得享有優惠，且須使用Mercedes-Benz實體信用卡結帳；行動支付、電子支付或第三方支付等，非直接使用實體信用卡之交易恕不適用本活動"
+      },
+      {
+        "id": "40c50ff134c0cdc8f0e79513",
+        "field": "offer_condition",
+        "document_hash": "229a8b5ffa9a2c1f91daac0040752cfe87d6b2a1687e19f1558f6a48de664945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
+        "start": 1223,
+        "end": 1286,
+        "quote": "若不吃牛，主餐可更換法國紅標薩索雞，如有需求請於台南晶英酒店官網訂房頁面備註欄備註或致電飯店提出需求，現場亦可加價更換其他主餐"
+      },
+      {
+        "id": "c38d3ccc77b77b19f211687e",
+        "field": "offer_condition",
+        "document_hash": "229a8b5ffa9a2c1f91daac0040752cfe87d6b2a1687e19f1558f6a48de664945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
+        "start": 1507,
+        "end": 1604,
+        "quote": "為確保使用權益，若透過電話訂房，請向飯店表明參加「台新Mercedes-Benz信用卡優惠住房專案」再行預訂，並於結帳時告知飯店服務人員欲使用「台新Mercedes-Benz信用卡優惠住房專案」"
       }
     ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "792073cca1ac3903691c325d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e3d1ec4750bdfc532bacbe89"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "40c50ff134c0cdc8f0e79513"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c38d3ccc77b77b19f211687e"
+      }
     ]
   },
   "source_links": [

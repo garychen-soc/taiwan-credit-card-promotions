@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2874bf0b8004",
   "bank_id": "taishin",
   "title": "LINE Pay捐款最高3.8%，Pay著刷Richart卡",
@@ -55,11 +55,61 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "b73439cc5397af6eacdcbf70",
+        "field": "offer_condition",
+        "document_hash": "e2ff87566567e8dc3684d9faa6a65c260d4e7e942e9799de9233f463a89eb60b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260414175933102",
+        "start": 61,
+        "end": 114,
+        "quote": "LINE Pay綁台新Richart卡捐款，切換「Pay著刷」，享最高2.3%台新Point(信用卡)回饋"
+      },
+      {
+        "id": "a23f43c62d7ab9da295580d6",
+        "field": "offer_condition",
+        "document_hash": "e2ff87566567e8dc3684d9faa6a65c260d4e7e942e9799de9233f463a89eb60b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260414175933102",
+        "start": 151,
+        "end": 212,
+        "quote": "LINE Pay綁定台新Richart卡消費，不限金額享1.5%台新Point(信用卡)加碼回饋！(每戶每月上限500點)"
+      },
+      {
+        "id": "e36216102934d23073c2e191",
+        "field": "offer_condition",
+        "document_hash": "e2ff87566567e8dc3684d9faa6a65c260d4e7e942e9799de9233f463a89eb60b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260414175933102",
+        "start": 213,
+        "end": 273,
+        "quote": "📌最高3.8%回饋說明：含Pay著刷2.3% + LINE Pay券加碼1.5%，上限500點台新Point(信用卡)！"
+      }
+    ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b73439cc5397af6eacdcbf70"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "a23f43c62d7ab9da295580d6"
+      },
+      {
+        "fields": [
+          "card",
+          "cap"
+        ],
+        "evidence_id": "e36216102934d23073c2e191"
+      }
     ]
   },
   "source_links": [

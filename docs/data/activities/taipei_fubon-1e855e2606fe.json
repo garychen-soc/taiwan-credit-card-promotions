@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-1e855e2606fe",
   "bank_id": "taipei_fubon",
   "title": "日本三大交通卡最高10%",
@@ -39,21 +39,66 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "38895fa545d324ed76494082"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "日本三大交通卡最高10%回饋",
+        "unit": "percent",
+        "evidence_id": "902bc9f6ddbb1084375e61f4"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動內容：以Apple Pay綁定J卡並刷付日本Suica、PASMO或ICOCA卡儲值金，單筆滿新台幣2,000元，享最高10%回饋",
+        "unit": "percent",
+        "evidence_id": "79529990e90357886e66b3db"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "※10%回饋=基本權益最高3%+本活動加碼7%(加碼上限200元/戶)",
+        "unit": "percent",
+        "evidence_id": "2510b8bdcf301a5e942d3d16"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※10%回饋=基本權益最高3%+本活動加碼7%(加碼上限200元/戶)",
+        "unit": "percent",
+        "evidence_id": "2510b8bdcf301a5e942d3d16"
+      },
+      {
+        "kind": "percent",
+        "value": 7.0,
+        "conditions": "※10%回饋=基本權益最高3%+本活動加碼7%(加碼上限200元/戶)",
+        "unit": "percent",
+        "evidence_id": "2510b8bdcf301a5e942d3d16"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
+      {
+        "id": "38895fa545d324ed76494082",
+        "field": "spend_period",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 94,
+        "end": 115,
+        "quote": "2026/04/01~2026/12/31"
+      },
       {
         "id": "980f9969c76edc7841b68efe",
         "field": "reward_condition",
@@ -62,12 +107,122 @@
         "start": 476,
         "end": 542,
         "quote": "本活動須以正卡持卡人資料登錄且消費達指定門檻後始符合回饋活動資格，每戶加碼上限200元，每季限量30,000名，額滿為止，不另行通知"
+      },
+      {
+        "id": "902bc9f6ddbb1084375e61f4",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 79,
+        "end": 93,
+        "quote": "日本三大交通卡最高10%回饋"
+      },
+      {
+        "id": "79529990e90357886e66b3db",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 116,
+        "end": 183,
+        "quote": "活動內容：以Apple Pay綁定J卡並刷付日本Suica、PASMO或ICOCA卡儲值金，單筆滿新台幣2,000元，享最高10%回饋"
+      },
+      {
+        "id": "2510b8bdcf301a5e942d3d16",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 185,
+        "end": 220,
+        "quote": "※10%回饋=基本權益最高3%+本活動加碼7%(加碼上限200元/戶)"
+      },
+      {
+        "id": "c9e6fe5e4fc83e740ebed3ae",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 354,
+        "end": 474,
+        "quote": "本活動適用iPhone 8或iPhone 8 Plus或更新版本，於iPhone「錢包」加入「交通卡-日本Suica」、「交通卡-日本PASMO」或「交通卡-日本ICOCA」，並以Apple Pay綁定富邦J卡支付儲值金之金額始符合活動資格"
+      },
+      {
+        "id": "00d765506545f71b0d88c4d4",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 476,
+        "end": 542,
+        "quote": "本活動須以正卡持卡人資料登錄且消費達指定門檻後始符合回饋活動資格，每戶加碼上限200元，每季限量30,000名，額滿為止，不另行通知"
+      },
+      {
+        "id": "5eee066d35111dcf79c40c46",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 1538,
+        "end": 1575,
+        "quote": "回饋之刷卡金將入至正卡持卡人信用卡帳上，持卡人不得要求折換現金或轉讓予他人"
+      },
+      {
+        "id": "67a06cc72d573108c5146a8e",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 1642,
+        "end": 1705,
+        "quote": "被回饋客戶所持之富邦信用卡於回饋當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失本活動資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "registration_without_local_evidence"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "902bc9f6ddbb1084375e61f4"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "79529990e90357886e66b3db"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "2510b8bdcf301a5e942d3d16"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c9e6fe5e4fc83e740ebed3ae"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "00d765506545f71b0d88c4d4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5eee066d35111dcf79c40c46"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "67a06cc72d573108c5146a8e"
+      }
     ]
   },
   "source_links": [

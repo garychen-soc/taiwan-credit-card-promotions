@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-cc0fc1e15ecc",
   "bank_id": "taishin",
   "title": "Budget Rent A Car汽車租賃 刷JCB卡享15%OFF",
@@ -64,10 +64,27 @@
         "start": 37,
         "end": 60,
         "quote": "活動期間：2026/4/1-2027/3/31"
+      },
+      {
+        "id": "3e211ee27cc9c26141ec1462",
+        "field": "offer_condition",
+        "document_hash": "6b69f4e172fdcd564490b23c2742cb00dd4b5560278b1a0a3af17d83fd30a58b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 61,
+        "end": 134,
+        "quote": "於Budget Rent a Car公司官網-JCB持卡人頁面，預約租車，並於店家現場使用台新JCB卡付款，即可享一般價格15%OFF優惠（含稅）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3e211ee27cc9c26141ec1462"
+      }
     ]
   },
   "source_links": [

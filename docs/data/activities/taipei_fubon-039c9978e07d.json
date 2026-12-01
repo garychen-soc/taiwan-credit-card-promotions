@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-039c9978e07d",
   "bank_id": "taipei_fubon",
   "title": "台北萬豪酒店",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "3cd17a0c70e5277f244ec821"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -73,6 +73,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "3cd17a0c70e5277f244ec821",
+        "field": "spend_period",
+        "document_hash": "8813c958c2fdc5f55ef94763e6579cacec9f944607665cf11e1d1571ef1f1ad1",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000136",
+        "start": 78,
+        "end": 99,
+        "quote": "2026/01/01~2026/12/31"
+      },
       {
         "id": "3831a38c7aec80be78893669",
         "field": "eligibility",
@@ -108,10 +117,43 @@
         "start": 706,
         "end": 921,
         "quote": "本優惠不適用以下特殊節日：2026年不適用日期:元旦1/1、農曆春節2/14-2/22、西洋情人節2/14、二二八連假2/27-3/1、清明及兒童節4/3-4/6、勞動節5/1-5/3、母親節5/9-5/10、端午節6/19-6/21、父親節8/8、七夕情人節8/19、中秋節9/25-9/28、國慶日10/9-10/11、光復節10/24-10/26、聖誕節12/24-12/25、跨年12/31，其餘不適用日期以飯店公告為主。"
+      },
+      {
+        "id": "0e3119530fa11307cf764e05",
+        "field": "offer_condition",
+        "document_hash": "8813c958c2fdc5f55ef94763e6579cacec9f944607665cf11e1d1571ef1f1ad1",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000136",
+        "start": 100,
+        "end": 147,
+        "quote": "於Garden Kitchen用餐刷富邦Costco世界卡、尊御世界卡，享每週二、四85折優惠"
+      },
+      {
+        "id": "a4e146ebab5f3d22d3dc07a1",
+        "field": "offer_condition",
+        "document_hash": "8813c958c2fdc5f55ef94763e6579cacec9f944607665cf11e1d1571ef1f1ad1",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000136",
+        "start": 158,
+        "end": 186,
+        "quote": "優惠限刷指定卡別方可享有，請於結帳前告知使用富邦銀行優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "0e3119530fa11307cf764e05"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a4e146ebab5f3d22d3dc07a1"
+      }
     ]
   },
   "source_links": [],

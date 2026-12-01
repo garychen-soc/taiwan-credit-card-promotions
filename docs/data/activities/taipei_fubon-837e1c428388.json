@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-837e1c428388",
   "bank_id": "taipei_fubon",
   "title": "充電刷OP卡最高享10%",
@@ -38,21 +38,101 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-08-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "1a1766fe85890a0531bc1e97"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋(含※原權益2%+加碼8%無上限)",
+        "unit": "percent",
+        "evidence_id": "25d022c55409bd9da4cb4ba1"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋(含※原權益2%+加碼8%無上限)",
+        "unit": "percent",
+        "evidence_id": "25d022c55409bd9da4cb4ba1"
+      },
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋(含※原權益2%+加碼8%無上限)",
+        "unit": "percent",
+        "evidence_id": "25d022c55409bd9da4cb4ba1"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋〔含原卡片權益1%無上限+加碼1%(每期帳單加碼回饋上限NT$600)+加碼8%無上限〕",
+        "unit": "percent",
+        "evidence_id": "5a2ceaaa182afa94542b4c39"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋〔含原卡片權益1%無上限+加碼1%(每期帳單加碼回饋上限NT$600)+加碼8%無上限〕",
+        "unit": "percent",
+        "evidence_id": "5a2ceaaa182afa94542b4c39"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋〔含原卡片權益1%無上限+加碼1%(每期帳單加碼回饋上限NT$600)+加碼8%無上限〕",
+        "unit": "percent",
+        "evidence_id": "5a2ceaaa182afa94542b4c39"
+      },
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋〔含原卡片權益1%無上限+加碼1%(每期帳單加碼回饋上限NT$600)+加碼8%無上限〕",
+        "unit": "percent",
+        "evidence_id": "5a2ceaaa182afa94542b4c39"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "本活動最高10%計算方式：當期帳單累計消費滿新台幣5,000元時，於MyCharge消費新台幣1~60,000元，最高回饋10%(含加碼1%每期帳單回饋上限NT$600)；於MyCharge消費新台幣60,001元以上，最高回饋9%無上限",
+        "unit": "percent",
+        "evidence_id": "acd3bfdaa3bc8c818d712eb6"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "本活動最高10%計算方式：當期帳單累計消費滿新台幣5,000元時，於MyCharge消費新台幣1~60,000元，最高回饋10%(含加碼1%每期帳單回饋上限NT$600)；於MyCharge消費新台幣60,001元以上，最高回饋9%無上限",
+        "unit": "percent",
+        "evidence_id": "acd3bfdaa3bc8c818d712eb6"
+      },
+      {
+        "kind": "percent",
+        "value": 9.0,
+        "conditions": "本活動最高10%計算方式：當期帳單累計消費滿新台幣5,000元時，於MyCharge消費新台幣1~60,000元，最高回饋10%(含加碼1%每期帳單回饋上限NT$600)；於MyCharge消費新台幣60,001元以上，最高回饋9%無上限",
+        "unit": "percent",
+        "evidence_id": "acd3bfdaa3bc8c818d712eb6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-08-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
+      {
+        "id": "1a1766fe85890a0531bc1e97",
+        "field": "spend_period",
+        "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000326",
+        "start": 92,
+        "end": 113,
+        "quote": "2026/08/01~2026/12/31"
+      },
       {
         "id": "eebc9565270d196e3de192ca",
         "field": "reward_condition",
@@ -61,10 +141,92 @@
         "start": 298,
         "end": 383,
         "quote": "本活動最高10%計算方式：當期帳單累計消費滿新台幣5,000元時，於MyCharge消費新台幣1~60,000元，最高回饋10%(含加碼1%每期帳單回饋上限NT$600)"
+      },
+      {
+        "id": "25d022c55409bd9da4cb4ba1",
+        "field": "offer_condition",
+        "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000326",
+        "start": 114,
+        "end": 174,
+        "quote": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋(含※原權益2%+加碼8%無上限)"
+      },
+      {
+        "id": "658778b95db0e3c7464db2ac",
+        "field": "offer_condition",
+        "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000326",
+        "start": 176,
+        "end": 204,
+        "quote": "※原權益2%=1%無上限+1%加碼上限600元/每期帳單"
+      },
+      {
+        "id": "5a2ceaaa182afa94542b4c39",
+        "field": "offer_condition",
+        "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000326",
+        "start": 210,
+        "end": 297,
+        "quote": "活動期間於全台MyCharge充電刷Open Possible聯名卡，享最高10%回饋〔含原卡片權益1%無上限+加碼1%(每期帳單加碼回饋上限NT$600)+加碼8%無上限〕"
+      },
+      {
+        "id": "acd3bfdaa3bc8c818d712eb6",
+        "field": "offer_condition",
+        "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000326",
+        "start": 298,
+        "end": 417,
+        "quote": "本活動最高10%計算方式：當期帳單累計消費滿新台幣5,000元時，於MyCharge消費新台幣1~60,000元，最高回饋10%(含加碼1%每期帳單回饋上限NT$600)；於MyCharge消費新台幣60,001元以上，最高回饋9%無上限"
+      },
+      {
+        "id": "ca2e306f7aa29406881b4843",
+        "field": "offer_condition",
+        "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000326",
+        "start": 640,
+        "end": 711,
+        "quote": "被回饋客戶所持Open Possible聯名卡於回饋當時須為有效卡，若有遭限制或停用、延遲繳款或其他違反信用卡約定條款之情事，將喪失本活動資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "25d022c55409bd9da4cb4ba1"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "658778b95db0e3c7464db2ac"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "5a2ceaaa182afa94542b4c39"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "acd3bfdaa3bc8c818d712eb6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ca2e306f7aa29406881b4843"
+      }
     ]
   },
   "source_links": [],

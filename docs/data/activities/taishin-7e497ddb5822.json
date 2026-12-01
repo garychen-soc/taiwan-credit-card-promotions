@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-7e497ddb5822",
   "bank_id": "taishin",
   "title": "國內飯店住宿5折起，Richart卡再享3.3%",
@@ -46,7 +46,29 @@
       "evidence_id": "f2bdfdd6199e63207ba45174"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "💡 限Richart卡適用，搭配「好饗刷」，再享3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "eb84ebee09501832c364f1ed"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "💡 搭配Richart卡「好饗刷」，再享3.3%回饋!",
+        "unit": "percent",
+        "evidence_id": "540909cdf640f4cb91246013"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "💡搭配Richart卡「好饗刷」，再享3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "52786da008727ceefae3649b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -498,10 +520,344 @@
         "start": 7139,
         "end": 7362,
         "quote": "台北天成大飯店、台北花園大酒店、天成文旅-蜂巢：遇特殊假日、秀展期間、國定假日或連續假期前夕入住，需加價1,300元。特殊假日如下： 1/10-1/11、2/27-2/28、3/25-3/28、4/3-4/5、4/14-4/17、5/1-5/2、6/2-6/5、6/19-6/20、6/25-6/27、9/25-9/27、10/9-10/10、10/24-10/25。另活動不適用於1/1、2/13-2/22、115/12/19-116/1/5。"
+      },
+      {
+        "id": "7188a599bf27d655da7f65c3",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 259,
+        "end": 286,
+        "quote": "精選國內飯店住宿，刷台新信用卡享房型升等、優惠5折起!"
+      },
+      {
+        "id": "eb84ebee09501832c364f1ed",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 410,
+        "end": 440,
+        "quote": "💡 限Richart卡適用，搭配「好饗刷」，再享3.3%回饋"
+      },
+      {
+        "id": "cb7ccc8901ca0d591723b6e4",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 654,
+        "end": 741,
+        "quote": "*限指定卡別：卓富無限卡、環球無限卡、財富無限卡、昇恆昌無限卡、國泰航空世界卡、Mercedes-Benz無限卡/御璽卡、尊爵世界卡、台新商務卡、雙幣卡、新光三越無限/世界卡"
+      },
+      {
+        "id": "5004f18a459fcdd0a4c2f5e6",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 804,
+        "end": 894,
+        "quote": "*限指定卡別：卓富無限卡、環球/亞洲無限卡、財富無限卡、昇恆昌無限卡、國泰航空世界卡、Mercedes-Benz無限卡/御璽卡、尊爵世界卡、台新商務卡、雙幣卡、新光三越無限/世界卡"
+      },
+      {
+        "id": "f7e963da7cc096035d0ef395",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 993,
+        "end": 1009,
+        "quote": "一泊一食、一泊二食季節專案享9折"
+      },
+      {
+        "id": "540909cdf640f4cb91246013",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 1010,
+        "end": 1037,
+        "quote": "💡 搭配Richart卡「好饗刷」，再享3.3%回饋!"
+      },
+      {
+        "id": "52786da008727ceefae3649b",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 1114,
+        "end": 1139,
+        "quote": "💡搭配Richart卡「好饗刷」，再享3.3%回饋"
+      },
+      {
+        "id": "f23c6693111f1d2fc53bfc82",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 1170,
+        "end": 1200,
+        "quote": "指定專案官網「最優惠房價」和「最優惠彈性價-含早餐」享85折"
+      },
+      {
+        "id": "68776335f2c5e28a8fa02c40",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 1356,
+        "end": 1452,
+        "quote": "💡指定卡別再享升等「豪華客房」：卓富無限卡、環球無限卡、財富無限卡、昇恆昌無限卡、國泰航空世界卡、Mercedes-Benz無限卡/御璽卡、尊爵世界卡、台新商務卡、雙幣卡、新光三越無限/世界卡"
+      },
+      {
+        "id": "4a054f08b313fe5d41539e62",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 1694,
+        "end": 1711,
+        "quote": "官網住房專案(含早餐)，獨享85折"
+      },
+      {
+        "id": "2318c10f067b2b5f24e77aa0",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 1723,
+        "end": 1752,
+        "quote": "2026年度「一泊三食住房專案」，享平日85折，假日95折"
+      },
+      {
+        "id": "18c0114e9736ed3341e29e29",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 2148,
+        "end": 2170,
+        "quote": "1. 一泊一食專案：平日享7折，假日享75折"
+      },
+      {
+        "id": "9a72ee1a4b029d50b1b85ca6",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 2172,
+        "end": 2206,
+        "quote": "2. 二泊二食專案：連續入住兩晚，平日第二晚享3折，假日第二晚享4折"
+      },
+      {
+        "id": "7b730809ebddcbff95bbecdf",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 2378,
+        "end": 2412,
+        "quote": "不分平假日當日房價享9折，專案訂房代碼：MKT322A（限電話訂房）"
+      },
+      {
+        "id": "d4976e2e5190f49fad50a815",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 2468,
+        "end": 2487,
+        "quote": "享週日至週五定價55折，另免一成服務費"
+      },
+      {
+        "id": "8283cce9954b9e2c92020b61",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 2540,
+        "end": 2565,
+        "quote": "享平日定價6折、週六及國定假日7折，另免一成服務費"
+      },
+      {
+        "id": "45f1a069d44443978cd74b1e",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 2618,
+        "end": 2638,
+        "quote": "享平日定價5折、假日6折，另免一成服務費"
+      },
+      {
+        "id": "9c7bc278528e380a0cc2dc00",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 3015,
+        "end": 3037,
+        "quote": "全房型 平日入住定價6折，平日入住定價8折，"
+      },
+      {
+        "id": "fbd20a93aedcc7bd805ce7ef",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 3134,
+        "end": 3157,
+        "quote": "全房型 平日入住定價7折 (另加10%服務費)"
+      },
+      {
+        "id": "2a89a8ce05e70315ab41ddde",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 3649,
+        "end": 3670,
+        "quote": "豪華露營一泊四食 週一至週四入住官網價9折"
+      },
+      {
+        "id": "30178ef7b9f805d686c92f64",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 4455,
+        "end": 4532,
+        "quote": "本活動限正、附卡持卡本人以台新信用卡支付全額款項始得享有，需透過飯店官網或致電飯店訂房，不適用於團體或旅行社訂房、訂房網訂購等非於飯店官網或現場結帳之交易"
+      },
+      {
+        "id": "f9e9dfbfac5f274305027fda",
+        "field": "offer_condition",
+        "document_hash": "9d5ec718ae4ad1dd988164296e2d68efa5899bce1a43d2041c6cd0f26143520e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250213092650583",
+        "start": 4571,
+        "end": 4634,
+        "quote": "入住 (Chcek in) 或預訂時請主動告知飯店人員欲使用台新銀行信用卡專案，如未提前告知以致無法使用優惠，恕不接受追溯優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "7188a599bf27d655da7f65c3"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "eb84ebee09501832c364f1ed"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cb7ccc8901ca0d591723b6e4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5004f18a459fcdd0a4c2f5e6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f7e963da7cc096035d0ef395"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "540909cdf640f4cb91246013"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "52786da008727ceefae3649b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f23c6693111f1d2fc53bfc82"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "68776335f2c5e28a8fa02c40"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4a054f08b313fe5d41539e62"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2318c10f067b2b5f24e77aa0"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "18c0114e9736ed3341e29e29"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9a72ee1a4b029d50b1b85ca6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7b730809ebddcbff95bbecdf"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d4976e2e5190f49fad50a815"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8283cce9954b9e2c92020b61"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "45f1a069d44443978cd74b1e"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9c7bc278528e380a0cc2dc00"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "fbd20a93aedcc7bd805ce7ef"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2a89a8ce05e70315ab41ddde"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "30178ef7b9f805d686c92f64"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f9e9dfbfac5f274305027fda"
+      }
     ]
   },
   "source_links": [

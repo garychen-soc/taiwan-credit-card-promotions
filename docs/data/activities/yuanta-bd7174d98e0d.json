@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-bd7174d98e0d",
   "bank_id": "yuanta",
   "title": "元大信用卡 × 全盈＋PAY滿168元享5%刷卡金回饋",
@@ -53,7 +53,22 @@
       "evidence_id": "236187d5d94d6440879f2578"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "元大信用卡 × 全盈＋PAY滿168元享5%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "d6ff49696fb4a8b934fbe4e4"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間內，持卡人使用全盈＋PAY綁定元大銀行信用卡，於全盈＋PAY合作通路(不含全家便利商店相關消費場域)支付一般消費，單筆消費金額達新臺幣168元含以上，即可享該筆消費金額5%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "fe71d9647c33f84415a857a0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -108,10 +123,195 @@
         "start": 181,
         "end": 217,
         "quote": "(每戶每月回饋上限新臺幣100元，每月活動回饋總額上限為新臺幣10萬元)"
+      },
+      {
+        "id": "d6ff49696fb4a8b934fbe4e4",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 0,
+        "end": 27,
+        "quote": "元大信用卡 × 全盈＋PAY滿168元享5%刷卡金回饋"
+      },
+      {
+        "id": "fe71d9647c33f84415a857a0",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 85,
+        "end": 180,
+        "quote": "活動期間內，持卡人使用全盈＋PAY綁定元大銀行信用卡，於全盈＋PAY合作通路(不含全家便利商店相關消費場域)支付一般消費，單筆消費金額達新臺幣168元含以上，即可享該筆消費金額5%刷卡金回饋"
+      },
+      {
+        "id": "b5568bd7df01e66fb385b3fd",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 181,
+        "end": 217,
+        "quote": "(每戶每月回饋上限新臺幣100元，每月活動回饋總額上限為新臺幣10萬元)"
+      },
+      {
+        "id": "5e9a327fa594ac8eb437f33c",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 219,
+        "end": 237,
+        "quote": "活動期間回饋總額上限為新臺幣30萬元"
+      },
+      {
+        "id": "9500ebb3dba914efdd3e0108",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 390,
+        "end": 483,
+        "quote": "2.持卡人應詳閱本活動注意事項，完成註冊全盈＋PAY會員帳戶並綁定元大銀行信用卡付款，且本活動限使用全盈＋PAY綁定元大銀行發行之信用卡付款之正卡持卡人參加，前揭信用卡不含Visa金融卡"
+      },
+      {
+        "id": "457d435c2442ee3b0af8f917",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 485,
+        "end": 571,
+        "quote": "3.本活動適用於全盈＋PAY合作通路，惟不適用全家便利商店相關消費場域(包括但不限於全家便利商店實體門市、全家行動購及隨買跨店取等交易)，實際合作通路依全盈＋PAY公告為準"
+      },
+      {
+        "id": "3b541a211b99d8e668004c67",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 636,
+        "end": 716,
+        "quote": "4.符合活動資格之交易，須為活動期間內完成、單筆實付金額達新臺幣168元以上之一般消費，且未發生付款失敗、取消訂單、取消交易、退貨、退款或其他退還交易款項之情形"
+      },
+      {
+        "id": "100ff5d01509f5b70bc71fa7",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 773,
+        "end": 834,
+        "quote": "符合回饋資格之刷卡金預計於2027年2月28日前，回饋至正卡持卡人之元大銀行信用卡帳戶，實際回饋時間依元大銀行作業時間為準"
+      },
+      {
+        "id": "c028e31510b297a8b8ab6823",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 1037,
+        "end": 1081,
+        "quote": "8.回饋刷卡金將自動折抵信用卡帳單之一般消費款項，未折抵完畢之刷卡金將於次期帳單繼續抵扣"
+      },
+      {
+        "id": "53af1e2e22b9e0ef95f9a501",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 1225,
+        "end": 1273,
+        "quote": "回饋時，持卡人之全盈＋PAY會員帳戶及所綁定之元大銀行信用卡均須維持正常註冊、開通及有效綁定狀態"
+      },
+      {
+        "id": "87265bb21c15012d3bc7b25d",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 1274,
+        "end": 1320,
+        "quote": "如有會員帳戶註銷、結清、強制停用、刪除、取消綁定、信用卡停用或其他異常情形，將不符合回饋資格"
+      },
+      {
+        "id": "59d0a71dedf5d249efbca7b3",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 1420,
+        "end": 1540,
+        "quote": "11.回饋時如經檢核不符合回饋資格，或持卡人有信用卡逾期繳款、強制停用、申請停用、停卡、取消交易、掛失不補發、到期不續卡、信用卡失效，或其他違反元大銀行信用卡約定條款或本活動辦法之情形，元大銀行得取消回饋資格或扣回已回饋之刷卡金，不另行通知"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d6ff49696fb4a8b934fbe4e4"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "fe71d9647c33f84415a857a0"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "b5568bd7df01e66fb385b3fd"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "5e9a327fa594ac8eb437f33c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9500ebb3dba914efdd3e0108"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "457d435c2442ee3b0af8f917"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3b541a211b99d8e668004c67"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "100ff5d01509f5b70bc71fa7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c028e31510b297a8b8ab6823"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "53af1e2e22b9e0ef95f9a501"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "87265bb21c15012d3bc7b25d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "59d0a71dedf5d249efbca7b3"
+      }
     ]
   },
   "source_links": [

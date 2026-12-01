@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-57de665d02e4",
   "bank_id": "taishin",
   "title": "【foodpanda舊戶享回歸優惠65折】",
@@ -81,10 +81,88 @@
         "start": 48,
         "end": 64,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "5f9d68d5be453159abd1b575",
+        "field": "offer_condition",
+        "document_hash": "e01f89c6e009802ed4c216a51e370cc6304cea64c41d94567a1f5b5a9224db26",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 0,
+        "end": 21,
+        "quote": "【foodpanda舊戶享回歸優惠65折】"
+      },
+      {
+        "id": "30b8e1d0dbe313d3cf67edd4",
+        "field": "offer_condition",
+        "document_hash": "e01f89c6e009802ed4c216a51e370cc6304cea64c41d94567a1f5b5a9224db26",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 48,
+        "end": 64,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "35588334745532a3beca1e36",
+        "field": "offer_condition",
+        "document_hash": "e01f89c6e009802ed4c216a51e370cc6304cea64c41d94567a1f5b5a9224db26",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 65,
+        "end": 128,
+        "quote": "適用對象：限foodpanda指定舊戶，長期未使用foodpanda平台消費之台新信用卡/簽帳金融卡持卡人，首次回歸消費時使用"
+      },
+      {
+        "id": "5911803ca91ca15f426865a6",
+        "field": "offer_condition",
+        "document_hash": "e01f89c6e009802ed4c216a51e370cc6304cea64c41d94567a1f5b5a9224db26",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 129,
+        "end": 163,
+        "quote": "foodpanda指定舊戶回歸首購，綁定台新信用卡/簽帳金融卡消費，"
+      },
+      {
+        "id": "522ac2c9f66d39d1d264d4c1",
+        "field": "offer_condition",
+        "document_hash": "e01f89c6e009802ed4c216a51e370cc6304cea64c41d94567a1f5b5a9224db26",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+        "start": 184,
+        "end": 219,
+        "quote": "即享美食外送消費滿149元，結帳輸碼即可享65折優惠(最高折100元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5f9d68d5be453159abd1b575"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "30b8e1d0dbe313d3cf67edd4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "35588334745532a3beca1e36"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5911803ca91ca15f426865a6"
+      },
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "522ac2c9f66d39d1d264d4c1"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-3f9eff0d3eaf",
   "bank_id": "taipei_fubon",
   "title": "J卡韓國專屬伴手禮",
@@ -66,10 +66,58 @@
         "start": 272,
         "end": 295,
         "quote": "※虛擬J卡不適用，活動詳情請參考注意事項說明。"
+      },
+      {
+        "id": "f73dac16d7e528abf9216088",
+        "field": "offer_condition",
+        "document_hash": "8c4d951e22d5f7937767a83e808b94a5ff417ce93d62a2386cf9769404ca223e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000005",
+        "start": 73,
+        "end": 86,
+        "quote": "韓國旅遊刷J卡，享專屬好禮"
+      },
+      {
+        "id": "784ea415423cb2db32525eee",
+        "field": "offer_condition",
+        "document_hash": "8c4d951e22d5f7937767a83e808b94a5ff417ce93d62a2386cf9769404ca223e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000005",
+        "start": 189,
+        "end": 270,
+        "quote": "於該次韓國行程中，須於兌換當日(含)前一週內累積消費滿50,000韓圜(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【韓國伴手禮兌換券】免費兌換伴手禮"
+      },
+      {
+        "id": "df75fe6352a84f15bcdcdd28",
+        "field": "offer_condition",
+        "document_hash": "8c4d951e22d5f7937767a83e808b94a5ff417ce93d62a2386cf9769404ca223e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000005",
+        "start": 831,
+        "end": 894,
+        "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次韓國行程中，須於兌換當日(含)前一週內累積消費滿50,000韓圜(正附卡合併計算)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f73dac16d7e528abf9216088"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "784ea415423cb2db32525eee"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "df75fe6352a84f15bcdcdd28"
+      }
     ]
   },
   "source_links": [],

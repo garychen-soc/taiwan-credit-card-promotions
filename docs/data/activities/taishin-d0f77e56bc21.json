@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-d0f77e56bc21",
   "bank_id": "taishin",
   "title": "KKday享現折最高16.6%，Richart卡再享3.3%｜行程商品 享最高12%",
@@ -64,10 +64,28 @@
         "start": 13,
         "end": 38,
         "quote": "活動期間：2026/7/1 –2026/11/30"
+      },
+      {
+        "id": "b0a25464eb7b133baca8f38e",
+        "field": "offer_condition",
+        "document_hash": "c0b0d63b58b5ff636d682b8df0ea683b516ca0014fdb8bc2a5e4a73374c05e97",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 39,
+        "end": 64,
+        "quote": "行程商品，滿1,000元，享12%折扣(=88折)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "b0a25464eb7b133baca8f38e"
+      }
     ]
   },
   "source_links": [

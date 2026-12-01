@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-49712ec9ab7d",
   "bank_id": "esun",
   "title": "7-ELEVEN刷玉山卡",
@@ -70,10 +70,45 @@
         "start": 2,
         "end": 37,
         "quote": "7-ELEVEN刷玉山卡 單筆滿999元現折100元!! - 玉山銀行"
+      },
+      {
+        "id": "cbea61e13dece39785a22c0c",
+        "field": "offer_condition",
+        "document_hash": "be6e5c03b6796c0320aae0c88ce954a866907f08cbe4264d84596e9110d9eec4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8075",
+        "start": 1256,
+        "end": 1341,
+        "quote": "活動期間於7-ELEVEN門市使用玉山信用卡感應消費全店指定商品，單筆結帳金額每滿999元 (含) 以上享現折結帳金額100元！單筆可累折，最高現折300元 (=3次)！"
+      },
+      {
+        "id": "261aa9a35d93d076ed98d978",
+        "field": "offer_condition",
+        "document_hash": "be6e5c03b6796c0320aae0c88ce954a866907f08cbe4264d84596e9110d9eec4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8075",
+        "start": 1616,
+        "end": 1714,
+        "quote": "以上刷卡金額以新臺幣計算，本活動需持玉山信用卡於統一超商股份有限公司 (下稱統一超商) 實體門市購買全店指定商品，指定商品單筆結帳金額999元全額支付時，立即折抵結帳金額100元 (正附卡各3次)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "cbea61e13dece39785a22c0c"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "261aa9a35d93d076ed98d978"
+      }
     ]
   },
   "source_links": [

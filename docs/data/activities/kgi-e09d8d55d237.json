@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-e09d8d55d237",
   "bank_id": "kgi",
   "title": "新機到手心機要有 指定電信通路最高1,000元刷卡金",
@@ -52,7 +52,15 @@
       "evidence_id": "75771981a606a2aafc1525cd"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "最高1,000元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "eb9a76c27bdb401e2ee886b5"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -78,11 +86,123 @@
         "start": 149,
         "end": 187,
         "quote": "單筆滿3萬元/4萬元/5萬元，回饋300元/500元/800元，擇優回饋乙次"
+      },
+      {
+        "id": "eb9a76c27bdb401e2ee886b5",
+        "field": "offer_condition",
+        "document_hash": "7de978ce50dca9d935934c9cbce2ef4f9b3626f5bf5ad37cd4e4ed6ab1889245",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+        "start": 31,
+        "end": 42,
+        "quote": "最高1,000元刷卡金"
+      },
+      {
+        "id": "eedb55580eb164f90dfeb556",
+        "field": "offer_condition",
+        "document_hash": "7de978ce50dca9d935934c9cbce2ef4f9b3626f5bf5ad37cd4e4ed6ab1889245",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+        "start": 93,
+        "end": 148,
+        "quote": "指定電信通路：中華電信/遠傳/台灣大哥大/傑昇通信/神腦國際/德誼數位/STUDIO A/Straight A"
+      },
+      {
+        "id": "65338cfd937025aeafd71940",
+        "field": "offer_condition",
+        "document_hash": "7de978ce50dca9d935934c9cbce2ef4f9b3626f5bf5ad37cd4e4ed6ab1889245",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+        "start": 149,
+        "end": 187,
+        "quote": "單筆滿3萬元/4萬元/5萬元，回饋300元/500元/800元，擇優回饋乙次"
+      },
+      {
+        "id": "f8a330e0f98c5007bf1cb332",
+        "field": "offer_condition",
+        "document_hash": "7de978ce50dca9d935934c9cbce2ef4f9b3626f5bf5ad37cd4e4ed6ab1889245",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+        "start": 212,
+        "end": 229,
+        "quote": "需登錄（每戶擇優門檻各限回饋乙次）"
+      },
+      {
+        "id": "08233221e256dae17fee7bc8",
+        "field": "offer_condition",
+        "document_hash": "7de978ce50dca9d935934c9cbce2ef4f9b3626f5bf5ad37cd4e4ed6ab1889245",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+        "start": 316,
+        "end": 447,
+        "quote": "正卡人須於活動期間內完成「活動登錄」始符合回饋資格，正附卡消費歸戶合併計算， 且刷卡交易日須於活動期間內並於116/1/15前請款，使用Apple Pay/Google Pay/LINE Pay等行動支付及第三方支付結帳交易不納入計算，分期付款以整筆刷卡金額計算"
+      },
+      {
+        "id": "404f96657b3cb9af45cdb9d5",
+        "field": "offer_condition",
+        "document_hash": "7de978ce50dca9d935934c9cbce2ef4f9b3626f5bf5ad37cd4e4ed6ab1889245",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+        "start": 449,
+        "end": 494,
+        "quote": "刷卡金預計於116年2月底前回饋至正卡持卡人信用卡帳戶，實際回饋時間依凱基銀行作業時間為準"
+      },
+      {
+        "id": "1030d8e3874b573c8c698eef",
+        "field": "offer_condition",
+        "document_hash": "7de978ce50dca9d935934c9cbce2ef4f9b3626f5bf5ad37cd4e4ed6ab1889245",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+        "start": 523,
+        "end": 614,
+        "quote": "若付款失敗、訂單取消、退貨，該筆交易將不列入計算，且回饋時須為有效流通卡且無逾期未繳款之情形，倘回饋時未持有凱基銀行任一有效流通卡或違反凱基銀行信用卡契約等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "title_source": {
+      "quote": "新機到手心機要有指定電信通路最高1,000元刷卡金",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+      "content_hash": "ce63624b1dbc208afdcd2d41696ab647765f24c7d9b3b71b484820e57d078212"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "eb9a76c27bdb401e2ee886b5"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "eedb55580eb164f90dfeb556"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "65338cfd937025aeafd71940"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f8a330e0f98c5007bf1cb332"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "08233221e256dae17fee7bc8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "404f96657b3cb9af45cdb9d5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1030d8e3874b573c8c698eef"
+      }
     ]
   },
   "source_links": [

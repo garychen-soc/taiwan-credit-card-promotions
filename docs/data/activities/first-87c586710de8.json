@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-87c586710de8",
   "bank_id": "first",
   "title": "台灣Pay信用卡",
@@ -36,7 +36,22 @@
       "evidence_id": "3c9348b4c3062ea064793f34"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "掃碼消費1.5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "2c0fbf9a88518b738c6c6666"
+      },
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "活動期間透過第一銀行APP(第e行動及iLEO APP)之台灣Pay或「台灣行動支付」APP使用本行信用卡以掃碼方式，支付一般消費交易成功者，每筆消費回饋刷卡金1.5%，每戶每月回饋上限100元",
+        "unit": "percent",
+        "evidence_id": "fd189d9cb62087334221b625"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -77,10 +92,44 @@
         "start": 47,
         "end": 144,
         "quote": "活動期間透過第一銀行APP(第e行動及iLEO APP)之台灣Pay或「台灣行動支付」APP使用本行信用卡以掃碼方式，支付一般消費交易成功者，每筆消費回饋刷卡金1.5%，每戶每月回饋上限100元"
+      },
+      {
+        "id": "2c0fbf9a88518b738c6c6666",
+        "field": "offer_condition",
+        "document_hash": "0f0268cb420ae0a125e636e0cd48a8f3ca547db3ce0537f5960737865712331b",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692375824",
+        "start": 34,
+        "end": 46,
+        "quote": "掃碼消費1.5%現金回饋"
+      },
+      {
+        "id": "fd189d9cb62087334221b625",
+        "field": "offer_condition",
+        "document_hash": "0f0268cb420ae0a125e636e0cd48a8f3ca547db3ce0537f5960737865712331b",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692375824",
+        "start": 47,
+        "end": 144,
+        "quote": "活動期間透過第一銀行APP(第e行動及iLEO APP)之台灣Pay或「台灣行動支付」APP使用本行信用卡以掃碼方式，支付一般消費交易成功者，每筆消費回饋刷卡金1.5%，每戶每月回饋上限100元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2c0fbf9a88518b738c6c6666"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "fd189d9cb62087334221b625"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-d78adc9a1a83",
   "bank_id": "esun",
   "title": "柳營尖山埤渡假村",
@@ -104,10 +104,42 @@
         "start": 1515,
         "end": 1546,
         "quote": "平日定義為為週日~週五；週六為假日 (本優惠連續假日不適用)。"
+      },
+      {
+        "id": "556e63fcd3aa5fb56ddf584f",
+        "field": "offer_condition",
+        "document_hash": "8fd21715d7bcf021c3dc533e459641fbf937d30232d340d2723a2ce7099faaac",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3093",
+        "start": 1249,
+        "end": 1293,
+        "quote": "玉山信用卡或簽帳金融卡電話訂房，住宿享平日定價6折、假日定價8折優惠 (連續假日不適用)"
+      },
+      {
+        "id": "d987b7a8f50d57e1ece4aaa7",
+        "field": "offer_condition",
+        "document_hash": "8fd21715d7bcf021c3dc533e459641fbf937d30232d340d2723a2ce7099faaac",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3093",
+        "start": 1605,
+        "end": 1710,
+        "quote": "本優惠限刷玉山銀行信用卡或簽帳金融卡結帳始享優惠，恕不得與其他優惠合併使用；透過街口支付、LINE Pay、Apple Pay、Google Pay、Samsung Pay或其他第三方支付結帳者恕無法參加本活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "556e63fcd3aa5fb56ddf584f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d987b7a8f50d57e1ece4aaa7"
+      }
     ]
   },
   "source_links": [

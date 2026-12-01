@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-81441c23db42",
   "bank_id": "taishin",
   "title": "阿聯酋航空，現折2,500元， Richart卡再享3.3%",
@@ -47,7 +47,22 @@
       "evidence_id": "e9441331846f347c6dae962e"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "💳台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "25c0c8f04f0613089cfc92a4"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【台新Richart卡玩旅刷，再享最高3.3%回饋】",
+        "unit": "percent",
+        "evidence_id": "f94d41990a491bed85366d69"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -135,10 +150,103 @@
         "start": 1497,
         "end": 1569,
         "quote": "本優惠折扣僅限機票價格，不適用於稅金、額外附加費、改票手續費、退票手續費或其他費用。購票同時受客位元(機票位)供應情況限制，以先到先得形式出售。"
+      },
+      {
+        "id": "25c0c8f04f0613089cfc92a4",
+        "field": "offer_condition",
+        "document_hash": "ebdeb3b5fbe52c131d7dd6477ec05625a7ce2aa5cfb72367467163f49942c3b4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260608170936781",
+        "start": 303,
+        "end": 333,
+        "quote": "💳台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋"
+      },
+      {
+        "id": "eb5c757c3fa61daafc221dda",
+        "field": "offer_condition",
+        "document_hash": "ebdeb3b5fbe52c131d7dd6477ec05625a7ce2aa5cfb72367467163f49942c3b4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260608170936781",
+        "start": 424,
+        "end": 445,
+        "quote": "適用卡別：台新銀行信用卡/簽帳金融卡持卡人"
+      },
+      {
+        "id": "f94d41990a491bed85366d69",
+        "field": "offer_condition",
+        "document_hash": "ebdeb3b5fbe52c131d7dd6477ec05625a7ce2aa5cfb72367467163f49942c3b4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260608170936781",
+        "start": 755,
+        "end": 781,
+        "quote": "【台新Richart卡玩旅刷，再享最高3.3%回饋】"
+      },
+      {
+        "id": "2a48cf5c953866ee75105cca",
+        "field": "offer_condition",
+        "document_hash": "ebdeb3b5fbe52c131d7dd6477ec05625a7ce2aa5cfb72367467163f49942c3b4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260608170936781",
+        "start": 809,
+        "end": 859,
+        "quote": "阿聯酋航空購票刷台新Richart卡，切換「玩旅刷」，再享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "49cccd58e792d07410aa27c3",
+        "field": "offer_condition",
+        "document_hash": "ebdeb3b5fbe52c131d7dd6477ec05625a7ce2aa5cfb72367467163f49942c3b4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260608170936781",
+        "start": 967,
+        "end": 1001,
+        "quote": "本優惠專案僅限台新卡友(含信用卡及簽帳金融卡)方可享有本優惠活動資格"
+      },
+      {
+        "id": "b82ee55ab649ef4918617135",
+        "field": "offer_condition",
+        "document_hash": "ebdeb3b5fbe52c131d7dd6477ec05625a7ce2aa5cfb72367467163f49942c3b4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260608170936781",
+        "start": 1058,
+        "end": 1178,
+        "quote": "本優惠僅限台新銀行信用卡及簽帳金融卡，且僅適用於emirates.tw官網專屬網頁預訂機票，且預訂時必須使用優惠代碼TWTSB26，搜尋由臺北出發歐洲航班來/回機票，選票價顯示「折扣優惠」字樣的優惠票價(不會額外於結帳頁顯示)，方可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "25c0c8f04f0613089cfc92a4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "eb5c757c3fa61daafc221dda"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f94d41990a491bed85366d69"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2a48cf5c953866ee75105cca"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "49cccd58e792d07410aa27c3"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "b82ee55ab649ef4918617135"
+      }
     ]
   },
   "source_links": [

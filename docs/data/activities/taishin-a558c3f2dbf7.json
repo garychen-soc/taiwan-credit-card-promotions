@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-a558c3f2dbf7",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "味全龍主場賽事：購票折50元，刷Richart卡再享最高2%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260409202553914",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-a558c3f2dbf7",
     "campaign_id": "taishin-8257975ac4b0",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "味全龍主場賽事：購票折50元，刷Richart卡再享最高2%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260409202553914",
@@ -64,10 +64,48 @@
         "start": 5,
         "end": 31,
         "quote": "活動期間\n2026-06-19~2026-12-31"
+      },
+      {
+        "id": "50682c01d70368e01ea25e8b",
+        "field": "offer_condition",
+        "document_hash": "35e71ec4bbc5ef6208c04179c60963da877c604088179a278dfead98eaeef2be",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260409202553914",
+        "start": 87,
+        "end": 213,
+        "quote": "【線上購票】透過《味全龍官方售票網》，刷台新信用卡或簽帳金融卡（包含Richart簽帳金融卡），選擇「台新銀行卡友優惠方案」，購買味全龍天母球場及大巨蛋主場例行賽門票，享每張折50元優惠；恕不可與味全龍會員折扣及其他優惠活動(如大巨蛋套票優惠)疊加使用"
+      },
+      {
+        "id": "e388e03f9eeeb663fea7a711",
+        "field": "offer_condition",
+        "document_hash": "35e71ec4bbc5ef6208c04179c60963da877c604088179a278dfead98eaeef2be",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260409202553914",
+        "start": 219,
+        "end": 309,
+        "quote": "【商店購物】於味全龍主場實體商店消費，刷台新信用卡或簽帳金融卡（包含Richart簽帳金融卡），享95折優惠；恕不可與味全龍會員折扣及其他優惠活動疊加使用(請於結帳前確認適用優惠)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "味全龍主場賽事：購票折50元，刷Richart卡再享最高2%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260409202553914",
+      "content_hash": "6687a0e292855a5e5a4180d8cade3f64c60c2822532b2e3f502c50960ac9803f"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "50682c01d70368e01ea25e8b"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "e388e03f9eeeb663fea7a711"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-5339e0fcb50d",
   "bank_id": "esun",
   "title": "snow peak給品味露營者的夢想之選",
@@ -92,9 +92,71 @@
         "start": 5,
         "end": 23,
         "quote": "2026/4/1~2027/3/31"
+      },
+      {
+        "id": "ae11af91cf164ba41a0f2c53",
+        "field": "offer_condition",
+        "document_hash": "b06d54c5f0cc29926f4c7b0767c8597fcd35ff3d0fb363a43c95152a00603010",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8070",
+        "start": 24,
+        "end": 59,
+        "quote": "玉山卡於日本snow peak指定門市，出示專屬優惠券最高可享7%優惠"
+      },
+      {
+        "id": "93c4238196362aac7d9e5438",
+        "field": "offer_condition",
+        "document_hash": "b06d54c5f0cc29926f4c7b0767c8597fcd35ff3d0fb363a43c95152a00603010",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8070",
+        "start": 60,
+        "end": 106,
+        "quote": "消費滿10,000日圓以上~未滿30,000日圓 (不含稅)，最高享免稅10%＋精美禮品1份"
+      },
+      {
+        "id": "fccb977d04785a38097d7fba",
+        "field": "offer_condition",
+        "document_hash": "b06d54c5f0cc29926f4c7b0767c8597fcd35ff3d0fb363a43c95152a00603010",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8070",
+        "start": 108,
+        "end": 152,
+        "quote": "消費滿30,000日圓以上~未滿50,000日圓 (不含稅)，最高享免稅10%＋折扣5%"
+      },
+      {
+        "id": "d6e62a4c14729a1ce9afcf93",
+        "field": "offer_condition",
+        "document_hash": "b06d54c5f0cc29926f4c7b0767c8597fcd35ff3d0fb363a43c95152a00603010",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8070",
+        "start": 153,
+        "end": 186,
+        "quote": "消費滿50,000日圓以上 (不含稅)，最高享免稅10%＋折扣7%"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ae11af91cf164ba41a0f2c53"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "93c4238196362aac7d9e5438"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "fccb977d04785a38097d7fba"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d6e62a4c14729a1ce9afcf93"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-c3d62a504109",
   "bank_id": "megabank",
   "title": "指定信用卡自動分期設定",
@@ -44,7 +44,36 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "網購最高4%回饋",
+        "unit": "percent",
+        "evidence_id": "551ec9fca9bbe6aacf4939c4"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "旅遊網購最高5%回饋",
+        "unit": "percent",
+        "evidence_id": "8826c7d631fd3a3e841e3ed1"
+      },
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "國外消費最高4%、國內最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "c76c8640cf1c7f609ea79e80"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "國外消費最高4%、國內最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "c76c8640cf1c7f609ea79e80"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -109,10 +138,177 @@
         "start": 797,
         "end": 832,
         "quote": "3.分期交易限信用卡額度內之交易，臨時額度或超出永久額度交易均不適用。"
+      },
+      {
+        "id": "ece8c6bc55c5bf4620e52010",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 29,
+        "end": 114,
+        "quote": "★ 活動對象：e秒刷卡、e秒萬事通金融信用卡、e秒Happy卡、e秒Happy悠遊金融信用卡、Mega One卡、原生活工場聯名卡、原聖德科斯聯名卡及換發之經典鈦金卡卡友"
+      },
+      {
+        "id": "a0a69d80f5e708fdbc7d4ec8",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 189,
+        "end": 206,
+        "quote": ">>e秒刷卡、e秒萬事通金融信用卡"
+      },
+      {
+        "id": "fc268dc9482024e084a631ba",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 282,
+        "end": 350,
+        "quote": "1.請於登錄時，以要登錄分期開啟或關閉的卡片卡號末8碼+身分證字號完成登錄作業，非列示於活動對象卡別之卡片不適用本活動，正附卡需分別登錄"
+      },
+      {
+        "id": "0973f3178a22265b7694cf6a",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 797,
+        "end": 831,
+        "quote": "3.分期交易限信用卡額度內之交易，臨時額度或超出永久額度交易均不適用"
+      },
+      {
+        "id": "f7d16eb85b26160ec918a855",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 858,
+        "end": 911,
+        "quote": "5.本活動指定信用卡滿額自動分期服務之詳情與限制(如：「每期應攤還金額」等)，請詳各指定信用卡產品介紹網頁"
+      },
+      {
+        "id": "551ec9fca9bbe6aacf4939c4",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1006,
+        "end": 1014,
+        "quote": "網購最高4%回饋"
+      },
+      {
+        "id": "07086d39b67983b2d177b02e",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1052,
+        "end": 1064,
+        "quote": "e秒刷悠遊/一卡通聯名卡"
+      },
+      {
+        "id": "8826c7d631fd3a3e841e3ed1",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1179,
+        "end": 1189,
+        "quote": "旅遊網購最高5%回饋"
+      },
+      {
+        "id": "c76c8640cf1c7f609ea79e80",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1361,
+        "end": 1378,
+        "quote": "國外消費最高4%、國內最高2%回饋"
+      },
+      {
+        "id": "9086433124d93bbfd3acb442",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1700,
+        "end": 1714,
+        "quote": "KKday·不限金額現折4%"
+      },
+      {
+        "id": "b5062e6f819d078a321caae9",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1734,
+        "end": 1754,
+        "quote": "Trip.com·機票/訂房最高現折7%"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ece8c6bc55c5bf4620e52010"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a0a69d80f5e708fdbc7d4ec8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fc268dc9482024e084a631ba"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0973f3178a22265b7694cf6a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f7d16eb85b26160ec918a855"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "551ec9fca9bbe6aacf4939c4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "07086d39b67983b2d177b02e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8826c7d631fd3a3e841e3ed1"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c76c8640cf1c7f609ea79e80"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9086433124d93bbfd3acb442"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b5062e6f819d078a321caae9"
+      }
     ]
   },
   "source_links": [

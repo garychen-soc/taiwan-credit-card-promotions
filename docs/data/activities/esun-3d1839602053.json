@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-3d1839602053",
   "bank_id": "esun",
   "title": "12月網路商店/APP專屬優惠代碼",
@@ -74,10 +74,29 @@
         "start": 46,
         "end": 108,
         "quote": "於屈臣氏官方網路商店及官方APP刷玉山信用卡折扣後單筆滿880元並輸入優惠代碼「PVSV」，現折88元 (限量1,000份)"
+      },
+      {
+        "id": "410bdc7e8c54ad7d24337018",
+        "field": "offer_condition",
+        "document_hash": "1c663a2588fb168b399e063fdf29085efe46d97841ea047722b2fcb1c2baf00a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4010",
+        "start": 46,
+        "end": 108,
+        "quote": "於屈臣氏官方網路商店及官方APP刷玉山信用卡折扣後單筆滿880元並輸入優惠代碼「PVSV」，現折88元 (限量1,000份)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "410bdc7e8c54ad7d24337018"
+      }
     ]
   },
   "source_links": [

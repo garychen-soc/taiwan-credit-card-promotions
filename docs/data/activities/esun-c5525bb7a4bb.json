@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-c5525bb7a4bb",
   "bank_id": "esun",
   "title": "JR東日本大飯店 台北",
@@ -146,10 +146,58 @@
         "start": 2511,
         "end": 2583,
         "quote": "以上優惠本優惠不適用JR飯店集團會員或I Prefer會員計劃獎勵活動積分和會員禮遇等服務，亦不適用飯店其他節慶促銷活動，且不得與其他優惠併用。"
+      },
+      {
+        "id": "9937058fcde700d3726368a7",
+        "field": "offer_condition",
+        "document_hash": "19614848f5a15fe778b36d10cd2ee97f822f93affbbe6ce5ce534d1156cec0c1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3287",
+        "start": 1253,
+        "end": 1275,
+        "quote": "刷玉山信用卡或簽帳金融卡於指定餐廳享9折優惠"
+      },
+      {
+        "id": "83a1452c5273651f7be314b9",
+        "field": "offer_condition",
+        "document_hash": "19614848f5a15fe778b36d10cd2ee97f822f93affbbe6ce5ce534d1156cec0c1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3287",
+        "start": 1358,
+        "end": 1396,
+        "quote": "週日至週四刷玉山信用卡或簽帳金融卡訂房「浮動優惠房價」住房專案入住享免費升等"
+      },
+      {
+        "id": "38fa76ba3f9c38ab86b527be",
+        "field": "offer_condition",
+        "document_hash": "19614848f5a15fe778b36d10cd2ee97f822f93affbbe6ce5ce534d1156cec0c1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3287",
+        "start": 2103,
+        "end": 2160,
+        "quote": "優惠均須事前預約並主動告知使用玉山信用卡優惠，且於消費時刷卡支付全額費用，優惠始能享有，未經預約恕不適用本活動優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "9937058fcde700d3726368a7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "83a1452c5273651f7be314b9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "38fa76ba3f9c38ab86b527be"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-28ce0b0c6f5a",
   "bank_id": "esun",
   "title": "玉山U Bear信用卡最高享3%現金回饋",
@@ -47,7 +47,64 @@
       "evidence_id": "ab19b5d150ae36db4ef9c9a1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "【玉山U Bear信用卡最高享3%現金回饋】",
+        "unit": "percent",
+        "evidence_id": "9031dab498f5c989128ad735"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "玉山U Bear信用卡綁定中油Pay於台灣中油加油站加油消費，最高享3%現金回饋！",
+        "unit": "percent",
+        "evidence_id": "eac1e9b622f1580012e637c3"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "※ 本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) +網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "f9831853871eac45431beeec"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※ 本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) +網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "f9831853871eac45431beeec"
+      },
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "※ 本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) +網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "f9831853871eac45431beeec"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "※ 本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) +網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "f9831853871eac45431beeec"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※ 本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) +網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "f9831853871eac45431beeec"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "※ 本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) +網路消費加碼2% (加碼2%需綁定帳單e化)",
+        "unit": "percent",
+        "evidence_id": "f9831853871eac45431beeec"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -64,10 +121,57 @@
         "start": 23,
         "end": 46,
         "quote": "活動期間：2026/9/1~2027/2/28"
+      },
+      {
+        "id": "9031dab498f5c989128ad735",
+        "field": "offer_condition",
+        "document_hash": "2027a257b47dce29a7da669627ecbdabccf5d379b3422e7d49bc2e20730a16a5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7032",
+        "start": 0,
+        "end": 22,
+        "quote": "【玉山U Bear信用卡最高享3%現金回饋】"
+      },
+      {
+        "id": "eac1e9b622f1580012e637c3",
+        "field": "offer_condition",
+        "document_hash": "2027a257b47dce29a7da669627ecbdabccf5d379b3422e7d49bc2e20730a16a5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7032",
+        "start": 47,
+        "end": 88,
+        "quote": "玉山U Bear信用卡綁定中油Pay於台灣中油加油站加油消費，最高享3%現金回饋！"
+      },
+      {
+        "id": "f9831853871eac45431beeec",
+        "field": "offer_condition",
+        "document_hash": "2027a257b47dce29a7da669627ecbdabccf5d379b3422e7d49bc2e20730a16a5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7032",
+        "start": 89,
+        "end": 181,
+        "quote": "※ 本活動3%計算方式包含基本回饋1% (綁定帳單e化或申請玉山銀行臺幣帳戶自動扣繳卡費享0.5%現金回饋，申辦上述兩者享1%現金回饋) +網路消費加碼2% (加碼2%需綁定帳單e化)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9031dab498f5c989128ad735"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "eac1e9b622f1580012e637c3"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f9831853871eac45431beeec"
+      }
     ]
   },
   "source_links": [

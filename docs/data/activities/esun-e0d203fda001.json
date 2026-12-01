@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-e0d203fda001",
   "bank_id": "esun",
   "title": "Honda 回廠保修享回饋",
@@ -50,7 +50,15 @@
       "evidence_id": "c344823bc7e30200b184273c"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "※每歸戶限擇優回饋1次，回饋上限玉山e point 600點，限登錄成功始符合回饋資格",
+        "unit": "points",
+        "evidence_id": "1f514e996ec5b252f4784e9b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -105,10 +113,88 @@
         "start": 135,
         "end": 168,
         "quote": "單筆分期滿7,000元以上，登錄贈「玉山e point 100點」"
+      },
+      {
+        "id": "6c106a572b048f24f31e0133",
+        "field": "offer_condition",
+        "document_hash": "c87395db53b587f1227fc350f049b926bc8bd74693b1fe3b751ecca071bb6737",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7008",
+        "start": 135,
+        "end": 168,
+        "quote": "單筆分期滿7,000元以上，登錄贈「玉山e point 100點」"
+      },
+      {
+        "id": "800ae1cd0e3a0fdb6c897704",
+        "field": "offer_condition",
+        "document_hash": "c87395db53b587f1227fc350f049b926bc8bd74693b1fe3b751ecca071bb6737",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7008",
+        "start": 170,
+        "end": 204,
+        "quote": "單筆分期滿15,000元以上，登錄贈「玉山e point 300點」"
+      },
+      {
+        "id": "953e79da755b73b349fe22a3",
+        "field": "offer_condition",
+        "document_hash": "c87395db53b587f1227fc350f049b926bc8bd74693b1fe3b751ecca071bb6737",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7008",
+        "start": 206,
+        "end": 240,
+        "quote": "單筆分期滿25,000元以上，登錄贈「玉山e point 600點」"
+      },
+      {
+        "id": "1f514e996ec5b252f4784e9b",
+        "field": "offer_condition",
+        "document_hash": "c87395db53b587f1227fc350f049b926bc8bd74693b1fe3b751ecca071bb6737",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7008",
+        "start": 242,
+        "end": 285,
+        "quote": "※每歸戶限擇優回饋1次，回饋上限玉山e point 600點，限登錄成功始符合回饋資格"
+      },
+      {
+        "id": "c8161993502f2cfbde75bee2",
+        "field": "offer_condition",
+        "document_hash": "c87395db53b587f1227fc350f049b926bc8bd74693b1fe3b751ecca071bb6737",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7008",
+        "start": 287,
+        "end": 389,
+        "quote": "※登錄辦法：統一開放正卡人於活動次月5日早上10:00:00~次月20日23:59:59 於玉山銀行官網或玉山Wallet完成登錄，當月活動須於次月完成登錄始符合回饋資格，每月限登錄1,500名，額滿為止"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "6c106a572b048f24f31e0133"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "800ae1cd0e3a0fdb6c897704"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "953e79da755b73b349fe22a3"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "1f514e996ec5b252f4784e9b"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c8161993502f2cfbde75bee2"
+      }
     ]
   },
   "source_links": [

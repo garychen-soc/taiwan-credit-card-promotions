@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-d2b867b9bd0a",
   "bank_id": "first",
   "title": "橡木桶刷台灣Pay",
@@ -64,10 +64,73 @@
         "start": 169,
         "end": 258,
         "quote": "每金融卡/帳戶/信用卡回饋上限為900元，本活動非即時回饋，消費金額不得拆付，本活動回饋總金額上限55萬元，如達本活動回饋總金額上限，即停止回饋，並公告於土地銀行官網，不另行通知"
+      },
+      {
+        "id": "1ef47ab843df5d7d3ecc95aa",
+        "field": "offer_condition",
+        "document_hash": "9a5825db3ea5b2e0824398d7daeabfd963cb52bf166b3f0bfcfd37122c98152e",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714536798",
+        "start": 36,
+        "end": 50,
+        "quote": "滿1,500元送300元回饋"
+      },
+      {
+        "id": "f78dee21ea037d0aacfb525b",
+        "field": "offer_condition",
+        "document_hash": "9a5825db3ea5b2e0824398d7daeabfd963cb52bf166b3f0bfcfd37122c98152e",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714536798",
+        "start": 78,
+        "end": 168,
+        "quote": "活動內容：用戶於活動期間至活動地點消費，出示「台灣Pay」付款條碼進行支付，單筆交易結帳金額每滿新臺幣(以下同)1,500元以上(含)送300元，滿3,000元送600元，以此類推"
+      },
+      {
+        "id": "1498668db8aed7816da6f557",
+        "field": "offer_condition",
+        "document_hash": "9a5825db3ea5b2e0824398d7daeabfd963cb52bf166b3f0bfcfd37122c98152e",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714536798",
+        "start": 169,
+        "end": 258,
+        "quote": "每金融卡/帳戶/信用卡回饋上限為900元，本活動非即時回饋，消費金額不得拆付，本活動回饋總金額上限55萬元，如達本活動回饋總金額上限，即停止回饋，並公告於土地銀行官網，不另行通知"
+      },
+      {
+        "id": "14050509026bbbc2d46cd3b5",
+        "field": "offer_condition",
+        "document_hash": "9a5825db3ea5b2e0824398d7daeabfd963cb52bf166b3f0bfcfd37122c98152e",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714536798",
+        "start": 551,
+        "end": 681,
+        "quote": "回饋金撥入用戶之帳戶/信用卡或使用之金融卡，倘有停卡（含信用卡強制停用、申請停用、掛失不補發）、無效卡、延滯繳款、到期不續卡、取消交易、帳戶發生失效(如結清銷戶、暫停或凍結)、警示戶、違反與參與金融機構間契約或其他因素致無法撥入等情事者，視同用戶放棄其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "1ef47ab843df5d7d3ecc95aa"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f78dee21ea037d0aacfb525b"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "1498668db8aed7816da6f557"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "14050509026bbbc2d46cd3b5"
+      }
     ]
   },
   "source_links": [],

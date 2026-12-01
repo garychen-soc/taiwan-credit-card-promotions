@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-6495e7899092",
   "bank_id": "taishin",
   "title": "滿額贈「半尾龍蝦卷」",
@@ -132,10 +132,42 @@
         "start": 726,
         "end": 777,
         "quote": "本活動可累贈：每桌消費滿5,000元贈「加拿大龍蝦(半尾)券」乙張，滿10,000元贈券兩張，以此類推"
+      },
+      {
+        "id": "dd9f9b40732f6c9cc70f1cd8",
+        "field": "offer_condition",
+        "document_hash": "fe49bcd8f14fdcc1d57e838d89c4eeac7a27c09956eb6350bfceb70e91cfb81b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261001151000849",
+        "start": 36,
+        "end": 52,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "bd265c2ede4f9c2b4009d4b6",
+        "field": "offer_condition",
+        "document_hash": "fe49bcd8f14fdcc1d57e838d89c4eeac7a27c09956eb6350bfceb70e91cfb81b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261001151000849",
+        "start": 53,
+        "end": 108,
+        "quote": "於全臺【雅室牛排】刷台新卡用餐，單筆消費滿5,000元，每桌贈「加拿大活龍蝦(半尾)券」乙張(價值980元)！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dd9f9b40732f6c9cc70f1cd8"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "bd265c2ede4f9c2b4009d4b6"
+      }
     ]
   },
   "source_links": [

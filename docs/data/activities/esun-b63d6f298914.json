@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-b63d6f298914",
   "bank_id": "esun",
   "title": "玉山悠遊聯名卡通勤、購物最優惠｜玉山Unicard新卡友自動加值最高回饋500元悠遊付現金回饋券",
@@ -108,9 +108,71 @@
         "start": 1418,
         "end": 1450,
         "quote": "悠遊付全通路現金回饋券得於悠遊付不限通路使用 (不適用於繳費)。"
+      },
+      {
+        "id": "12b64f7c0222786e9935b831",
+        "field": "offer_condition",
+        "document_hash": "6221a74e76f0514d3a7d4d98f0d4ae6c4b95651a4c9c266dc5cd546b9137f667",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8010",
+        "start": 670,
+        "end": 743,
+        "quote": "限使用玉山Unicard之悠遊卡功能動用自動加值 (不限通路) 始享優惠，每正卡歸戶最高回饋500元悠遊付現金回饋券 (含5張100元現金回饋券)"
+      },
+      {
+        "id": "750f2af6645a5df6ad12207d",
+        "field": "offer_condition",
+        "document_hash": "6221a74e76f0514d3a7d4d98f0d4ae6c4b95651a4c9c266dc5cd546b9137f667",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8010",
+        "start": 895,
+        "end": 1013,
+        "quote": "回饋時須持有有效之指定玉山悠遊聯名卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消其回饋資格或保留追回回饋之權利"
+      },
+      {
+        "id": "ef489bb9676438a911151397",
+        "field": "offer_condition",
+        "document_hash": "6221a74e76f0514d3a7d4d98f0d4ae6c4b95651a4c9c266dc5cd546b9137f667",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8010",
+        "start": 1418,
+        "end": 1449,
+        "quote": "悠遊付全通路現金回饋券得於悠遊付不限通路使用 (不適用於繳費)"
+      },
+      {
+        "id": "45aeab8e8adbdc709fc8f7b1",
+        "field": "offer_condition",
+        "document_hash": "6221a74e76f0514d3a7d4d98f0d4ae6c4b95651a4c9c266dc5cd546b9137f667",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8010",
+        "start": 1451,
+        "end": 1524,
+        "quote": "請於支付時選擇使用本票券，且「單筆實際消費以悠遊付支付滿100元以上」始符合回饋資格；單次限使用一張，單筆金額之計算不包含各類行銷折抵、退貨之退款"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "12b64f7c0222786e9935b831"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "750f2af6645a5df6ad12207d"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ef489bb9676438a911151397"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "45aeab8e8adbdc709fc8f7b1"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

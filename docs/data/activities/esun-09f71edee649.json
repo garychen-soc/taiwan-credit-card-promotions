@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-09f71edee649",
   "bank_id": "esun",
   "title": "悠遊付逢1生活繳費 筆筆最高2%悠遊付回饋金",
@@ -56,10 +56,58 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "4736c1a7da11124a09a67118",
+        "field": "offer_condition",
+        "document_hash": "21558f8104c05022b4bbca56a6aaa4ea1fe909da9a7d9bc834f3f2196f046c74",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 115,
+        "end": 170,
+        "quote": "活動期間之生活繳費日，使用玉山信用卡 (不限卡別) 綁定悠遊付並繳納生活繳費項目，筆筆享最高2%悠遊付回饋金！"
+      },
+      {
+        "id": "d29500687ed08dc52e367465",
+        "field": "offer_condition",
+        "document_hash": "21558f8104c05022b4bbca56a6aaa4ea1fe909da9a7d9bc834f3f2196f046c74",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 171,
+        "end": 213,
+        "quote": "※ 活動期間之生活繳費日，每日每一悠遊付帳戶回饋上限50元，每日總回饋金額上限7萬元"
+      },
+      {
+        "id": "664745d0262784803f9b4088",
+        "field": "offer_condition",
+        "document_hash": "21558f8104c05022b4bbca56a6aaa4ea1fe909da9a7d9bc834f3f2196f046c74",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 215,
+        "end": 272,
+        "quote": "※ 悠遊付綁定本人持有的信用卡或銀行帳戶，當月付款＋轉帳 (出) 會有30萬的上限，繳稅費金額亦合計於此金額上限內"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4736c1a7da11124a09a67118"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "d29500687ed08dc52e367465"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "664745d0262784803f9b4088"
+      }
     ]
   },
   "source_links": [

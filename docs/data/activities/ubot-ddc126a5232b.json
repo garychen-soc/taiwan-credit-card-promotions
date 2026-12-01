@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-ddc126a5232b",
   "bank_id": "ubot",
   "title": "活動期間：115/1/1-115/12/31",
@@ -42,18 +42,26 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "3e84320f92d33ed5067843d9"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 500,
+        "conditions": "新戶核卡三個月內，保費單筆滿15,000元(含)以上，且申辦電子化帳單，即贈500元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "1f720f3c416e719de4a3d50c"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -68,6 +76,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "3e84320f92d33ed5067843d9",
+        "field": "spend_period",
+        "document_hash": "87f29d54089411539356cb94981a23cff1b6bba4a6f3974ec202b6281c680962",
+        "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+        "start": 5,
+        "end": 22,
+        "quote": "115/1/1-115/12/31"
+      },
       {
         "id": "4130fa923aa88efc3e26eb9a",
         "field": "eligibility",
@@ -94,11 +111,29 @@
         "start": 36,
         "end": 81,
         "quote": "新戶核卡三個月內，保費單筆滿15,000元(含)以上，且申辦電子化帳單，即贈500元刷卡金"
+      },
+      {
+        "id": "1f720f3c416e719de4a3d50c",
+        "field": "offer_condition",
+        "document_hash": "87f29d54089411539356cb94981a23cff1b6bba4a6f3974ec202b6281c680962",
+        "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+        "start": 36,
+        "end": 81,
+        "quote": "新戶核卡三個月內，保費單筆滿15,000元(含)以上，且申辦電子化帳單，即贈500元刷卡金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "1f720f3c416e719de4a3d50c"
+      }
     ]
   },
   "source_links": [

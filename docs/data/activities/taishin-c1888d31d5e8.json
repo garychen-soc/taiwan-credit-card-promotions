@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c1888d31d5e8",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "KKday享現折最高16.6%，Richart卡再享3.3%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-c1888d31d5e8",
     "campaign_id": "taishin-bf73de54a24a",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "KKday享現折最高16.6%，Richart卡再享3.3%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
@@ -47,7 +47,22 @@
       "evidence_id": "4038e00bd433d84ec130fe26"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "⚡️ KKday享現折最高16.6%，台新Richart卡再享最高3.3%回饋！⚡️",
+        "unit": "percent",
+        "evidence_id": "d9016e0505ffdf58637b1e71"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "2.台新Richart卡「玩旅刷」，KKday再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "88c8dc975ad4f8115dde1dd1"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -64,10 +79,78 @@
         "start": 5,
         "end": 31,
         "quote": "活動期間\n2026-07-01~2026-12-31"
+      },
+      {
+        "id": "d9016e0505ffdf58637b1e71",
+        "field": "offer_condition",
+        "document_hash": "346153c192b24cc93bf583978b2431bfa2299ad3ab1665b79635556369fd6b5d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 37,
+        "end": 79,
+        "quote": "⚡️ KKday享現折最高16.6%，台新Richart卡再享最高3.3%回饋！⚡️"
+      },
+      {
+        "id": "cbe09cb849fffe2a334c1c31",
+        "field": "offer_condition",
+        "document_hash": "346153c192b24cc93bf583978b2431bfa2299ad3ab1665b79635556369fd6b5d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 91,
+        "end": 133,
+        "quote": "💡台新Richart卡限定～新客獨享最高現折16.6%、每週五台新日現折最高8%優惠"
+      },
+      {
+        "id": "88c8dc975ad4f8115dde1dd1",
+        "field": "offer_condition",
+        "document_hash": "346153c192b24cc93bf583978b2431bfa2299ad3ab1665b79635556369fd6b5d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 173,
+        "end": 206,
+        "quote": "2.台新Richart卡「玩旅刷」，KKday再享最高3.3%回饋"
+      },
+      {
+        "id": "2959bf8e2ba9cdbd4134aed4",
+        "field": "offer_condition",
+        "document_hash": "346153c192b24cc93bf583978b2431bfa2299ad3ab1665b79635556369fd6b5d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+        "start": 285,
+        "end": 335,
+        "quote": "👉️於KKday刷台新Richart卡，切換「玩旅刷」，享最高3.3%台新Point(信用卡)回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "KKday享現折最高16.6%，Richart卡再享3.3%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+      "content_hash": "513d7a90ec684316867241ef3124ee63d9c3695d016ba69468a7099f3ef320c3"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount",
+          "reward"
+        ],
+        "evidence_id": "d9016e0505ffdf58637b1e71"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "cbe09cb849fffe2a334c1c31"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "88c8dc975ad4f8115dde1dd1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2959bf8e2ba9cdbd4134aed4"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-9e24fe162116",
   "bank_id": "ubot",
   "title": "消費回饋",
@@ -64,10 +64,27 @@
         "start": 5,
         "end": 28,
         "quote": "活動期間：115/4/10-115/12/31"
+      },
+      {
+        "id": "c800a29c24313af54cbbe6f5",
+        "field": "offer_condition",
+        "document_hash": "7a515db7052574db6d37ee1939be45b442775253e24e3680fbed8f60f92479f2",
+        "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+        "start": 62,
+        "end": 66,
+        "quote": "活動通路"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c800a29c24313af54cbbe6f5"
+      }
     ]
   },
   "source_links": [

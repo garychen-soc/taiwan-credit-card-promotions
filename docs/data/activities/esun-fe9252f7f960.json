@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-fe9252f7f960",
   "bank_id": "esun",
   "title": "太平洋旅行社｜日本、歐洲全館享折扣",
@@ -124,9 +124,41 @@
         "start": 85,
         "end": 171,
         "quote": "※ 本活動僅限玉山信用卡持卡人 (包含正、附卡) 適用，並以玉山信用卡刷付本人及同行者之全額費用方可享有。本優惠不可與其他優惠合併使用、不適用嬰兒參團、同業轉報名、自組團。"
+      },
+      {
+        "id": "59a90466c98412bbd107469b",
+        "field": "offer_condition",
+        "document_hash": "3e52807a856799f7a2792f452df25e27853d3c8dc1595af427f978e4b4d336ba",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3191",
+        "start": 36,
+        "end": 46,
+        "quote": "適用卡別：玉山全卡友"
+      },
+      {
+        "id": "3587c94b7db7b2f2204fe782",
+        "field": "offer_condition",
+        "document_hash": "3e52807a856799f7a2792f452df25e27853d3c8dc1595af427f978e4b4d336ba",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3191",
+        "start": 85,
+        "end": 137,
+        "quote": "※ 本活動僅限玉山信用卡持卡人 (包含正、附卡) 適用，並以玉山信用卡刷付本人及同行者之全額費用方可享有"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "59a90466c98412bbd107469b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3587c94b7db7b2f2204fe782"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

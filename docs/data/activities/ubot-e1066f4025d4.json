@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-e1066f4025d4",
   "bank_id": "ubot",
   "title": "多慶屋專屬優惠",
@@ -50,10 +50,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "24dd4b946c5ede58f7db5767",
+        "field": "offer_condition",
+        "document_hash": "8ccd62e3e72d5c027ae53a0870f55232150e8fa26e4304f36aaf85ad748c1b8b",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026TAKEYA/index.htm",
+        "start": 49,
+        "end": 67,
+        "quote": "單筆消費滿5,000日幣(未稅)以上"
+      },
+      {
+        "id": "dce3d79b8fd027293553767f",
+        "field": "offer_condition",
+        "document_hash": "8ccd62e3e72d5c027ae53a0870f55232150e8fa26e4304f36aaf85ad748c1b8b",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026TAKEYA/index.htm",
+        "start": 182,
+        "end": 227,
+        "quote": "+新戶加碼3%(2026/7/1~2026/12/31上限600元)+多慶屋專屬折扣12%"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "24dd4b946c5ede58f7db5767"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "dce3d79b8fd027293553767f"
+      }
     ]
   },
   "source_links": [],

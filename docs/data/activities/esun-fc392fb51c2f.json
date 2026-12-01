@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-fc392fb51c2f",
   "bank_id": "esun",
   "title": "Klook｜【熊本熊卡專屬】指定國內玩樂商品，滿額現折10%",
@@ -153,9 +153,56 @@
         "start": 1908,
         "end": 2070,
         "quote": "本活動及相關注意事項之條款及細則，以JCB活動網站和Klook官方公告為準。如有疑義或爭議，JCB International Co., Ltd.和Klook擁有最終解釋權及決定權；JCB International Co., Ltd.和Klook對本活動之參加資格保留最後審核權，以及修正、暫停與終止之權利，恕不提前通知。"
+      },
+      {
+        "id": "d88a124ae898458b649916ef",
+        "field": "offer_condition",
+        "document_hash": "b3eddeb658744a0387a57f104916b2c400b007c8fe0fc398f73d60d96c4cdd1f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 0,
+        "end": 24,
+        "quote": "【熊本熊卡專屬】指定國內玩樂商品，滿額現折10%"
+      },
+      {
+        "id": "3da1144f55571c95a50e31bf",
+        "field": "offer_condition",
+        "document_hash": "b3eddeb658744a0387a57f104916b2c400b007c8fe0fc398f73d60d96c4cdd1f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 50,
+        "end": 61,
+        "quote": "適用卡別：玉山熊本熊卡"
+      },
+      {
+        "id": "c1336323ca418443c911c17d",
+        "field": "offer_condition",
+        "document_hash": "b3eddeb658744a0387a57f104916b2c400b007c8fe0fc398f73d60d96c4cdd1f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 62,
+        "end": 114,
+        "quote": "持玉山熊本熊卡購買Klook指定國內玩樂商品，單筆消費滿2,000元以上，並輸入指定優惠碼，現折200元"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d88a124ae898458b649916ef"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3da1144f55571c95a50e31bf"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c1336323ca418443c911c17d"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

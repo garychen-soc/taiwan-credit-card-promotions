@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-d8e7e507d087",
   "bank_id": "ubot",
   "title": "高鐵商務車廂升等優惠",
@@ -119,10 +119,102 @@
         "start": 538,
         "end": 561,
         "quote": "活動對象：聯邦銀行信用卡持卡人且持有紅利點數者"
+      },
+      {
+        "id": "725845b25a4adddad21e13d6",
+        "field": "offer_condition",
+        "document_hash": "63a59f2d4c9702cc280e6c9db48df851843c145fa62fed7d20c2f40a597d8319",
+        "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+        "start": 69,
+        "end": 84,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "f09de0de84ce866f6cfbe861",
+        "field": "offer_condition",
+        "document_hash": "63a59f2d4c9702cc280e6c9db48df851843c145fa62fed7d20c2f40a597d8319",
+        "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+        "start": 132,
+        "end": 148,
+        "quote": "適用卡別：國旅卡/頂級卡/農金卡"
+      },
+      {
+        "id": "9cd55147af8d99b43bad445e",
+        "field": "offer_condition",
+        "document_hash": "63a59f2d4c9702cc280e6c9db48df851843c145fa62fed7d20c2f40a597d8319",
+        "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+        "start": 149,
+        "end": 174,
+        "quote": "前月新增之一般消費累積滿8萬元，享免費升等車票2張"
+      },
+      {
+        "id": "5514c3e09eab93c87a7fdf4f",
+        "field": "offer_condition",
+        "document_hash": "63a59f2d4c9702cc280e6c9db48df851843c145fa62fed7d20c2f40a597d8319",
+        "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+        "start": 180,
+        "end": 188,
+        "quote": "適用卡別：全卡友"
+      },
+      {
+        "id": "7d1f6ae7380114ec0fea6856",
+        "field": "offer_condition",
+        "document_hash": "63a59f2d4c9702cc280e6c9db48df851843c145fa62fed7d20c2f40a597d8319",
+        "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+        "start": 210,
+        "end": 261,
+        "quote": "【免費升等】前月一般消費及免費升等購票月份皆以消費月計(非乘車日期)；正附卡合併計算，每戶上限2張/月"
+      },
+      {
+        "id": "188594c52e6d57fd801aa2de",
+        "field": "offer_condition",
+        "document_hash": "63a59f2d4c9702cc280e6c9db48df851843c145fa62fed7d20c2f40a597d8319",
+        "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+        "start": 538,
+        "end": 561,
+        "quote": "活動對象：聯邦銀行信用卡持卡人且持有紅利點數者"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "725845b25a4adddad21e13d6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f09de0de84ce866f6cfbe861"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "9cd55147af8d99b43bad445e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5514c3e09eab93c87a7fdf4f"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7d1f6ae7380114ec0fea6856"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "188594c52e6d57fd801aa2de"
+      }
     ]
   },
   "source_links": [],

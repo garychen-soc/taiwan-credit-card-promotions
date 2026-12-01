@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-c226af6e90e0",
   "bank_id": "esun",
   "title": "STUDIO A",
@@ -91,10 +91,42 @@
         "start": 1694,
         "end": 1756,
         "quote": "使用第三方支付、電子支付錢包 (例如：LINE Pay、街口支付、悠遊付、橘子支付、全盈支付、全支付等) 恕不適用分期活動。"
+      },
+      {
+        "id": "52880bf95db65b236900f063",
+        "field": "offer_condition",
+        "document_hash": "4a412071f2723840731a6f2fe129728c4a8ca8f2748aae20ed194f528b380ddb",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0005",
+        "start": 1268,
+        "end": 1297,
+        "quote": "刷玉山Pi拍錢包信用卡消費最高享3%P幣回饋 (活動詳情)"
+      },
+      {
+        "id": "8aeb96328638026ed4548bda",
+        "field": "offer_condition",
+        "document_hash": "4a412071f2723840731a6f2fe129728c4a8ca8f2748aae20ed194f528b380ddb",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0005",
+        "start": 1299,
+        "end": 1332,
+        "quote": "網路門市刷玉山U Bear信用卡，最高享3%現金回饋 (活動詳情)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "52880bf95db65b236900f063"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8aeb96328638026ed4548bda"
+      }
     ]
   },
   "source_links": [

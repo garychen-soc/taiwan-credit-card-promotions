@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-b4f4ed6ec58f",
   "bank_id": "taipei_fubon",
   "title": "《烏龍天下》",
@@ -52,9 +52,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "308589619b78a26d566d7654",
+        "field": "offer_condition",
+        "document_hash": "793e3ee80da9428ba5e301e4994b9cee93275d272841033011599545144ecdfa",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000176",
+        "start": 141,
+        "end": 154,
+        "quote": "優惠內容：富邦卡購票享9折"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "308589619b78a26d566d7654"
+      }
     ]
   },
   "source_links": [],

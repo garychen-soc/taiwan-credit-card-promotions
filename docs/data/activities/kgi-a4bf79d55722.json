@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-a4bf79d55722",
   "bank_id": "kgi",
   "title": "身心療癒 完善治療｜失落戀花園 卡友專屬網站，購物可享500元折抵券(限下次消費使用)",
@@ -69,10 +69,42 @@
         "start": 35,
         "end": 58,
         "quote": "活動期間：115/11/1~116/10/31"
+      },
+      {
+        "id": "b0bf760e052ee2d90a56469e",
+        "field": "offer_condition",
+        "document_hash": "92b5d2f5d4858b139179c3c511a721d1914354279c23c8cbc021308789d4fc33",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/treatment",
+        "start": 111,
+        "end": 146,
+        "quote": "線上指定網頁刷凱基卡​購買指定商品(葉黃素/蛋白粉/薑黃錠)享8折優惠"
+      },
+      {
+        "id": "15583cdbe770d880cbeba5f4",
+        "field": "offer_condition",
+        "document_hash": "92b5d2f5d4858b139179c3c511a721d1914354279c23c8cbc021308789d4fc33",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/treatment",
+        "start": 183,
+        "end": 210,
+        "quote": "本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b0bf760e052ee2d90a56469e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "15583cdbe770d880cbeba5f4"
+      }
     ]
   },
   "source_links": [

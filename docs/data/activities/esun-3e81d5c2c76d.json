@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-3e81d5c2c76d",
   "bank_id": "esun",
   "title": "Trip.com｜Trip.com x 玉山JCB卡專屬 最高享14%折扣",
@@ -142,10 +142,27 @@
         "start": 3437,
         "end": 3573,
         "quote": "推廣期間，玉山卡友通過玉山銀行信用卡指定連結跳轉至Trip.com預訂機票或飯店，以合資格信用卡可享租車指定折扣，優惠適用於全球租車，不適用於部份供應商或車型，以實際預訂時所顯示之訊息內容為準。優惠只適用於網上預付訂單；優惠不適用於特定套票，使用條件按每張訂單之詳情而定。"
+      },
+      {
+        "id": "43ef6fcb8df08f3059e06285",
+        "field": "offer_condition",
+        "document_hash": "79f07056773716576fa74d4b3ee0196763707482ca9dc3806e3a2ac26b1e9a97",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
+        "start": 344,
+        "end": 373,
+        "quote": "※ 使用專屬折扣碼且需刷玉山JCB信用卡並以新臺幣完成付款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "43ef6fcb8df08f3059e06285"
+      }
     ]
   },
   "source_links": [

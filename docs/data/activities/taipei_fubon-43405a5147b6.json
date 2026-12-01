@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-43405a5147b6",
   "bank_id": "taipei_fubon",
   "title": "日本永旺九州商場最高5%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-05-01",
+      "end": "2027-02-28",
+      "verification": "supported",
+      "evidence_id": "ce39188d5daa14b8d7e088c8"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-05-01",
+      "end": "2027-02-28",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -64,6 +64,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "ce39188d5daa14b8d7e088c8",
+        "field": "spend_period",
+        "document_hash": "76778bb44df13c0b1ba37f8c508d8f324a9418a6806591b5a7bea62d04a85d77",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000189",
+        "start": 97,
+        "end": 118,
+        "quote": "2026/05/01~2027/02/28"
+      },
       {
         "id": "4262f4fee9dfee73576fc10f",
         "field": "eligibility",
@@ -81,10 +90,27 @@
         "start": 375,
         "end": 421,
         "quote": "優惠辦法或不適用商品請依日本永旺九州商場規定辦理，日本永旺九州保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "1101bd3f237e719996b5a7d2",
+        "field": "offer_condition",
+        "document_hash": "76778bb44df13c0b1ba37f8c508d8f324a9418a6806591b5a7bea62d04a85d77",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000189",
+        "start": 171,
+        "end": 197,
+        "quote": "優惠僅限日本永旺九州商場實體店鋪使用，部分門市不適用"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "1101bd3f237e719996b5a7d2"
+      }
     ]
   },
   "source_links": [],

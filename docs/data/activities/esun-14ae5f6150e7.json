@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-14ae5f6150e7",
   "bank_id": "esun",
   "title": "床的世界",
@@ -105,10 +105,42 @@
         "start": 1444,
         "end": 1504,
         "quote": "使用第三方支付，如 Pi 拍錢包、街口支付、LINE Pay、歐付寶…等，及便利商店貨到付款刷卡方式，恕不適用分期活動。"
+      },
+      {
+        "id": "221e41bea3da9e6ccca3f55d",
+        "field": "offer_condition",
+        "document_hash": "d4608dd92b324bdd282941000f34847169ab112ae7db355791fd3ca3fa16ca4d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5005",
+        "start": 1282,
+        "end": 1301,
+        "quote": "※ 分期期數及條件限制請洽床的世界門市"
+      },
+      {
+        "id": "87aff6862817f85e64fe176d",
+        "field": "offer_condition",
+        "document_hash": "d4608dd92b324bdd282941000f34847169ab112ae7db355791fd3ca3fa16ca4d",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5005",
+        "start": 1308,
+        "end": 1373,
+        "quote": "優惠活動限於床的世界獨立門市刷卡消費享有 (百貨及量販專櫃不適用)，適用分期付款之產品、分期期數及分期規範，依床的世界門市公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "221e41bea3da9e6ccca3f55d"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "87aff6862817f85e64fe176d"
+      }
     ]
   },
   "source_links": [

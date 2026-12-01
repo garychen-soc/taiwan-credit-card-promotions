@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-6f6552c49d75",
   "bank_id": "cathay",
   "title": "Apple直營店/Apple Store購新機 消費1+1回饋雙重送｜活動二、CASETiFY滿額贈點活動",
@@ -291,9 +291,73 @@
         "start": 320,
         "end": 507,
         "quote": "*(2) 參加本活動之持卡人須於 2026/09/01 16:00 至 2026/12/31 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格（限以正卡人資料登錄），登錄名額不限，將以登錄成功且同時符合活動門檻/資格之成功交易訂單為回饋依據，若活動登錄名額額滿，將提前關閉登錄系統，活動詳情請見CASETiFY本行活動網頁。"
+      },
+      {
+        "id": "408e107a3e58f067ca70056a",
+        "field": "offer_condition",
+        "document_hash": "8b96f07246cc7cb4e4e054d04bf1f2ffdc3b3f508fafdd87c69b14fe8eec2383",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202609/apple.html",
+        "start": 166,
+        "end": 204,
+        "quote": "1. 累積消費滿 NT$3,000 (含)以上，贈 100點小樹點(信用卡)"
+      },
+      {
+        "id": "97c1225a252dd5553baad27a",
+        "field": "offer_condition",
+        "document_hash": "8b96f07246cc7cb4e4e054d04bf1f2ffdc3b3f508fafdd87c69b14fe8eec2383",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202609/apple.html",
+        "start": 206,
+        "end": 240,
+        "quote": "2. 新朋友(*)再加贈 50點小樹點(信用卡)，最高可拿150點！"
+      },
+      {
+        "id": "9bc8fc268d0c58baac676c75",
+        "field": "offer_condition",
+        "document_hash": "8b96f07246cc7cb4e4e054d04bf1f2ffdc3b3f508fafdd87c69b14fe8eec2383",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202609/apple.html",
+        "start": 241,
+        "end": 318,
+        "quote": "*(1) 新朋友係指近一年未持國泰世華信用卡於CASETiFY台灣官網消費之國泰世華信用卡正卡持卡人，排除簽帳金融卡消費(即簽帳金融卡無法獲得本活動回饋)"
+      },
+      {
+        "id": "26757ad2abfb83b23850f943",
+        "field": "offer_condition",
+        "document_hash": "8b96f07246cc7cb4e4e054d04bf1f2ffdc3b3f508fafdd87c69b14fe8eec2383",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202609/apple.html",
+        "start": 320,
+        "end": 506,
+        "quote": "*(2) 參加本活動之持卡人須於 2026/09/01 16:00 至 2026/12/31 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格（限以正卡人資料登錄），登錄名額不限，將以登錄成功且同時符合活動門檻/資格之成功交易訂單為回饋依據，若活動登錄名額額滿，將提前關閉登錄系統，活動詳情請見CASETiFY本行活動網頁"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "408e107a3e58f067ca70056a"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "97c1225a252dd5553baad27a"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "9bc8fc268d0c58baac676c75"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "26757ad2abfb83b23850f943"
+      }
+    ]
   },
   "source_links": [
     {

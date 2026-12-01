@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-9971fb68f6ef",
   "bank_id": "taipei_fubon",
   "title": "大丸百貨最高20%優惠",
@@ -38,23 +38,146 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "ed06d657736d61f526e4a363"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "一、刷卡金回饋5%：全店享5%刷卡金回饋無上限(回饋以未稅金額計算)",
+        "unit": "percent",
+        "evidence_id": "a65d0dc4521812d6dd234239"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "一、刷卡金回饋5%：全店享5%刷卡金回饋無上限(回饋以未稅金額計算)",
+        "unit": "percent",
+        "evidence_id": "a65d0dc4521812d6dd234239"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "活動期間至日本大丸百貨福岡天神店，刷富邦信用卡可享最高20%優惠(含刷卡金回饋5%+指定櫃位現場立折5%+退稅優惠10%)",
+        "unit": "percent",
+        "evidence_id": "6a3b47e64d8b0acde7e1c9e9"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間至日本大丸百貨福岡天神店，刷富邦信用卡可享最高20%優惠(含刷卡金回饋5%+指定櫃位現場立折5%+退稅優惠10%)",
+        "unit": "percent",
+        "evidence_id": "6a3b47e64d8b0acde7e1c9e9"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間至日本大丸百貨福岡天神店，刷富邦信用卡可享最高20%優惠(含刷卡金回饋5%+指定櫃位現場立折5%+退稅優惠10%)",
+        "unit": "percent",
+        "evidence_id": "6a3b47e64d8b0acde7e1c9e9"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動期間至日本大丸百貨福岡天神店，刷富邦信用卡可享最高20%優惠(含刷卡金回饋5%+指定櫃位現場立折5%+退稅優惠10%)",
+        "unit": "percent",
+        "evidence_id": "6a3b47e64d8b0acde7e1c9e9"
+      },
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "(1)全店享5%刷卡金回饋無上限(回饋以未稅金額計算)",
+        "unit": "percent",
+        "evidence_id": "3573b65a44a5f8e1e13503cb"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "ed06d657736d61f526e4a363",
+        "field": "spend_period",
+        "document_hash": "5f66514acc012e32d15e920bd0fb2078bcabba96138103058090b54c9eeb68d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000130",
+        "start": 94,
+        "end": 115,
+        "quote": "2026/04/01~2026/12/31"
+      },
+      {
+        "id": "a65d0dc4521812d6dd234239",
+        "field": "offer_condition",
+        "document_hash": "5f66514acc012e32d15e920bd0fb2078bcabba96138103058090b54c9eeb68d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000130",
+        "start": 150,
+        "end": 184,
+        "quote": "一、刷卡金回饋5%：全店享5%刷卡金回饋無上限(回饋以未稅金額計算)"
+      },
+      {
+        "id": "6a3b47e64d8b0acde7e1c9e9",
+        "field": "offer_condition",
+        "document_hash": "5f66514acc012e32d15e920bd0fb2078bcabba96138103058090b54c9eeb68d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000130",
+        "start": 259,
+        "end": 320,
+        "quote": "活動期間至日本大丸百貨福岡天神店，刷富邦信用卡可享最高20%優惠(含刷卡金回饋5%+指定櫃位現場立折5%+退稅優惠10%)"
+      },
+      {
+        "id": "3573b65a44a5f8e1e13503cb",
+        "field": "offer_condition",
+        "document_hash": "5f66514acc012e32d15e920bd0fb2078bcabba96138103058090b54c9eeb68d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000130",
+        "start": 425,
+        "end": 452,
+        "quote": "(1)全店享5%刷卡金回饋無上限(回饋以未稅金額計算)"
+      },
+      {
+        "id": "c4a7b509ef681bfa00caac5e",
+        "field": "offer_condition",
+        "document_hash": "5f66514acc012e32d15e920bd0fb2078bcabba96138103058090b54c9eeb68d7",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000130",
+        "start": 555,
+        "end": 623,
+        "quote": "(2)辦理回饋作業時，被回饋卡友須持有至少一張有效信用卡，若遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失參與活動資格"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "a65d0dc4521812d6dd234239"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "6a3b47e64d8b0acde7e1c9e9"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3573b65a44a5f8e1e13503cb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c4a7b509ef681bfa00caac5e"
+      }
     ]
   },
   "source_links": [],

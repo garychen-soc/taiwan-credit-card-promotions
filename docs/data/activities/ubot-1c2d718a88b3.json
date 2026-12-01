@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-1c2d718a88b3",
   "bank_id": "ubot",
   "title": "全臺捷運及指定海外大眾運",
@@ -86,10 +86,88 @@
         "start": 293,
         "end": 313,
         "quote": "活動期間，每人每月回饋上限新臺幣100元"
+      },
+      {
+        "id": "e2abd468a8c86357fc7f9dae",
+        "field": "offer_condition",
+        "document_hash": "99661d35dd3c7fffab543f61256c8c7cada331f1d4155bfe94fd678020bc85ff",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/tpemetro/index.htm",
+        "start": 113,
+        "end": 117,
+        "quote": "活動對象"
+      },
+      {
+        "id": "e03812d826c7c955d0daf247",
+        "field": "offer_condition",
+        "document_hash": "99661d35dd3c7fffab543f61256c8c7cada331f1d4155bfe94fd678020bc85ff",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/tpemetro/index.htm",
+        "start": 136,
+        "end": 227,
+        "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，使用活動報名的Visa卡綁定國際行動支付(Apple Pay、Google Pay或Samsung"
+      },
+      {
+        "id": "27b7556eca7777dba00305b9",
+        "field": "offer_condition",
+        "document_hash": "99661d35dd3c7fffab543f61256c8c7cada331f1d4155bfe94fd678020bc85ff",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/tpemetro/index.htm",
+        "start": 293,
+        "end": 313,
+        "quote": "活動期間，每人每月回饋上限新臺幣100元"
+      },
+      {
+        "id": "0e496cd04f9e4260a1166744",
+        "field": "offer_condition",
+        "document_hash": "99661d35dd3c7fffab543f61256c8c7cada331f1d4155bfe94fd678020bc85ff",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/tpemetro/index.htm",
+        "start": 314,
+        "end": 346,
+        "quote": "每月回饋筆數上限為20,000筆；額滿時將於Visa活動官網公告"
+      },
+      {
+        "id": "27d39d20ed7aadaf1c2ec62c",
+        "field": "offer_condition",
+        "document_hash": "99661d35dd3c7fffab543f61256c8c7cada331f1d4155bfe94fd678020bc85ff",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/tpemetro/index.htm",
+        "start": 417,
+        "end": 543,
+        "quote": "交易統計規則：持卡人須使用已成功報名的合格之聯邦Visa卡綁定國際行動支付(Apple Pay、Google Pay或Samsung Pay)搭乘全臺捷運及指定海外大眾運輸，並通過Visa清算網路，方視作合格交易，不包含以實體卡或其他方式之感應支付方式"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e2abd468a8c86357fc7f9dae"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e03812d826c7c955d0daf247"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "27b7556eca7777dba00305b9"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "0e496cd04f9e4260a1166744"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "27d39d20ed7aadaf1c2ec62c"
+      }
     ]
   },
   "source_links": [],

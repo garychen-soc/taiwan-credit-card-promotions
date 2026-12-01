@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-e75327b2b696",
   "bank_id": "esun",
   "title": "旗津道沙灘酒店",
@@ -76,10 +76,28 @@
         "start": 1548,
         "end": 1611,
         "quote": "優惠不適用時間：特殊節慶及例假日不適用本優惠，另平、假日之定義、相關使用條件 / 限制需提前洽詢店家並以其公告或現場說明為準。"
+      },
+      {
+        "id": "1e97a7f38127a0a2cdf230d2",
+        "field": "offer_condition",
+        "document_hash": "6b94fc9b02b1a9c1f8585459b3890722ae3291101936c3a0204cbc31a6b8eec5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3256",
+        "start": 1358,
+        "end": 1377,
+        "quote": "「漾吧」單筆消費滿388元，享9折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "1e97a7f38127a0a2cdf230d2"
+      }
     ]
   },
   "source_links": [

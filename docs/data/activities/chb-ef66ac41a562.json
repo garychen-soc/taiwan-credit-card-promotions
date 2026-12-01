@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-ef66ac41a562",
   "bank_id": "chb",
   "title": "【行動支付】行動支付刷My樂 筆筆皆有禮",
@@ -81,7 +81,29 @@
         "calendar_uid": "738071841d587382fd0d2a07@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "活動內容：活動期間內成功完成登錄本活動後，於指定之6款錢包(註1)當月消費享3%現金回饋，倘符合新卡資格(註2)則享核卡後3個月9%現金回饋(不含卡片原始回饋，每歸戶每月加碼回饋上限200元)",
+        "unit": "percent",
+        "evidence_id": "9902d2ef07b5aba45c889de4"
+      },
+      {
+        "kind": "percent",
+        "value": 9.0,
+        "conditions": "活動內容：活動期間內成功完成登錄本活動後，於指定之6款錢包(註1)當月消費享3%現金回饋，倘符合新卡資格(註2)則享核卡後3個月9%現金回饋(不含卡片原始回饋，每歸戶每月加碼回饋上限200元)",
+        "unit": "percent",
+        "evidence_id": "9902d2ef07b5aba45c889de4"
+      },
+      {
+        "kind": "percent",
+        "value": 9.0,
+        "conditions": "（四） 持卡人須於115年12月31日前提出申請，以本行系統收件日期為準，並於116年1月15日前完成核卡，可享核卡後3個月消費加碼9%回饋",
+        "unit": "percent",
+        "evidence_id": "d6d153edcf6c4e834f2cf140"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -131,10 +153,88 @@
         "start": 62,
         "end": 158,
         "quote": "活動內容：活動期間內成功完成登錄本活動後，於指定之6款錢包(註1)當月消費享3%現金回饋，倘符合新卡資格(註2)則享核卡後3個月9%現金回饋(不含卡片原始回饋，每歸戶每月加碼回饋上限200元)"
+      },
+      {
+        "id": "21871dfec9fe25422acfee89",
+        "field": "offer_condition",
+        "document_hash": "81ce2d888e00cfd34a19e41669ad568d974d710b9d6619e631bc9805e2ae956c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3384",
+        "start": 40,
+        "end": 61,
+        "quote": "適用卡別：My樂現金回饋卡(下稱My樂卡)"
+      },
+      {
+        "id": "9902d2ef07b5aba45c889de4",
+        "field": "offer_condition",
+        "document_hash": "81ce2d888e00cfd34a19e41669ad568d974d710b9d6619e631bc9805e2ae956c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3384",
+        "start": 62,
+        "end": 158,
+        "quote": "活動內容：活動期間內成功完成登錄本活動後，於指定之6款錢包(註1)當月消費享3%現金回饋，倘符合新卡資格(註2)則享核卡後3個月9%現金回饋(不含卡片原始回饋，每歸戶每月加碼回饋上限200元)"
+      },
+      {
+        "id": "c0373c044d7f4eec7646f2c8",
+        "field": "offer_condition",
+        "document_hash": "81ce2d888e00cfd34a19e41669ad568d974d710b9d6619e631bc9805e2ae956c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3384",
+        "start": 397,
+        "end": 488,
+        "quote": "（三）持卡人需於每月1日08：00─24：00，至彰化銀行官網之活動登錄專區登錄，限以正卡人資料登錄，正卡登錄成功者，附卡亦得享有同等優惠，即當月正卡登錄成功，正附卡均享當月消費回饋"
+      },
+      {
+        "id": "d6d153edcf6c4e834f2cf140",
+        "field": "offer_condition",
+        "document_hash": "81ce2d888e00cfd34a19e41669ad568d974d710b9d6619e631bc9805e2ae956c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3384",
+        "start": 490,
+        "end": 560,
+        "quote": "（四） 持卡人須於115年12月31日前提出申請，以本行系統收件日期為準，並於116年1月15日前完成核卡，可享核卡後3個月消費加碼9%回饋"
+      },
+      {
+        "id": "3951e0a4cd750af1f2a6cec2",
+        "field": "offer_condition",
+        "document_hash": "81ce2d888e00cfd34a19e41669ad568d974d710b9d6619e631bc9805e2ae956c",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3384",
+        "start": 1231,
+        "end": 1339,
+        "quote": "（七） 本活動現金回饋將於消費日之次月底前撥入正卡持卡人信用卡帳戶，回饋金額計算方式：每月符合回饋之消費金額加總後乘以回饋比例，再於小數點以下四捨五入至整數，限抵扣持卡人信用卡消費款，不得要求轉發現金或申請溢繳款領回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "21871dfec9fe25422acfee89"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "9902d2ef07b5aba45c889de4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "c0373c044d7f4eec7646f2c8"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d6d153edcf6c4e834f2cf140"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3951e0a4cd750af1f2a6cec2"
+      }
     ]
   },
   "source_links": [

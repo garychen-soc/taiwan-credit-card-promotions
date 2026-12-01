@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-a394db19624b",
   "bank_id": "ubot",
   "title": "活動期間:即日起至115/12/31",
@@ -47,7 +47,50 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "(最高 2%回饋=賴點卡卡片回饋 1%+不限金額加碼 1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋 2,500 名)",
+        "unit": "percent",
+        "evidence_id": "b5046c0e4a6414124dbefbae"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "(最高 2%回饋=賴點卡卡片回饋 1%+不限金額加碼 1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋 2,500 名)",
+        "unit": "percent",
+        "evidence_id": "b5046c0e4a6414124dbefbae"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "(最高 2%回饋=賴點卡卡片回饋 1%+不限金額加碼 1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋 2,500 名)",
+        "unit": "percent",
+        "evidence_id": "b5046c0e4a6414124dbefbae"
+      },
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "(最高 2%回饋=卡片原始回饋最高1%+不限金額加碼1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋一萬名)",
+        "unit": "percent",
+        "evidence_id": "9daab6b052faaaa1d8e97018"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "(最高 2%回饋=卡片原始回饋最高1%+不限金額加碼1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋一萬名)",
+        "unit": "percent",
+        "evidence_id": "9daab6b052faaaa1d8e97018"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "(最高 2%回饋=卡片原始回饋最高1%+不限金額加碼1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋一萬名)",
+        "unit": "percent",
+        "evidence_id": "9daab6b052faaaa1d8e97018"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -64,12 +107,91 @@
         "start": 72,
         "end": 135,
         "quote": "(最高 2%回饋=賴點卡卡片回饋 1%+不限金額加碼 1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋 2,500 名)"
+      },
+      {
+        "id": "b5046c0e4a6414124dbefbae",
+        "field": "offer_condition",
+        "document_hash": "0042fdf54186b704df59509ad7ffeb01581273a91ca44b41ec1d02458cbba3c8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 72,
+        "end": 135,
+        "quote": "(最高 2%回饋=賴點卡卡片回饋 1%+不限金額加碼 1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋 2,500 名)"
+      },
+      {
+        "id": "d924a1f82e949955a909a187",
+        "field": "offer_condition",
+        "document_hash": "0042fdf54186b704df59509ad7ffeb01581273a91ca44b41ec1d02458cbba3c8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 136,
+        "end": 163,
+        "quote": "※新戶定義：核卡前6個月內未曾持有任何一張聯邦信用卡者"
+      },
+      {
+        "id": "14f7e535e4ad87f669b01682",
+        "field": "offer_condition",
+        "document_hash": "0042fdf54186b704df59509ad7ffeb01581273a91ca44b41ec1d02458cbba3c8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 181,
+        "end": 198,
+        "quote": "首次刷聯邦 Visa 信用卡繳保費"
+      },
+      {
+        "id": "9daab6b052faaaa1d8e97018",
+        "field": "offer_condition",
+        "document_hash": "0042fdf54186b704df59509ad7ffeb01581273a91ca44b41ec1d02458cbba3c8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 230,
+        "end": 287,
+        "quote": "(最高 2%回饋=卡片原始回饋最高1%+不限金額加碼1%刷卡金回饋，每戶加碼上限 1,000 元，限量回饋一萬名)"
+      },
+      {
+        "id": "7bae72f25fc4cc229b8a3315",
+        "field": "offer_condition",
+        "document_hash": "0042fdf54186b704df59509ad7ffeb01581273a91ca44b41ec1d02458cbba3c8",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+        "start": 288,
+        "end": 327,
+        "quote": "※首次定義：114/7/1-115/6/30未使用任何一張聯邦信用卡繳納保費者"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b5046c0e4a6414124dbefbae"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d924a1f82e949955a909a187"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "14f7e535e4ad87f669b01682"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "9daab6b052faaaa1d8e97018"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7bae72f25fc4cc229b8a3315"
+      }
     ]
   },
   "source_links": [

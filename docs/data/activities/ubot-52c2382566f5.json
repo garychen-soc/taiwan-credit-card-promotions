@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-52c2382566f5",
   "bank_id": "ubot",
   "title": "活動期間：115/7/1-115/12/31",
@@ -41,23 +41,50 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "d2d462c061d0b950a52f9764"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "d2d462c061d0b950a52f9764",
+        "field": "spend_period",
+        "document_hash": "6fa2362dfb758b47cd4b8c422a2ef843962c92b8404ca96c7d9ad3c31609c8b7",
+        "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+        "start": 5,
+        "end": 22,
+        "quote": "115/7/1-115/12/31"
+      },
+      {
+        "id": "876119dde28b423318cb54c1",
+        "field": "offer_condition",
+        "document_hash": "6fa2362dfb758b47cd4b8c422a2ef843962c92b8404ca96c7d9ad3c31609c8b7",
+        "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+        "start": 33,
+        "end": 52,
+        "quote": "消費累積滿1,288元以上享首刷3選1"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "876119dde28b423318cb54c1"
+      }
     ]
   },
   "source_links": [

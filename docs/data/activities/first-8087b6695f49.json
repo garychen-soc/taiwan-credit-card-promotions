@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-8087b6695f49",
   "bank_id": "first",
   "title": "全聯卡友日｜2026/12/4~12/31 PX Pay／全支付行動會員滿額禮（限每週六、日）",
@@ -242,9 +242,56 @@
         "start": 101,
         "end": 118,
         "quote": "贈全聯福利點數360點(=36元)"
+      },
+      {
+        "id": "79c81210b33155fae3393e52",
+        "field": "offer_condition",
+        "document_hash": "7b21bc5ea4aca10a5191bed570a2049a3d015b7e6ab3ad41efb289daad40059d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 64,
+        "end": 118,
+        "quote": "使用PX Pay/全支付綁定一銀卡支付，單筆消費滿1,200元(含)以上，贈全聯福利點數360點(=36元)"
+      },
+      {
+        "id": "f30bee01586483eb924d160c",
+        "field": "offer_condition",
+        "document_hash": "7b21bc5ea4aca10a5191bed570a2049a3d015b7e6ab3ad41efb289daad40059d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 134,
+        "end": 232,
+        "quote": "活動一須使用一銀卡於全聯福利中心門市刷卡消費，始符合回饋資格(含以 Apple Pay、Google Pay等行動付款方式支付；不含使用一卡通票證、悠遊卡票證等電子票證功能扣款)，每波活動限贈一次"
+      },
+      {
+        "id": "91109650f5d44ce85d51e710",
+        "field": "offer_condition",
+        "document_hash": "7b21bc5ea4aca10a5191bed570a2049a3d015b7e6ab3ad41efb289daad40059d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 234,
+        "end": 284,
+        "quote": "活動二須使用「全聯PX Pay APP」綁定一銀卡於全聯福利中心門市消費(不含儲值)，始符合回饋資格"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "79c81210b33155fae3393e52"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "f30bee01586483eb924d160c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "91109650f5d44ce85d51e710"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [

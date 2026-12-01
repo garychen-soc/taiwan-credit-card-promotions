@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f1451d6ed3f0",
   "bank_id": "taishin",
   "title": "台新卡友 消費贈小菜",
@@ -81,10 +81,42 @@
         "start": 38,
         "end": 54,
         "quote": "適用卡別：台新信用卡／簽帳金融卡"
+      },
+      {
+        "id": "77fc8223d57021a864477ffe",
+        "field": "offer_condition",
+        "document_hash": "ba8d59860fe2dd3d5603264f50cf1b0e888add1fdfe7efd53c544ca3e5406a56",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012141558570",
+        "start": 38,
+        "end": 54,
+        "quote": "適用卡別：台新信用卡／簽帳金融卡"
+      },
+      {
+        "id": "04797c16bd8939b3882807e8",
+        "field": "offer_condition",
+        "document_hash": "ba8d59860fe2dd3d5603264f50cf1b0e888add1fdfe7efd53c544ca3e5406a56",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012141558570",
+        "start": 75,
+        "end": 113,
+        "quote": "刷台新信用卡/簽帳金融卡消費，每桌贈「精選小菜」一份！(價值100元內任選)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "77fc8223d57021a864477ffe"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "04797c16bd8939b3882807e8"
+      }
     ]
   },
   "source_links": [

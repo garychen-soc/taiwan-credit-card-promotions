@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-39ad5148be2f",
   "bank_id": "ubot",
   "title": "繳帳單再賺最高1%回饋",
@@ -48,7 +48,15 @@
       "evidence_id": "e49ed7389d57bd7fb21ab5d8"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "繳帳單再賺最高1%回饋",
+        "unit": "percent",
+        "evidence_id": "9d9f620111f34d5850ca5f73"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-12",
@@ -150,10 +158,27 @@
         "start": 1904,
         "end": 2044,
         "quote": "聯邦銀行及Trip.com不會就因過期、無效、取消、名額用盡、無法使用或由於技術問題而無法使用等因素的優惠而負責或作任何形式的補償。用戶參加本活動之同時，即同意接受本活動細則、Trip.com用戶細則與隱私條款，如有違反上述細則之行為，Trip.com及聯邦銀行得取消其參加資格。"
+      },
+      {
+        "id": "9d9f620111f34d5850ca5f73",
+        "field": "offer_condition",
+        "document_hash": "a8370fc072db8c471b555878eb837eaf2b88a0e8a5f13cd93c871e5923296300",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611tripcom/index.htm",
+        "start": 0,
+        "end": 11,
+        "quote": "繳帳單再賺最高1%回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9d9f620111f34d5850ca5f73"
+      }
     ]
   },
   "source_links": [

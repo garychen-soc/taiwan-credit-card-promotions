@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-747a83fbe2cf",
   "bank_id": "taipei_fubon",
   "title": "悍勇卡首刷滿額贈聯名保溫杯",
@@ -88,10 +88,59 @@
         "start": 442,
         "end": 489,
         "quote": "(1)登錄時間：2026/8/1 00:00起至2027/1/31 23:59止，名額無上限。"
+      },
+      {
+        "id": "937777dead7a1cdf7c1c0fa5",
+        "field": "offer_condition",
+        "document_hash": "a3fe23221b08e9aeb6475603e91048bf2ca8b6265b9cae8ac7255c7489556094",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000294",
+        "start": 163,
+        "end": 221,
+        "quote": "新戶任務(自申辦日起前6個月未持有任一張富邦信用卡正卡者)：核卡後30天內累積一般消費滿3,000元，並完成活動登錄"
+      },
+      {
+        "id": "785be11d65737d4b695ed017",
+        "field": "offer_condition",
+        "document_hash": "a3fe23221b08e9aeb6475603e91048bf2ca8b6265b9cae8ac7255c7489556094",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000294",
+        "start": 222,
+        "end": 275,
+        "quote": "新卡任務(自申辦日前未曾持有悍將勇士聯名卡正卡者)：核卡後60天內累積消費滿10,000元，並完成活動登錄"
+      },
+      {
+        "id": "9c252c471f9f5f1bfd406833",
+        "field": "offer_condition",
+        "document_hash": "a3fe23221b08e9aeb6475603e91048bf2ca8b6265b9cae8ac7255c7489556094",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000294",
+        "start": 970,
+        "end": 994,
+        "quote": "贈品將寄送至正卡持卡人於本行留存之信用卡帳單地址"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "937777dead7a1cdf7c1c0fa5"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "785be11d65737d4b695ed017"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9c252c471f9f5f1bfd406833"
+      }
     ]
   },
   "source_links": [],

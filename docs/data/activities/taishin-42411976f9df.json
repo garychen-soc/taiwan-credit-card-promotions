@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-42411976f9df",
   "bank_id": "taishin",
   "title": "全支付首綁台新卡，送全點50點｜活動二 全支付最高2%回饋",
@@ -47,7 +47,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "【活動二】全支付最高2%回饋",
+        "unit": "percent",
+        "evidence_id": "089dc513c4dcf03d133593c6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -55,9 +63,42 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "089dc513c4dcf03d133593c6",
+        "field": "offer_condition",
+        "document_hash": "56c0067b06c712872581b28cb1c6fc94b8b1a729e1b6aa3e16c1c0ce0ab3a37e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260907173036187",
+        "start": 0,
+        "end": 14,
+        "quote": "【活動二】全支付最高2%回饋"
+      },
+      {
+        "id": "b2ea7588b81c19386b0ea619",
+        "field": "offer_condition",
+        "document_hash": "56c0067b06c712872581b28cb1c6fc94b8b1a729e1b6aa3e16c1c0ce0ab3a37e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260907173036187",
+        "start": 15,
+        "end": 64,
+        "quote": "全臺指定通路實體門市(不包含全聯及大全聯場域等)，以全支付綁定台新信用卡消費：筆筆享最高2%全點！"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "089dc513c4dcf03d133593c6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b2ea7588b81c19386b0ea619"
+      }
     ]
   },
   "source_links": [

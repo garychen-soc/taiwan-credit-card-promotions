@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-7353a79b6fd2",
   "bank_id": "esun",
   "title": "玉山Unicard專屬全家加碼5%",
@@ -47,7 +47,22 @@
       "evidence_id": "8eef1888f788cb31d87137b3"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "玉山Unicard卡綁定全盈+PAY (不限首綁)，於全家便利商店消費，不限金額，筆筆享最高5%玉山e point回饋！(1點=1元)",
+        "unit": "percent",
+        "evidence_id": "7d794a32aed1f8d755148377"
+      },
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "※活動期間每歸戶每月回饋上限50點，正附卡合併計算，回饋予正卡人",
+        "unit": "points",
+        "evidence_id": "2f9445c0ceefc6aa4128e9c2"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -73,10 +88,43 @@
         "start": 114,
         "end": 146,
         "quote": "※活動期間每歸戶每月回饋上限50點，正附卡合併計算，回饋予正卡人"
+      },
+      {
+        "id": "7d794a32aed1f8d755148377",
+        "field": "offer_condition",
+        "document_hash": "451f6654f8e48249d6b0f123039d88e8a828f8fd81ba189b1942e369934877c2",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
+        "start": 46,
+        "end": 113,
+        "quote": "玉山Unicard卡綁定全盈+PAY (不限首綁)，於全家便利商店消費，不限金額，筆筆享最高5%玉山e point回饋！(1點=1元)"
+      },
+      {
+        "id": "2f9445c0ceefc6aa4128e9c2",
+        "field": "offer_condition",
+        "document_hash": "451f6654f8e48249d6b0f123039d88e8a828f8fd81ba189b1942e369934877c2",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
+        "start": 114,
+        "end": 146,
+        "quote": "※活動期間每歸戶每月回饋上限50點，正附卡合併計算，回饋予正卡人"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "7d794a32aed1f8d755148377"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "2f9445c0ceefc6aa4128e9c2"
+      }
     ]
   },
   "source_links": [

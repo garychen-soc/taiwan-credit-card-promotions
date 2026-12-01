@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-bbc6109586fa",
   "bank_id": "taipei_fubon",
   "title": "和逸飯店台北民生館/忠孝館",
@@ -94,10 +94,43 @@
         "start": 591,
         "end": 632,
         "quote": "5. 特殊商品及季節性商品不適用優惠活動，不適用優惠活動之品項由現場保留調整權益。"
+      },
+      {
+        "id": "555f309fd15dca2de42c2df3",
+        "field": "offer_condition",
+        "document_hash": "947c3081c4b3e7854293651e28be13042431c2690db27f101b1fe0958df3d548",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000150",
+        "start": 109,
+        "end": 133,
+        "quote": "於THE Lounge用餐，刷富邦信用卡享95折"
+      },
+      {
+        "id": "b9b76ec422e79ee580e43d62",
+        "field": "offer_condition",
+        "document_hash": "947c3081c4b3e7854293651e28be13042431c2690db27f101b1fe0958df3d548",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000150",
+        "start": 742,
+        "end": 865,
+        "quote": "9. 使用此信用卡優惠的貴賓恕無法同時合併於和逸飯店使用國泰飯店觀光事業 AMAZZING CLUB、亞洲萬里通、LINE 會員等優惠折扣與獎勵積點，以及於台北慕軒飯店，臻品之選使用萬豪旅享家Marriott Bonvoy 會員優惠與累積會員點數"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "555f309fd15dca2de42c2df3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b9b76ec422e79ee580e43d62"
+      }
     ]
   },
   "source_links": [],

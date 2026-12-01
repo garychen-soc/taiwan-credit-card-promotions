@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-f27146899a64",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "高雄洲際酒店，用餐85折起，Richart卡再享3.3%｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251030090709481",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-f27146899a64",
     "campaign_id": "taishin-10f119c3c421",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "高雄洲際酒店，用餐85折起，Richart卡再享3.3%｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251030090709481",
@@ -47,7 +47,15 @@
       "evidence_id": "0d540df3b44adf457fd961ca"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "💳Richart卡切換「好饗刷」，再享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "9130a5000300c1693c9ddb4d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +72,48 @@
         "start": 0,
         "end": 26,
         "quote": "活動期間\n2026-01-01~2026-12-31"
+      },
+      {
+        "id": "fa44402265c62436cc202782",
+        "field": "offer_condition",
+        "document_hash": "102abbed6c496660ef7a584782d85ce07f5d9f56a2e5706a7faabcd01faa7556",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251030090709481",
+        "start": 32,
+        "end": 56,
+        "quote": "🍴於高雄洲際酒店用餐，刷台新信用卡享85折起優惠"
+      },
+      {
+        "id": "9130a5000300c1693c9ddb4d",
+        "field": "offer_condition",
+        "document_hash": "102abbed6c496660ef7a584782d85ce07f5d9f56a2e5706a7faabcd01faa7556",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251030090709481",
+        "start": 57,
+        "end": 85,
+        "quote": "💳Richart卡切換「好饗刷」，再享最高3.3%回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "高雄洲際酒店，用餐85折起，Richart卡再享3.3%",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251030090709481",
+      "content_hash": "995d2d267bcc7f0b26987863b03954faadf4d01c027f0fdd0eba29377c376e4b"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "fa44402265c62436cc202782"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9130a5000300c1693c9ddb4d"
+      }
     ]
   },
   "source_links": [

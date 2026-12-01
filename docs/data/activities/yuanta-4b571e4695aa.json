@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-4b571e4695aa",
   "bank_id": "yuanta",
   "title": "元大悠遊卡於全聯福利中心購物享優惠",
@@ -53,7 +53,15 @@
       "evidence_id": "e5b7ed66f18112708f2ad963"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "活動期間持元大悠遊聯名卡於全聯福利中心(不含大全聯)，以悠遊卡功能扣款單筆消費滿300元贈200點福利點，單筆不累贈，每福利卡會員每日限贈一次，活動期間限量15,000份",
+        "unit": "points",
+        "evidence_id": "1cb77cfd2cc470572609aecf"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-02",
@@ -94,10 +102,75 @@
         "start": 73,
         "end": 158,
         "quote": "活動期間持元大悠遊聯名卡於全聯福利中心(不含大全聯)，以悠遊卡功能扣款單筆消費滿300元贈200點福利點，單筆不累贈，每福利卡會員每日限贈一次，活動期間限量15,000份"
+      },
+      {
+        "id": "1cb77cfd2cc470572609aecf",
+        "field": "offer_condition",
+        "document_hash": "c531d8c34c2a56ec6fa1c7ae36ee33fe532481d7e90bcb35c76f4bc6d804d68e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c1ddeb477000005ff85",
+        "start": 73,
+        "end": 158,
+        "quote": "活動期間持元大悠遊聯名卡於全聯福利中心(不含大全聯)，以悠遊卡功能扣款單筆消費滿300元贈200點福利點，單筆不累贈，每福利卡會員每日限贈一次，活動期間限量15,000份"
+      },
+      {
+        "id": "3bebc2d43936334f2ea90800",
+        "field": "offer_condition",
+        "document_hash": "c531d8c34c2a56ec6fa1c7ae36ee33fe532481d7e90bcb35c76f4bc6d804d68e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c1ddeb477000005ff85",
+        "start": 213,
+        "end": 318,
+        "quote": "1.活動期間使用持元大悠遊聯名卡附加悠遊卡功能於全聯福利中心消費滿指定金額之持卡人，視同參加本活動，為活動參加人，即同意接受本活動之活動辦法及注意事項，如有違反，悠遊卡公司及本活動通路店家得取消其參加或回饋資格"
+      },
+      {
+        "id": "94297c6d73c2952e1b160834",
+        "field": "offer_condition",
+        "document_hash": "c531d8c34c2a56ec6fa1c7ae36ee33fe532481d7e90bcb35c76f4bc6d804d68e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c1ddeb477000005ff85",
+        "start": 320,
+        "end": 373,
+        "quote": "2.本活動需使用元大悠遊聯名卡之悠遊卡功能扣款消費，並同時出示全聯福利卡(包含實體卡或全聯App)方享回饋"
+      },
+      {
+        "id": "2329dfd2ea29cdac9ed3ac79",
+        "field": "offer_condition",
+        "document_hash": "c531d8c34c2a56ec6fa1c7ae36ee33fe532481d7e90bcb35c76f4bc6d804d68e",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c1ddeb477000005ff85",
+        "start": 776,
+        "end": 815,
+        "quote": "8.本優惠限可使用悠遊卡付款之全聯福利中心門市提供，活動詳情請參閱門市現場公告"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "1cb77cfd2cc470572609aecf"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "3bebc2d43936334f2ea90800"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "94297c6d73c2952e1b160834"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2329dfd2ea29cdac9ed3ac79"
+      }
     ]
   },
   "source_links": [

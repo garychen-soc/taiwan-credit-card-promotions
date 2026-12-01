@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-953855944838",
   "bank_id": "kgi",
   "title": "PChome線上購物 滿額最高回饋1,700元",
@@ -54,7 +54,36 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積(限3/6/10期)或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
+        "unit": "percent",
+        "evidence_id": "ad6bee675befefb63c2dca8c"
+      },
+      {
+        "kind": "amount",
+        "value": 400.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期(限3/6/10期)\n15,000元\n400元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "aba9b638992cffb0962b2cac"
+      },
+      {
+        "kind": "amount",
+        "value": 900.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期(限3/6/10期)\n30,000元\n900元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "5e016d0bf39c8261fb90e6a4"
+      },
+      {
+        "kind": "amount",
+        "value": 1700.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期(限3/6/10期)\n40,000元\n1,700元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "5f350053f81cee3069358e5d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -71,11 +100,128 @@
         "start": 712,
         "end": 754,
         "quote": "正附卡消費歸戶合併計算，分期累積或單筆滿5,000元享1.5%，每戶最高回饋500元"
+      },
+      {
+        "id": "ad6bee675befefb63c2dca8c",
+        "field": "offer_condition",
+        "document_hash": "7f64a991d7c1568bdb66fed185b3d29b1741069857a8d0d4a70aceb3cb1cfca8",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+        "start": 110,
+        "end": 196,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積(限3/6/10期)或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "aba9b638992cffb0962b2cac",
+        "field": "offer_condition",
+        "document_hash": "7f64a991d7c1568bdb66fed185b3d29b1741069857a8d0d4a70aceb3cb1cfca8",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+        "start": 247,
+        "end": 332,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期(限3/6/10期)\n15,000元\n400元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "5e016d0bf39c8261fb90e6a4",
+        "field": "offer_condition",
+        "document_hash": "7f64a991d7c1568bdb66fed185b3d29b1741069857a8d0d4a70aceb3cb1cfca8",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+        "start": 385,
+        "end": 470,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期(限3/6/10期)\n30,000元\n900元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "5f350053f81cee3069358e5d",
+        "field": "offer_condition",
+        "document_hash": "7f64a991d7c1568bdb66fed185b3d29b1741069857a8d0d4a70aceb3cb1cfca8",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+        "start": 524,
+        "end": 611,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n單筆且分期(限3/6/10期)\n40,000元\n1,700元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "5c7145996b2cc89c2737c2c2",
+        "field": "offer_condition",
+        "document_hash": "7f64a991d7c1568bdb66fed185b3d29b1741069857a8d0d4a70aceb3cb1cfca8",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+        "start": 712,
+        "end": 772,
+        "quote": "正附卡消費歸戶合併計算，分期累積或單筆滿5,000元享1.5%，每戶最高回饋500元；當月所有活動每戶限「擇優」回饋乙次"
+      },
+      {
+        "id": "519bc9e4ef41b42376458bac",
+        "field": "offer_condition",
+        "document_hash": "7f64a991d7c1568bdb66fed185b3d29b1741069857a8d0d4a70aceb3cb1cfca8",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+        "start": 774,
+        "end": 809,
+        "quote": "本活動均以新臺幣計算，刷卡金將於116年3月底前回饋至正卡人信用卡帳戶"
+      },
+      {
+        "id": "0239f7164ec9dc521fdd4907",
+        "field": "offer_condition",
+        "document_hash": "7f64a991d7c1568bdb66fed185b3d29b1741069857a8d0d4a70aceb3cb1cfca8",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+        "start": 964,
+        "end": 1029,
+        "quote": "回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有凱基銀行任一有效流通卡或違反凱基銀行信用卡契約等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_scope_unresolved"
+    ],
+    "title_source": {
+      "quote": "PChome線上購物滿額最高回饋1,700元",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+      "content_hash": "37059268ae7b456a79b52866f35bc3d788221fdded63c70a27d0c881626cc302"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "ad6bee675befefb63c2dca8c"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "aba9b638992cffb0962b2cac"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5e016d0bf39c8261fb90e6a4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5f350053f81cee3069358e5d"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "5c7145996b2cc89c2737c2c2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "519bc9e4ef41b42376458bac"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0239f7164ec9dc521fdd4907"
+      }
     ]
   },
   "source_links": [

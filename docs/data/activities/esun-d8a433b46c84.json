@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-d8a433b46c84",
   "bank_id": "esun",
   "title": "日本永旺九州商場 (AEON Kyushu)",
@@ -47,7 +47,29 @@
       "evidence_id": "29ac742019873d135be44566"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.5,
+        "conditions": "1. 玉山Unicard日本旅遊最高享4.5%回饋",
+        "unit": "percent",
+        "evidence_id": "45f304e2d7b231e71f67509b"
+      },
+      {
+        "kind": "percent",
+        "value": 2.5,
+        "conditions": "2. 玉山熊本熊卡日本一般消費享2.5%現金回饋",
+        "unit": "percent",
+        "evidence_id": "330bdc3c315a085ff7e7c7bb"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "3. 玉山U Bear信用卡日本一般消費最高享1%現金回饋",
+        "unit": "percent",
+        "evidence_id": "8034cbc667c712622ad13d34"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -64,10 +86,57 @@
         "start": 79,
         "end": 103,
         "quote": "活動期間：2026/12/1~2027/2/28"
+      },
+      {
+        "id": "45f304e2d7b231e71f67509b",
+        "field": "offer_condition",
+        "document_hash": "806044cfd0504d9db70d0a663a151a3c79ef88e369bbe8da0577ec0d631935e9",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1019",
+        "start": 154,
+        "end": 179,
+        "quote": "1. 玉山Unicard日本旅遊最高享4.5%回饋"
+      },
+      {
+        "id": "330bdc3c315a085ff7e7c7bb",
+        "field": "offer_condition",
+        "document_hash": "806044cfd0504d9db70d0a663a151a3c79ef88e369bbe8da0577ec0d631935e9",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1019",
+        "start": 180,
+        "end": 204,
+        "quote": "2. 玉山熊本熊卡日本一般消費享2.5%現金回饋"
+      },
+      {
+        "id": "8034cbc667c712622ad13d34",
+        "field": "offer_condition",
+        "document_hash": "806044cfd0504d9db70d0a663a151a3c79ef88e369bbe8da0577ec0d631935e9",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1019",
+        "start": 205,
+        "end": 234,
+        "quote": "3. 玉山U Bear信用卡日本一般消費最高享1%現金回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "45f304e2d7b231e71f67509b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "330bdc3c315a085ff7e7c7bb"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8034cbc667c712622ad13d34"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-5ed6365aa691",
   "bank_id": "taishin",
   "title": "日本永旺九州商場，享最高免稅10%+現折5%",
@@ -46,7 +46,15 @@
       "evidence_id": "9ad3f9976f0c9892acad1f6b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "搭配台新Richart卡「玩旅刷」，再享最高3.3%回饋!(適用2026/7/1-2027/12/31消費，詳官網)",
+        "unit": "percent",
+        "evidence_id": "e54df8964dce5757c703bfc0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -63,10 +71,119 @@
         "start": 219,
         "end": 245,
         "quote": "活動期間\n2026-11-01~2027-02-28"
+      },
+      {
+        "id": "b29355349fea316cc383cf24",
+        "field": "offer_condition",
+        "document_hash": "b816d686053a85d3e43f14cc904bf6cb8319f0e04c4f00f1163f0efbf860ce96",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250219104005483",
+        "start": 0,
+        "end": 29,
+        "quote": "日本永旺九州商場，享最高免稅10%+現折5% ： 台新銀行"
+      },
+      {
+        "id": "feff3cf1b87a78c762c0c206",
+        "field": "offer_condition",
+        "document_hash": "b816d686053a85d3e43f14cc904bf6cb8319f0e04c4f00f1163f0efbf860ce96",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250219104005483",
+        "start": 0,
+        "end": 22,
+        "quote": "日本永旺九州商場，享最高免稅10%+現折5%"
+      },
+      {
+        "id": "d40641aae2832710cf73d8f7",
+        "field": "offer_condition",
+        "document_hash": "b816d686053a85d3e43f14cc904bf6cb8319f0e04c4f00f1163f0efbf860ce96",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250219104005483",
+        "start": 251,
+        "end": 277,
+        "quote": "日本永旺九州商場刷台新卡，享最高免稅10%+現折5%"
+      },
+      {
+        "id": "e54df8964dce5757c703bfc0",
+        "field": "offer_condition",
+        "document_hash": "b816d686053a85d3e43f14cc904bf6cb8319f0e04c4f00f1163f0efbf860ce96",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250219104005483",
+        "start": 278,
+        "end": 336,
+        "quote": "搭配台新Richart卡「玩旅刷」，再享最高3.3%回饋!(適用2026/7/1-2027/12/31消費，詳官網)"
+      },
+      {
+        "id": "2834f1e3ca36327f65819f9f",
+        "field": "offer_condition",
+        "document_hash": "b816d686053a85d3e43f14cc904bf6cb8319f0e04c4f00f1163f0efbf860ce96",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250219104005483",
+        "start": 10,
+        "end": 22,
+        "quote": "最高免稅10%+現折5%"
+      },
+      {
+        "id": "09c2895197d0c8b959cd623f",
+        "field": "offer_condition",
+        "document_hash": "b816d686053a85d3e43f14cc904bf6cb8319f0e04c4f00f1163f0efbf860ce96",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250219104005483",
+        "start": 18,
+        "end": 22,
+        "quote": "現折5%"
+      },
+      {
+        "id": "7124d4a885c87f4ea4b466c9",
+        "field": "offer_condition",
+        "document_hash": "b816d686053a85d3e43f14cc904bf6cb8319f0e04c4f00f1163f0efbf860ce96",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250219104005483",
+        "start": 791,
+        "end": 858,
+        "quote": "現折5%優惠為日本永旺九州商場所提供，優惠限指定實體店鋪刷台新銀行實體信用卡，並使用活動專屬QRCODE，於現場依未稅金額計算直接折抵"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b29355349fea316cc383cf24"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "feff3cf1b87a78c762c0c206"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d40641aae2832710cf73d8f7"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e54df8964dce5757c703bfc0"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2834f1e3ca36327f65819f9f"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "09c2895197d0c8b959cd623f"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "7124d4a885c87f4ea4b466c9"
+      }
     ]
   },
   "source_links": [

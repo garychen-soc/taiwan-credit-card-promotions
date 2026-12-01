@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-359bb894d811",
   "bank_id": "first",
   "title": "義大皇家酒店 全館餐廳尊享85折",
@@ -83,10 +83,72 @@
         "start": 321,
         "end": 349,
         "quote": "早餐、宴席、合菜不適用，85折優惠需加原價10%服務費。"
+      },
+      {
+        "id": "6db0356a83edd4a7cebeb15d",
+        "field": "offer_condition",
+        "document_hash": "fc9bc6ccc63b4029efa97fdf75367b4d349372144b47a4c7cf14e4a0ebd62a52",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565697316256",
+        "start": 0,
+        "end": 16,
+        "quote": "義大皇家酒店 全館餐廳尊享85折"
+      },
+      {
+        "id": "9db028c43db72b17b7bfe2f9",
+        "field": "offer_condition",
+        "document_hash": "fc9bc6ccc63b4029efa97fdf75367b4d349372144b47a4c7cf14e4a0ebd62a52",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565697316256",
+        "start": 42,
+        "end": 54,
+        "quote": "精選餐廳刷一銀卡享85折"
+      },
+      {
+        "id": "51516668882e151d198e41f9",
+        "field": "offer_condition",
+        "document_hash": "fc9bc6ccc63b4029efa97fdf75367b4d349372144b47a4c7cf14e4a0ebd62a52",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565697316256",
+        "start": 55,
+        "end": 102,
+        "quote": "高雄義大皇家酒店星亞自助餐、皇樓中餐廳、義大利餐廳、柳町日本料理，刷卡享午、晚餐餐價85折優惠"
+      },
+      {
+        "id": "511b5195c61e6b3e3e2cf34a",
+        "field": "offer_condition",
+        "document_hash": "fc9bc6ccc63b4029efa97fdf75367b4d349372144b47a4c7cf14e4a0ebd62a52",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565697316256",
+        "start": 350,
+        "end": 404,
+        "quote": "本優惠專案限刷第一銀行信用卡支付當次消費全額款項使用，且不得與其他優惠專案合併使用，亦不得要求折抵現金、退款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6db0356a83edd4a7cebeb15d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9db028c43db72b17b7bfe2f9"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "51516668882e151d198e41f9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "511b5195c61e6b3e3e2cf34a"
+      }
     ]
   },
   "source_links": [],

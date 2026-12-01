@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-dbc76e7f975a",
   "bank_id": "taipei_fubon",
   "title": "FunNow單筆滿千折百",
@@ -61,10 +61,27 @@
         "start": 222,
         "end": 266,
         "quote": "2. FunNow全台餐飲單筆滿千現折100元，折扣碼「FBFB100」，每月限使用一次"
+      },
+      {
+        "id": "e8bb7bee5159e48ed39476a0",
+        "field": "offer_condition",
+        "document_hash": "f8f366e9204f921d63b40708de498d8fe9971975bc3afd43291f0708a359bc60",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000139",
+        "start": 447,
+        "end": 534,
+        "quote": "悍將勇士聯名卡(含信用卡/簽帳金融卡)卡友於FunNow網頁/app預訂全台餐飲、按摩服務，於結帳時使用優惠券，並以悍將勇士聯名卡線上輸入卡號方式結帳並全額付款，即可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e8bb7bee5159e48ed39476a0"
+      }
     ]
   },
   "source_links": [],

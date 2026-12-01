@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-386c809be7c1",
   "bank_id": "scsb",
   "title": "暢遊日韓刷上海商銀JCB卡 享虎航來回機票最高9折優惠!",
@@ -95,10 +95,58 @@
         "start": 697,
         "end": 809,
         "quote": "訂位結帳後，如欲更改航班時間/日期將不適用機票折扣並不得要求補償，且須支付相關費用並補足機票差額，各項費用及手續費說明請見 https://www.tigerairtw.com/zh-tw/ready-to-go/fees。"
+      },
+      {
+        "id": "de5f2482c113a3dd4b73c904",
+        "field": "offer_condition",
+        "document_hash": "8629f96b69a37c05a419c84585fccd5c090392b4043d8f3bcf1b2f08aa84fb3c",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3956",
+        "start": 124,
+        "end": 154,
+        "quote": "持上海商銀JCB卡刷虎航飛日韓來回機票，享最高9折票價優惠!"
+      },
+      {
+        "id": "f7eaaca021172e17178c0e32",
+        "field": "offer_condition",
+        "document_hash": "8629f96b69a37c05a419c84585fccd5c090392b4043d8f3bcf1b2f08aa84fb3c",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3956",
+        "start": 197,
+        "end": 221,
+        "quote": "輸入折扣碼JCBJAN26享最高9折之票價優惠，"
+      },
+      {
+        "id": "653b9f685596d815b8552aeb",
+        "field": "offer_condition",
+        "document_hash": "8629f96b69a37c05a419c84585fccd5c090392b4043d8f3bcf1b2f08aa84fb3c",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3956",
+        "start": 314,
+        "end": 380,
+        "quote": "本活動需於專屬網頁購票，搜尋時輸入指定促銷代碼JCBJAN26方可享有最高9折之票價優惠恕不適用於台灣虎航官網、APP或其他通路購票"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "de5f2482c113a3dd4b73c904"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f7eaaca021172e17178c0e32"
+      },
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "653b9f685596d815b8552aeb"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-62eeee23acf3",
   "bank_id": "taishin",
   "title": "威秀影城 平日7折起",
@@ -64,10 +64,27 @@
         "start": 11,
         "end": 30,
         "quote": "活動期間：2026/1/1-12/31"
+      },
+      {
+        "id": "0974956a21007aabf4f8eeac",
+        "field": "offer_condition",
+        "document_hash": "eda3b8c637ba4f6c52d137bbf6c8ce64062bac94d7657ff53b6d576785c14539",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+        "start": 0,
+        "end": 10,
+        "quote": "威秀影城 平日7折起"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0974956a21007aabf4f8eeac"
+      }
     ]
   },
   "source_links": [

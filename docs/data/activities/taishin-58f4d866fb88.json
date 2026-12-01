@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-58f4d866fb88",
   "bank_id": "taishin",
   "title": "AIRSIM上網刷Richart卡，享最高13.3%回饋",
@@ -46,7 +46,71 @@
       "evidence_id": "eb7a9e493338a8f2bf7c809a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 13.3,
+        "conditions": "AIRSIM上網刷Richart卡，享最高13.3%回饋 ： 台新銀行",
+        "unit": "percent",
+        "evidence_id": "1fbee1cdfc9e007735de0110"
+      },
+      {
+        "kind": "percent",
+        "value": 13.3,
+        "conditions": "AIRSIM上網刷Richart卡，享最高13.3%回饋",
+        "unit": "percent",
+        "evidence_id": "86120777c554f32e669200db"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "訂購AIRSIM上網數據套餐，刷台新Richart卡，享10%回饋金",
+        "unit": "percent",
+        "evidence_id": "4610527e9e545aa6bf0308b6"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "搭配Richart卡「玩旅刷」，再享最高3.3%回饋(適用2026/1/1-6/30之消費)",
+        "unit": "percent",
+        "evidence_id": "fc0e1c36393455b423f84d42"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "出國上網享10%回饋金",
+        "unit": "percent",
+        "evidence_id": "240e7e138fb7e5f9d29bd261"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "Richart卡玩旅刷享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "aac124a486eb3daff982f283"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "AIRSIM刷台新Richart卡，切換「玩旅刷」享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "c070e42d323d8da7b931ec09"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "AIRSIM【出國上網享10%回饋金】+台新Richart卡【玩旅刷】卡片權益，享最高3.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "d1086b80362478a6ef63eda1"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "AIRSIM【出國上網享10%回饋金】+台新Richart卡【玩旅刷】卡片權益，享最高3.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "d1086b80362478a6ef63eda1"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -78,10 +142,207 @@
         "start": 639,
         "end": 673,
         "quote": "其他型態支付工具(如LINE Pay及街口支付)不適用，詳官網說明)"
+      },
+      {
+        "id": "1fbee1cdfc9e007735de0110",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 0,
+        "end": 35,
+        "quote": "AIRSIM上網刷Richart卡，享最高13.3%回饋 ： 台新銀行"
+      },
+      {
+        "id": "86120777c554f32e669200db",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 0,
+        "end": 28,
+        "quote": "AIRSIM上網刷Richart卡，享最高13.3%回饋"
+      },
+      {
+        "id": "4610527e9e545aa6bf0308b6",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 275,
+        "end": 309,
+        "quote": "訂購AIRSIM上網數據套餐，刷台新Richart卡，享10%回饋金"
+      },
+      {
+        "id": "fc0e1c36393455b423f84d42",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 310,
+        "end": 356,
+        "quote": "搭配Richart卡「玩旅刷」，再享最高3.3%回饋(適用2026/1/1-6/30之消費)"
+      },
+      {
+        "id": "240e7e138fb7e5f9d29bd261",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 357,
+        "end": 368,
+        "quote": "出國上網享10%回饋金"
+      },
+      {
+        "id": "aac124a486eb3daff982f283",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 536,
+        "end": 556,
+        "quote": "Richart卡玩旅刷享最高3.3%回饋"
+      },
+      {
+        "id": "c070e42d323d8da7b931ec09",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 557,
+        "end": 591,
+        "quote": "AIRSIM刷台新Richart卡，切換「玩旅刷」享最高3.3%回饋"
+      },
+      {
+        "id": "1d625041af95c67dd3f34c68",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 592,
+        "end": 638,
+        "quote": "*適用2026/1/1-6/30之消費，需完成指定任務，限使用實體信用卡(含線上輸入卡號)，"
+      },
+      {
+        "id": "d1086b80362478a6ef63eda1",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 688,
+        "end": 739,
+        "quote": "AIRSIM【出國上網享10%回饋金】+台新Richart卡【玩旅刷】卡片權益，享最高3.3%回饋計算"
+      },
+      {
+        "id": "4ef0db8eb486bf86a22fa7bb",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 781,
+        "end": 804,
+        "quote": "回饋時程及相關限制，依AIRSIM官網公告為主"
+      },
+      {
+        "id": "0ee83d1a88baf4bfc22f9676",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 811,
+        "end": 854,
+        "quote": "本活動僅限台新Richart卡持卡人(包含正、附卡持卡人)適用，不含簽帳金融卡及企業卡"
+      },
+      {
+        "id": "92ce039be060d9eda7c01dcb",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 856,
+        "end": 886,
+        "quote": "本活動限AIRSIM會員適用，相關規範詳AIRSIM官網說明"
+      },
+      {
+        "id": "d708b46116969f2806a06c90",
+        "field": "offer_condition",
+        "document_hash": "4740c3dd724ff31d74ec7b03106a36a5f8de7bbd600a82eeb62e42d575105e50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+        "start": 888,
+        "end": 945,
+        "quote": "如手機無法支援esim功能，及相關產品及服務之權利/期限，請參照AIRSIM官網說明，並依AIRSIM相關規定為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1fbee1cdfc9e007735de0110"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "86120777c554f32e669200db"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "4610527e9e545aa6bf0308b6"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "fc0e1c36393455b423f84d42"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "240e7e138fb7e5f9d29bd261"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "aac124a486eb3daff982f283"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c070e42d323d8da7b931ec09"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1d625041af95c67dd3f34c68"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d1086b80362478a6ef63eda1"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "4ef0db8eb486bf86a22fa7bb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0ee83d1a88baf4bfc22f9676"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "92ce039be060d9eda7c01dcb"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "d708b46116969f2806a06c90"
+      }
     ]
   },
   "source_links": [

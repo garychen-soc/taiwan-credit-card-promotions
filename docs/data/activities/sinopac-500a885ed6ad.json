@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-500a885ed6ad",
   "bank_id": "sinopac",
   "title": "活動一｜免手續費優惠",
@@ -58,10 +58,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "3b59a0ca3d7d7702b9018455",
+        "field": "offer_condition",
+        "document_hash": "0c3738c38609fc7543cc2b3090d8caaff807c4bd58b791c468a9816d2c5543db",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 13,
+        "end": 36,
+        "quote": "信用卡繳稅僅限以納稅義務人本人名義持有之信用卡"
+      },
+      {
+        "id": "a2ab381192119d217797de31",
+        "field": "offer_condition",
+        "document_hash": "0c3738c38609fc7543cc2b3090d8caaff807c4bd58b791c468a9816d2c5543db",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 38,
+        "end": 68,
+        "quote": "使用信用卡繳稅，每一銷帳編號僅限授權成功一次，不得取消或更正"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3b59a0ca3d7d7702b9018455"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a2ab381192119d217797de31"
+      }
     ]
   },
   "source_links": [

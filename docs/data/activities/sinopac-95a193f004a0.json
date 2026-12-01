@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-95a193f004a0",
   "bank_id": "sinopac",
   "title": "Klook全站商品享96折",
@@ -99,10 +99,27 @@
         "start": 529,
         "end": 611,
         "quote": "優惠碼不適用於「美食品嚐」類別，亦不得於JR/日本環球影城/東京迪士尼/機票等相關商品使用，獨家及優惠商品恕不提供折扣，詳細適用商品請依Klook商品頁面說明為主。"
+      },
+      {
+        "id": "7fc7ec3d7981489fbd7604ce",
+        "field": "offer_condition",
+        "document_hash": "ebf6dfda74ddd72e6d7d0172b096a6e3bfcbad64620ba08b8064381e2bfb40dc",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 0,
+        "end": 13,
+        "quote": "Klook全站商品享96折"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7fc7ec3d7981489fbd7604ce"
+      }
     ]
   },
   "source_links": [

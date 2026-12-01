@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-6b0e486ece28",
   "bank_id": "chb",
   "title": "【藥妝/藥局】內外「偕」具 藥妝/藥局5%優惠隨心享",
@@ -54,7 +54,22 @@
       "evidence_id": "3863d67fc09c9f9979489c27"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間內成功完成登錄本活動後，於指定藥妝/藥局持馬偕認同卡消費享5%現金回饋(含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)",
+        "unit": "percent",
+        "evidence_id": "a6b03e109d1f497761d2b847"
+      },
+      {
+        "kind": "percent",
+        "value": 4.0,
+        "conditions": "活動期間內成功完成登錄本活動後，於指定藥妝/藥局持馬偕認同卡消費享5%現金回饋(含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)",
+        "unit": "percent",
+        "evidence_id": "a6b03e109d1f497761d2b847"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -95,11 +110,89 @@
         "start": 69,
         "end": 145,
         "quote": "活動期間內成功完成登錄本活動後，於指定藥妝/藥局持馬偕認同卡消費享5%現金回饋(含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)"
+      },
+      {
+        "id": "b085b35303c4b8dd8546c920",
+        "field": "offer_condition",
+        "document_hash": "875b0491d4829dc108a17230e1ff537e91c5905c89a281836aeec34c507fe1a9",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3390",
+        "start": 52,
+        "end": 62,
+        "quote": "適用卡別：馬偕認同卡"
+      },
+      {
+        "id": "a6b03e109d1f497761d2b847",
+        "field": "offer_condition",
+        "document_hash": "875b0491d4829dc108a17230e1ff537e91c5905c89a281836aeec34c507fe1a9",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3390",
+        "start": 69,
+        "end": 145,
+        "quote": "活動期間內成功完成登錄本活動後，於指定藥妝/藥局持馬偕認同卡消費享5%現金回饋(含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)"
+      },
+      {
+        "id": "6c383bcab3fdbf181094ca63",
+        "field": "offer_condition",
+        "document_hash": "875b0491d4829dc108a17230e1ff537e91c5905c89a281836aeec34c507fe1a9",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3390",
+        "start": 239,
+        "end": 308,
+        "quote": "(一) 持卡人需於活動期間至彰化銀行官網之活動登錄專區登錄，活動期間僅需登錄一次，限以正卡人資料登錄，正卡申請成功者，附卡亦得享有同等優惠"
+      },
+      {
+        "id": "87d9c9f4a06053f757c4f007",
+        "field": "offer_condition",
+        "document_hash": "875b0491d4829dc108a17230e1ff537e91c5905c89a281836aeec34c507fe1a9",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3390",
+        "start": 367,
+        "end": 447,
+        "quote": "(三) 本活動優惠僅適用於台灣地區實體門市、網路門市、App，非開立本活動指定藥妝/藥局發票之門市及位於百貨公司/商場之門市，恕無法參與本活動，活動以消費日為準"
+      },
+      {
+        "id": "0c006fc56860974eba817594",
+        "field": "offer_condition",
+        "document_hash": "875b0491d4829dc108a17230e1ff537e91c5905c89a281836aeec34c507fe1a9",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3390",
+        "start": 595,
+        "end": 703,
+        "quote": "(六) 本活動現金回饋將於消費日之次月底前撥入正卡持卡人信用卡帳戶，回饋金額計算方式：每月符合回饋之消費金額加總後乘以回饋比例，再於小數點以下四捨五入至整數，限抵扣持卡人信用卡消費款，不得要求轉發現金或申請溢繳款領回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b085b35303c4b8dd8546c920"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "a6b03e109d1f497761d2b847"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6c383bcab3fdbf181094ca63"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "87d9c9f4a06053f757c4f007"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0c006fc56860974eba817594"
+      }
     ]
   },
   "source_links": [

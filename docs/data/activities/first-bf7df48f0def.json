@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-bf7df48f0def",
   "bank_id": "first",
   "title": "阿爾法集美味",
@@ -38,7 +38,22 @@
       "evidence_id": "33325d0782a6d56c90b74f34"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 15.0,
+        "conditions": "台灣Pay享15%回饋",
+        "unit": "percent",
+        "evidence_id": "60483e4277d674982ddbba70"
+      },
+      {
+        "kind": "percent",
+        "value": 15.0,
+        "conditions": "活動內容：用戶於活動期間至活動地點消費，使用「台灣Pay」QR Code掃碼支付成功者，單筆消費不限金額可享15%現金回饋(小數點後四捨五入，非即時回饋)，每一金融卡/帳戶/信用卡回饋上限新臺幣(以下同)1,000元，本活動回饋總金額上限110萬元整，如達回饋總金額上限，即停止回饋，並公告於臺灣企銀官網",
+        "unit": "percent",
+        "evidence_id": "45287498f329c7c1574a2190"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -93,10 +108,75 @@
         "start": 120,
         "end": 272,
         "quote": "活動內容：用戶於活動期間至活動地點消費，使用「台灣Pay」QR Code掃碼支付成功者，單筆消費不限金額可享15%現金回饋(小數點後四捨五入，非即時回饋)，每一金融卡/帳戶/信用卡回饋上限新臺幣(以下同)1,000元，本活動回饋總金額上限110萬元整，如達回饋總金額上限，即停止回饋，並公告於臺灣企銀官網"
+      },
+      {
+        "id": "60483e4277d674982ddbba70",
+        "field": "offer_condition",
+        "document_hash": "48b9f81899ae0fe17b9802b9bdd5bdef825e3377c2bdc2504c31476545a06af4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714426386",
+        "start": 32,
+        "end": 43,
+        "quote": "台灣Pay享15%回饋"
+      },
+      {
+        "id": "45287498f329c7c1574a2190",
+        "field": "offer_condition",
+        "document_hash": "48b9f81899ae0fe17b9802b9bdd5bdef825e3377c2bdc2504c31476545a06af4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714426386",
+        "start": 120,
+        "end": 272,
+        "quote": "活動內容：用戶於活動期間至活動地點消費，使用「台灣Pay」QR Code掃碼支付成功者，單筆消費不限金額可享15%現金回饋(小數點後四捨五入，非即時回饋)，每一金融卡/帳戶/信用卡回饋上限新臺幣(以下同)1,000元，本活動回饋總金額上限110萬元整，如達回饋總金額上限，即停止回饋，並公告於臺灣企銀官網"
+      },
+      {
+        "id": "2e4014e434ca25a0620d0c5c",
+        "field": "offer_condition",
+        "document_hash": "48b9f81899ae0fe17b9802b9bdd5bdef825e3377c2bdc2504c31476545a06af4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714426386",
+        "start": 410,
+        "end": 476,
+        "quote": "本活動將依符合活動資格用戶交易時序核算回饋資格，回饋總金額上限110萬元，如達本活動回饋金總額上限，即停止回饋，並公告於臺灣企銀官網"
+      },
+      {
+        "id": "e2df1625d5f01a25251ddd3a",
+        "field": "offer_condition",
+        "document_hash": "48b9f81899ae0fe17b9802b9bdd5bdef825e3377c2bdc2504c31476545a06af4",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714426386",
+        "start": 544,
+        "end": 630,
+        "quote": "回饋金撥入用戶之金融卡/帳戶/信用卡，倘持卡人有金融卡/帳戶結清、信用卡停卡、取消交易、警示戶、違反與參與金融機構間契約或其他因素致無法撥入款項等情事者，視同放棄其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "60483e4277d674982ddbba70"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "45287498f329c7c1574a2190"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "2e4014e434ca25a0620d0c5c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e2df1625d5f01a25251ddd3a"
+      }
     ]
   },
   "source_links": [],

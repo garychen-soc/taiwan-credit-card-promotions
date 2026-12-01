@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-e5796a8cfa1a",
   "bank_id": "sinopac",
   "title": "KKday全站商品&新客優惠",
@@ -127,10 +127,42 @@
         "start": 972,
         "end": 1092,
         "quote": "本活動優惠不適用 Xpark、環球影城、香港迪士尼、東京迪士尼、JR PASS系列、叢麗亞樂園及部分票券等商品，於結帳時輸入指定折扣碼後，若該筆交易符合優惠資格，即可立刻折抵訂單金額，以KKday 商品頁顯示是否適用本折價券為準，敬請見諒!"
+      },
+      {
+        "id": "8d3fc305235385ab54c32a57",
+        "field": "offer_condition",
+        "document_hash": "8458cf85db0507b09b9170590adc7ddcf818c3a0b242394d63eccd306d6dbb68",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 70,
+        "end": 88,
+        "quote": "三、活動對象: 永豐銀行信用卡持卡人"
+      },
+      {
+        "id": "786c1d106f16e394eb6c6096",
+        "field": "offer_condition",
+        "document_hash": "8458cf85db0507b09b9170590adc7ddcf818c3a0b242394d63eccd306d6dbb68",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 1331,
+        "end": 1420,
+        "quote": "若以 Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付、全支付等第三方支付綁定永豐銀行信用卡正、附卡方式結帳，不符合本次活動的支付方式"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8d3fc305235385ab54c32a57"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "786c1d106f16e394eb6c6096"
+      }
     ]
   },
   "source_links": [

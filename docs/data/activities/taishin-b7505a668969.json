@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-b7505a668969",
   "bank_id": "taishin",
   "title": "台南晶英、捷絲旅虎山館，Richart卡享升等及最高3.3%",
@@ -46,7 +46,22 @@
       "evidence_id": "6cc44e80c43cd526d0c813bd"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "指定房型直接升等，再享最高3.3%回饋",
+        "unit": "percent",
+        "evidence_id": "7a0ab2464736d765e3b8eff4"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "台新Richart卡切換「好饗刷」，享最高3.3%回饋! (活動適用2026/7/1~2027/3/31消費)",
+        "unit": "percent",
+        "evidence_id": "32c2d8ae9a7e3a424bd0bc93"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-05-05",
@@ -92,10 +107,72 @@
         "start": 860,
         "end": 905,
         "quote": "本活動限於飯店專屬網頁訂房，不適用於團體或旅行社訂房，每日每卡限訂1間，且限持卡本人入住。"
+      },
+      {
+        "id": "7a0ab2464736d765e3b8eff4",
+        "field": "offer_condition",
+        "document_hash": "666dab7b2ca3eab2d1a909e96070c9f925ef6ce194f480461295419a57a9a8d4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260504094851174",
+        "start": 324,
+        "end": 343,
+        "quote": "指定房型直接升等，再享最高3.3%回饋"
+      },
+      {
+        "id": "542dcc50ba5b21bb868eb99b",
+        "field": "offer_condition",
+        "document_hash": "666dab7b2ca3eab2d1a909e96070c9f925ef6ce194f480461295419a57a9a8d4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260504094851174",
+        "start": 351,
+        "end": 367,
+        "quote": "💳指定卡別：台新Richart卡"
+      },
+      {
+        "id": "32c2d8ae9a7e3a424bd0bc93",
+        "field": "offer_condition",
+        "document_hash": "666dab7b2ca3eab2d1a909e96070c9f925ef6ce194f480461295419a57a9a8d4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260504094851174",
+        "start": 655,
+        "end": 710,
+        "quote": "台新Richart卡切換「好饗刷」，享最高3.3%回饋! (活動適用2026/7/1~2027/3/31消費)"
+      },
+      {
+        "id": "c5ff29e13cf634052c47a241",
+        "field": "offer_condition",
+        "document_hash": "666dab7b2ca3eab2d1a909e96070c9f925ef6ce194f480461295419a57a9a8d4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260504094851174",
+        "start": 770,
+        "end": 858,
+        "quote": "本活動限正、附卡持卡人，以台新Richart信用卡，支付全額款項始得享有，折扣不得與館內其他優惠、餐券、抵用券同時併用，不得累計飯店推行之常客積點計畫，亦不得要求折抵現金、退款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "7a0ab2464736d765e3b8eff4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "542dcc50ba5b21bb868eb99b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "32c2d8ae9a7e3a424bd0bc93"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c5ff29e13cf634052c47a241"
+      }
     ]
   },
   "source_links": [

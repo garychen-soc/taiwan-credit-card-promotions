@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-7e6eef551fd6",
   "bank_id": "taipei_fubon",
   "title": "新戶辦OP卡最高送1500",
@@ -71,7 +71,36 @@
         "calendar_uid": "b1e129a13a6718efab76c4a4@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 400,
+        "conditions": "核卡後30天內，一般消費刷5筆或累積滿NT$5,000以上，享400元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "3648105b74bf994fbd1f3ae4"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "【好禮3】指定通路最高回饋10%，上限500元刷卡金",
+        "unit": "percent",
+        "evidence_id": "a914d60bf35cc59132a0b344"
+      },
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "核卡後6個月內，於以下指定通路刷卡消費，享加碼8%回饋(需登錄，每戶加碼上限500元刷卡金，myfone網路門市及指定AI含原權益2%，共回饋最高10%)",
+        "unit": "percent",
+        "evidence_id": "1130f426f29db34a821c0399"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "核卡後6個月內，於以下指定通路刷卡消費，享加碼8%回饋(需登錄，每戶加碼上限500元刷卡金，myfone網路門市及指定AI含原權益2%，共回饋最高10%)",
+        "unit": "percent",
+        "evidence_id": "1130f426f29db34a821c0399"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -97,10 +126,137 @@
         "start": 243,
         "end": 313,
         "quote": "核卡後30天內，一般消費累積刷滿NT$10,000，加贈600元統一超商虛擬商品卡(需登錄，每戶限回饋1次，上限600元統一超商虛擬商品卡)"
+      },
+      {
+        "id": "3648105b74bf994fbd1f3ae4",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 180,
+        "end": 218,
+        "quote": "核卡後30天內，一般消費刷5筆或累積滿NT$5,000以上，享400元刷卡金"
+      },
+      {
+        "id": "01e6e05b384d172e9d101e76",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 243,
+        "end": 313,
+        "quote": "核卡後30天內，一般消費累積刷滿NT$10,000，加贈600元統一超商虛擬商品卡(需登錄，每戶限回饋1次，上限600元統一超商虛擬商品卡)"
+      },
+      {
+        "id": "a914d60bf35cc59132a0b344",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 315,
+        "end": 341,
+        "quote": "【好禮3】指定通路最高回饋10%，上限500元刷卡金"
+      },
+      {
+        "id": "1130f426f29db34a821c0399",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 342,
+        "end": 419,
+        "quote": "核卡後6個月內，於以下指定通路刷卡消費，享加碼8%回饋(需登錄，每戶加碼上限500元刷卡金，myfone網路門市及指定AI含原權益2%，共回饋最高10%)"
+      },
+      {
+        "id": "388f49c0fd7d976c1834ad5a",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 633,
+        "end": 666,
+        "quote": "1.新戶定義：自申辦日起前6個月，未曾持有任何一張富邦信用卡正卡者"
+      },
+      {
+        "id": "21b323a4468acb8d7384b7c1",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 747,
+        "end": 786,
+        "quote": "3.符合【好禮1】者，400元刷卡金將於次次月帳單前回饋至正卡持卡人信用卡帳上"
+      },
+      {
+        "id": "fff8198a24c897dd59953f4d",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 1919,
+        "end": 2002,
+        "quote": "(2)新戶禮贈品寄送前，持卡人所持之Open Possible聯名卡於回饋當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失獲贈資格"
+      },
+      {
+        "id": "b9cdd146b7b95e59a4e8c372",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 2080,
+        "end": 2153,
+        "quote": "9.被回饋客戶所持Open Possible聯名卡於回饋當時須為有效卡，若有遭限制或停用、延遲繳款或其他違反信用卡約定條款之情事，將喪失本活動資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "3648105b74bf994fbd1f3ae4"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "01e6e05b384d172e9d101e76"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "a914d60bf35cc59132a0b344"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "1130f426f29db34a821c0399"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "388f49c0fd7d976c1834ad5a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "21b323a4468acb8d7384b7c1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fff8198a24c897dd59953f4d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b9cdd146b7b95e59a4e8c372"
+      }
     ]
   },
   "source_links": [

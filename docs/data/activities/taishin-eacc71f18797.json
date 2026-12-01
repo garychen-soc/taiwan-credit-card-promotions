@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-eacc71f18797",
   "bank_id": "taishin",
   "title": "【消費享指定飲品優惠】",
@@ -80,10 +80,42 @@
         "start": 47,
         "end": 63,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "cc4aca870b3968321454c849",
+        "field": "offer_condition",
+        "document_hash": "3b2bcfd2016069ea45007b9bd98582e6876689366f95c804c0f9a5ac5b0b7c0f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103094917281",
+        "start": 47,
+        "end": 63,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "8cdb9d2eef7537ae1ff40362",
+        "field": "offer_condition",
+        "document_hash": "3b2bcfd2016069ea45007b9bd98582e6876689366f95c804c0f9a5ac5b0b7c0f",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103094917281",
+        "start": 64,
+        "end": 94,
+        "quote": "於全臺【GIMME】餐廳用餐，刷台新信用卡/簽帳金融卡消費，"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cc4aca870b3968321454c849"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8cdb9d2eef7537ae1ff40362"
+      }
     ]
   },
   "source_links": [

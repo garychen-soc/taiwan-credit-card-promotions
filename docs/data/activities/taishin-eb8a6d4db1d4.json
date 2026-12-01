@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-eb8a6d4db1d4",
   "bank_id": "taishin",
   "title": "台新Pay+綁定台新Richart卡，切換「Pay著刷」，享最高3.8%台新Point(信用卡)注意事項",
@@ -47,7 +47,15 @@
       "evidence_id": "82f2452e2220f3e623fc52eb"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.8,
+        "conditions": "台新Richart卡「Pay著刷」最高3.8%回饋時間，交易將於「入帳日」後次二個營業日，統一回饋至正卡人信用卡點數帳戶，並揭露於信用卡帳單",
+        "unit": "percent",
+        "evidence_id": "d9394cffc5ca0c62cc60a60a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -79,10 +87,118 @@
         "start": 549,
         "end": 623,
         "quote": "首次註冊成為台新Pay+會員，並綁定台新銀行信用卡為預設支付工具，即可取得抽獎資格；若綁定台新銀行新臺幣存款帳戶為預設支付工具，則不適用本抽獎活動。"
+      },
+      {
+        "id": "77ec8bfa92034e2db86a86a6",
+        "field": "offer_condition",
+        "document_hash": "8ca1f4875c79d7f410ee82768bf3342c05318ee9fa689f436b9d20cac79c199d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260722161535148",
+        "start": 0,
+        "end": 54,
+        "quote": "【台新Pay+綁定台新Richart卡，切換「Pay著刷」，享最高3.8%台新Point(信用卡)注意事項】"
+      },
+      {
+        "id": "04926a524a41af220434ca85",
+        "field": "offer_condition",
+        "document_hash": "8ca1f4875c79d7f410ee82768bf3342c05318ee9fa689f436b9d20cac79c199d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260722161535148",
+        "start": 84,
+        "end": 191,
+        "quote": "台新Richart卡成功設定台新帳戶扣繳台新信用卡帳款之卡友，將於完成設定之次期帳單結帳後，享指定通路最高3.8%台新Point(信用卡)回饋；未完成設定者，享切換刷加碼通路最高1.3%台新Point(信用卡)回饋"
+      },
+      {
+        "id": "d9394cffc5ca0c62cc60a60a",
+        "field": "offer_condition",
+        "document_hash": "8ca1f4875c79d7f410ee82768bf3342c05318ee9fa689f436b9d20cac79c199d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260722161535148",
+        "start": 193,
+        "end": 263,
+        "quote": "台新Richart卡「Pay著刷」最高3.8%回饋時間，交易將於「入帳日」後次二個營業日，統一回饋至正卡人信用卡點數帳戶，並揭露於信用卡帳單"
+      },
+      {
+        "id": "400ca2f16d08f9f774f4c1f5",
+        "field": "offer_condition",
+        "document_hash": "8ca1f4875c79d7f410ee82768bf3342c05318ee9fa689f436b9d20cac79c199d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260722161535148",
+        "start": 302,
+        "end": 333,
+        "quote": "目前台新Pay+支援綁定台新銀行新臺幣存款帳戶及台新銀行信用卡"
+      },
+      {
+        "id": "acc2d0e4b69eb0c81bec38ca",
+        "field": "offer_condition",
+        "document_hash": "8ca1f4875c79d7f410ee82768bf3342c05318ee9fa689f436b9d20cac79c199d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260722161535148",
+        "start": 334,
+        "end": 451,
+        "quote": "若使用綁定之台新銀行信用卡進行交易，可同步以台新Point(信用卡)折抵消費；惟「新戶加碼6.2%」及「單筆滿額再加碼2%」活動之消費金額，不包含以台新Point(信用卡)折抵之部分，僅就實際以信用卡、新臺幣存款帳戶支付之金額計算回饋"
+      },
+      {
+        "id": "7894d492d317d7ded58d9868",
+        "field": "offer_condition",
+        "document_hash": "8ca1f4875c79d7f410ee82768bf3342c05318ee9fa689f436b9d20cac79c199d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260722161535148",
+        "start": 830,
+        "end": 870,
+        "quote": "活動如有任何變更或終止時，將於台新銀行官網或Richart Life APP公告"
+      },
+      {
+        "id": "497c06fcc8bbe2aaf31e4c20",
+        "field": "offer_condition",
+        "document_hash": "8ca1f4875c79d7f410ee82768bf3342c05318ee9fa689f436b9d20cac79c199d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260722161535148",
+        "start": 1159,
+        "end": 1280,
+        "quote": "台新Point之查詢及兌換請登入Richart Life APP於首頁點選我的點數查看，如欲兌換台新Point，須持有台新銀行信用卡或存款帳戶，並以台新銀行網路銀行或Richart會員註冊為Richart Life APP正式會員方可進行兌換"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "77ec8bfa92034e2db86a86a6"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "04926a524a41af220434ca85"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d9394cffc5ca0c62cc60a60a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "400ca2f16d08f9f774f4c1f5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "acc2d0e4b69eb0c81bec38ca"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "7894d492d317d7ded58d9868"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "497c06fcc8bbe2aaf31e4c20"
+      }
     ]
   },
   "source_links": [

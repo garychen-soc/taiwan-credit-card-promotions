@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-01a0db9ed704",
   "bank_id": "taishin",
   "title": "王牌映画影城刷台新，天天享260元",
@@ -46,7 +46,15 @@
       "evidence_id": "98338e9106b2b1cc080e4b33"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡，切換「假日刷」，可再享最高2%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "71b9bdeb8d3136bd380f6cdf"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2025-12-01",
@@ -78,10 +86,27 @@
         "start": 436,
         "end": 449,
         "quote": "行動支付恕不適用票價優惠。"
+      },
+      {
+        "id": "71b9bdeb8d3136bd380f6cdf",
+        "field": "offer_condition",
+        "document_hash": "dab88b2bd341449ecde40eb429d1f4a22cb51d0749bca9ed6a87f0a843babd70",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250218145834891",
+        "start": 257,
+        "end": 289,
+        "quote": "Richart卡，切換「假日刷」，可再享最高2%回饋!(詳官網)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "71b9bdeb8d3136bd380f6cdf"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "chb-7afccebbba07",
   "bank_id": "chb",
   "title": "【百貨購物】遠東SOGO百貨週年慶 刷彰銀信用卡 享當日最高54,000元回饋",
@@ -92,11 +92,73 @@
         "start": 1087,
         "end": 1118,
         "quote": "其他館內不適用累積消費之櫃位，依遠東SOGO百貨現場公告為主。"
+      },
+      {
+        "id": "107fbee053b1c89f66119480",
+        "field": "offer_condition",
+        "document_hash": "d7f26dc5b553dde07d6dc0f893ad0c1c8527f93679daf8d2c8fdbb31ddfe48c8",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3749",
+        "start": 0,
+        "end": 39,
+        "quote": "【百貨購物】遠東SOGO百貨週年慶 刷彰銀信用卡 享當日最高54,000元回饋"
+      },
+      {
+        "id": "957f5156fb2d5b5ea70f1d42",
+        "field": "offer_condition",
+        "document_hash": "d7f26dc5b553dde07d6dc0f893ad0c1c8527f93679daf8d2c8fdbb31ddfe48c8",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3749",
+        "start": 218,
+        "end": 244,
+        "quote": "適用卡別：彰銀信用卡（不含Visa Debit 卡）"
+      },
+      {
+        "id": "1d5df4c6b204a6041fb5900a",
+        "field": "offer_condition",
+        "document_hash": "d7f26dc5b553dde07d6dc0f893ad0c1c8527f93679daf8d2c8fdbb31ddfe48c8",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3749",
+        "start": 623,
+        "end": 744,
+        "quote": "相關活動限彰銀信用卡持卡人參加，交易限遠東SOGO百貨當日消費之簽單、同卡號之彰銀信用卡及其他所需憑證(以遠東SOGO百貨現場公告為主)，至現場告示之指定地點兌換，每卡每日限兌換一次，正、附卡分開計算，不得跨等級重複兌換，超過之金額亦不能累積"
+      },
+      {
+        "id": "3bc41012a5df30f2e3f92b40",
+        "field": "offer_condition",
+        "document_hash": "d7f26dc5b553dde07d6dc0f893ad0c1c8527f93679daf8d2c8fdbb31ddfe48c8",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3749",
+        "start": 1119,
+        "end": 1198,
+        "quote": "持卡人未折抵完畢之回饋金，如信用卡契約終止，不論終止原因(如卡片遭強制停用、卡片有效期限屆滿或持卡人主動註銷等)為何，持卡人已取得但尚未折抵之回饋金將全數失效"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "107fbee053b1c89f66119480"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "957f5156fb2d5b5ea70f1d42"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1d5df4c6b204a6041fb5900a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3bc41012a5df30f2e3f92b40"
+      }
     ]
   },
   "source_links": [

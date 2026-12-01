@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-043abaadea82",
   "bank_id": "megabank",
   "title": "兆豐銀行悠遊聯名卡轉換記名式申請",
@@ -52,9 +52,92 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "5ba731ceb641ecc7dbc579f2",
+        "field": "offer_condition",
+        "document_hash": "908263389fbd49389458ef848b0481bf7c8d0b7745241cb39e20a41480fba824",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+        "start": 60,
+        "end": 175,
+        "quote": "記名申請人(兼指正卡或附卡持卡人，下統稱本人)同意兆豐國際商業銀行股份有限公司(下稱兆豐銀行)對本人名下持有之所有無記名式悠遊聯名卡轉換為「記名式悠遊聯名卡」，本人知悉並同意於轉換生效後始享有及負擔「記名式悠遊聯名卡」之權利及義務"
+      },
+      {
+        "id": "2ca14743a64726b1e498ddec",
+        "field": "offer_condition",
+        "document_hash": "908263389fbd49389458ef848b0481bf7c8d0b7745241cb39e20a41480fba824",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+        "start": 856,
+        "end": 961,
+        "quote": "民國101年3月31日以前核發之悠遊聯名卡均為無記名式，將於民國110年10月1日起於信用卡到期續發或毀損補發時，經持卡人同意轉換為記名式悠遊聯名卡，若持卡人不同意轉換為記名式悠遊聯名卡，將無法續換發悠遊聯名卡"
+      },
+      {
+        "id": "0c323673e5940f6eb3e50dd6",
+        "field": "offer_condition",
+        "document_hash": "908263389fbd49389458ef848b0481bf7c8d0b7745241cb39e20a41480fba824",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+        "start": 1053,
+        "end": 1137,
+        "quote": "於本網頁成功登錄後，約7個工作日進行轉換並即生效，記名申請人所持本行悠遊聯名卡中之「無記名式悠遊聯名卡」即免費轉換為「記名式悠遊聯名卡」，原卡仍可繼續使用，無需寄回換卡"
+      },
+      {
+        "id": "1ca7330499037f5cec854dca",
+        "field": "offer_condition",
+        "document_hash": "908263389fbd49389458ef848b0481bf7c8d0b7745241cb39e20a41480fba824",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+        "start": 1212,
+        "end": 1224,
+        "quote": "e秒刷悠遊/一卡通聯名卡"
+      },
+      {
+        "id": "ff69faad7f43164c1e02accf",
+        "field": "offer_condition",
+        "document_hash": "908263389fbd49389458ef848b0481bf7c8d0b7745241cb39e20a41480fba824",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+        "start": 1293,
+        "end": 1318,
+        "quote": "刷兆豐Visa卡，享booking訂房網站精選優惠"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "兆豐銀行悠遊聯名卡轉換記名式申請",
+      "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+      "content_hash": "7aa2cc6086668a3b0a1a8aa42904a49c4fab13190132fee4e10316c11e2cc7d3"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5ba731ceb641ecc7dbc579f2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2ca14743a64726b1e498ddec"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0c323673e5940f6eb3e50dd6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1ca7330499037f5cec854dca"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ff69faad7f43164c1e02accf"
+      }
     ]
   },
   "source_links": [

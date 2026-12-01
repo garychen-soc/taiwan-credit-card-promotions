@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-b962d8a78cf9",
   "bank_id": "sinopac",
   "title": "2026H2新戶首刷活動",
@@ -84,10 +84,72 @@
         "start": 290,
         "end": 399,
         "quote": "特選行動支付：LINE Pay、Apple Pay、Google Pay、Samsung Pay、全支付、55688 APP、Mitsui Shopping Park Pay(JCB卡別不適用Samsung Pay)。"
+      },
+      {
+        "id": "078687a199ddf4c95c8261c0",
+        "field": "offer_condition",
+        "document_hash": "03b8a828bce75e6846b4ffa0a2eeeb734545c708e256d4a238f48b416a7e024f",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 133,
+        "end": 170,
+        "quote": "(一)消費條件A: 『一般消費』或『大全聯、全聯消費』，累積滿2,000元"
+      },
+      {
+        "id": "475c5ebf4e1dc7223a0df6cd",
+        "field": "offer_condition",
+        "document_hash": "03b8a828bce75e6846b4ffa0a2eeeb734545c708e256d4a238f48b416a7e024f",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 172,
+        "end": 217,
+        "quote": "(二)消費條件B: 綁定特選行動支付，『一般消費』或『大全聯、全聯消費』累積滿1,000元"
+      },
+      {
+        "id": "82656f88da20fe75fdb49497",
+        "field": "offer_condition",
+        "document_hash": "03b8a828bce75e6846b4ffa0a2eeeb734545c708e256d4a238f48b416a7e024f",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 219,
+        "end": 288,
+        "quote": "指定卡別：保倍卡、現金回饋Green卡、永豐55688聯名卡、永豐美麗華聯名卡、永豐東森網連通聯名卡、永豐中興大學認同卡、永豐美樂家生活卡"
+      },
+      {
+        "id": "cf899e9aefd825ecbb6ad6d3",
+        "field": "offer_condition",
+        "document_hash": "03b8a828bce75e6846b4ffa0a2eeeb734545c708e256d4a238f48b416a7e024f",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 433,
+        "end": 466,
+        "quote": "新戶定義係指從未持有永豐銀行信用卡或停卡已滿6個月(含)以上之客戶"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "078687a199ddf4c95c8261c0"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "475c5ebf4e1dc7223a0df6cd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "82656f88da20fe75fdb49497"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cf899e9aefd825ecbb6ad6d3"
+      }
     ]
   },
   "source_links": [

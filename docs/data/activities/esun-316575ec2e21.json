@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-316575ec2e21",
   "bank_id": "esun",
   "title": "一起挺高雄全家海神",
@@ -82,6 +82,51 @@
         "start": 1552,
         "end": 1581,
         "quote": "於全家超商FamiPort機台購票，不適用本活動9折優惠。"
+      },
+      {
+        "id": "2d0ccd4034f2e73dbb167c7f",
+        "field": "offer_condition",
+        "document_hash": "1e71e9ffe61f1165f72be209e88abc4dc0cd71d1f09bc0ca173d09ed0144f3f3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8051",
+        "start": 2905,
+        "end": 2964,
+        "quote": "限使用玉山漢神巨蛋聯名卡實體卡消費 (不含綁定Apple Pay、Google Pay、Samsung Pay) 支付"
+      },
+      {
+        "id": "618de5e1d514a1fc0f292938",
+        "field": "offer_condition",
+        "document_hash": "1e71e9ffe61f1165f72be209e88abc4dc0cd71d1f09bc0ca173d09ed0144f3f3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8051",
+        "start": 3414,
+        "end": 3481,
+        "quote": "持玉山漢神巨蛋聯名卡正卡，於漢神巨蛋館外當月新增一般消費滿3,000元並登錄，贈「高雄全家海神2026-27主場例行賽2B觀賽券」1組"
+      },
+      {
+        "id": "0a2b06ae6bee54dd8bcc8403",
+        "field": "offer_condition",
+        "document_hash": "1e71e9ffe61f1165f72be209e88abc4dc0cd71d1f09bc0ca173d09ed0144f3f3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8051",
+        "start": 3521,
+        "end": 3570,
+        "quote": "本活動僅限玉山漢神巨蛋聯名卡正卡持卡人登錄參加，並需於每月月底前完成登錄，每月限量登錄1,000名"
+      },
+      {
+        "id": "ee82c60a0e7e6e6e1e1643b5",
+        "field": "offer_condition",
+        "document_hash": "1e71e9ffe61f1165f72be209e88abc4dc0cd71d1f09bc0ca173d09ed0144f3f3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8051",
+        "start": 4167,
+        "end": 4231,
+        "quote": "玉山漢神巨蛋聯名卡持卡人，生日當月持玉山漢神巨蛋聯名卡於漢神巨蛋館內，不限金額消費，贈「高雄全家海神∣玉山銀行聯名生日禮物」1份"
+      },
+      {
+        "id": "cd9f12441509ebb2b7c7c14a",
+        "field": "offer_condition",
+        "document_hash": "1e71e9ffe61f1165f72be209e88abc4dc0cd71d1f09bc0ca173d09ed0144f3f3",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8051",
+        "start": 4238,
+        "end": 4282,
+        "quote": "限於生日當月持玉山漢神巨蛋聯名卡、同卡號簽單、發票及身分證至漢神巨蛋6樓服務中心櫃台兌換"
       }
     ],
     "issues": [
@@ -89,6 +134,40 @@
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "2d0ccd4034f2e73dbb167c7f"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "618de5e1d514a1fc0f292938"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0a2b06ae6bee54dd8bcc8403"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ee82c60a0e7e6e6e1e1643b5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cd9f12441509ebb2b7c7c14a"
+      }
     ]
   },
   "source_links": [

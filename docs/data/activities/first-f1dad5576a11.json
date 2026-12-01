@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-f1dad5576a11",
   "bank_id": "first",
   "title": "武藏野森珈琲Dine",
@@ -91,10 +91,42 @@
         "start": 45,
         "end": 76,
         "quote": "於武藏野森珈琲Dine單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "da6549c2a58276a0da39c057",
+        "field": "offer_condition",
+        "document_hash": "fb12ca2e4f721866b5ad1616f939f806838bffdfb02983b5bc1b83b9e890db27",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
+        "start": 45,
+        "end": 76,
+        "quote": "於武藏野森珈琲Dine單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "acb40035e6d63e4653bdb746",
+        "field": "offer_condition",
+        "document_hash": "fb12ca2e4f721866b5ad1616f939f806838bffdfb02983b5bc1b83b9e890db27",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712259384",
+        "start": 77,
+        "end": 114,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "da6549c2a58276a0da39c057"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "acb40035e6d63e4653bdb746"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-7e7cfcceb2b5",
   "bank_id": "sinopac",
   "title": "活動二｜單筆滿額享分6期0利率",
@@ -88,12 +88,44 @@
         "start": 173,
         "end": 194,
         "quote": "※養管費(原汽燃費) 不適用分期0利率優惠"
+      },
+      {
+        "id": "c704e96f25a922307252fffd",
+        "field": "offer_condition",
+        "document_hash": "3c14d38cd7a15b9fb0e61619459372302b05eb714e43792133ba09ce9b6402e0",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 226,
+        "end": 308,
+        "quote": "申請時額度不得超過持卡人永久信用額度，分期總金額將占用信用卡額度，本行將於稅費請款後，統一執行分期作業，將由永豐銀行一次墊付國稅局，並由持卡人分期繳付稅款予永豐銀行"
+      },
+      {
+        "id": "71c7b0b879ff13e392e8af06",
+        "field": "offer_condition",
+        "document_hash": "3c14d38cd7a15b9fb0e61619459372302b05eb714e43792133ba09ce9b6402e0",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 373,
+        "end": 435,
+        "quote": "若持卡人於分期還款期間內有停卡、逾期繳款或違反信用卡契約，所有未償還之分期金額將視為全部到期，並列入下期信用卡帳單之應繳金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c704e96f25a922307252fffd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "71c7b0b879ff13e392e8af06"
+      }
     ]
   },
   "source_links": [

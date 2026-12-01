@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-0e06c1bae668",
   "bank_id": "sinopac",
   "title": "棒球全面應援",
@@ -53,7 +53,57 @@
       "evidence_id": "b9b6ea8da2426cbed8b2356e"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.66,
+        "conditions": "【台/日職棒應援最高6.66%刷卡金回饋】",
+        "unit": "percent",
+        "evidence_id": "f91cadcc40e94af60c7cb2d2"
+      },
+      {
+        "kind": "percent",
+        "value": 6.66,
+        "conditions": "2026/02/10~12/31（台灣標準時間），永豐信用卡於下列特選棒球票務平台/周邊網站，單月累計消費達1,000元新臺幣，完成登錄可享6.66%刷卡金回饋，每戶每月上限300元（限量登錄4,000名）",
+        "unit": "percent",
+        "evidence_id": "65dab0746cfdc388764bbd42"
+      },
+      {
+        "kind": "percent",
+        "value": 6.66,
+        "conditions": "日本職棒官方合作售票系統：永豐卡單月累計1,000元新臺幣可享6.66%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "3fd88c0d3c0ec2b4659fe8fc"
+      },
+      {
+        "kind": "percent",
+        "value": 6.66,
+        "conditions": "有的，永豐信用卡提供「台/日職棒應援」最高6.66%刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "79e2735b8d79e0f9000e1a10"
+      },
+      {
+        "kind": "amount",
+        "value": 300,
+        "conditions": "回饋門檻：單月累計消費達1,000元新台幣並完成登錄，每月回饋上限 300 元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "5ff6f2c24b85756ebb3a4dd2"
+      },
+      {
+        "kind": "percent",
+        "value": 6.66,
+        "conditions": "有的，同樣適用「台/日職棒應援」的6.66% 刷卡金回饋",
+        "unit": "percent",
+        "evidence_id": "2e0066a8e4704fc6317446a2"
+      },
+      {
+        "kind": "percent",
+        "value": 50.0,
+        "conditions": "交通：使用JCB卡感應支付日本指定大眾交通工具，最高享 50% 現金回饋（至2026/06/30）",
+        "unit": "percent",
+        "evidence_id": "88fdf05947c88b0b9a94f753"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-10",
@@ -136,11 +186,258 @@
         "start": 151,
         "end": 254,
         "quote": "2026/02/10~12/31（台灣標準時間），永豐信用卡於下列特選棒球票務平台/周邊網站，單月累計消費達1,000元新臺幣，完成登錄可享6.66%刷卡金回饋，每戶每月上限300元（限量登錄4,000名）"
+      },
+      {
+        "id": "c189d42cdec6e7d0708022d3",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 41,
+        "end": 125,
+        "quote": "永豐銀行投出三顆好球為台灣球員全面應援！不管是WBC經典賽，還是台灣或日本職棒球賽，快刷永豐信用卡為徐若熙、林安可、宋家豪、古林睿煬、林家正等台將加油，一起熱血應援吧！"
+      },
+      {
+        "id": "f91cadcc40e94af60c7cb2d2",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 129,
+        "end": 150,
+        "quote": "【台/日職棒應援最高6.66%刷卡金回饋】"
+      },
+      {
+        "id": "65dab0746cfdc388764bbd42",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 151,
+        "end": 254,
+        "quote": "2026/02/10~12/31（台灣標準時間），永豐信用卡於下列特選棒球票務平台/周邊網站，單月累計消費達1,000元新臺幣，完成登錄可享6.66%刷卡金回饋，每戶每月上限300元（限量登錄4,000名）"
+      },
+      {
+        "id": "f48c4c8ab17731f222bf30ca",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 853,
+        "end": 954,
+        "quote": "回饋通路限列示之特選商店及符合定義交易，且該筆交易於信用卡帳單明細有明確顯示該商店名稱者；位於百貨公司/商場內或透過第三方平台串接獲其他型態支付工具之消費交易，若因帳單明細未顯示該商店名稱恕不適用本活動"
+      },
+      {
+        "id": "c8b06f6d017f593841113030",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 988,
+        "end": 1091,
+        "quote": "本活動之消費金額與刷卡金回饋幣別為新臺幣；回饋之刷卡金將於活動交易次次月起陸續回饋(例：2月消費，4月帳單回饋)，贈送之「刷卡金」金額，以元以下四捨五入計算，僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
+      },
+      {
+        "id": "083cf4d5295e4d993103c36b",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 1206,
+        "end": 1287,
+        "quote": "持卡人因任何理由退還刷卡買受之貨品、服務或因簽帳爭議及其他原因而退還刷卡消費款項時，持卡人原先已取得之刷卡金回饋，本行得不需通知逕行於信用卡帳單扣除已回饋之刷卡金"
+      },
+      {
+        "id": "3fd88c0d3c0ec2b4659fe8fc",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 1535,
+        "end": 1576,
+        "quote": "日本職棒官方合作售票系統：永豐卡單月累計1,000元新臺幣可享6.66%刷卡金回饋"
+      },
+      {
+        "id": "125b0a8073dc4c163938928f",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 2992,
+        "end": 3023,
+        "quote": "VISA卡卡友2026/12/31前，預訂指定飯店享92折優惠"
+      },
+      {
+        "id": "86f3313f1799ee5e7d5cdc9c",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3096,
+        "end": 3123,
+        "quote": "VISA卡卡友2026/12/31前，住宿可享8折優惠"
+      },
+      {
+        "id": "0b3c7a493398a23c7bd6991a",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3152,
+        "end": 3184,
+        "quote": "VISA卡卡友2026/12/31前，享9折優惠再享雙人免費早餐"
+      },
+      {
+        "id": "633ef6c96b4ca59d7f21a746",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3193,
+        "end": 3225,
+        "quote": "VISA卡指定卡別2026/12/31前，享豪華飯店頂級住宿禮遇"
+      },
+      {
+        "id": "79e2735b8d79e0f9000e1a10",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3360,
+        "end": 3391,
+        "quote": "有的，永豐信用卡提供「台/日職棒應援」最高6.66%刷卡金回饋"
+      },
+      {
+        "id": "5ff6f2c24b85756ebb3a4dd2",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3526,
+        "end": 3568,
+        "quote": "回饋門檻：單月累計消費達1,000元新台幣並完成登錄，每月回饋上限 300 元刷卡金"
+      },
+      {
+        "id": "2e0066a8e4704fc6317446a2",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3597,
+        "end": 3625,
+        "quote": "有的，同樣適用「台/日職棒應援」的6.66% 刷卡金回饋"
+      },
+      {
+        "id": "72cae1df9b3cefe2e2352cc3",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3720,
+        "end": 3764,
+        "quote": "單月累計消費滿 1,000 元新台幣並登錄即可享有刷卡金回饋(每月回饋上限 300 元)"
+      },
+      {
+        "id": "88fdf05947c88b0b9a94f753",
+        "field": "offer_condition",
+        "document_hash": "ca42ec1d2a16c26607950dbb1f1086cbcf39405ecb443d21c1b8f05cd78581df",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3964,
+        "end": 4013,
+        "quote": "交通：使用JCB卡感應支付日本指定大眾交通工具，最高享 50% 現金回饋（至2026/06/30）"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c189d42cdec6e7d0708022d3"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "f91cadcc40e94af60c7cb2d2"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "65dab0746cfdc388764bbd42"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f48c4c8ab17731f222bf30ca"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c8b06f6d017f593841113030"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "083cf4d5295e4d993103c36b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3fd88c0d3c0ec2b4659fe8fc"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "125b0a8073dc4c163938928f"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "86f3313f1799ee5e7d5cdc9c"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0b3c7a493398a23c7bd6991a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "633ef6c96b4ca59d7f21a746"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "79e2735b8d79e0f9000e1a10"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "5ff6f2c24b85756ebb3a4dd2"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2e0066a8e4704fc6317446a2"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "72cae1df9b3cefe2e2352cc3"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "88fdf05947c88b0b9a94f753"
+      }
     ]
   },
   "source_links": [

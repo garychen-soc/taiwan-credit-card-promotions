@@ -464,6 +464,45 @@
           details.append(paragraph);
           return;
         }
+        const clauses = detail.offer_v2?.condition_clauses || [];
+        const proofs = new Map((detail.offer_v2?.evidence || []).map(p => [p.id, p.quote]));
+        const fieldNames = {card:"適用卡別", channel:"適用通路", threshold:"消費門檻", reward:"回饋數值", cap:"每戶或每期上限", discount:"商家折扣"};
+        const sections = detail.source_extraction?.method === "reviewed_revision" ? detail.source_extraction.sections : [];
+        if (sections.length) {
+          for (const text of sections) {
+            const block = document.createElement("details");
+            const label = document.createElement("summary");
+            label.textContent = text.split("\n")[0];
+            const body = document.createElement("p");
+            body.className = "terms-content source-quote";
+            body.textContent = text;
+            block.append(label, body);
+            details.append(block);
+          }
+        }
+        {
+          const section = document.createElement("section");
+          section.className = "terms-content";
+          const heading = document.createElement("h4");
+          heading.textContent = "銀行條款與對應條件";
+          section.append(heading);
+          for (const row of clauses) {
+            const paragraph = document.createElement("p");
+            const label = document.createElement("strong");
+            label.textContent = row.fields.map(k => fieldNames[k]).join("／") + "　";
+            paragraph.append(label, proofs.get(row.evidence_id));
+            section.append(paragraph);
+          }
+          const known = new Set(clauses.flatMap(row => row.fields));
+          const missing = ["card", "channel", "threshold", "cap"].filter(k => !known.has(k));
+          if (missing.length) {
+            const pending = document.createElement("p");
+            pending.className = "data-review";
+            pending.textContent = missing.map(k => fieldNames[k]).join("、") + (sections.length ? "：請逐項查看銀行分項條款。" : "：待核對。");
+            section.append(pending);
+          }
+          details.append(section);
+        }
         const extraction = detail.source_extraction;
         if (extraction?.status_reference) {
           const reference = extraction.status_reference;
@@ -554,6 +593,7 @@
           section.append(heading);
           const fields = {spend_period: "消費期間", registration: "登錄時間", reward: "回饋", reward_condition: "回饋條件摘錄", eligibility: "適用資格", registration_requirement: "登錄要求", registration_destination: "登錄方式"};
           for (const proof of detail.offer_v2.evidence) {
+            if (proof.field === "offer_condition") continue;
             const paragraph = document.createElement("p");
             const label = document.createElement("strong");
             label.textContent = `${fields[proof.field] || "條款"}　`;

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-18da61169cad",
   "bank_id": "taishin",
   "title": "中油直營 享最高3.3%，天天刷Richart卡！",
@@ -45,7 +45,15 @@
       "evidence_id": "669ab63ba88a8bd70615c896"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 0.3,
+        "conditions": "※若選擇其他權益方案，將依一般消費0.3%回饋計算",
+        "unit": "percent",
+        "evidence_id": "377fadd2f216cb498a7e08b0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -62,10 +70,57 @@
         "start": 231,
         "end": 257,
         "quote": "活動期間\n2026-07-01~2027-12-31"
+      },
+      {
+        "id": "aef27724eca6a36b1b81d97f",
+        "field": "offer_condition",
+        "document_hash": "6b034c5053fb4ee2612d9f4204580b41fb3f674b3b3b1b5ad8ed9caa0158daf4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230185032620",
+        "start": 268,
+        "end": 323,
+        "quote": "刷台新Richart卡，於「中油直營站」加油，切換「天天刷」方案，享最高3.3%台新Point(信用卡)回饋！"
+      },
+      {
+        "id": "377fadd2f216cb498a7e08b0",
+        "field": "offer_condition",
+        "document_hash": "6b034c5053fb4ee2612d9f4204580b41fb3f674b3b3b1b5ad8ed9caa0158daf4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230185032620",
+        "start": 335,
+        "end": 360,
+        "quote": "※若選擇其他權益方案，將依一般消費0.3%回饋計算"
+      },
+      {
+        "id": "b18c2a8b9741d05625a45142",
+        "field": "offer_condition",
+        "document_hash": "6b034c5053fb4ee2612d9f4204580b41fb3f674b3b3b1b5ad8ed9caa0158daf4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230185032620",
+        "start": 361,
+        "end": 429,
+        "quote": "※限使用實體信用卡(含線上輸入卡號)、台新Pay、Apple Pay、Google 錢包或Samsung Pay綁定消費，享加碼回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "aef27724eca6a36b1b81d97f"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "377fadd2f216cb498a7e08b0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b18c2a8b9741d05625a45142"
+      }
     ]
   },
   "source_links": [

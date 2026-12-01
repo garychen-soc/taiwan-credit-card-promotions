@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-907ae4e828f5",
   "bank_id": "megabank",
   "title": "精選旅遊通路滿額回饋NT$2,000",
@@ -45,7 +45,29 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "於指定旅遊通路刷兆豐信用卡且完成當月活動登錄，即享單月累積消費滿NT$10,000送NT$200刷卡金，滿NT$20,000送NT$400刷卡金；依此類推，回饋上限NT$2,000刷卡金",
+        "unit": "TWD",
+        "evidence_id": "037948f3e2791e92b778adfc"
+      },
+      {
+        "kind": "amount",
+        "value": 400,
+        "conditions": "於指定旅遊通路刷兆豐信用卡且完成當月活動登錄，即享單月累積消費滿NT$10,000送NT$200刷卡金，滿NT$20,000送NT$400刷卡金；依此類推，回饋上限NT$2,000刷卡金",
+        "unit": "TWD",
+        "evidence_id": "037948f3e2791e92b778adfc"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "於指定旅遊通路刷兆豐信用卡且完成當月活動登錄，即享單月累積消費滿NT$10,000送NT$200刷卡金，滿NT$20,000送NT$400刷卡金；依此類推，回饋上限NT$2,000刷卡金",
+        "unit": "TWD",
+        "evidence_id": "037948f3e2791e92b778adfc"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -82,11 +104,112 @@
         "start": 558,
         "end": 588,
         "quote": "本行VISA金融卡、政府網路採購卡及公司商務卡不適用本活動。"
+      },
+      {
+        "id": "037948f3e2791e92b778adfc",
+        "field": "offer_condition",
+        "document_hash": "11da9791791157bf1bfd79f5ddc4d3eb84c27bd95b0578581a950beb6dc4d64a",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+        "start": 149,
+        "end": 242,
+        "quote": "於指定旅遊通路刷兆豐信用卡且完成當月活動登錄，即享單月累積消費滿NT$10,000送NT$200刷卡金，滿NT$20,000送NT$400刷卡金；依此類推，回饋上限NT$2,000刷卡金"
+      },
+      {
+        "id": "4ecbb39fad0c6ea92bfc4bae",
+        "field": "offer_condition",
+        "document_hash": "11da9791791157bf1bfd79f5ddc4d3eb84c27bd95b0578581a950beb6dc4d64a",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+        "start": 296,
+        "end": 372,
+        "quote": "本活動僅限結帳時選擇使用兆豐銀行信用卡之實體卡片付款，以及使用「台灣Pay」(透過「兆豐行動銀行APP」或「台灣行動支付APP」)綁定兆豐銀行信用卡交易"
+      },
+      {
+        "id": "d4196c7c45aebabe153d0d7f",
+        "field": "offer_condition",
+        "document_hash": "11da9791791157bf1bfd79f5ddc4d3eb84c27bd95b0578581a950beb6dc4d64a",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+        "start": 589,
+        "end": 666,
+        "quote": "正、附卡消費合併計算且正、附卡合併每戶(以正卡人身分證字號歸戶計算)於活動期間刷卡金限擇優回饋乙次，最高回饋NT$2,000刷卡金，不可兌換現金或其他贈品"
+      },
+      {
+        "id": "ec60c4d454cfa4db4f4515de",
+        "field": "offer_condition",
+        "document_hash": "11da9791791157bf1bfd79f5ddc4d3eb84c27bd95b0578581a950beb6dc4d64a",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+        "start": 668,
+        "end": 729,
+        "quote": "本活動僅限於「指定旅遊通路」之新增消費，除另有約定外，新增消費係指「一般消費」，排除項目以本行「一般消費定義」網站公告為準"
+      },
+      {
+        "id": "f8a3e558b34c8127d3f62653",
+        "field": "offer_condition",
+        "document_hash": "11da9791791157bf1bfd79f5ddc4d3eb84c27bd95b0578581a950beb6dc4d64a",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+        "start": 929,
+        "end": 1084,
+        "quote": "【航空公司】：係指所有國內外航空公司機票(限航空公司臨櫃、官網購票或航空公司APP，不含旅行社、線上旅遊平台購票)，不包含機上免稅商品、機場商店或貴賓室等非購買機票之消費，實際以本行系統認定或特店請款名稱比對為基準，倘因特約商店登錄於收單機構之特約商店名稱與其對外識別不相符者，本行仍以其登錄之特約商店名稱判斷"
+      },
+      {
+        "id": "c11c7191b4bc9fe751f7d61e",
+        "field": "offer_condition",
+        "document_hash": "11da9791791157bf1bfd79f5ddc4d3eb84c27bd95b0578581a950beb6dc4d64a",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+        "start": 1535,
+        "end": 1696,
+        "quote": "「刷卡金」將於活動結束後次月起3個月內匯入正卡持卡人信用卡帳戶，實際回饋時間皆依本行作業時間為準，並自刷卡金入帳後連續抵用三期帳單之新增消費帳款及消費帳款分期之每期應付分期本金(不含帳單分期帳款)，未抵扣完則歸零，恕不得要求折現或以溢繳款方式領回，停卡(含一般停用、強制停用、掛失不補卡、期滿不續卡等)即喪失刷卡金使用權利"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "精選旅遊通路滿額回饋NT$2,000",
+      "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+      "content_hash": "8f737bd7052202b258510442676e72f6eb9ec87a792a17fe5fa27cd2fa285d89"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "037948f3e2791e92b778adfc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4ecbb39fad0c6ea92bfc4bae"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "d4196c7c45aebabe153d0d7f"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ec60c4d454cfa4db4f4515de"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "f8a3e558b34c8127d3f62653"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c11c7191b4bc9fe751f7d61e"
+      }
     ]
   },
   "source_links": [

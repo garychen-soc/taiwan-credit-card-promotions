@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-c9f0cb76bc98",
   "bank_id": "sinopac",
   "title": "易遊網 機加酒單筆滿額現折700元，分期再加碼贈300元",
@@ -107,10 +107,88 @@
         "start": 0,
         "end": 28,
         "quote": "易遊網 機加酒單筆滿額現折700元，分期再加碼贈300元"
+      },
+      {
+        "id": "60330bbaea38579180b65d47",
+        "field": "offer_condition",
+        "document_hash": "7f9d7e44ccaa51b29e8f2ee74b73b4107115e8fc49471eb239d6d1382ea86a43",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 70,
+        "end": 85,
+        "quote": "二、活動對象：永豐信用卡持卡人"
+      },
+      {
+        "id": "dede17c46baa2c7dbd0c513d",
+        "field": "offer_condition",
+        "document_hash": "7f9d7e44ccaa51b29e8f2ee74b73b4107115e8fc49471eb239d6d1382ea86a43",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 95,
+        "end": 144,
+        "quote": "活動期間於易遊網APP刷永豐銀行信用卡訂購【機加酒商品】(出發日期須為2027/3/31前出發)，"
+      },
+      {
+        "id": "4236f096f4ee3011404f5d05",
+        "field": "offer_condition",
+        "document_hash": "7f9d7e44ccaa51b29e8f2ee74b73b4107115e8fc49471eb239d6d1382ea86a43",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 145,
+        "end": 196,
+        "quote": "單筆訂單消費金額滿32,000元且使用折扣碼【q4spht700】，即可現折700元 (限量200份)"
+      },
+      {
+        "id": "1902fe53ee08764ed39c236c",
+        "field": "offer_condition",
+        "document_hash": "7f9d7e44ccaa51b29e8f2ee74b73b4107115e8fc49471eb239d6d1382ea86a43",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 437,
+        "end": 550,
+        "quote": "優惠碼將於2027/1/31前歸戶完成，使用期限至2027/6/30止，使用時需單筆滿3,000元，國際機票依未稅價計算不含行李加購；餐券、電影票、國內機票、廉航機票、國內機加酒、廉航機加酒、環球影城票券、eSIM網卡等不適用"
+      },
+      {
+        "id": "76df2b56b92acfe552e9d4d1",
+        "field": "offer_condition",
+        "document_hash": "7f9d7e44ccaa51b29e8f2ee74b73b4107115e8fc49471eb239d6d1382ea86a43",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 642,
+        "end": 752,
+        "quote": "本活動限於活動期間內於易遊網APP預訂並以永豐銀行信用卡刷付訂單全額費用方可享有，若以易遊網門市刷卡消費、傳真刷卡單或Apple Pay、Google Pay、LINE Pay等相關綁定行動載具(APP) 支付恕無法參加"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "60330bbaea38579180b65d47"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dede17c46baa2c7dbd0c513d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "4236f096f4ee3011404f5d05"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "1902fe53ee08764ed39c236c"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "76df2b56b92acfe552e9d4d1"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-7c5fe062f3db",
   "bank_id": "esun",
   "title": "分期滿額贈",
@@ -73,10 +73,57 @@
         "start": 47,
         "end": 84,
         "quote": "單筆分期滿 25,000元以上，贈「400點全國電子點數」(限量300份)"
+      },
+      {
+        "id": "29275b0bfb98c393f17572d9",
+        "field": "offer_condition",
+        "document_hash": "087ec33b74fd00def710d9fbdcd0ba58a3f32ba96b270be94f42f4eaedad4ac1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0014",
+        "start": 34,
+        "end": 46,
+        "quote": "於全國電子刷玉山信用卡享"
+      },
+      {
+        "id": "1960ee5eeee85e862271c755",
+        "field": "offer_condition",
+        "document_hash": "087ec33b74fd00def710d9fbdcd0ba58a3f32ba96b270be94f42f4eaedad4ac1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0014",
+        "start": 47,
+        "end": 84,
+        "quote": "單筆分期滿 25,000元以上，贈「400點全國電子點數」(限量300份)"
+      },
+      {
+        "id": "d407f44f6980f502cf8038c4",
+        "field": "offer_condition",
+        "document_hash": "087ec33b74fd00def710d9fbdcd0ba58a3f32ba96b270be94f42f4eaedad4ac1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0014",
+        "start": 86,
+        "end": 125,
+        "quote": "單筆分期滿 80,000元以上，贈「1,400點全國電子點數」(限量100份)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "29275b0bfb98c393f17572d9"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "1960ee5eeee85e862271c755"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "d407f44f6980f502cf8038c4"
+      }
     ]
   },
   "source_links": [

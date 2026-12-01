@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "dbs-aa5ba61450af",
   "bank_id": "dbs",
   "title": "SHOPLINE 信用卡優惠",
@@ -45,7 +45,36 @@
       "evidence_id": "69d3cb0f98a8b2d971af1eb6"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 900,
+        "conditions": "單筆分期滿NT$6,000\n送刷卡金NT$900",
+        "unit": "TWD",
+        "evidence_id": "be81ddf0ded396145e177a2c"
+      },
+      {
+        "kind": "amount",
+        "value": 1200,
+        "conditions": "單筆分期滿NT$15,000\n送刷卡金NT$1,200",
+        "unit": "TWD",
+        "evidence_id": "b8b9979db5a198f7424fd80e"
+      },
+      {
+        "kind": "amount",
+        "value": 2700,
+        "conditions": "單筆分期滿NT$32,000\n送刷卡金NT$2,700",
+        "unit": "TWD",
+        "evidence_id": "6e1ffa332ee43486e60337fb"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "單筆分期滿NT$22,000\n送刷卡金NT$2,000",
+        "unit": "TWD",
+        "evidence_id": "ff6cbf76528fd048c0789970"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -119,10 +148,183 @@
         "start": 2223,
         "end": 2328,
         "quote": "相關活動辦法、未盡事宜或變更，依本行網站或特約商店公告為準。持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，本行得取消其參加資格，並對於任何破壞本活動之行為保留相關權利。"
+      },
+      {
+        "id": "655b9aa9390e369fb18cccf2",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 0,
+        "end": 23,
+        "quote": "SHOPLINE 信用卡優惠 | 台灣星展銀行"
+      },
+      {
+        "id": "d326c9d4ea8e374950b30ca8",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 383,
+        "end": 416,
+        "quote": "於 SHOPLINE 合作商店網站刷星展信用卡分期達消費指定門檻，"
+      },
+      {
+        "id": "be81ddf0ded396145e177a2c",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 456,
+        "end": 480,
+        "quote": "單筆分期滿NT$6,000\n送刷卡金NT$900"
+      },
+      {
+        "id": "b8b9979db5a198f7424fd80e",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 492,
+        "end": 519,
+        "quote": "單筆分期滿NT$15,000\n送刷卡金NT$1,200"
+      },
+      {
+        "id": "6e1ffa332ee43486e60337fb",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 531,
+        "end": 558,
+        "quote": "單筆分期滿NT$32,000\n送刷卡金NT$2,700"
+      },
+      {
+        "id": "ff6cbf76528fd048c0789970",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 591,
+        "end": 618,
+        "quote": "單筆分期滿NT$22,000\n送刷卡金NT$2,000"
+      },
+      {
+        "id": "367a048e188f8f3a29e636d0",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 869,
+        "end": 921,
+        "quote": "限於SHOPLINE合作商店網站，刷星展信用卡分期消費達指定門檻並於指定期間內完成登錄，即可享刷卡金回饋"
+      },
+      {
+        "id": "0b5484b0f6c1b00d2cc6219d",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 966,
+        "end": 1018,
+        "quote": "本活動限星展銀行（台灣）發行之星展信用卡正卡持卡人參加，星展信用卡持卡人，其正卡名下附卡交易金額亦可計入"
+      },
+      {
+        "id": "0eb576d9296c3ba51e9cbbc1",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 1264,
+        "end": 1299,
+        "quote": "星展銀行將於當月活動結束後次次月底前將刷卡金回饋至正卡持卡人信用卡帳戶"
+      },
+      {
+        "id": "6804566915770807a2ec067e",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 1300,
+        "end": 1331,
+        "quote": "回饋之刷卡金僅限抵扣信用卡帳單金額，恕不得要求折現或轉讓予他人"
+      },
+      {
+        "id": "812da69b79429740cec95066",
+        "field": "offer_condition",
+        "document_hash": "192f240b4a189a463cb38ea562bf0b85f50350129c06b2b8fd2009eb36adbf59",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_10.html",
+        "start": 1668,
+        "end": 1712,
+        "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行得取消其回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "655b9aa9390e369fb18cccf2"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "d326c9d4ea8e374950b30ca8"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "be81ddf0ded396145e177a2c"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "b8b9979db5a198f7424fd80e"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "6e1ffa332ee43486e60337fb"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "ff6cbf76528fd048c0789970"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "367a048e188f8f3a29e636d0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0b5484b0f6c1b00d2cc6219d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0eb576d9296c3ba51e9cbbc1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6804566915770807a2ec067e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "812da69b79429740cec95066"
+      }
     ]
   },
   "source_links": [

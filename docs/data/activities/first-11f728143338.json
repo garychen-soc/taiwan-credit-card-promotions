@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-11f728143338",
   "bank_id": "first",
   "title": "世界卡agoda訂房最優享88折優惠",
@@ -59,10 +59,58 @@
         "start": 359,
         "end": 397,
         "quote": "標示為「Pay at the Hotel」(到店付款)之房型恕不適用本優惠。"
+      },
+      {
+        "id": "824e151d4f04d46031bcd500",
+        "field": "offer_condition",
+        "document_hash": "9b2401280ab4883153f473bc0ded2029d537f34638ea7ef055894603cdf13910",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702034231",
+        "start": 0,
+        "end": 18,
+        "quote": "世界卡agoda訂房最優享88折優惠"
+      },
+      {
+        "id": "682a509144e33d0bb1ac9f8c",
+        "field": "offer_condition",
+        "document_hash": "9b2401280ab4883153f473bc0ded2029d537f34638ea7ef055894603cdf13910",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702034231",
+        "start": 43,
+        "end": 54,
+        "quote": "刷一銀世界卡享專屬優惠"
+      },
+      {
+        "id": "9e9cd93a178fc47398abecdb",
+        "field": "offer_condition",
+        "document_hash": "9b2401280ab4883153f473bc0ded2029d537f34638ea7ef055894603cdf13910",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702034231",
+        "start": 138,
+        "end": 188,
+        "quote": "透過agoda專屬優惠頁面預訂飯店，並使用GLORY+世界卡及義享天地世界卡付費，即享最優88折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "824e151d4f04d46031bcd500"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "682a509144e33d0bb1ac9f8c"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "9e9cd93a178fc47398abecdb"
+      }
     ]
   },
   "source_links": [],

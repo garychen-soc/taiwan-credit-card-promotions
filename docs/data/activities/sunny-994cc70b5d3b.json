@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-994cc70b5d3b",
   "bank_id": "sunny",
   "title": "115年刷陽信卡 單筆消費分期",
@@ -97,9 +97,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "956b1a3d62aeba8395933491",
+        "field": "offer_condition",
+        "document_hash": "9b4bed5d2aba9861a8a5ebb0f23b88d77611ed48d3f6842c7ae3ffbe024f7c19",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026installment/edm.html",
+        "start": 50,
+        "end": 62,
+        "quote": "單筆(滿3000元立即辦"
+      },
+      {
+        "id": "a259495d7d6ad1296f4a6e46",
+        "field": "offer_condition",
+        "document_hash": "9b4bed5d2aba9861a8a5ebb0f23b88d77611ed48d3f6842c7ae3ffbe024f7c19",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026installment/edm.html",
+        "start": 110,
+        "end": 157,
+        "quote": "即日起,持陽信銀行信用卡單筆消費達3,000元(含)以上,並於當期帳單結帳日之前三天設定分期,"
+      }
+    ],
     "issues": [
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "956b1a3d62aeba8395933491"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "a259495d7d6ad1296f4a6e46"
+      }
     ]
   },
   "source_links": [],

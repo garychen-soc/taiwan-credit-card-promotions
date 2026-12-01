@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "scsb-a2d9d51d989c",
   "bank_id": "scsb",
   "title": "活動二：早鳥抽",
@@ -55,10 +55,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "9c81a851cb519e6e858342d8",
+        "field": "offer_condition",
+        "document_hash": "c4d14a851276956050680927df90e7a64f489790610070caff0b190389ba2f52",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5601",
+        "start": 119,
+        "end": 156,
+        "quote": "2.國外旅遊險：出國旅遊出發(生效日)15天前於明台官網完成投保海外旅遊險"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "9c81a851cb519e6e858342d8"
+      }
     ]
   },
   "source_links": [],

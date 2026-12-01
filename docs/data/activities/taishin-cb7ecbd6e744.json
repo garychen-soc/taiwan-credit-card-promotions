@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-cb7ecbd6e744",
   "bank_id": "taishin",
-  "title": "活動期間",
+  "title": "LAC保健食品，最高優惠30%，假日刷Richart卡｜活動期間",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "taishin-cb7ecbd6e744",
     "campaign_id": "taishin-5df4718173af",
     "bank_id": "taishin",
-    "title": "活動期間",
+    "title": "LAC保健食品，最高優惠30%，假日刷Richart卡｜活動期間",
     "product_kind": "credit_card",
     "source": {
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
@@ -47,7 +47,15 @@
       "evidence_id": "fb2bfbe43ecb948bb3fbc154"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "假日刷Richart卡，享單件商品72折，切換「假日刷」再享最高2%回饋！",
+        "unit": "percent",
+        "evidence_id": "a6d1f93f2f4d88d316498bf0"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -64,10 +72,78 @@
         "start": 5,
         "end": 31,
         "quote": "活動期間\n2026-01-01~2026-12-31"
+      },
+      {
+        "id": "a6d1f93f2f4d88d316498bf0",
+        "field": "offer_condition",
+        "document_hash": "6f65031d26a642dce8effbe8871220c603f90c8f4b869726f216a84a7da9ce50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 37,
+        "end": 74,
+        "quote": "假日刷Richart卡，享單件商品72折，切換「假日刷」再享最高2%回饋！"
+      },
+      {
+        "id": "ed90587b67bae80169660722",
+        "field": "offer_condition",
+        "document_hash": "6f65031d26a642dce8effbe8871220c603f90c8f4b869726f216a84a7da9ce50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 75,
+        "end": 83,
+        "quote": "假日最高享72折"
+      },
+      {
+        "id": "1e18e4dc487b4caaebf462f6",
+        "field": "offer_condition",
+        "document_hash": "6f65031d26a642dce8effbe8871220c603f90c8f4b869726f216a84a7da9ce50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 171,
+        "end": 203,
+        "quote": "(2)每年生日當月享有一次商品65折優惠，每項商品最多可購買6件"
+      },
+      {
+        "id": "733a23d184ed05daef20e594",
+        "field": "offer_condition",
+        "document_hash": "6f65031d26a642dce8effbe8871220c603f90c8f4b869726f216a84a7da9ce50",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+        "start": 226,
+        "end": 250,
+        "quote": "•新會員首次購買指定商品享6折優惠，每人限購乙次"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "LAC保健食品，最高優惠30%，假日刷Richart卡",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251223163451011",
+      "content_hash": "01a467a2fe531f22d8f57a796c7e979e5e54ad9b41b9c06222df8e0addb74cba"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount",
+          "reward"
+        ],
+        "evidence_id": "a6d1f93f2f4d88d316498bf0"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ed90587b67bae80169660722"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "1e18e4dc487b4caaebf462f6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "733a23d184ed05daef20e594"
+      }
     ]
   },
   "source_links": [

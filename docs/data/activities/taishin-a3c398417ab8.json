@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-a3c398417ab8",
   "bank_id": "taishin",
   "title": "【消費主餐贈今日湯品】",
@@ -80,10 +80,42 @@
         "start": 47,
         "end": 63,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "1e89880175b1827bba089d29",
+        "field": "offer_condition",
+        "document_hash": "59de958a0f38fd3218c9bdcec5ecbce598333e80c77a91b2c5d820dc3b34b813",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185053979",
+        "start": 47,
+        "end": 63,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "916dd027827b7bd971d1016a",
+        "field": "offer_condition",
+        "document_hash": "59de958a0f38fd3218c9bdcec5ecbce598333e80c77a91b2c5d820dc3b34b813",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185053979",
+        "start": 64,
+        "end": 101,
+        "quote": "於全臺【gonnaEXPRESS】餐廳用餐，刷台新信用卡/簽帳金融卡消費，"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1e89880175b1827bba089d29"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "916dd027827b7bd971d1016a"
+      }
     ]
   },
   "source_links": [

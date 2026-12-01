@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-900404fb0ac9",
   "bank_id": "esun",
   "title": "日本MITSUI、LaLaport購物園區",
@@ -43,7 +43,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "熱門訂房平台Booking.com、agoda、Trip.com等最高享3%現金回饋",
+        "unit": "percent",
+        "evidence_id": "785f7ae34fa38a9f2da498c8"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "日本實體消費最高享1%現金回饋無上限",
+        "unit": "percent",
+        "evidence_id": "2d4a29abb0381a4c54b1272d"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -51,9 +66,42 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "785f7ae34fa38a9f2da498c8",
+        "field": "offer_condition",
+        "document_hash": "7495945606b005e8f80727cac04aa52c1b24566f9d4c1cb38522d274d448bc58",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3161",
+        "start": 1826,
+        "end": 1868,
+        "quote": "熱門訂房平台Booking.com、agoda、Trip.com等最高享3%現金回饋"
+      },
+      {
+        "id": "2d4a29abb0381a4c54b1272d",
+        "field": "offer_condition",
+        "document_hash": "7495945606b005e8f80727cac04aa52c1b24566f9d4c1cb38522d274d448bc58",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3161",
+        "start": 1869,
+        "end": 1887,
+        "quote": "日本實體消費最高享1%現金回饋無上限"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "785f7ae34fa38a9f2da498c8"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2d4a29abb0381a4c54b1272d"
+      }
     ]
   },
   "source_links": [

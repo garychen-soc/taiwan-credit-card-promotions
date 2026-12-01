@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-8a209d30700f",
   "bank_id": "megabank",
   "title": "宇宙明星BT21 VISA金融卡 首刷送BT21行李箱束帶",
@@ -52,11 +52,64 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "c5690b609727d38465707dec",
+        "field": "offer_condition",
+        "document_hash": "d2582f7f764dd7afd7bec85b6d245caffb9f434f55ca076218a45f37379ac1e6",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115h2bt21-vd",
+        "start": 13,
+        "end": 78,
+        "quote": "活動期間內首次申辦BT21 VISA金融卡， 開卡後30日內新增一般消費累積達NT$1,000，即可獲得「BT21行李箱束帶」乙個"
+      },
+      {
+        "id": "f37f45c5f879ef8d0622144b",
+        "field": "offer_condition",
+        "document_hash": "d2582f7f764dd7afd7bec85b6d245caffb9f434f55ca076218a45f37379ac1e6",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115h2bt21-vd",
+        "start": 105,
+        "end": 130,
+        "quote": "係指從未持有宇宙明星BT21 VISA金融卡之客戶"
+      },
+      {
+        "id": "7aa7f337437adcc233dd3d5e",
+        "field": "offer_condition",
+        "document_hash": "d2582f7f764dd7afd7bec85b6d245caffb9f434f55ca076218a45f37379ac1e6",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115h2bt21-vd",
+        "start": 538,
+        "end": 607,
+        "quote": "持卡人領取贈品時所持之宇宙明星BT21 VISA金融卡須為有效卡，若已遭停用、凍結、或有延遲繳款及其他違反本活動辦法之情事，將喪失領取資格"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "宇宙明星BT21 VISA金融卡 首刷送BT21行李箱束帶",
+      "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115h2bt21-vd",
+      "content_hash": "80664cac23a0e68f03b302d78475d09eb4b8a0a3a4b162fca4cb60c291c5681c"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "c5690b609727d38465707dec"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f37f45c5f879ef8d0622144b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7aa7f337437adcc233dd3d5e"
+      }
     ]
   },
   "source_links": [

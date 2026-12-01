@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-f988cf68d9d1",
   "bank_id": "first",
   "title": "<食在有感台灣Pay 築間餐飲集團>Pay你吃喝饗20%回饋",
@@ -37,7 +37,29 @@
       "evidence_id": "e855dfcf81bf7d81a6cbb7a0"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "<食在有感台灣Pay 築間餐飲集團>Pay你吃喝饗20%回饋",
+        "unit": "percent",
+        "evidence_id": "ce9a68e689aac216b7b2dc44"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "單筆消費不限金額享20%回饋",
+        "unit": "percent",
+        "evidence_id": "d0234cf23ab20e1554fa58b5"
+      },
+      {
+        "kind": "percent",
+        "value": 20.0,
+        "conditions": "用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆結帳不限金額，享20%回饋，每金融卡/帳戶/信用卡於活動期間回饋上限新臺幣500元",
+        "unit": "percent",
+        "evidence_id": "be6ef811e64f4360b033207e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -78,10 +100,106 @@
         "start": 71,
         "end": 160,
         "quote": "用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆結帳不限金額，享20%回饋，每金融卡/帳戶/信用卡於活動期間回饋上限新臺幣500元"
+      },
+      {
+        "id": "ce9a68e689aac216b7b2dc44",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 0,
+        "end": 30,
+        "quote": "<食在有感台灣Pay 築間餐飲集團>Pay你吃喝饗20%回饋"
+      },
+      {
+        "id": "d0234cf23ab20e1554fa58b5",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 56,
+        "end": 70,
+        "quote": "單筆消費不限金額享20%回饋"
+      },
+      {
+        "id": "be6ef811e64f4360b033207e",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 71,
+        "end": 160,
+        "quote": "用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆結帳不限金額，享20%回饋，每金融卡/帳戶/信用卡於活動期間回饋上限新臺幣500元"
+      },
+      {
+        "id": "c4a0f9cfc4bdccd42b437ba4",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 188,
+        "end": 232,
+        "quote": "※回饋總金額上限110萬元，額滿為止，並公告於第一銀行官網及築間餐飲集團官網，不另行通知"
+      },
+      {
+        "id": "ba46e05e8a49e261718a51be",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 321,
+        "end": 382,
+        "quote": "本活動將依用戶交易時序核算回饋資格，回饋總金額上限110萬元，額滿為止，並公告於第一銀行官網及築間餐飲集團官網，不另行通知"
+      },
+      {
+        "id": "de9245807a717da50e219375",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 542,
+        "end": 665,
+        "quote": "回饋金撥入用戶之金融卡/帳戶/信用卡，倘持卡人有停卡（含信用卡強制停用、申請停用、掛失不補發）、無效卡、延滯繳款、到期不續卡、取消交易、帳戶已結清銷戶、警示戶、違反與參與金融機構間契約或其他因素致無法撥入等情事者，視同用戶放棄其回饋資格，不得異議"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ce9a68e689aac216b7b2dc44"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d0234cf23ab20e1554fa58b5"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "be6ef811e64f4360b033207e"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "c4a0f9cfc4bdccd42b437ba4"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "ba46e05e8a49e261718a51be"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "de9245807a717da50e219375"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-21894889c835",
   "bank_id": "ubot",
   "title": "聯邦數位帳戶",
@@ -47,7 +47,15 @@
       "evidence_id": "fb150b915e5a4159e04937e0"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "享自動扣繳成功金額 10% 回饋",
+        "unit": "percent",
+        "evidence_id": "81a7cc80d45adf02de3e5ab3"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -64,10 +72,42 @@
         "start": 9,
         "end": 31,
         "quote": "活動期間：115/7/1-115/12/31"
+      },
+      {
+        "id": "81a7cc80d45adf02de3e5ab3",
+        "field": "offer_condition",
+        "document_hash": "67f02dcce90dbadf7d4778a19c83dc502889885828c34031cf5de06f3d5ebebc",
+        "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+        "start": 64,
+        "end": 80,
+        "quote": "享自動扣繳成功金額 10% 回饋"
+      },
+      {
+        "id": "e15f11b8004ac10433a83d6a",
+        "field": "offer_condition",
+        "document_hash": "67f02dcce90dbadf7d4778a19c83dc502889885828c34031cf5de06f3d5ebebc",
+        "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+        "start": 81,
+        "end": 98,
+        "quote": "(每次上限300元/歸戶限領3次)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "81a7cc80d45adf02de3e5ab3"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e15f11b8004ac10433a83d6a"
+      }
     ]
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-411e11c28f65",
   "bank_id": "taipei_fubon",
   "title": "momo卡回饋上限翻倍",
@@ -38,18 +38,26 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "216425c0828bca18d1ca261c"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "momo卡使用第三方支付平台(如LINE Pay、街口支付)之交易(含LINE Pay綁定momo卡於momo通路消費)皆視為一般消費回饋1%現金回饋",
+        "unit": "percent",
+        "evidence_id": "e79e17b0f4f05191a5a25d99"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +68,15 @@
     ],
     "evidence": [
       {
+        "id": "216425c0828bca18d1ca261c",
+        "field": "spend_period",
+        "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
+        "start": 94,
+        "end": 115,
+        "quote": "2026/10/01~2026/12/31"
+      },
+      {
         "id": "3c1cf83f1d93b6f373f543c1",
         "field": "eligibility",
         "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
@@ -67,10 +84,73 @@
         "start": 2562,
         "end": 2678,
         "quote": "momo卡正卡持卡人及附卡持卡人參加「momo通路消費享最高3%mo幣回饋」活動，將不再累積紅利點數，亦不適用本行『信用卡紅利積點回饋辦法及條款』、『現金回饋計劃』、『哩程數累計辦法』及『LINE POINTS回饋計劃』等活動辦法。"
+      },
+      {
+        "id": "76dceee7d8fb9bed901bceae",
+        "field": "offer_condition",
+        "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
+        "start": 116,
+        "end": 177,
+        "quote": "活動內容：momo聯名信用卡momo通路消費3% mo幣回饋，每期帳單回饋上限從1,000 mo幣調升至2,000 mo幣"
+      },
+      {
+        "id": "d704fecbf7b9335b5d7a3592",
+        "field": "offer_condition",
+        "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
+        "start": 555,
+        "end": 698,
+        "quote": "momo通路消費最高3% mo幣，歸戶每期帳單回饋上限1,000 mo幣，並自2026年10月~2027年1月結帳帳單調高至上限2,000 mo幣，惟如當期帳單消費於結帳後後續有刷退等情形，致回饋金額變動，將於次次月底重新結算(多退少補)並陸續回饋(或扣回)至正卡持卡人momo會員帳戶"
+      },
+      {
+        "id": "b3297e33e528069bcf471ad2",
+        "field": "offer_condition",
+        "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
+        "start": 1304,
+        "end": 1380,
+        "quote": "momo卡綁定國際行動支付(如Apple Pay、Google Pay、Samsung Pay)於momo通路消費之交易同享momo通路3% mo幣回饋"
+      },
+      {
+        "id": "e79e17b0f4f05191a5a25d99",
+        "field": "offer_condition",
+        "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
+        "start": 1382,
+        "end": 1457,
+        "quote": "momo卡使用第三方支付平台(如LINE Pay、街口支付)之交易(含LINE Pay綁定momo卡於momo通路消費)皆視為一般消費回饋1%現金回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "76dceee7d8fb9bed901bceae"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "d704fecbf7b9335b5d7a3592"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "b3297e33e528069bcf471ad2"
+      },
+      {
+        "fields": [
+          "channel",
+          "reward"
+        ],
+        "evidence_id": "e79e17b0f4f05191a5a25d99"
+      }
     ]
   },
   "source_links": [],

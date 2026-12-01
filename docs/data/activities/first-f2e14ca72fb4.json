@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-f2e14ca72fb4",
   "bank_id": "first",
-  "title": "活動一",
+  "title": "學費滿額贈｜活動一",
   "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
   "registration_text": "2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)。",
   "registration_windows": [],
@@ -17,7 +17,7 @@
     "id": "first-f2e14ca72fb4",
     "campaign_id": "first-a70b25005771",
     "bank_id": "first",
-    "title": "活動一",
+    "title": "學費滿額贈｜活動一",
     "product_kind": "credit_card",
     "source": {
       "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
@@ -46,7 +46,22 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 0.5,
+        "conditions": "2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)",
+        "unit": "percent",
+        "evidence_id": "1b5adf43e807110f225d0c0f"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)",
+        "unit": "TWD",
+        "evidence_id": "1b5adf43e807110f225d0c0f"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -63,11 +78,35 @@
         "start": 6,
         "end": 101,
         "quote": "2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)"
+      },
+      {
+        "id": "1b5adf43e807110f225d0c0f",
+        "field": "offer_condition",
+        "document_hash": "ef511cee1d456e72f96fbeda00e4d8f0f4be60a9a348496db776e163d0c1f0f1",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+        "start": 6,
+        "end": 101,
+        "quote": "2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "title_source": {
+      "quote": "學費滿額贈",
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+      "content_hash": "0a52a2901a25fab377b51bf2944e2f65e0878f158436e93ff473535b04d12f56"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "1b5adf43e807110f225d0c0f"
+      }
     ]
   },
   "source_links": [

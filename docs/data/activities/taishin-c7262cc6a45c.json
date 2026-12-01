@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c7262cc6a45c",
   "bank_id": "taishin",
   "title": "新月豪華影城，點數折抵百分百",
@@ -46,7 +46,15 @@
       "evidence_id": "f2288a6eff7b679d4f74791f"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡，切換「假日刷」，再享最高2%回饋!(適用2026/7/1-2027/3/31消費，詳官網)",
+        "unit": "percent",
+        "evidence_id": "330f12a517b14e07155a3cd7"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-01",
@@ -63,10 +71,27 @@
         "start": 187,
         "end": 213,
         "quote": "活動期間\n2026-02-01~2026-12-31"
+      },
+      {
+        "id": "330f12a517b14e07155a3cd7",
+        "field": "offer_condition",
+        "document_hash": "bd78de27833ec8c9113e44332592c3be59c80d9646d02fb6dd3fc8cdc9a76c46",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227184403174",
+        "start": 240,
+        "end": 294,
+        "quote": "Richart卡，切換「假日刷」，再享最高2%回饋!(適用2026/7/1-2027/3/31消費，詳官網)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "330f12a517b14e07155a3cd7"
+      }
     ]
   },
   "source_links": [

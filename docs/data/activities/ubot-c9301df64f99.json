@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-c9301df64f99",
   "bank_id": "ubot",
   "title": "卡友募集中 注意事項",
@@ -64,10 +64,57 @@
         "start": 14,
         "end": 36,
         "quote": "活動期間：115/1/1-115/12/31"
+      },
+      {
+        "id": "8c1398a2c133e8bdce42f73e",
+        "field": "offer_condition",
+        "document_hash": "9df51459b831ebf01656c68fe7d1179b6eaa91047ff48c59b75f722f4f250c30",
+        "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+        "start": 41,
+        "end": 64,
+        "quote": "新戶定義為核卡前六個月內未持有聯邦任一信用卡者"
+      },
+      {
+        "id": "3a7a0a6d6052232460553388",
+        "field": "offer_condition",
+        "document_hash": "9df51459b831ebf01656c68fe7d1179b6eaa91047ff48c59b75f722f4f250c30",
+        "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+        "start": 171,
+        "end": 286,
+        "quote": "被推薦人(限新戶)需於115年1月1日至115年12月31日前以卡友專屬推薦連結進件申請，且於116年1月31日前核卡，被推薦人於核卡後30日內持聯邦賴點卡任刷一筆不限金額之一般消費則為成功推薦，每成功推薦一名新戶享刷卡金300元"
+      },
+      {
+        "id": "8cbc512cb253fffbea510eaf",
+        "field": "offer_condition",
+        "document_hash": "9df51459b831ebf01656c68fe7d1179b6eaa91047ff48c59b75f722f4f250c30",
+        "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+        "start": 753,
+        "end": 786,
+        "quote": "本活動詳細內容、注意事項及限制條件，請依聯邦銀行信用卡網站公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8c1398a2c133e8bdce42f73e"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "3a7a0a6d6052232460553388"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8cbc512cb253fffbea510eaf"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-fd5a1212c55b",
   "bank_id": "taishin",
   "title": "【首刷禮】",
@@ -80,10 +80,57 @@
         "start": 31,
         "end": 36,
         "quote": "活動對象："
+      },
+      {
+        "id": "42542fa2377b5c0396560341",
+        "field": "offer_condition",
+        "document_hash": "5d468295adeb254cefcd38b542bf49096a99cba001c06900b30e824646960d03",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 37,
+        "end": 63,
+        "quote": "新戶係指：申請日前六個月內未持有台新任一信用卡正卡者"
+      },
+      {
+        "id": "7bbda5226ce4b65369962ec3",
+        "field": "offer_condition",
+        "document_hash": "5d468295adeb254cefcd38b542bf49096a99cba001c06900b30e824646960d03",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 90,
+        "end": 149,
+        "quote": "(含原@GoGo卡、玫瑰Giving卡、FlyGo卡、太陽玫瑰卡切換刷、大買家聯名卡、三商美邦聯名卡、Wojii卡)者"
+      },
+      {
+        "id": "9eafcdcbfde70cc34ec75599",
+        "field": "offer_condition",
+        "document_hash": "5d468295adeb254cefcd38b542bf49096a99cba001c06900b30e824646960d03",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250507105834391",
+        "start": 169,
+        "end": 217,
+        "quote": "2026/12/31前，新戶核卡30天內累積消費滿NT$2,000，享20吋前開式行李箱乙個 !"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "42542fa2377b5c0396560341"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7bbda5226ce4b65369962ec3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "9eafcdcbfde70cc34ec75599"
+      }
     ]
   },
   "source_links": [

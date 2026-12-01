@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-cdbdc0407ce3",
   "bank_id": "yuanta",
   "title": "指定地方稅費 分期0利率優惠",
@@ -76,10 +76,87 @@
         "start": 1198,
         "end": 1231,
         "quote": "8.本專案不適用各類點數及現金回饋，亦不得以任何項目折抵繳稅金額。"
+      },
+      {
+        "id": "ba229bdd8f8e31191ca5bf44",
+        "field": "offer_condition",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 73,
+        "end": 94,
+        "quote": "於活動時間刷元大信用卡繳指定稅費享以下優惠"
+      },
+      {
+        "id": "f3220254a6cf822c93540dae",
+        "field": "offer_condition",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 269,
+        "end": 305,
+        "quote": "牌照稅、房屋稅 、養管費、地價稅刷卡後，於【指定通路】申請分期享以下優惠"
+      },
+      {
+        "id": "6ec5105f200c3159160cf8e6",
+        "field": "offer_condition",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 306,
+        "end": 334,
+        "quote": "=>指定通路：網路銀行 、行動銀行、元大e櫃檯、智能客服"
+      },
+      {
+        "id": "5b0e3a2db544c36fee52a554",
+        "field": "offer_condition",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 538,
+        "end": 616,
+        "quote": "3.分期優惠方案限活動期間以內元大銀行信用卡刷卡繳納牌照稅、房屋稅、地價稅及公路使用養護安全管理費 ，且單筆金額新臺幣（下同）1,000元（含）以上始得申請"
+      },
+      {
+        "id": "61ed4b0839bcb37864ad45f6",
+        "field": "offer_condition",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 1095,
+        "end": 1168,
+        "quote": "7.持卡人按月繳付信用卡帳款若有溢繳情形時，該溢繳之金額將無息列入持卡人信用卡帳單上，供扣抵下期信用卡帳單之應付款項，不會提前清償本專案之本金部分"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ba229bdd8f8e31191ca5bf44"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "f3220254a6cf822c93540dae"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6ec5105f200c3159160cf8e6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5b0e3a2db544c36fee52a554"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "61ed4b0839bcb37864ad45f6"
+      }
     ]
   },
   "source_links": [

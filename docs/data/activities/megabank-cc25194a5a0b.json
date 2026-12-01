@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-cc25194a5a0b",
   "bank_id": "megabank",
   "title": "保費刷指定萬事達卡滿額贈200元即享券",
@@ -81,12 +81,59 @@
         "start": 380,
         "end": 576,
         "quote": "本活動消費金額之計算係以交易日介於活動期間內(交易日以帳單所載之『消費日』為準)，且廠商請款入帳日須於116/1/10前之消費。正附卡消費合併計算(以正卡人身分證字號歸戶計算)，若為紅利折抵交易，每筆則以紅利折抵後金額計算；分期付款之消費以該筆原始簽帳總額計算。若因商店未請款或延遲請款導致消費未入帳或遲延入帳，與本行無涉。保費未於活動期間內入帳、保費有退款或取消交易之情形，恕不適用本活動。"
+      },
+      {
+        "id": "04bd3d47d0bad7ca5445d9cd",
+        "field": "offer_condition",
+        "document_hash": "a733da07258939a560843c97789cbede6d87f3367d74b6b5f021689478cd6420",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026mastercardins",
+        "start": 25,
+        "end": 80,
+        "quote": "保險新戶以兆豐指定萬事達卡刷保費單筆金額達NT$10,000，且完成登錄，享「統一超商200元電子即享券」乙份"
+      },
+      {
+        "id": "061b06f098451c69a4590023",
+        "field": "offer_condition",
+        "document_hash": "a733da07258939a560843c97789cbede6d87f3367d74b6b5f021689478cd6420",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026mastercardins",
+        "start": 153,
+        "end": 192,
+        "quote": "※保險新戶定義為114/1/1 後持卡人名下任一兆豐信用卡無任何保險費扣繳紀錄"
+      },
+      {
+        "id": "f75c37fa6452fa974e75c52f",
+        "field": "offer_condition",
+        "document_hash": "a733da07258939a560843c97789cbede6d87f3367d74b6b5f021689478cd6420",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026mastercardins",
+        "start": 154,
+        "end": 192,
+        "quote": "保險新戶定義為114/1/1 後持卡人名下任一兆豐信用卡無任何保險費扣繳紀錄"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "04bd3d47d0bad7ca5445d9cd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "061b06f098451c69a4590023"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f75c37fa6452fa974e75c52f"
+      }
     ]
   },
   "source_links": [

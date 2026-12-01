@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-4c740c1ef417",
   "bank_id": "taishin",
   "title": "喜樂時代影城 平日最低6折起",
@@ -64,10 +64,57 @@
         "start": 15,
         "end": 34,
         "quote": "活動期間：2026/1/1-12/31"
+      },
+      {
+        "id": "9e12da0a3ad918e0301f1ece",
+        "field": "offer_condition",
+        "document_hash": "886adb71cb668b46f677312668524649cd06399f3ac514faeb81ba9f296fa9ab",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+        "start": 0,
+        "end": 14,
+        "quote": "喜樂時代影城 平日最低6折起"
+      },
+      {
+        "id": "f51d4ac1b8ac390cf78bf4f6",
+        "field": "offer_condition",
+        "document_hash": "886adb71cb668b46f677312668524649cd06399f3ac514faeb81ba9f296fa9ab",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+        "start": 80,
+        "end": 113,
+        "quote": "● 週一~週五2D電影票6折(限購買當日同場次，每卡每日上限2張)"
+      },
+      {
+        "id": "200542dc434e4bfd6fe44324",
+        "field": "offer_condition",
+        "document_hash": "886adb71cb668b46f677312668524649cd06399f3ac514faeb81ba9f296fa9ab",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+        "start": 114,
+        "end": 147,
+        "quote": "● 週六~週日2D電影票8折(限購買當日同場次，每卡每日上限2張)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9e12da0a3ad918e0301f1ece"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f51d4ac1b8ac390cf78bf4f6"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "200542dc434e4bfd6fe44324"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-a5b9ff9a47a1",
   "bank_id": "kgi",
   "title": "天然果乾果醬果製品 滿額享95折優惠",
@@ -69,10 +69,47 @@
         "start": 57,
         "end": 80,
         "quote": "活動期間：115/1/20~115/12/31"
+      },
+      {
+        "id": "75453f22a90f329c1c318758",
+        "field": "offer_condition",
+        "document_hash": "53c288f62d32f92afe041e42bbde6ddcc39e349b2d021bf5397f371a0ff5a3b5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/akinsister",
+        "start": 25,
+        "end": 33,
+        "quote": "滿額享95折優惠"
+      },
+      {
+        "id": "f7ddf2bad97cd44be81ab3b6",
+        "field": "offer_condition",
+        "document_hash": "53c288f62d32f92afe041e42bbde6ddcc39e349b2d021bf5397f371a0ff5a3b5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/akinsister",
+        "start": 81,
+        "end": 167,
+        "quote": "於【阿金姐工作坊】蝦皮購物官方賣場全館商品刷凱基卡消費滿120 元(含)以上，結帳時於賣場優惠券輸入專屬優惠代碼【GOLD25KGI 】可享商品 95 折優惠(不含運費)！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "天然果乾果醬果製品滿額享95折優惠",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/akinsister",
+      "content_hash": "7c2dabf0954fb95a6f79795ff9a544e908b4726d4538e7906196a3b439a59fa3"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "75453f22a90f329c1c318758"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f7ddf2bad97cd44be81ab3b6"
+      }
     ]
   },
   "source_links": [

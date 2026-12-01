@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-aeb1c248bebf",
   "bank_id": "taishin",
   "title": "國賓影城刷台新，週五~週日最低7折",
@@ -46,7 +46,15 @@
       "evidence_id": "a83ced9e13fb5c7a7fbebd13"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡，切換「假日刷」， 國內節假日消費再享最高2%回饋!(適用2026/7/1-2027/12/31消費，詳官網)",
+        "unit": "percent",
+        "evidence_id": "ea037a59e010a4cfb3ce2d20"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -97,10 +105,103 @@
         "start": 1050,
         "end": 1137,
         "quote": "優惠不適用於金鑽貴賓廳、尊爵席及D-BOX座椅。如遇片長過長、影片版本或其他因素而有調整票價，台新信用卡/簽帳金融卡會員須自行負擔電影票差價，相關規範依國賓影城現場公告為準。"
+      },
+      {
+        "id": "0aa137a6ce887962430fee81",
+        "field": "offer_condition",
+        "document_hash": "55c4dc43e80b1e6cde0f8484b252af0360b5f10476b0e7ef33f4b26ee010e93e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227182744506",
+        "start": 231,
+        "end": 263,
+        "quote": "刷台新卡信用卡/簽帳金融卡，於國賓影城現場臨櫃購票享最高7折起!"
+      },
+      {
+        "id": "ea037a59e010a4cfb3ce2d20",
+        "field": "offer_condition",
+        "document_hash": "55c4dc43e80b1e6cde0f8484b252af0360b5f10476b0e7ef33f4b26ee010e93e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227182744506",
+        "start": 264,
+        "end": 327,
+        "quote": "Richart卡，切換「假日刷」， 國內節假日消費再享最高2%回饋!(適用2026/7/1-2027/12/31消費，詳官網)"
+      },
+      {
+        "id": "e83156dc70250bbf8da62b88",
+        "field": "offer_condition",
+        "document_hash": "55c4dc43e80b1e6cde0f8484b252af0360b5f10476b0e7ef33f4b26ee010e93e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227182744506",
+        "start": 419,
+        "end": 464,
+        "quote": "●週五~週日：憑當月或上月，單筆NT$999(含)以上同卡號實體簽單，享一般2D全票7折起"
+      },
+      {
+        "id": "d6988415234da9d5c73a2406",
+        "field": "offer_condition",
+        "document_hash": "55c4dc43e80b1e6cde0f8484b252af0360b5f10476b0e7ef33f4b26ee010e93e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227182744506",
+        "start": 789,
+        "end": 897,
+        "quote": "限持台新Richart卡/簽帳金融卡/新光三越聯名卡(僅適用國賓影城SKM Park) /SKM Park Outlets 聯名卡(優惠僅適用高雄SKM Park國賓影城)，每卡每日限購同一場次至多2張，限購當日場次"
+      },
+      {
+        "id": "cfacdaa8ae7d6e69816cc081",
+        "field": "offer_condition",
+        "document_hash": "55c4dc43e80b1e6cde0f8484b252af0360b5f10476b0e7ef33f4b26ee010e93e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227182744506",
+        "start": 933,
+        "end": 996,
+        "quote": "本購票優惠亦適用以Apple Pay/Google錢包/Samsung Pay/Garmin Pay綁定本活動指定卡片進行支付"
+      },
+      {
+        "id": "8fe5a467462a02b07199d621",
+        "field": "offer_condition",
+        "document_hash": "55c4dc43e80b1e6cde0f8484b252af0360b5f10476b0e7ef33f4b26ee010e93e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227182744506",
+        "start": 1241,
+        "end": 1277,
+        "quote": "優惠須主動告知使用台新信用卡/簽帳金融卡優惠，且使用該卡消費優惠始可享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "0aa137a6ce887962430fee81"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ea037a59e010a4cfb3ce2d20"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e83156dc70250bbf8da62b88"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d6988415234da9d5c73a2406"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cfacdaa8ae7d6e69816cc081"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8fe5a467462a02b07199d621"
+      }
     ]
   },
   "source_links": [

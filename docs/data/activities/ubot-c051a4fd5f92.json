@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-c051a4fd5f92",
   "bank_id": "ubot",
   "title": "天天都是網購聯邦日",
@@ -44,7 +44,22 @@
       "evidence_id": "7d0baf68f1ab235a8d6e728b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 250,
+        "conditions": "單筆滿3,000元\n贈250元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "b696e1d1fa90985b137fd114"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "單筆滿1,200元\n贈100元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "736cef71e458a59826fef892"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -90,11 +105,135 @@
         "start": 843,
         "end": 899,
         "quote": "本活動認定之刷卡消費，須於信用卡帳單明細有明確顯示交易名稱，若因帳單明細未顯示本行認定之交易名稱恕不適用本活動。"
+      },
+      {
+        "id": "3630f09b70919793d98f52b0",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 36,
+        "end": 62,
+        "quote": "活動對象：聯邦銀行信用卡持卡人且於指定期間完成登錄者"
+      },
+      {
+        "id": "b696e1d1fa90985b137fd114",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 71,
+        "end": 89,
+        "quote": "單筆滿3,000元\n贈250元刷卡金"
+      },
+      {
+        "id": "736cef71e458a59826fef892",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 105,
+        "end": 123,
+        "quote": "單筆滿1,200元\n贈100元刷卡金"
+      },
+      {
+        "id": "90f2653e2c3937778d18a2ad",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 464,
+        "end": 611,
+        "quote": "本活動以正卡持卡人為參加活動之名義人，不含Visa金融卡、公司商務卡(個人商務卡之交易仍得參加本活動)、採購卡所為之交易及於交易種類為退貨交易及退貨之原請款交易、爭議款、該交易經取消、非持卡人本人所為之交易、違反信用卡約定條款之交易、非真實之融資性交易或其他不實交易，違反國際組織相關規範之交易"
+      },
+      {
+        "id": "6ea6b8304e38a12f74575b05",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 616,
+        "end": 722,
+        "quote": "正附卡合併計算，每戶於各網購平台當月擇優回饋乙次，預計於消費月次月底前回饋至正卡持卡人信用卡帳戶，各活動實際回饋時間依本行作業時程為準；刷卡金限折抵刷卡消費，持卡人不得要求折換現金或轉讓他人，如停卡後刷卡金將歸零"
+      },
+      {
+        "id": "a86c615bdd3a268cb633738e",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 727,
+        "end": 795,
+        "quote": "活動登錄注意事項：參加本活動之持卡人須於指定登錄開放期間於聯邦信用卡網站完成登錄始符合活動資格，如名額額滿系統將提前關閉並於登錄頁面公告"
+      },
+      {
+        "id": "ebad48b5e68c4ac73e8f10f9",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 843,
+        "end": 898,
+        "quote": "本活動認定之刷卡消費，須於信用卡帳單明細有明確顯示交易名稱，若因帳單明細未顯示本行認定之交易名稱恕不適用本活動"
+      },
+      {
+        "id": "5afd5a2bec5a7cf360dc8a92",
+        "field": "offer_condition",
+        "document_hash": "22855f3169d933e0bd429d2c19613440958efdb413b844fc694ca459ded6ce25",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+        "start": 1066,
+        "end": 1195,
+        "quote": "凡於活動期間刷卡金回饋前或回饋後，信用卡正、附卡有遭強制停用、申請停用、結清銷戶、掛失不補發、逾期繳款、到期不續卡者、取消交易、參加前置協商或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，如已回饋之刷卡金將於次期帳單扣回"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3630f09b70919793d98f52b0"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "b696e1d1fa90985b137fd114"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "736cef71e458a59826fef892"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "90f2653e2c3937778d18a2ad"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6ea6b8304e38a12f74575b05"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a86c615bdd3a268cb633738e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ebad48b5e68c4ac73e8f10f9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5afd5a2bec5a7cf360dc8a92"
+      }
     ]
   },
   "source_links": [

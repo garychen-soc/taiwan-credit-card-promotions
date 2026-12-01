@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-5c061819ff11",
   "bank_id": "taipei_fubon",
   "title": "日本西武/SOGO崇光百貨",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2025-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "1394123242d794793ce281f7"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2025-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "1394123242d794793ce281f7",
+        "field": "spend_period",
+        "document_hash": "ad014818862a9a6dbe6ea4c99c72dcf64600a42027e896779d31df07211d2dbd",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000214",
+        "start": 99,
+        "end": 120,
+        "quote": "2025/12/01~2026/12/31"
+      },
+      {
         "id": "e94960fc6fe65e596bd38840",
         "field": "eligibility",
         "document_hash": "ad014818862a9a6dbe6ea4c99c72dcf64600a42027e896779d31df07211d2dbd",
@@ -67,10 +76,42 @@
         "start": 655,
         "end": 694,
         "quote": "優惠辦法或不適用商品請依各品牌規定辦理，活動商家保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "5060876ce465583955b9a242",
+        "field": "offer_condition",
+        "document_hash": "ad014818862a9a6dbe6ea4c99c72dcf64600a42027e896779d31df07211d2dbd",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000214",
+        "start": 121,
+        "end": 217,
+        "quote": "【活動內容】活動期間到日本SEIBU西武百貨，消費滿日幣1千元(未稅)，刷富邦信用卡結帳同時出示非日本護照及優惠券(手機畫面或列印出)，享最高5%指定商品優惠，及10%退稅(需出示非日本護照)"
+      },
+      {
+        "id": "240e4b2ad4b8ef8f2f5df036",
+        "field": "offer_condition",
+        "document_hash": "ad014818862a9a6dbe6ea4c99c72dcf64600a42027e896779d31df07211d2dbd",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000214",
+        "start": 452,
+        "end": 492,
+        "quote": "優惠僅限各品牌指定門市使用，本優惠不可與店內其他優惠併用，詳細以現場店員公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5060876ce465583955b9a242"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "240e4b2ad4b8ef8f2f5df036"
+      }
     ]
   },
   "source_links": [],

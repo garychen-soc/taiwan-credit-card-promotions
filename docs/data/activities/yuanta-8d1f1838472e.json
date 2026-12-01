@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-8d1f1838472e",
   "bank_id": "yuanta",
   "title": "元大悠遊聯名卡自動加值享20%",
@@ -53,7 +53,43 @@
       "evidence_id": "42b2235136347fb580cfef0b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "1.【自動加值享10%刷卡金回饋】",
+        "unit": "percent",
+        "evidence_id": "07fda509d491f5b2b16ece8c"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動期間內申辦元大銀行悠遊聯名卡，並於指定時間內完成登錄，自動加值享10%刷卡金回饋，每戶回饋上限100元(需登錄，每人限領1次，限量5,000名)",
+        "unit": "percent",
+        "evidence_id": "99f0bf94958876c7e5909888"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "2.【悠遊卡加碼10%刷卡金回饋】",
+        "unit": "percent",
+        "evidence_id": "9941ea4b41a5f53fb000f648"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "持元大悠遊聯名卡首次自動加值享10%刷卡金回饋，每卡最高回饋金額為NT$50刷卡金回饋，每卡限1次，限量1.5萬卡",
+        "unit": "percent",
+        "evidence_id": "f1c4c3f348273ad8bc64cda4"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "二、活動(二)「悠遊卡加碼10%刷卡金回饋」之各項優惠及回饋：詳細活動內容及注意事項請參悠遊卡公司活動頁面(網頁)",
+        "unit": "percent",
+        "evidence_id": "b29ddd57858b333076aab91b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-01",
@@ -94,11 +130,136 @@
         "start": 117,
         "end": 191,
         "quote": "活動期間內申辦元大銀行悠遊聯名卡，並於指定時間內完成登錄，自動加值享10%刷卡金回饋，每戶回饋上限100元(需登錄，每人限領1次，限量5,000名)"
+      },
+      {
+        "id": "07fda509d491f5b2b16ece8c",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 99,
+        "end": 116,
+        "quote": "1.【自動加值享10%刷卡金回饋】"
+      },
+      {
+        "id": "99f0bf94958876c7e5909888",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 117,
+        "end": 191,
+        "quote": "活動期間內申辦元大銀行悠遊聯名卡，並於指定時間內完成登錄，自動加值享10%刷卡金回饋，每戶回饋上限100元(需登錄，每人限領1次，限量5,000名)"
+      },
+      {
+        "id": "9941ea4b41a5f53fb000f648",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 192,
+        "end": 209,
+        "quote": "2.【悠遊卡加碼10%刷卡金回饋】"
+      },
+      {
+        "id": "f1c4c3f348273ad8bc64cda4",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 210,
+        "end": 267,
+        "quote": "持元大悠遊聯名卡首次自動加值享10%刷卡金回饋，每卡最高回饋金額為NT$50刷卡金回饋，每卡限1次，限量1.5萬卡"
+      },
+      {
+        "id": "86fa8122ad23240c3a1f5982",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 298,
+        "end": 352,
+        "quote": "1)活動期間每戶回饋上限100元，限量5,000名，如活動回饋名額額滿時，本活動即終止，本行不另行公告或通知"
+      },
+      {
+        "id": "54fe20e3b6ed108a2fc90d4b",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 354,
+        "end": 436,
+        "quote": "2)持卡人需於活動期間內申辦指定信用卡，並於2026年12月31日 23:59前至登錄網址完成登錄（尚未核卡前亦可登錄），登錄後始符合回饋資格，活動期間僅須登錄一次"
+      },
+      {
+        "id": "0a9c7e60d1b126513e78847d",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 559,
+        "end": 679,
+        "quote": "3)回饋資格依本行系統紀錄為準，本活動刷卡金預計最晚於活動結束後之次次月底前入帳至符合回饋資格之正卡持卡人信用卡帳單，將自動折抵當期帳單之一般消費金額，未折抵完之刷卡金，將會於次期繼續抵扣，恕不得要求轉讓、提領或兌現，亦不得要求變更回饋內容"
+      },
+      {
+        "id": "b29ddd57858b333076aab91b",
+        "field": "offer_condition",
+        "document_hash": "a50325e7c0b1bfa1e9d37755c9b13095a6772edad6b47e7e61e65ff814a945d5",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+        "start": 901,
+        "end": 958,
+        "quote": "二、活動(二)「悠遊卡加碼10%刷卡金回饋」之各項優惠及回饋：詳細活動內容及注意事項請參悠遊卡公司活動頁面(網頁)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "07fda509d491f5b2b16ece8c"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "99f0bf94958876c7e5909888"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9941ea4b41a5f53fb000f648"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "f1c4c3f348273ad8bc64cda4"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "86fa8122ad23240c3a1f5982"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "54fe20e3b6ed108a2fc90d4b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0a9c7e60d1b126513e78847d"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "b29ddd57858b333076aab91b"
+      }
     ]
   },
   "source_links": [

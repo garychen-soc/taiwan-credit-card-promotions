@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-0c6bb62314fb",
   "bank_id": "ubot",
   "title": "日本指定藥妝電器門市",
@@ -77,10 +77,59 @@
         "start": 89,
         "end": 93,
         "quote": "活動對象"
+      },
+      {
+        "id": "e9f2e1f4b3a8219a44412727",
+        "field": "offer_condition",
+        "document_hash": "770fe6bee2c0b19331ca666e7fcf51df372acf00c46766cfcc22bd90ca3fa91e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/drugstore/index.htm",
+        "start": 89,
+        "end": 93,
+        "quote": "活動對象"
+      },
+      {
+        "id": "80fcb34ff57c09f80b55e71e",
+        "field": "offer_condition",
+        "document_hash": "770fe6bee2c0b19331ca666e7fcf51df372acf00c46766cfcc22bd90ca3fa91e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/drugstore/index.htm",
+        "start": 112,
+        "end": 233,
+        "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，報名成功後即可獲得活動專屬券碼，於日本指定的科摩思藥妝店、國民藥妝店、杉藥局、鶴羽藥妝店及愛電王電器城門市，單筆消費滿20,000日圓享2,000日圓現金回饋"
+      },
+      {
+        "id": "1417199bda17a32f5b3d6ea5",
+        "field": "offer_condition",
+        "document_hash": "770fe6bee2c0b19331ca666e7fcf51df372acf00c46766cfcc22bd90ca3fa91e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/drugstore/index.htm",
+        "start": 347,
+        "end": 402,
+        "quote": "本活動報名成功的持卡人須在結帳時向店員展示活動門店對應的專屬券碼，並使用報名時綁定的Visa卡進行實體刷卡結帳"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e9f2e1f4b3a8219a44412727"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "80fcb34ff57c09f80b55e71e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1417199bda17a32f5b3d6ea5"
+      }
     ]
   },
   "source_links": [],

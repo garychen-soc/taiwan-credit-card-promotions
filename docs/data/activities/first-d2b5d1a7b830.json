@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-d2b5d1a7b830",
   "bank_id": "first",
   "title": "iONEX 刷卡分期活動",
@@ -43,7 +43,29 @@
       "evidence_id": "980e08348382501220018034"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)",
+        "unit": "TWD",
+        "evidence_id": "c9c819dea81c089132afaa53"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "活動需每季登錄，每季最高回饋刷卡金1,000元",
+        "unit": "TWD",
+        "evidence_id": "0dd92d1305d7776f4e929c56"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "每季最高可回饋刷卡金1,000元，限量刷卡金贈送，持卡人須完成活動登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能",
+        "unit": "TWD",
+        "evidence_id": "02be1823e99f03db772bfa00"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -98,11 +120,75 @@
         "start": 88,
         "end": 121,
         "quote": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)"
+      },
+      {
+        "id": "c9c819dea81c089132afaa53",
+        "field": "offer_condition",
+        "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
+        "start": 88,
+        "end": 121,
+        "quote": "單筆分期滿50,000元，回饋刷卡金1,000元(每季限量40名)"
+      },
+      {
+        "id": "0dd92d1305d7776f4e929c56",
+        "field": "offer_condition",
+        "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
+        "start": 132,
+        "end": 155,
+        "quote": "活動需每季登錄，每季最高回饋刷卡金1,000元"
+      },
+      {
+        "id": "02be1823e99f03db772bfa00",
+        "field": "offer_condition",
+        "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
+        "start": 268,
+        "end": 328,
+        "quote": "每季最高可回饋刷卡金1,000元，限量刷卡金贈送，持卡人須完成活動登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能"
+      },
+      {
+        "id": "0b1500d2aa81c0f7a117b2bd",
+        "field": "offer_condition",
+        "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
+        "start": 329,
+        "end": 370,
+        "quote": "一銀統一於活動結束後45天回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "c9c819dea81c089132afaa53"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "0dd92d1305d7776f4e929c56"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "02be1823e99f03db772bfa00"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0b1500d2aa81c0f7a117b2bd"
+      }
     ]
   },
   "source_links": [

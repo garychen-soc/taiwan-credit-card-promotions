@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-82e6dbc2f172",
   "bank_id": "taipei_fubon",
   "title": "天利食堂 享第二份半價",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-05-01",
+      "end": "2027-04-30",
+      "verification": "supported",
+      "evidence_id": "ccf8fe0c5e7b6184b3e2ddd6"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-05-01",
+      "end": "2027-04-30",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -64,6 +64,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "ccf8fe0c5e7b6184b3e2ddd6",
+        "field": "spend_period",
+        "document_hash": "b4f961f195c20e1090d2337a5eb3c2bef34c841723ff0f99cb5c750be70f244e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000175",
+        "start": 96,
+        "end": 117,
+        "quote": "2026/05/01~2027/04/30"
+      },
       {
         "id": "04e75e6fed44c0f69382b800",
         "field": "eligibility",
@@ -81,10 +90,43 @@
         "start": 311,
         "end": 336,
         "quote": "限週一至週四平日使用，如遇國定假日，本優惠不適用。"
+      },
+      {
+        "id": "10786afba931af7dc2006962",
+        "field": "offer_condition",
+        "document_hash": "b4f961f195c20e1090d2337a5eb3c2bef34c841723ff0f99cb5c750be70f244e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000175",
+        "start": 118,
+        "end": 176,
+        "quote": "💳 活動期間，週一至週四於全台天利門市消費，結帳時出示本畫面，主動告知門市人員並使用富邦信用卡結帳，指定商品買一送一"
+      },
+      {
+        "id": "ee1aee1c86954426c51a06c2",
+        "field": "offer_condition",
+        "document_hash": "b4f961f195c20e1090d2337a5eb3c2bef34c841723ff0f99cb5c750be70f244e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000175",
+        "start": 243,
+        "end": 269,
+        "quote": "結帳時需主動告知門市人員並使用富邦信用卡方可享有優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "10786afba931af7dc2006962"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ee1aee1c86954426c51a06c2"
+      }
     ]
   },
   "source_links": [],

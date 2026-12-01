@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2dad8b2e9992",
   "bank_id": "taishin",
   "title": "燦坤店內消費，最高2%回饋",
@@ -47,7 +47,15 @@
       "evidence_id": "70497b464870148e66dcc69d"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "【燦坤店內消費，最高2%回饋】",
+        "unit": "percent",
+        "evidence_id": "1afd62a01a8cb24809ca1794"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-01",
@@ -64,10 +72,27 @@
         "start": 16,
         "end": 39,
         "quote": "活動期間：2026/2/1~2027/1/31"
+      },
+      {
+        "id": "1afd62a01a8cb24809ca1794",
+        "field": "offer_condition",
+        "document_hash": "eacbf6e13d141e6f7f6cad97abbb5552e97aa370178967e931276d037c815a67",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+        "start": 0,
+        "end": 15,
+        "quote": "【燦坤店內消費，最高2%回饋】"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "1afd62a01a8cb24809ca1794"
+      }
     ]
   },
   "source_links": [

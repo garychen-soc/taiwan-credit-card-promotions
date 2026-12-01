@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-178f2e03df04",
   "bank_id": "taishin",
   "title": "CARGO PASS櫃台，限量免費寄存服務(已結束)",
@@ -48,7 +48,15 @@
       "evidence_id": "b39cf0b151ad5577782c7e81"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "717b6da53c85deb0989b9bd9"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-01",
@@ -80,10 +88,42 @@
         "start": 447,
         "end": 554,
         "quote": "本活動僅限日本大丸百貨福岡天神店適用，限實體卡或國際PAY綁定信用卡交易（如：Apple Pay、Google錢包、Samsung Pay等），不適用行動支付及綁定其他型態支付工具之交易（如：街口支付、全支付等）。"
+      },
+      {
+        "id": "20aab8c118c423fc13bdaa4f",
+        "field": "offer_condition",
+        "document_hash": "c1e71d7880723e64fb207c1d6000713043da0aeb8c74310b8ac064f6d980ee99",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 97,
+        "end": 147,
+        "quote": "即可享有CARGO PASS寄存行李箱，S號小型行李箱優惠價6折-330日元(原價550日元)乙次，"
+      },
+      {
+        "id": "717b6da53c85deb0989b9bd9",
+        "field": "offer_condition",
+        "document_hash": "c1e71d7880723e64fb207c1d6000713043da0aeb8c74310b8ac064f6d980ee99",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
+        "start": 283,
+        "end": 323,
+        "quote": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!(詳官網)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "20aab8c118c423fc13bdaa4f"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "717b6da53c85deb0989b9bd9"
+      }
     ]
   },
   "source_links": [

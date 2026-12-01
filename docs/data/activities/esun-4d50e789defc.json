@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-4d50e789defc",
   "bank_id": "esun",
   "title": "蝦皮購物12 月網購活動｜ESUNAP2612 享結帳金額現折220元 (限量200名)。",
@@ -64,11 +64,30 @@
         "start": 50,
         "end": 121,
         "quote": "於蝦皮商城刷玉山信用卡單筆滿4,800元 (含) 以上，使用玉山專屬折扣碼【BKSP261212】享結帳金額現折400元 (限量3,000名)"
+      },
+      {
+        "id": "8ca7ab9651bcfa8debafbe0e",
+        "field": "offer_condition",
+        "document_hash": "38fb6751f115145e2ee1cce48cf4f6100c90b9931ca83b37d202ff916adf739b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2100_12",
+        "start": 50,
+        "end": 121,
+        "quote": "於蝦皮商城刷玉山信用卡單筆滿4,800元 (含) 以上，使用玉山專屬折扣碼【BKSP261212】享結帳金額現折400元 (限量3,000名)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "8ca7ab9651bcfa8debafbe0e"
+      }
     ]
   },
   "source_links": [

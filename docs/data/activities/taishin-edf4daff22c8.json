@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-edf4daff22c8",
   "bank_id": "taishin",
   "title": "日本愛電王，享最高免稅10%+現折7%",
@@ -46,7 +46,22 @@
       "evidence_id": "51958c0b187c34f3962d74a3"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "日本消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋 (詳官網)",
+        "unit": "percent",
+        "evidence_id": "5130170efff8eba900b915a6"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!詳官網",
+        "unit": "percent",
+        "evidence_id": "ab6e89ee57dd8cf88242ed87"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -78,10 +93,102 @@
         "start": 735,
         "end": 865,
         "quote": "DM及傳單刊登商品、每日特價品、限量商品、清倉品、手機、Surface、VAIO、Apple產品、Amazon產品、電腦零件、進口手錶、玩具、遊戲主機、遊戲軟體、遊戲周邊、影像/音樂軟體、書籍、酒類、各種禮券，及其他部分商品不適用，請諮詢店員或依店家公告為準。"
+      },
+      {
+        "id": "df13608da0dab66a0ab6a505",
+        "field": "offer_condition",
+        "document_hash": "e5c7d2b175f941f237391c34625b87407c147bead6fb33e635ddd8e7f6964ebb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
+        "start": 0,
+        "end": 26,
+        "quote": "日本愛電王，享最高免稅10%+現折7% ： 台新銀行"
+      },
+      {
+        "id": "53c8112fd213906210400c4c",
+        "field": "offer_condition",
+        "document_hash": "e5c7d2b175f941f237391c34625b87407c147bead6fb33e635ddd8e7f6964ebb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
+        "start": 0,
+        "end": 19,
+        "quote": "日本愛電王，享最高免稅10%+現折7%"
+      },
+      {
+        "id": "5130170efff8eba900b915a6",
+        "field": "offer_condition",
+        "document_hash": "e5c7d2b175f941f237391c34625b87407c147bead6fb33e635ddd8e7f6964ebb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
+        "start": 239,
+        "end": 279,
+        "quote": "日本消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋 (詳官網)"
+      },
+      {
+        "id": "26e8813e3cf46be1f2b67d05",
+        "field": "offer_condition",
+        "document_hash": "e5c7d2b175f941f237391c34625b87407c147bead6fb33e635ddd8e7f6964ebb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
+        "start": 9,
+        "end": 19,
+        "quote": "免稅10%+現折7%"
+      },
+      {
+        "id": "ab6e89ee57dd8cf88242ed87",
+        "field": "offer_condition",
+        "document_hash": "e5c7d2b175f941f237391c34625b87407c147bead6fb33e635ddd8e7f6964ebb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
+        "start": 588,
+        "end": 626,
+        "quote": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!詳官網"
+      },
+      {
+        "id": "045e6d833eb915127b68cd49",
+        "field": "offer_condition",
+        "document_hash": "e5c7d2b175f941f237391c34625b87407c147bead6fb33e635ddd8e7f6964ebb",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260603161356875",
+        "start": 704,
+        "end": 733,
+        "quote": "適用門市：EDION 愛電王實體免稅店，依官方網站公告為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "df13608da0dab66a0ab6a505"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "53c8112fd213906210400c4c"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "5130170efff8eba900b915a6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "26e8813e3cf46be1f2b67d05"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "ab6e89ee57dd8cf88242ed87"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "045e6d833eb915127b68cd49"
+      }
     ]
   },
   "source_links": [

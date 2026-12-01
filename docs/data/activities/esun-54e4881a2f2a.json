@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-54e4881a2f2a",
   "bank_id": "esun",
   "title": "Klook｜優惠一：海外一日遊＆日韓滑雪行程9折",
@@ -139,9 +139,56 @@
         "start": 839,
         "end": 864,
         "quote": "上述優惠碼「不適用之詳細商品」請參考排除商品清單。"
+      },
+      {
+        "id": "8b2666d34b34af0eb27f3f28",
+        "field": "offer_condition",
+        "document_hash": "406dae68f46378673ceec32365f1f35c4d92faacc8841d7cdbbbaff837663fc5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 44,
+        "end": 97,
+        "quote": "於專屬網頁單筆消費綁定玉山信用卡並全額付款，結帳輸入指定優惠碼方可適用【海外一日遊＆日韓滑雪行程9折】優惠"
+      },
+      {
+        "id": "e958fbe77d696f8881f44c81",
+        "field": "offer_condition",
+        "document_hash": "406dae68f46378673ceec32365f1f35c4d92faacc8841d7cdbbbaff837663fc5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 483,
+        "end": 513,
+        "quote": "※ 持卡人必須在專屬網頁訂購並使用玉山信用卡，方才適用本優惠"
+      },
+      {
+        "id": "6197e4064d5c08a1f47e38c5",
+        "field": "offer_condition",
+        "document_hash": "406dae68f46378673ceec32365f1f35c4d92faacc8841d7cdbbbaff837663fc5",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 651,
+        "end": 689,
+        "quote": "優惠碼限用於Klook臺灣地區用戶使用Klook預訂，並以指定信用卡全額付款"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8b2666d34b34af0eb27f3f28"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e958fbe77d696f8881f44c81"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6197e4064d5c08a1f47e38c5"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

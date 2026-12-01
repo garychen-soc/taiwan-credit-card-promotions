@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-cff3b856d99e",
   "bank_id": "ubot",
   "title": "和風饗宴",
@@ -91,10 +91,27 @@
         "start": 433,
         "end": 514,
         "quote": "正、附卡可分開使用，且所持有JCB卡須為有效卡方可於消費結帳當下使用(已停卡者恕不適用)。現場消費結帳當下需使用與登錄預約訂位同一卡號之JCB卡消費方可享有優惠。"
+      },
+      {
+        "id": "99a1c3bce2aeb72cfc1138d6",
+        "field": "offer_condition",
+        "document_hash": "0e92687a074a5ed6875b9de6f31024a811eca6486b86eef3a71173ddf38c6b8e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/restaurant/index.htm",
+        "start": 70,
+        "end": 74,
+        "quote": "活動對象"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "99a1c3bce2aeb72cfc1138d6"
+      }
     ]
   },
   "source_links": [],

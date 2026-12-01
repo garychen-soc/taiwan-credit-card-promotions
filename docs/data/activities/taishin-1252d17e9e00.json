@@ -1,12 +1,25 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-1252d17e9e00",
   "bank_id": "taishin",
   "title": "聖誕節加碼：滿額登錄贈2,000元刷卡金",
   "source_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
   "registration_text": "登錄期間：2026/12/1(10:00) – 2027/01/11 (23:59) ※ 活動需登錄，採正、附卡分開計算，每卡限回饋乙次，依活動期間最高「單日消費達檻」時間先後排序認列，非登錄順序；限量回饋排序至名額額滿為止。符合回饋資格者，台新銀行預計於2027/4/30前回饋至正卡人信用卡帳單。 活動登錄",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-12-11T00:00:00+08:00",
+      "end": "2027-01-11T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "登錄期間：2026/12/1(10:00) – 2027/01/11 (23:59)",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "ec890c294cea69909a83899f",
+      "action_id": "8e2361f309cc2d70dd50dfa5"
+    }
+  ],
   "terms_raw": "聖誕節加碼：滿額登錄贈2,000元刷卡金\n活動期間：2026/12/1-2027/01/11\n登錄期間：2026/12/1(10:00) – 2027/01/11 (23:59)\n於昇恆昌指定營業據點/金坊/澎坊，刷昇恆昌聯名卡單日累積消費：\n滿15萬元，登錄贈「刷卡金2,000元」乙份 (總限量100份)\n※ 活動需登錄，採正、附卡分開計算，每卡限回饋乙次，依活動期間最高「單日消費達檻」時間先後排序認列，非登錄順序；限量回饋排序至名額額滿為止。符合回饋資格者，台新銀行預計於2027/4/30前回饋至正卡人信用卡帳單。\n活動登錄",
   "terms_sections": {
     "period": "活動期間：2026/12/1-2027/01/11",
@@ -47,8 +60,36 @@
       "verification": "supported",
       "evidence_id": "ee130bcc6764c717f3c97f40"
     },
-    "registration_actions": [],
-    "reward_rules": [],
+    "registration_actions": [
+      {
+        "id": "8e2361f309cc2d70dd50dfa5",
+        "offer_id": "taishin-1252d17e9e00",
+        "kind": "open",
+        "opens_at": "2026-12-11T00:00:00+08:00",
+        "closes_at": "2027-01-11T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "ec890c294cea69909a83899f",
+        "calendar_uid": "8e2361f309cc2d70dd50dfa5@card-promotion-radar"
+      }
+    ],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "聖誕節加碼：滿額登錄贈2,000元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "47628f4523c8a091ddbd6458"
+      },
+      {
+        "kind": "amount",
+        "value": 2000,
+        "conditions": "滿15萬元，登錄贈「刷卡金2,000元」乙份 (總限量100份)",
+        "unit": "TWD",
+        "evidence_id": "5ee080ee49454809984df762"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-01",
@@ -65,11 +106,67 @@
         "start": 21,
         "end": 46,
         "quote": "活動期間：2026/12/1-2027/01/11"
+      },
+      {
+        "id": "ec890c294cea69909a83899f",
+        "field": "registration",
+        "document_hash": "8cfb6f2bc1d5ee3ae435c5b292f10f9c0ecfc358ba3399b94c6d2381744c8d15",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
+        "start": 47,
+        "end": 89,
+        "quote": "登錄期間：2026/12/1(10:00) – 2027/01/11 (23:59)"
+      },
+      {
+        "id": "47628f4523c8a091ddbd6458",
+        "field": "offer_condition",
+        "document_hash": "8cfb6f2bc1d5ee3ae435c5b292f10f9c0ecfc358ba3399b94c6d2381744c8d15",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
+        "start": 0,
+        "end": 20,
+        "quote": "聖誕節加碼：滿額登錄贈2,000元刷卡金"
+      },
+      {
+        "id": "5ee080ee49454809984df762",
+        "field": "offer_condition",
+        "document_hash": "8cfb6f2bc1d5ee3ae435c5b292f10f9c0ecfc358ba3399b94c6d2381744c8d15",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
+        "start": 122,
+        "end": 154,
+        "quote": "滿15萬元，登錄贈「刷卡金2,000元」乙份 (總限量100份)"
+      },
+      {
+        "id": "063292694c8a699fdff16a4d",
+        "field": "offer_condition",
+        "document_hash": "8cfb6f2bc1d5ee3ae435c5b292f10f9c0ecfc358ba3399b94c6d2381744c8d15",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056",
+        "start": 155,
+        "end": 224,
+        "quote": "※ 活動需登錄，採正、附卡分開計算，每卡限回饋乙次，依活動期間最高「單日消費達檻」時間先後排序認列，非登錄順序；限量回饋排序至名額額滿為止"
       }
     ],
     "issues": [
-      "offer_conditions_unconfirmed",
-      "registration_time_unknown"
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "47628f4523c8a091ddbd6458"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "5ee080ee49454809984df762"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "063292694c8a699fdff16a4d"
+      }
     ]
   },
   "source_links": [

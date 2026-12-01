@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-0ee84cbddfc9",
   "bank_id": "taipei_fubon",
   "title": "台北慕軒飯店．臻品之選",
@@ -94,10 +94,58 @@
         "start": 624,
         "end": 664,
         "quote": "5.特殊商品及季節性商品不適用優惠活動，不適用優惠活動之品項由現場保留調整權益。"
+      },
+      {
+        "id": "f5db055ffbe12f6636ee7ce7",
+        "field": "offer_condition",
+        "document_hash": "6fd07325d4f27621ab92eba950f9c6dcf123eecf5712cd626800d55323c981f9",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000151",
+        "start": 105,
+        "end": 139,
+        "quote": "GUSTOSO義大利餐廳：刷富邦世界卡/無限卡，午&晚餐，餐點95折"
+      },
+      {
+        "id": "8f749aa33aac5e6d44c1512b",
+        "field": "offer_condition",
+        "document_hash": "6fd07325d4f27621ab92eba950f9c6dcf123eecf5712cd626800d55323c981f9",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000151",
+        "start": 141,
+        "end": 172,
+        "quote": "URBAN331威士忌酒吧：刷富邦世界卡/無限卡，用餐享95折"
+      },
+      {
+        "id": "058a1d1de2f9425d7a6dd972",
+        "field": "offer_condition",
+        "document_hash": "6fd07325d4f27621ab92eba950f9c6dcf123eecf5712cd626800d55323c981f9",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000151",
+        "start": 771,
+        "end": 893,
+        "quote": "9.使用此信用卡優惠的貴賓恕無法同時合併於和逸飯店使用國泰飯店觀光事業 AMAZZING CLUB、亞洲萬里通、LINE 會員等優惠折扣與獎勵積點，以及於台北慕軒飯店，臻品之選使用萬豪旅享家Marriott Bonvoy 會員優惠與累積會員點數"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f5db055ffbe12f6636ee7ce7"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "8f749aa33aac5e6d44c1512b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "058a1d1de2f9425d7a6dd972"
+      }
     ]
   },
   "source_links": [],

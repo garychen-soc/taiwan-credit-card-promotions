@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sunny-a4d1483b388d",
   "bank_id": "sunny",
   "title": "115年寶雅 陽信卡友日 POYA PAY綁定陽信卡樂享優惠",
@@ -130,9 +130,87 @@
         "extraction_hash": "d33df50714a86295290c90d968d57a73dcaea67483d647ea3b2c21a0ab6aff9e",
         "image_sha256": "726debb594db9abad3d2246225a9f3fc3cac08f99648466f593967337dfa1119",
         "ocr_sha256": "838ebc60fffc1e5fb665a043bd9cc9d1ccf746b55d92102e9574ee1a6e47f9c4"
+      },
+      {
+        "id": "df7adeb002beb88424df1dd7",
+        "field": "offer_condition",
+        "document_hash": "1fd509088f42d79eaf11c0c9eaebb62ea96f1311a6e48862a3765342a199dc54",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1941",
+        "start": 108,
+        "end": 143,
+        "quote": "活動期間內,使用POYA Pay綁定陽信信用卡或VISA金融卡,至全台"
+      },
+      {
+        "id": "6663e561191e5653c17f7ce9",
+        "field": "offer_condition",
+        "document_hash": "1fd509088f42d79eaf11c0c9eaebb62ea96f1311a6e48862a3765342a199dc54",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1941",
+        "start": 214,
+        "end": 231,
+        "quote": "(綁定陽信信用卡、VISA金融卡)"
+      },
+      {
+        "id": "89ae4d659dd5d9ccc2fcb2dc",
+        "field": "offer_condition",
+        "document_hash": "1fd509088f42d79eaf11c0c9eaebb62ea96f1311a6e48862a3765342a199dc54",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1941",
+        "start": 232,
+        "end": 262,
+        "quote": "(活動期間每會員戶每月回饋上限40,000點,限量400份)"
+      },
+      {
+        "id": "fb69b3293a5fb054b44177fe",
+        "field": "offer_condition",
+        "document_hash": "1fd509088f42d79eaf11c0c9eaebb62ea96f1311a6e48862a3765342a199dc54",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1941",
+        "start": 268,
+        "end": 311,
+        "quote": "1.本活動限使用POYA pay綁定陽信信用卡或VISA金融卡,消費達門檻方可享有回饋"
+      },
+      {
+        "id": "75a0265daa994a8322f4ca5c",
+        "field": "offer_condition",
+        "document_hash": "1fd509088f42d79eaf11c0c9eaebb62ea96f1311a6e48862a3765342a199dc54",
+        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1941",
+        "start": 313,
+        "end": 344,
+        "quote": "2.活動期間限於全台實體門市交易(不含百貨公司或量販通路門市)"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "df7adeb002beb88424df1dd7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6663e561191e5653c17f7ce9"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "89ae4d659dd5d9ccc2fcb2dc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fb69b3293a5fb054b44177fe"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "75a0265daa994a8322f4ca5c"
+      }
+    ]
   },
   "source_links": [
     {

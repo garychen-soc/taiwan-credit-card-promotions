@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-995bba64a08b",
   "bank_id": "taipei_fubon",
   "title": "2027年春季巧虎大型舞臺",
@@ -52,9 +52,27 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "939e67464a88cd7d6670432e",
+        "field": "offer_condition",
+        "document_hash": "1cafeed21a63c89e4fd58ff01b31797cc367042e9a4b5533fdab113008b9ff68",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000180",
+        "start": 147,
+        "end": 205,
+        "quote": "優惠內容：11/19（四）中午12：00起，信用卡卡友透過年代售票網購買每張700元（含）以上票券，可享有9折優惠價"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "939e67464a88cd7d6670432e"
+      }
     ]
   },
   "source_links": [],

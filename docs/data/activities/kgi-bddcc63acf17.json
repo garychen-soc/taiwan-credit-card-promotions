@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-bddcc63acf17",
   "bank_id": "kgi",
   "title": "東森購物網 滿額最高回饋1,700元",
@@ -54,7 +54,36 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 1.5,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59",
+        "unit": "percent",
+        "evidence_id": "d28e24a966d3bc2a04183b4d"
+      },
+      {
+        "kind": "amount",
+        "value": 400.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積\n15,000元\n400元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "b7bdaa583d9360911190b848"
+      },
+      {
+        "kind": "amount",
+        "value": 900.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積\n30,000元\n900元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "d9f786891b0c5ca28a3fcab2"
+      },
+      {
+        "kind": "amount",
+        "value": 1700.0,
+        "conditions": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積\n40,000元\n1,700元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59",
+        "unit": "TWD",
+        "evidence_id": "d7b74230d82423d4da53dcc6"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -71,11 +100,128 @@
         "start": 678,
         "end": 720,
         "quote": "正附卡消費歸戶合併計算，分期累積或單件滿5,000元享1.5%，每戶最高回饋500元"
+      },
+      {
+        "id": "d28e24a966d3bc2a04183b4d",
+        "field": "offer_condition",
+        "document_hash": "5e77df60626ef2e5b0daf44418512824261340bd64a1de1cda7d6bfd3bcea249",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+        "start": 103,
+        "end": 179,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積或單筆\n5,000元\n1.5%\n登錄時間:2026/12/01 00:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "b7bdaa583d9360911190b848",
+        "field": "offer_condition",
+        "document_hash": "5e77df60626ef2e5b0daf44418512824261340bd64a1de1cda7d6bfd3bcea249",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+        "start": 228,
+        "end": 302,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積\n15,000元\n400元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "d9f786891b0c5ca28a3fcab2",
+        "field": "offer_condition",
+        "document_hash": "5e77df60626ef2e5b0daf44418512824261340bd64a1de1cda7d6bfd3bcea249",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+        "start": 353,
+        "end": 427,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積\n30,000元\n900元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "d7b74230d82423d4da53dcc6",
+        "field": "offer_condition",
+        "document_hash": "5e77df60626ef2e5b0daf44418512824261340bd64a1de1cda7d6bfd3bcea249",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+        "start": 479,
+        "end": 555,
+        "quote": "交易方式\n刷卡金額\n刷卡金回饋\n分期累積\n40,000元\n1,700元\n登錄時間:2026/12/29 17:00 — 2026/12/31 23:59"
+      },
+      {
+        "id": "b6c86e7969e8ae1659d74d0e",
+        "field": "offer_condition",
+        "document_hash": "5e77df60626ef2e5b0daf44418512824261340bd64a1de1cda7d6bfd3bcea249",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+        "start": 678,
+        "end": 738,
+        "quote": "正附卡消費歸戶合併計算，分期累積或單件滿5,000元享1.5%，每戶最高回饋500元；當月所有活動每戶限「擇優」回饋乙次"
+      },
+      {
+        "id": "f96d75ec24d33da32f87d292",
+        "field": "offer_condition",
+        "document_hash": "5e77df60626ef2e5b0daf44418512824261340bd64a1de1cda7d6bfd3bcea249",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+        "start": 740,
+        "end": 776,
+        "quote": "本活動均以新臺幣計算，刷卡金將於 116年3月底前回饋至正卡人信用卡帳戶"
+      },
+      {
+        "id": "9a965534851ca6a361c53dc7",
+        "field": "offer_condition",
+        "document_hash": "5e77df60626ef2e5b0daf44418512824261340bd64a1de1cda7d6bfd3bcea249",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+        "start": 983,
+        "end": 1044,
+        "quote": "回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_scope_unresolved"
+    ],
+    "title_source": {
+      "quote": "東森購物網滿額最高回饋1,700元",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+      "content_hash": "729a45fb38b659ecddd40fce9324b5131a891f3e61bb5cacca81feefe8509517"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "d28e24a966d3bc2a04183b4d"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "b7bdaa583d9360911190b848"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "d9f786891b0c5ca28a3fcab2"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "d7b74230d82423d4da53dcc6"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap"
+        ],
+        "evidence_id": "b6c86e7969e8ae1659d74d0e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f96d75ec24d33da32f87d292"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9a965534851ca6a361c53dc7"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-a0230e26ae7b",
   "bank_id": "first",
   "title": "長榮酒店 住宿享優惠",
@@ -152,10 +152,42 @@
         "start": 1108,
         "end": 1135,
         "quote": "農曆春節期間(2026/2/16-2/19)恕不適用。"
+      },
+      {
+        "id": "5045d16347014a5e093d4cd0",
+        "field": "offer_condition",
+        "document_hash": "098a0cb04eecc435ec1b25be0788eef05129fffa7bafefaaa3c9a7f87676e257",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700822054",
+        "start": 745,
+        "end": 764,
+        "quote": "平日入住，各式房型定價6折（免服務費）"
+      },
+      {
+        "id": "910243e75bb28b227d3219ac",
+        "field": "offer_condition",
+        "document_hash": "098a0cb04eecc435ec1b25be0788eef05129fffa7bafefaaa3c9a7f87676e257",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700822054",
+        "start": 997,
+        "end": 1047,
+        "quote": "平日入住，各式房型定價7折（另加定價10%服務費），依房型付費人數提供早午餐(Brunch)及岩盤浴"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5045d16347014a5e093d4cd0"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "910243e75bb28b227d3219ac"
+      }
     ]
   },
   "source_links": [],

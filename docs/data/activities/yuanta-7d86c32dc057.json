@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-7d86c32dc057",
   "bank_id": "yuanta",
   "title": "元大卡友專享Klook優惠，您旅遊規劃的最佳夥伴!",
@@ -99,10 +99,57 @@
         "start": 591,
         "end": 650,
         "quote": "優惠碼不適用於「美食品嚐」類別，亦不得用於JR、日本環球影城、東京迪士尼、機票等相關商品；獨家及優惠商品恕不提供折扣。"
+      },
+      {
+        "id": "31cc93d7c21789330f863fda",
+        "field": "offer_condition",
+        "document_hash": "56c8422eac00cb0e0862a6325b71f258e1830520f49e3bf737c3b97c467989b8",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6cc876734f00000204d5",
+        "start": 88,
+        "end": 172,
+        "quote": "活動期間刷元大信用卡透過 Klook x 元大銀行卡友專屬優惠 進入Klook網站，結帳輸入指定優惠碼 「YUANTA2696Q4」 ，享 Klook全站商品96折優惠"
+      },
+      {
+        "id": "d2a2dd441a209e349fa20491",
+        "field": "offer_condition",
+        "document_hash": "56c8422eac00cb0e0862a6325b71f258e1830520f49e3bf737c3b97c467989b8",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6cc876734f00000204d5",
+        "start": 267,
+        "end": 349,
+        "quote": "本優惠限Klook台灣地區用戶使用Klook預訂，且須透過指定連結進入方可適用，並於結帳時使用元大銀行發行之信用卡 (不含VISA金融卡) 支付全額款項，始享有優惠"
+      },
+      {
+        "id": "dbec76e7c254784ed39b88d3",
+        "field": "offer_condition",
+        "document_hash": "56c8422eac00cb0e0862a6325b71f258e1830520f49e3bf737c3b97c467989b8",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6cc876734f00000204d5",
+        "start": 887,
+        "end": 1007,
+        "quote": "元大銀行與Klook客遊天下旅行社有限公司並無任何合夥、經銷、代理或保證關係，若持卡人與Klook客遊天下旅行社有限公司就所購買之商品/服務之品質、數量、金額有所爭議時，應先向Klook客遊天下旅行社有限公司尋求解決，不得因此拒付信用卡款項"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "31cc93d7c21789330f863fda"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d2a2dd441a209e349fa20491"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dbec76e7c254784ed39b88d3"
+      }
     ]
   },
   "source_links": [

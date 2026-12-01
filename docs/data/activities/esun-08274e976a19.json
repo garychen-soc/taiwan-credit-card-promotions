@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-08274e976a19",
   "bank_id": "esun",
   "title": "台糖花蓮旅館",
@@ -90,10 +90,42 @@
         "start": 1387,
         "end": 1398,
         "quote": "本優惠環保房型不適用。"
+      },
+      {
+        "id": "153e19f0ed6684a1ebc7aa72",
+        "field": "offer_condition",
+        "document_hash": "ee013ac6eefec0611eb59f6f03e70459f86f681c0092c05ec5105e7dbac54808",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3018",
+        "start": 1232,
+        "end": 1256,
+        "quote": "玉山信用卡或簽帳金融電話訂房，住宿享現場售價9折"
+      },
+      {
+        "id": "ac0201daaab7c08b484c8ff1",
+        "field": "offer_condition",
+        "document_hash": "ee013ac6eefec0611eb59f6f03e70459f86f681c0092c05ec5105e7dbac54808",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3018",
+        "start": 1445,
+        "end": 1550,
+        "quote": "本優惠限刷玉山銀行信用卡或簽帳金融卡結帳始享優惠，恕不得與其他優惠合併使用；透過街口支付、LINE Pay、Apple Pay、Google Pay、Samsung Pay或其他第三方支付結帳者恕無法參加本活動"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "153e19f0ed6684a1ebc7aa72"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ac0201daaab7c08b484c8ff1"
+      }
     ]
   },
   "source_links": [

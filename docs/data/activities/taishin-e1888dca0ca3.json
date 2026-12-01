@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e1888dca0ca3",
   "bank_id": "taishin",
   "title": "【消費2客套餐，享獨家贈菜】",
@@ -80,10 +80,42 @@
         "start": 40,
         "end": 56,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "ce5c92b1c4bbc4882b83f284",
+        "field": "offer_condition",
+        "document_hash": "325de51569decab73b108525923b49531820999b41e8c61b40ff1052e0c10ed0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+        "start": 40,
+        "end": 56,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "75c90df57a256c20c5e907fd",
+        "field": "offer_condition",
+        "document_hash": "325de51569decab73b108525923b49531820999b41e8c61b40ff1052e0c10ed0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+        "start": 57,
+        "end": 96,
+        "quote": "於全臺【就饗鐵板燒】餐廳用餐，刷台新信用卡/簽帳金融卡消費2客(含)以上套餐，"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ce5c92b1c4bbc4882b83f284"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "75c90df57a256c20c5e907fd"
+      }
     ]
   },
   "source_links": [

@@ -1,12 +1,49 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-414fc6bb5fbe",
   "bank_id": "ubot",
   "title": "指定旅遊滿額禮",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
   "registration_text": "活動每月10日下午3點開放登錄，每月限量登錄12,000名，額滿系統將提前關閉並於登錄頁面公告，登錄時間以本行系統為準。(活動登錄路徑：一般登錄活動專區→『115.X月登錄【聯邦陪您輕鬆玩世界】』)。 活動對象：聯邦信用卡持卡人且消費當月完成登錄者",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-10-10T15:00:00+08:00",
+      "end": null,
+      "label": "每月登錄開放",
+      "source_text": "活動每月10日下午3點開放登錄，每月限量登錄12,000名，額滿系統將提前關閉並於登錄頁面公告，登錄時間以本行系統為準。(活動登錄路徑：一般登錄活動專區→『115.X月登錄【聯邦陪您輕鬆玩世界】』)。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "91f6cd342af2674df28b56d7",
+      "action_id": "170885cea7a485ffb2582a31"
+    },
+    {
+      "start": "2026-11-10T15:00:00+08:00",
+      "end": null,
+      "label": "每月登錄開放",
+      "source_text": "活動每月10日下午3點開放登錄，每月限量登錄12,000名，額滿系統將提前關閉並於登錄頁面公告，登錄時間以本行系統為準。(活動登錄路徑：一般登錄活動專區→『115.X月登錄【聯邦陪您輕鬆玩世界】』)。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "91f6cd342af2674df28b56d7",
+      "action_id": "7cc106c403950aa85bfe800d"
+    },
+    {
+      "start": "2026-12-10T15:00:00+08:00",
+      "end": null,
+      "label": "每月登錄開放",
+      "source_text": "活動每月10日下午3點開放登錄，每月限量登錄12,000名，額滿系統將提前關閉並於登錄頁面公告，登錄時間以本行系統為準。(活動登錄路徑：一般登錄活動專區→『115.X月登錄【聯邦陪您輕鬆玩世界】』)。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "91f6cd342af2674df28b56d7",
+      "action_id": "a2227072f61d34724483b45a"
+    }
+  ],
   "terms_raw": "指定旅遊滿額禮\n活動時間：115/10/1-12/31\n活動對象：聯邦信用卡持卡人且消費當月完成登錄者\n指定旅遊通路：航空公司、飯店、精選旅行社/旅遊及訂房網\n(查看完整通路名單)\n活動內容\n單月活動門檻\n贈刷卡金\n滿額禮\n累積滿2萬元\n300元\n累積滿5萬元\n900元\n累積滿8萬元\n1,500元\n累積滿12萬元\n2,500元\n累積滿20萬元\n5,000元\n分期加碼禮\n單筆分期每滿1.5萬元\n加贈150元(上限4,500元)\n註1：\n活動每月10日下午3點開放登錄，每月限量登錄12,000名，額滿系統將提前關閉並於登錄頁面公告，登錄時間以本行系統為準。(活動登錄路徑：一般登錄活動專區→『115.X月登錄【聯邦陪您輕鬆玩世界】』)。\n註2：\n正、附卡合併計算，所有指定旅遊通路消費共同累積，每戶每月擇優回饋乙次，最高回饋9,500元刷卡金，將於消費次月底前回饋至正卡人之信用卡帳戶。\n註3：\n本活動之刷卡消費，須於信用卡帳單明細中明確顯示本行認定之通路交易名稱；若帳單明細未顯示該通路交易名稱，則不列入本活動消費計算。",
   "terms_sections": {
     "period": "活動時間：115/10/1-12/31\n活動對象：聯邦信用卡持卡人且消費當月完成登錄者\n指定旅遊通路：航空公司、飯店、精選旅行社/旅遊及訂房網\n(查看完整通路名單)",
@@ -48,8 +85,60 @@
       "verification": "supported",
       "evidence_id": "ee45e27caf97ad56b04dec1c"
     },
-    "registration_actions": [],
-    "reward_rules": [],
+    "registration_actions": [
+      {
+        "id": "170885cea7a485ffb2582a31",
+        "offer_id": "ubot-414fc6bb5fbe",
+        "kind": "open",
+        "opens_at": "2026-10-10T15:00:00+08:00",
+        "closes_at": null,
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "91f6cd342af2674df28b56d7",
+        "calendar_uid": "170885cea7a485ffb2582a31@card-promotion-radar"
+      },
+      {
+        "id": "7cc106c403950aa85bfe800d",
+        "offer_id": "ubot-414fc6bb5fbe",
+        "kind": "open",
+        "opens_at": "2026-11-10T15:00:00+08:00",
+        "closes_at": null,
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "91f6cd342af2674df28b56d7",
+        "calendar_uid": "7cc106c403950aa85bfe800d@card-promotion-radar"
+      },
+      {
+        "id": "a2227072f61d34724483b45a",
+        "offer_id": "ubot-414fc6bb5fbe",
+        "kind": "open",
+        "opens_at": "2026-12-10T15:00:00+08:00",
+        "closes_at": null,
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "91f6cd342af2674df28b56d7",
+        "calendar_uid": "a2227072f61d34724483b45a@card-promotion-radar"
+      }
+    ],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 9500,
+        "conditions": "正、附卡合併計算，所有指定旅遊通路消費共同累積，每戶每月擇優回饋乙次，最高回饋9,500元刷卡金，將於消費次月底前回饋至正卡人之信用卡帳戶",
+        "unit": "TWD",
+        "evidence_id": "75bcd4458aebea066a083a31"
+      },
+      {
+        "kind": "amount",
+        "value": 9500,
+        "conditions": "正、附卡合併計算，所有指定旅遊通路消費共同累積，每戶每月擇優回饋乙次，最高回饋9,500元刷卡金，將於消費次月底前回饋至正卡人之信用卡帳戶",
+        "unit": "TWD",
+        "evidence_id": "75bcd4458aebea066a083a31"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -74,6 +163,15 @@
         "quote": "活動時間：115/10/1-12/31"
       },
       {
+        "id": "91f6cd342af2674df28b56d7",
+        "field": "registration",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 219,
+        "end": 319,
+        "quote": "活動每月10日下午3點開放登錄，每月限量登錄12,000名，額滿系統將提前關閉並於登錄頁面公告，登錄時間以本行系統為準。(活動登錄路徑：一般登錄活動專區→『115.X月登錄【聯邦陪您輕鬆玩世界】』)。"
+      },
+      {
         "id": "00a87706829887942ce8c5cb",
         "field": "eligibility",
         "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
@@ -81,10 +179,180 @@
         "start": 28,
         "end": 51,
         "quote": "活動對象：聯邦信用卡持卡人且消費當月完成登錄者"
+      },
+      {
+        "id": "a736a2af34433286864d9134",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 28,
+        "end": 51,
+        "quote": "活動對象：聯邦信用卡持卡人且消費當月完成登錄者"
+      },
+      {
+        "id": "ac34415d6d10ae6b9b07d0f7",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 52,
+        "end": 79,
+        "quote": "指定旅遊通路：航空公司、飯店、精選旅行社/旅遊及訂房網"
+      },
+      {
+        "id": "4bf3f6d6ae7c492c604cf539",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 112,
+        "end": 118,
+        "quote": "累積滿2萬元"
+      },
+      {
+        "id": "37420438b23702b8e6933d2c",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 124,
+        "end": 130,
+        "quote": "累積滿5萬元"
+      },
+      {
+        "id": "f9023d4bd1eae7cf750b3449",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 136,
+        "end": 142,
+        "quote": "累積滿8萬元"
+      },
+      {
+        "id": "073f25b3e9bb09629588d110",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 150,
+        "end": 157,
+        "quote": "累積滿12萬元"
+      },
+      {
+        "id": "7b4d618ee021f983182e8d80",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 165,
+        "end": 172,
+        "quote": "累積滿20萬元"
+      },
+      {
+        "id": "24541ba7d21d3dec0a64e7cf",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 186,
+        "end": 197,
+        "quote": "單筆分期每滿1.5萬元"
+      },
+      {
+        "id": "f077bfa16046ca9df0ba23ec",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 198,
+        "end": 214,
+        "quote": "加贈150元(上限4,500元)"
+      },
+      {
+        "id": "75bcd4458aebea066a083a31",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 324,
+        "end": 393,
+        "quote": "正、附卡合併計算，所有指定旅遊通路消費共同累積，每戶每月擇優回饋乙次，最高回饋9,500元刷卡金，將於消費次月底前回饋至正卡人之信用卡帳戶"
+      },
+      {
+        "id": "ecff9bb97ad985fc00bf9cc3",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 399,
+        "end": 461,
+        "quote": "本活動之刷卡消費，須於信用卡帳單明細中明確顯示本行認定之通路交易名稱；若帳單明細未顯示該通路交易名稱，則不列入本活動消費計算"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a736a2af34433286864d9134"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ac34415d6d10ae6b9b07d0f7"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "4bf3f6d6ae7c492c604cf539"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "37420438b23702b8e6933d2c"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "f9023d4bd1eae7cf750b3449"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "073f25b3e9bb09629588d110"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7b4d618ee021f983182e8d80"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "24541ba7d21d3dec0a64e7cf"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "f077bfa16046ca9df0ba23ec"
+      },
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "75bcd4458aebea066a083a31"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "ecff9bb97ad985fc00bf9cc3"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-2812777e9c5e",
   "bank_id": "taishin",
   "title": "居家裝修最高3.3%回饋，大筆刷Richart卡",
@@ -45,7 +45,29 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "居家裝修最高3.3%回饋，大筆刷Richart卡 ： 台新銀行",
+        "unit": "percent",
+        "evidence_id": "89e86142e9b443268590c835"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "居家裝修最高3.3%回饋，大筆刷Richart卡",
+        "unit": "percent",
+        "evidence_id": "8ff1fd11a685352fa080bb8a"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "刷台新Richart卡，切換「大筆刷」方案，享最高3.3%回饋！",
+        "unit": "percent",
+        "evidence_id": "c896cbaa61af70b3e0e87418"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -68,10 +90,57 @@
         "start": 371,
         "end": 411,
         "quote": "*以上台新信用卡點數回饋適用一次付清，分期付款不適用，其餘參與條件詳各信用卡介紹"
+      },
+      {
+        "id": "89e86142e9b443268590c835",
+        "field": "offer_condition",
+        "document_hash": "0d091885ad3976acfbfebf35fcc80d306b8dda229fd72565ba8b90cd04c4376d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251001113212937",
+        "start": 0,
+        "end": 31,
+        "quote": "居家裝修最高3.3%回饋，大筆刷Richart卡 ： 台新銀行"
+      },
+      {
+        "id": "8ff1fd11a685352fa080bb8a",
+        "field": "offer_condition",
+        "document_hash": "0d091885ad3976acfbfebf35fcc80d306b8dda229fd72565ba8b90cd04c4376d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251001113212937",
+        "start": 0,
+        "end": 24,
+        "quote": "居家裝修最高3.3%回饋，大筆刷Richart卡"
+      },
+      {
+        "id": "c896cbaa61af70b3e0e87418",
+        "field": "offer_condition",
+        "document_hash": "0d091885ad3976acfbfebf35fcc80d306b8dda229fd72565ba8b90cd04c4376d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251001113212937",
+        "start": 264,
+        "end": 296,
+        "quote": "刷台新Richart卡，切換「大筆刷」方案，享最高3.3%回饋！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "89e86142e9b443268590c835"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "8ff1fd11a685352fa080bb8a"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "c896cbaa61af70b3e0e87418"
+      }
     ]
   },
   "source_links": [

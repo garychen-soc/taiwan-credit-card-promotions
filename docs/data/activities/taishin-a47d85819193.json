@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-a47d85819193",
   "bank_id": "taishin",
   "title": "新光三越贈最高21%，週年慶刷台新信用卡｜首7日加碼 使用skm pay綁定台新信用卡消費滿30,000元，加贈6,000點skm points (價值600元)",
@@ -47,7 +47,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 6000,
+        "conditions": "【首7日加碼】使用skm pay綁定台新信用卡消費滿30,000元，加贈6,000點skm points (價值600元)",
+        "unit": "points",
+        "evidence_id": "fef21ef86e8ba6cbf42fb228"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -84,11 +92,90 @@
         "start": 0,
         "end": 61,
         "quote": "【首7日加碼】使用skm pay綁定台新信用卡消費滿30,000元，加贈6,000點skm points (價值600元)"
+      },
+      {
+        "id": "fef21ef86e8ba6cbf42fb228",
+        "field": "offer_condition",
+        "document_hash": "7e991ca61c5fcdfa1fb91538416a1f67959041d10264953fe80ee4fae88927db",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814165339540",
+        "start": 0,
+        "end": 61,
+        "quote": "【首7日加碼】使用skm pay綁定台新信用卡消費滿30,000元，加贈6,000點skm points (價值600元)"
+      },
+      {
+        "id": "148656c0bb23124785fa3216",
+        "field": "offer_condition",
+        "document_hash": "7e991ca61c5fcdfa1fb91538416a1f67959041d10264953fe80ee4fae88927db",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814165339540",
+        "start": 62,
+        "end": 125,
+        "quote": "【台新Richart卡權益】切換大筆刷享最高3.3%權益回饋，刷30,000元可獲得990點台新Point(信用卡)(詳官網)"
+      },
+      {
+        "id": "4c3096a6a0fff002b9569f4f",
+        "field": "offer_condition",
+        "document_hash": "7e991ca61c5fcdfa1fb91538416a1f67959041d10264953fe80ee4fae88927db",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814165339540",
+        "start": 227,
+        "end": 265,
+        "quote": "化妝品單筆滿2,000元贈2,000 點skm points(價值200元)"
+      },
+      {
+        "id": "8e4b380de2cb65b6af9fd0d5",
+        "field": "offer_condition",
+        "document_hash": "7e991ca61c5fcdfa1fb91538416a1f67959041d10264953fe80ee4fae88927db",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814165339540",
+        "start": 302,
+        "end": 357,
+        "quote": "名品/大家電/法雅客/[i]Store單筆滿10,000元贈5,000 點skm points(價值500元)"
+      },
+      {
+        "id": "697965b8f540d17b48ae9827",
+        "field": "offer_condition",
+        "document_hash": "7e991ca61c5fcdfa1fb91538416a1f67959041d10264953fe80ee4fae88927db",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814165339540",
+        "start": 358,
+        "end": 437,
+        "quote": "首七日skm pay獨享名品/大家電/法雅客/[i]Store單筆滿10,000元贈10,000 點skm points(價值1,000元，每卡限量50萬點)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "fef21ef86e8ba6cbf42fb228"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "148656c0bb23124785fa3216"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "4c3096a6a0fff002b9569f4f"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8e4b380de2cb65b6af9fd0d5"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "697965b8f540d17b48ae9827"
+      }
     ]
   },
   "source_links": [

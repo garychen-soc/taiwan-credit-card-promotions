@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-0d5cf4b6719e",
   "bank_id": "ubot",
   "title": "易遊網高鐵假期",
@@ -100,10 +100,58 @@
         "start": 74,
         "end": 130,
         "quote": "於活動期間內訂購高鐵國旅聯票，結帳輸入【ubot180】並刷聯邦銀行信用卡，單筆訂單滿3,000元，現折180元"
+      },
+      {
+        "id": "0c3c366f7507a0b498127968",
+        "field": "offer_condition",
+        "document_hash": "4f48f9a46076a871f20f6efc7ae823ce5dbb16e98b8d76b982e34a5835ee305c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260501eztravel/index.htm",
+        "start": 53,
+        "end": 57,
+        "quote": "活動對象"
+      },
+      {
+        "id": "c1ef77d38e3e8aca616c5276",
+        "field": "offer_condition",
+        "document_hash": "4f48f9a46076a871f20f6efc7ae823ce5dbb16e98b8d76b982e34a5835ee305c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260501eztravel/index.htm",
+        "start": 74,
+        "end": 130,
+        "quote": "於活動期間內訂購高鐵國旅聯票，結帳輸入【ubot180】並刷聯邦銀行信用卡，單筆訂單滿3,000元，現折180元"
+      },
+      {
+        "id": "a37ad2fe97139deb324a1055",
+        "field": "offer_condition",
+        "document_hash": "4f48f9a46076a871f20f6efc7ae823ce5dbb16e98b8d76b982e34a5835ee305c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260501eztravel/index.htm",
+        "start": 244,
+        "end": 260,
+        "quote": "結帳全額刷聯邦銀行信用卡方可折抵"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0c3c366f7507a0b498127968"
+      },
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "c1ef77d38e3e8aca616c5276"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a37ad2fe97139deb324a1055"
+      }
     ]
   },
   "source_links": [],

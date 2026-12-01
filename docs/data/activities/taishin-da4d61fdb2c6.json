@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-da4d61fdb2c6",
   "bank_id": "taishin",
   "title": "【最高3.3%回饋，大筆刷台新Richart卡】",
@@ -48,7 +48,15 @@
       "evidence_id": "b46edd41ac0ef07f155857aa"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "【最高3.3%回饋，大筆刷台新Richart卡】",
+        "unit": "percent",
+        "evidence_id": "12f5918eaa8e8aa1de81d0cd"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -65,10 +73,42 @@
         "start": 27,
         "end": 53,
         "quote": "活動期間：適用2026/7/1-2027/12/31"
+      },
+      {
+        "id": "12f5918eaa8e8aa1de81d0cd",
+        "field": "offer_condition",
+        "document_hash": "cc77f8a4a645aa0864f5c19be0a1c25ed63e6855bbd970efe2c9c4fffe35fb57",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260803135752528",
+        "start": 0,
+        "end": 24,
+        "quote": "【最高3.3%回饋，大筆刷台新Richart卡】"
+      },
+      {
+        "id": "9490b0a41b99d6c64425f3ee",
+        "field": "offer_condition",
+        "document_hash": "cc77f8a4a645aa0864f5c19be0a1c25ed63e6855bbd970efe2c9c4fffe35fb57",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260803135752528",
+        "start": 54,
+        "end": 154,
+        "quote": "➡️活動內容：台新Richart卡於漢神巨蛋/漢神百貨/漢神洲際消費，並切換「大筆刷」方案，享最高3.3%台新Point(信用卡)回饋！🔹現在就點我查看如何使用Richart Life App進行切換"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "12f5918eaa8e8aa1de81d0cd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9490b0a41b99d6c64425f3ee"
+      }
     ]
   },
   "source_links": [

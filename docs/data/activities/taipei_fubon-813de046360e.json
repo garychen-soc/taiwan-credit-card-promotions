@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-813de046360e",
   "bank_id": "taipei_fubon",
   "title": "Costco聯名卡分期優惠",
@@ -67,10 +67,73 @@
         "start": 364,
         "end": 403,
         "quote": "單筆分期僅適用於一般消費簽帳交易，不適用線上紅利折抵交易(含好多金折抵交易)。"
+      },
+      {
+        "id": "f2690fbe034ec438af04d8ab",
+        "field": "offer_condition",
+        "document_hash": "41a24b6abff9ef7258dd0b5ac7e2c414b221215c7c428b59f651db440e9f639e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000018",
+        "start": 122,
+        "end": 205,
+        "quote": "活動期間內，於Costco店內消費刷Costco聯名卡，單筆消費滿NT$1,000(含)以上即可申辦單筆分期，成功申辦12~30期，筆筆皆享該筆分期金額前3期免息!!"
+      },
+      {
+        "id": "5e37c021e50408141a7ba998",
+        "field": "offer_condition",
+        "document_hash": "41a24b6abff9ef7258dd0b5ac7e2c414b221215c7c428b59f651db440e9f639e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000018",
+        "start": 404,
+        "end": 493,
+        "quote": "符合活動利息減免資格者，減免之利息將分別於持卡人第1期、第2期及第3期月付金(含本金和利息)之當期帳單以「利息退款」入帳至正卡持卡人之信用卡帳戶，且計算方式採小數點第一位四捨五入"
+      },
+      {
+        "id": "a90b43d68e99f720d3811e4a",
+        "field": "offer_condition",
+        "document_hash": "41a24b6abff9ef7258dd0b5ac7e2c414b221215c7c428b59f651db440e9f639e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000018",
+        "start": 563,
+        "end": 630,
+        "quote": "獲得利息退款客戶所持之富邦信用卡於退款入帳當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失回饋資格"
+      },
+      {
+        "id": "bc5739abd3c0b2e5f423025d",
+        "field": "offer_condition",
+        "document_hash": "41a24b6abff9ef7258dd0b5ac7e2c414b221215c7c428b59f651db440e9f639e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000018",
+        "start": 671,
+        "end": 751,
+        "quote": "本活動之單筆分期限於該筆刷卡消費成功後至當期信用卡帳單結帳日前3個營業日(含)前完成申辦，且申辦時分期金額不得超過持卡人之信用卡固定信用額度(不含臨時調整額度)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold"
+        ],
+        "evidence_id": "f2690fbe034ec438af04d8ab"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5e37c021e50408141a7ba998"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "a90b43d68e99f720d3811e4a"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bc5739abd3c0b2e5f423025d"
+      }
     ]
   },
   "source_links": [],

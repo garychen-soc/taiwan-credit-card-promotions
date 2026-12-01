@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-cd0bb6c77779",
   "bank_id": "esun",
   "title": "星饗道國際自助餐",
@@ -76,10 +76,42 @@
         "start": 1444,
         "end": 1464,
         "quote": "春酒、宴席、酒水飲料、外帶不適用此優惠。"
+      },
+      {
+        "id": "0003f4373e24d9c5de9887ca",
+        "field": "offer_condition",
+        "document_hash": "d2e605dfffb7b1fb011ce6fff6dcdc60c3409f785702fe6452d2ab6c9e0e6759",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3258",
+        "start": 1267,
+        "end": 1283,
+        "quote": "「星饗道國際自助餐」享95折優惠"
+      },
+      {
+        "id": "72e623d8cec820fb39bfcd5e",
+        "field": "offer_condition",
+        "document_hash": "d2e605dfffb7b1fb011ce6fff6dcdc60c3409f785702fe6452d2ab6c9e0e6759",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3258",
+        "start": 1285,
+        "end": 1305,
+        "quote": "「道咖啡」享95折優惠 (不含寄賣商品)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0003f4373e24d9c5de9887ca"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "72e623d8cec820fb39bfcd5e"
+      }
     ]
   },
   "source_links": [

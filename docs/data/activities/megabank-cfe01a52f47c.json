@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "megabank-cfe01a52f47c",
   "bank_id": "megabank",
   "title": "Visa Account Updater服務說明",
@@ -51,9 +51,32 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "c8fdf04bca494dbc1d15b86e",
+        "field": "offer_condition",
+        "document_hash": "c4f0048e88c84c0ee6541786397d0f5ffeaad92c1f10acd0207adf3a0feafab2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vau",
+        "start": 23,
+        "end": 212,
+        "quote": "根據Visa國際組織相關規定，本行將於2025年9月18日起，加入Visa Account Updater(VAU)服務，本服務將協助持卡人已綁定於特約商店的Visa卡，於卡片資料異動(如卡片續卡換發)時進行主動更新，確保持卡人於特約商店的消費服務不因卡片資料異動而中斷，若您不同意本項服務，請於下方「不同意提供卡片異動資料予VAU」或致電客服02-89820000進行登錄註記"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "Visa Account Updater服務說明",
+      "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vau",
+      "content_hash": "16a8179a8186ad47cd030d3e1473888e410054e8b08f32a103f69f5dbc36f084"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c8fdf04bca494dbc1d15b86e"
+      }
     ]
   },
   "source_links": [

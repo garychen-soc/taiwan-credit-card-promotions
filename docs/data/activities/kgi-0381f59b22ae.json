@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-0381f59b22ae",
   "bank_id": "kgi",
   "title": "PX Pay/全支付綁凱基信用卡消費最高回饋3%",
@@ -52,7 +52,15 @@
       "evidence_id": "8be27bf037fa79acb9f2568b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "PX Pay/全支付綁凱基信用卡消費最高回饋3%",
+        "unit": "percent",
+        "evidence_id": "17dc73bee0e99d4707d28625"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-12-04",
@@ -98,10 +106,75 @@
         "start": 408,
         "end": 466,
         "quote": "全聯福利中心交易不適用信用卡權益回饋，紅利點數、現金點、刷卡金、哩程點、幣享點回饋，詳依凱基銀行各卡片權益說明為準。"
+      },
+      {
+        "id": "17dc73bee0e99d4707d28625",
+        "field": "offer_condition",
+        "document_hash": "99c8b557a412d47e1d96e563cb56f84d66b2ed26eacb94524e701af869ce34e4",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pxpay",
+        "start": 15,
+        "end": 39,
+        "quote": "PX Pay/全支付綁凱基信用卡消費最高回饋3%"
+      },
+      {
+        "id": "f3871a453f96b2b3b5562da1",
+        "field": "offer_condition",
+        "document_hash": "99c8b557a412d47e1d96e563cb56f84d66b2ed26eacb94524e701af869ce34e4",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pxpay",
+        "start": 88,
+        "end": 140,
+        "quote": "每週六日於全聯門市使用全支付/PX Pay綁定凱基信用卡，單筆消費滿1,200元(含)以上贈360福利點"
+      },
+      {
+        "id": "9d73a38197088490fc5372ea",
+        "field": "offer_condition",
+        "document_hash": "99c8b557a412d47e1d96e563cb56f84d66b2ed26eacb94524e701af869ce34e4",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pxpay",
+        "start": 254,
+        "end": 271,
+        "quote": "活動限制與注意事項詳全支付官網公告"
+      },
+      {
+        "id": "1750bc4194b29d93278e4d0f",
+        "field": "offer_condition",
+        "document_hash": "99c8b557a412d47e1d96e563cb56f84d66b2ed26eacb94524e701af869ce34e4",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pxpay",
+        "start": 337,
+        "end": 390,
+        "quote": "本活動限持卡人於全聯以全支付APP/PX Pay APP綁定凱基銀行信用卡及全聯會員於全聯門市消費始可享有"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "17dc73bee0e99d4707d28625"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "f3871a453f96b2b3b5562da1"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "9d73a38197088490fc5372ea"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "1750bc4194b29d93278e4d0f"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-68251b76f6ad",
   "bank_id": "sinopac",
   "title": "月月超級Pay",
@@ -54,7 +54,43 @@
       "evidence_id": "eb900f86526900d541b431ad"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "活動期間，完成登錄後使用指定支付刷永豐信用卡，每月累計消費達指定門檻，最高享200元刷卡金回饋",
+        "unit": "TWD",
+        "evidence_id": "28e3f4ed8e49e97410609909"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "活動期間，完成登錄後使用指定支付刷永豐信用卡，每月累計消費達指定門檻，最高享200元刷卡金回饋",
+        "unit": "TWD",
+        "evidence_id": "28e3f4ed8e49e97410609909"
+      },
+      {
+        "kind": "amount",
+        "value": 50,
+        "conditions": "滿7,000元(含)以上，回饋50元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "1e9d0a4413729a11dd074dd5"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "滿10,000元(含)以上，回饋100元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "7f31a6ba7b6f439c3e7a9371"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "滿15,000元(含)以上，回饋200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "2eac1b7d5ce2befa36a5cb43"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -114,11 +150,184 @@
         "start": 346,
         "end": 398,
         "quote": "每卡戶正附卡合併計算當月累計消費金額，且擇優門檻回饋一次，不得跨門檻重複回饋，每月每卡戶回饋上限200元"
+      },
+      {
+        "id": "28e3f4ed8e49e97410609909",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 34,
+        "end": 81,
+        "quote": "活動期間，完成登錄後使用指定支付刷永豐信用卡，每月累計消費達指定門檻，最高享200元刷卡金回饋"
+      },
+      {
+        "id": "1e9d0a4413729a11dd074dd5",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 139,
+        "end": 160,
+        "quote": "滿7,000元(含)以上，回饋50元刷卡金"
+      },
+      {
+        "id": "7f31a6ba7b6f439c3e7a9371",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 161,
+        "end": 184,
+        "quote": "滿10,000元(含)以上，回饋100元刷卡金"
+      },
+      {
+        "id": "2eac1b7d5ce2befa36a5cb43",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 185,
+        "end": 208,
+        "quote": "滿15,000元(含)以上，回饋200元刷卡金"
+      },
+      {
+        "id": "79c4f61de0ab4d436c4c59c4",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 209,
+        "end": 213,
+        "quote": "排除卡別"
+      },
+      {
+        "id": "a5b1bd379a94d6b7ade7aa60",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 346,
+        "end": 398,
+        "quote": "每卡戶正附卡合併計算當月累計消費金額，且擇優門檻回饋一次，不得跨門檻重複回饋，每月每卡戶回饋上限200元"
+      },
+      {
+        "id": "626c103b8f2441981d20cf12",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 475,
+        "end": 542,
+        "quote": "每卡戶正附卡合併計算當月累計消費金額，且擇優門檻回饋一次，不得跨門檻重複回饋，每月每卡戶回饋上限200元，惟回饋對象為有效之正卡持卡人"
+      },
+      {
+        "id": "189cc2f1314950404dbb0a5d",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 543,
+        "end": 591,
+        "quote": "本活動贈送之「刷卡金」金額以元以下四捨五入計算，僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
+      },
+      {
+        "id": "5b6e436c53aa46a6c506494c",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 600,
+        "end": 691,
+        "quote": "(1) 卡友小豐10月使用Apple Pay消費5,500元、LINE pay消費2,500元，當月累計合計8,000元，故小豐10月的消費可獲第一門檻(滿7千元)之50元刷卡金回饋"
+      },
+      {
+        "id": "ac7583691ed1b73e4759c3bb",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 693,
+        "end": 802,
+        "quote": "(2) 卡友小豐11月繼續使用Apple Pay消費5,000元、LINE pay消費6,000元、全支付消費5,000元，當月累計合計16,000元，故小豐11月的消費可獲第三門檻(滿1.5萬元)之200元刷卡金回饋"
+      },
+      {
+        "id": "f798e78d438f6383b965f180",
+        "field": "offer_condition",
+        "document_hash": "a7d383a20256e12394ad2536af53bb00c55abb904c5f9150ad68a2f86433d879",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 1457,
+        "end": 1538,
+        "quote": "持卡人因任何理由退還刷卡買受之貨品、服務或因簽帳爭議及其他原因而退還刷卡消費款項時，持卡人原先已取得之刷卡金回饋，本行得不需通知逕行於信用卡帳單扣除已回饋之刷卡金"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "28e3f4ed8e49e97410609909"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "1e9d0a4413729a11dd074dd5"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "7f31a6ba7b6f439c3e7a9371"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "2eac1b7d5ce2befa36a5cb43"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "79c4f61de0ab4d436c4c59c4"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a5b1bd379a94d6b7ade7aa60"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "626c103b8f2441981d20cf12"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "189cc2f1314950404dbb0a5d"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "5b6e436c53aa46a6c506494c"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "ac7583691ed1b73e4759c3bb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f798e78d438f6383b965f180"
+      }
     ]
   },
   "source_links": [

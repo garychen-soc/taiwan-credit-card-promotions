@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-0bb5073ae5ad",
   "bank_id": "taishin",
   "title": "日本鶴羽藥妝，享最高免稅10%+現折7%",
@@ -46,7 +46,22 @@
       "evidence_id": "59c6f44744457fb8f4f9250a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "搭配台新Richart卡「玩旅刷」，再享最高3.3%回饋!(適用2026/7/1-2027/12/31消費，詳官網)",
+        "unit": "percent",
+        "evidence_id": "63e1e033d320f8074d2e36e8"
+      },
+      {
+        "kind": "percent",
+        "value": 3.3,
+        "conditions": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!詳官網",
+        "unit": "percent",
+        "evidence_id": "2fe4e017e1e2843029642ed2"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-23",
@@ -78,10 +93,117 @@
         "start": 1077,
         "end": 1094,
         "quote": "部分商品不適用(依店家公告為主)。"
+      },
+      {
+        "id": "3f7aeecef65e1b8c96f36172",
+        "field": "offer_condition",
+        "document_hash": "0e2980b15a18496afa41697bdfd99d48a284c289eeb42e17ec6f19500bb35ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261117155759422",
+        "start": 0,
+        "end": 27,
+        "quote": "日本鶴羽藥妝，享最高免稅10%+現折7% ： 台新銀行"
+      },
+      {
+        "id": "22b1b59b90b51e9f43640e90",
+        "field": "offer_condition",
+        "document_hash": "0e2980b15a18496afa41697bdfd99d48a284c289eeb42e17ec6f19500bb35ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261117155759422",
+        "start": 0,
+        "end": 20,
+        "quote": "日本鶴羽藥妝，享最高免稅10%+現折7%"
+      },
+      {
+        "id": "3f2edf5097191842f38c3e17",
+        "field": "offer_condition",
+        "document_hash": "0e2980b15a18496afa41697bdfd99d48a284c289eeb42e17ec6f19500bb35ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261117155759422",
+        "start": 243,
+        "end": 271,
+        "quote": "日本鶴羽藥妝指定門市刷台新卡，享最高免稅10%+現折7%"
+      },
+      {
+        "id": "63e1e033d320f8074d2e36e8",
+        "field": "offer_condition",
+        "document_hash": "0e2980b15a18496afa41697bdfd99d48a284c289eeb42e17ec6f19500bb35ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261117155759422",
+        "start": 272,
+        "end": 330,
+        "quote": "搭配台新Richart卡「玩旅刷」，再享最高3.3%回饋!(適用2026/7/1-2027/12/31消費，詳官網)"
+      },
+      {
+        "id": "8afbca57aa14ba3e63c22839",
+        "field": "offer_condition",
+        "document_hash": "0e2980b15a18496afa41697bdfd99d48a284c289eeb42e17ec6f19500bb35ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261117155759422",
+        "start": 10,
+        "end": 20,
+        "quote": "免稅10%+現折7%"
+      },
+      {
+        "id": "2fe4e017e1e2843029642ed2",
+        "field": "offer_condition",
+        "document_hash": "0e2980b15a18496afa41697bdfd99d48a284c289eeb42e17ec6f19500bb35ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261117155759422",
+        "start": 705,
+        "end": 743,
+        "quote": "海外消費刷台新Richart卡，切換「玩旅刷」，再享最高3.3%回饋!詳官網"
+      },
+      {
+        "id": "deaef869d017c957b3bc21e6",
+        "field": "offer_condition",
+        "document_hash": "0e2980b15a18496afa41697bdfd99d48a284c289eeb42e17ec6f19500bb35ec0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261117155759422",
+        "start": 978,
+        "end": 1043,
+        "quote": "本活動需於結帳前，出示專屬優惠券條碼，並刷台新銀行信用卡或簽帳金融卡，若未能出示或因出示之條碼畫面問題造成無法讀取，將無法享受折扣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3f7aeecef65e1b8c96f36172"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "22b1b59b90b51e9f43640e90"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3f2edf5097191842f38c3e17"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "63e1e033d320f8074d2e36e8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8afbca57aa14ba3e63c22839"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2fe4e017e1e2843029642ed2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "deaef869d017c957b3bc21e6"
+      }
     ]
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-f1aba978e8d9",
   "bank_id": "kgi",
   "title": "往返機場超划算！最高省600元",
@@ -69,10 +69,57 @@
         "start": 54,
         "end": 76,
         "quote": "活動期間：115/9/1-115/12/31"
+      },
+      {
+        "id": "8eaa8343994d465057c80803",
+        "field": "offer_condition",
+        "document_hash": "9e169d8ed0df5dfc0661c5facf3dd03c3fcc27efa3ba043fc3d6e2bfd3486f3b",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/55688taxi",
+        "start": 77,
+        "end": 157,
+        "quote": "使用折扣碼於55688機場接送官網或55688APP預訂3天後的桃園機場、松山機場接送，於預約行程付款時輸入優惠碼，並選擇折抵，即可享有每筆訂單最高150元折扣"
+      },
+      {
+        "id": "6978d300fd508d16a19a600e",
+        "field": "offer_condition",
+        "document_hash": "9e169d8ed0df5dfc0661c5facf3dd03c3fcc27efa3ba043fc3d6e2bfd3486f3b",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/55688taxi",
+        "start": 333,
+        "end": 389,
+        "quote": "於55688機場接送官網或55688 APP預約機場接送行程付款時，輸入優惠碼並選擇折抵，付款時即會顯示折抵金額"
+      },
+      {
+        "id": "0158d3bda2b4e29cdb2ab8a9",
+        "field": "offer_condition",
+        "document_hash": "9e169d8ed0df5dfc0661c5facf3dd03c3fcc27efa3ba043fc3d6e2bfd3486f3b",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/55688taxi",
+        "start": 434,
+        "end": 472,
+        "quote": "每一筆訂單限使用一張優惠券，如車資超過優惠券面額，超過之金額需使用信用卡扣款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8eaa8343994d465057c80803"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6978d300fd508d16a19a600e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0158d3bda2b4e29cdb2ab8a9"
+      }
     ]
   },
   "source_links": [

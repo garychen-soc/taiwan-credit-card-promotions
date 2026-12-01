@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-9505c0e6afd9",
   "bank_id": "taipei_fubon",
   "title": "日本COSMOS藥妝店",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "fdd77fede41db2919d35b460"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "fdd77fede41db2919d35b460",
+        "field": "spend_period",
+        "document_hash": "088f05e961fe3b2d049b9fe3b2f1b81e788489828557a6829003744c05aab816",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000131",
+        "start": 92,
+        "end": 113,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
         "id": "cfbda34bd4828ed77b3b7434",
         "field": "eligibility",
         "document_hash": "088f05e961fe3b2d049b9fe3b2f1b81e788489828557a6829003744c05aab816",
@@ -67,10 +76,27 @@
         "start": 547,
         "end": 584,
         "quote": "菸草、酒類、預付卡以及其他部分指定商品不適用，請諮詢店員或依店家公告為準。"
+      },
+      {
+        "id": "2dc553b064569fb7d9ef76bc",
+        "field": "offer_condition",
+        "document_hash": "088f05e961fe3b2d049b9fe3b2f1b81e788489828557a6829003744c05aab816",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000131",
+        "start": 77,
+        "end": 91,
+        "quote": "至指定門市刷富邦卡最高19%"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2dc553b064569fb7d9ef76bc"
+      }
     ]
   },
   "source_links": [],

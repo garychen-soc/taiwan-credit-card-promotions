@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-ae32fde5f874",
   "bank_id": "esun",
   "title": "momo購物12月網購活動｜活動三 雙12高額購物加碼，最高享5,875元回饋",
@@ -39,18 +39,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "verification": "supported",
+      "evidence_id": "2dc64d70ae73d5fd56777bf9"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -65,6 +65,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "2dc64d70ae73d5fd56777bf9",
+        "field": "spend_period",
+        "document_hash": "ee0fcabb76bac6e0f31ddec661f050e7a5e7bc8bbaea0af2b13dd70af47add12",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 32,
+        "end": 52,
+        "quote": "2026/12/9~2026/12/13"
+      },
       {
         "id": "46c834844d19b9f4f21315eb",
         "field": "eligibility",
@@ -82,10 +91,27 @@
         "start": 756,
         "end": 778,
         "quote": "※ 簽帳金融卡、公司卡及採購卡等，恕不適用。"
+      },
+      {
+        "id": "db04f8edce89f1a6dd9d1f1f",
+        "field": "offer_condition",
+        "document_hash": "ee0fcabb76bac6e0f31ddec661f050e7a5e7bc8bbaea0af2b13dd70af47add12",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+        "start": 53,
+        "end": 90,
+        "quote": "單筆分期滿45,000元以上，享3,500點玉山e point，1點＝1元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "db04f8edce89f1a6dd9d1f1f"
+      }
     ]
   },
   "source_links": [

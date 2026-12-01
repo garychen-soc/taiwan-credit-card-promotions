@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "kgi-b9f642442d1d",
   "bank_id": "kgi",
   "title": "專業守護 全面檢測",
@@ -52,7 +52,15 @@
       "evidence_id": "6e256709e83484fa9ad70cd1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "持卡人於美兆健康管理消費之10%刷卡金回饋，回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格",
+        "unit": "percent",
+        "evidence_id": "1b9531e0c64ce9d0cc0c7ad7"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -69,10 +77,43 @@
         "start": 208,
         "end": 231,
         "quote": "活動期間：115/11/1~116/10/31"
+      },
+      {
+        "id": "1b99360219187048a93a5b61",
+        "field": "offer_condition",
+        "document_hash": "9051d4492890db05a2c188dc6e01c6170236f67a1d9abc5633c345470eddd9f5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
+        "start": 964,
+        "end": 991,
+        "quote": "本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠"
+      },
+      {
+        "id": "1b9531e0c64ce9d0cc0c7ad7",
+        "field": "offer_condition",
+        "document_hash": "9051d4492890db05a2c188dc6e01c6170236f67a1d9abc5633c345470eddd9f5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
+        "start": 1220,
+        "end": 1303,
+        "quote": "持卡人於美兆健康管理消費之10%刷卡金回饋，回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1b99360219187048a93a5b61"
+      },
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "1b9531e0c64ce9d0cc0c7ad7"
+      }
     ]
   },
   "source_links": [

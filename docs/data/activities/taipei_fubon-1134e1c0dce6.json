@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-1134e1c0dce6",
   "bank_id": "taipei_fubon",
   "title": "韓國新羅飯店最高享10%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-05-01",
+      "end": "2027-04-30",
+      "verification": "supported",
+      "evidence_id": "3036c55cbe2eff4839a49778"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-05-01",
+      "end": "2027-04-30",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "3036c55cbe2eff4839a49778",
+        "field": "spend_period",
+        "document_hash": "b76a7764a776ce8b1c32938de7867d81a8d4a8cc702ba8e3af14a33d743e9cfa",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000311",
+        "start": 93,
+        "end": 114,
+        "quote": "2026/05/01~2027/04/30"
+      },
+      {
         "id": "7e662b8b215be2373e5751d5",
         "field": "eligibility",
         "document_hash": "b76a7764a776ce8b1c32938de7867d81a8d4a8cc702ba8e3af14a33d743e9cfa",
@@ -67,10 +76,57 @@
         "start": 1053,
         "end": 1127,
         "quote": "優惠僅限各指定飯店使用，本優惠不可與飯店內其他優惠併用，優惠辦法或不適用商品請依各飯店規定辦理，飯店保有調整及解釋活動內容之權利詳細以現場公告為主。"
+      },
+      {
+        "id": "7155f357b34ed6cef412bec4",
+        "field": "offer_condition",
+        "document_hash": "b76a7764a776ce8b1c32938de7867d81a8d4a8cc702ba8e3af14a33d743e9cfa",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000311",
+        "start": 79,
+        "end": 92,
+        "quote": "刷富邦信用卡住宿餐飲享優惠"
+      },
+      {
+        "id": "2642026b47d5a3f9423469d0",
+        "field": "offer_condition",
+        "document_hash": "b76a7764a776ce8b1c32938de7867d81a8d4a8cc702ba8e3af14a33d743e9cfa",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000311",
+        "start": 794,
+        "end": 863,
+        "quote": "★限於飯店官網訂房方享優惠 : https://www.shillamonogram.com/kgnsm/index.do?lang=zh"
+      },
+      {
+        "id": "431a2807fced87a4ab792e50",
+        "field": "offer_condition",
+        "document_hash": "b76a7764a776ce8b1c32938de7867d81a8d4a8cc702ba8e3af14a33d743e9cfa",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000311",
+        "start": 988,
+        "end": 1047,
+        "quote": "★限於飯店官網訂房方享優惠 : https://www.shillastay.com/stayhub/index.do"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "7155f357b34ed6cef412bec4"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "2642026b47d5a3f9423469d0"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "431a2807fced87a4ab792e50"
+      }
     ]
   },
   "source_links": [],

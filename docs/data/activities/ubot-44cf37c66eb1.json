@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-44cf37c66eb1",
   "bank_id": "ubot",
   "title": "東京三越伊勢丹百貨",
@@ -133,10 +133,87 @@
         "start": 1761,
         "end": 1875,
         "quote": "本活動及相關注意事項之款項及細則，如有未盡事宜以聯邦銀行官方網站說明為主，如有疑義或爭議，三越伊勢丹與聯邦銀行擁有最終解釋權及決定權；三越伊勢丹與聯邦銀行亦對本活動之參加資格、兌換資格等，保留最後審核權及修正、暫停與終止之權利。"
+      },
+      {
+        "id": "ca069de470fea1276f91c577",
+        "field": "offer_condition",
+        "document_hash": "44c3ee6fbe3f06e745830c63fbe6d0dee9df32373a3392908a7f0fafb7147468",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607jcbmitsukoshi/index.htm",
+        "start": 285,
+        "end": 301,
+        "quote": "活動對象：聯邦銀行JCB卡持卡人"
+      },
+      {
+        "id": "7a20d3cbc7e2dc21cfc24a11",
+        "field": "offer_condition",
+        "document_hash": "44c3ee6fbe3f06e745830c63fbe6d0dee9df32373a3392908a7f0fafb7147468",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607jcbmitsukoshi/index.htm",
+        "start": 576,
+        "end": 620,
+        "quote": "於指定三越伊勢丹門市(伊勢丹新宿店、日本橋三越總店、銀座三越店)進行之消費方可適用本優惠"
+      },
+      {
+        "id": "d8e060d2e2c281af5f5cde6b",
+        "field": "offer_condition",
+        "document_hash": "44c3ee6fbe3f06e745830c63fbe6d0dee9df32373a3392908a7f0fafb7147468",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607jcbmitsukoshi/index.htm",
+        "start": 805,
+        "end": 869,
+        "quote": "本活動即便交易日發生於活動期間內，任何JCB International Co., Ltd.於清算截止日後之交易皆不列為活動對象"
+      },
+      {
+        "id": "3cf3089252e5f021399929bc",
+        "field": "offer_condition",
+        "document_hash": "44c3ee6fbe3f06e745830c63fbe6d0dee9df32373a3392908a7f0fafb7147468",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607jcbmitsukoshi/index.htm",
+        "start": 1041,
+        "end": 1101,
+        "quote": "本活動透過持卡人所使用之JCB卡的發卡銀行進行事後回饋，實際回饋至持卡人信用卡帳單明細之日期依海外消費清算之作業時程為準"
+      },
+      {
+        "id": "f403ecd13b583a4054643c25",
+        "field": "offer_condition",
+        "document_hash": "44c3ee6fbe3f06e745830c63fbe6d0dee9df32373a3392908a7f0fafb7147468",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607jcbmitsukoshi/index.htm",
+        "start": 1880,
+        "end": 2010,
+        "quote": "凡於活動期間及回饋前後，信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，如已回饋者，將於次期帳單扣回等值金額"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ca069de470fea1276f91c577"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "7a20d3cbc7e2dc21cfc24a11"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d8e060d2e2c281af5f5cde6b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3cf3089252e5f021399929bc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f403ecd13b583a4054643c25"
+      }
     ]
   },
   "source_links": [],

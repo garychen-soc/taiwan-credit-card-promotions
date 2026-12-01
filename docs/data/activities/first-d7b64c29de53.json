@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-d7b64c29de53",
   "bank_id": "first",
   "title": "可樂旅遊專屬優惠｜活動一 高鐵假期卡友限定9折",
@@ -56,10 +56,27 @@
         "start": 0,
         "end": 24,
         "quote": "活動期間：2026.1.1-2026.12.31"
+      },
+      {
+        "id": "e0d4d439099cd95a4fcbaae2",
+        "field": "offer_condition",
+        "document_hash": "26b0202d64e7485e69cdc35d2f7ccf9c53763df4c60470a944c2ee484883cc86",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
+        "start": 41,
+        "end": 157,
+        "quote": "第一銀行信用卡／簽帳金融卡持卡人註冊登入可樂旅遊會員後，至會員專區「優惠代碼查詢」，輸入優惠代碼【FCB2026】並完成歸戶動作（或點下方快速連結完成優惠代碼歸戶），即可於線上訂單結帳時帶入指定優惠代碼，享高鐵假期全系列商品9折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e0d4d439099cd95a4fcbaae2"
+      }
     ]
   },
   "source_links": [],

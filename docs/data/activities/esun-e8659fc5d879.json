@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-e8659fc5d879",
   "bank_id": "esun",
   "title": "找到了旅行社｜【獨家歐洲團】每人折1,000元",
@@ -124,9 +124,56 @@
         "start": 257,
         "end": 286,
         "quote": "本優惠限活動期間內使用玉山信用卡付款 (線上分期不適用)。"
+      },
+      {
+        "id": "bfaa848215f1d2331c948369",
+        "field": "offer_condition",
+        "document_hash": "5e84c3a5362ba8f894fae63ea758df7c94c3e8d2194b0d6079669be33b0374bf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3008",
+        "start": 43,
+        "end": 105,
+        "quote": "於找到了旅行社刷玉山信用卡，購買北歐芬蘭極光團 / 東歐巴爾幹半島旅遊團 / 西歐瑞士火車團團旅行程，享每人現折1,000元"
+      },
+      {
+        "id": "b52dd51cfdf2a01e4f37caf2",
+        "field": "offer_condition",
+        "document_hash": "5e84c3a5362ba8f894fae63ea758df7c94c3e8d2194b0d6079669be33b0374bf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3008",
+        "start": 181,
+        "end": 205,
+        "quote": "報名時請主動告知業務人員欲使用玉山信用卡優惠方案"
+      },
+      {
+        "id": "4807d8640494daca1450214a",
+        "field": "offer_condition",
+        "document_hash": "5e84c3a5362ba8f894fae63ea758df7c94c3e8d2194b0d6079669be33b0374bf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3008",
+        "start": 257,
+        "end": 285,
+        "quote": "本優惠限活動期間內使用玉山信用卡付款 (線上分期不適用)"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bfaa848215f1d2331c948369"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b52dd51cfdf2a01e4f37caf2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4807d8640494daca1450214a"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

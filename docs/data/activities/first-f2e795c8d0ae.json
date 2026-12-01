@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-f2e795c8d0ae",
   "bank_id": "first",
   "title": "享限時95折優惠！",
@@ -96,10 +96,42 @@
         "start": 821,
         "end": 863,
         "quote": "(6)本活動適用或不適用之詳細優惠商品悉依可樂旅遊官網說明與本活動服務專員回答為準。"
+      },
+      {
+        "id": "d4a828a8b34c7bc9dbf6c725",
+        "field": "offer_condition",
+        "document_hash": "ac885d04e9a2280d529f819db31cf837742096d9e4fe75c65d5c3cdec80459e6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565706238622",
+        "start": 0,
+        "end": 9,
+        "quote": "享限時95折優惠！"
+      },
+      {
+        "id": "39d90b96d5a05abcaaf9ddce",
+        "field": "offer_condition",
+        "document_hash": "ac885d04e9a2280d529f819db31cf837742096d9e4fe75c65d5c3cdec80459e6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565706238622",
+        "start": 72,
+        "end": 148,
+        "quote": "活動期間內於可樂旅遊訂購【Club Med】精緻全包式假期系列商品，訂單輸入優惠代碼【FCBCM2026】並刷一銀卡全額付款，享專屬95折優惠！了解更多"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d4a828a8b34c7bc9dbf6c725"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "39d90b96d5a05abcaaf9ddce"
+      }
     ]
   },
   "source_links": [],

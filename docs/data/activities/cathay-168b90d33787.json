@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "cathay-168b90d33787",
   "bank_id": "cathay",
   "title": "蝦皮購物12月購物嘉年華 (12/01~12/15)｜活動三：國泰世華全卡友 12/18蝦皮商城汽機車商品加碼活動 12/18當日以國泰世華銀行信用卡消費蝦皮商城汽機車商品/車用商品，單筆(含一次付清或分期)滿NT$50,000且於指定期間至蝦皮汽機車館完成登錄，即可享加碼回饋500蝦幣 (名",
@@ -24,7 +24,14 @@
       "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
       "text_hash": "80f5e1fb805f6536ce489c48103277a4592aa5bd206e93c0ec90e81c8928f63c",
       "listing_aliases": [],
-      "document": {},
+      "document": {
+        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1",
+        "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "567c4b874523163d80c82ad1862ec22823d564054ed335c69ef592981239a8bc",
+        "fetched_at": "2026-11-30T16:35:08.990063+00:00"
+      },
       "listing": {},
       "extraction": {
         "method": "text_context",
@@ -48,15 +55,42 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "bd56d1c6c4ad53efea3d1548",
+        "field": "offer_condition",
+        "document_hash": "80f5e1fb805f6536ce489c48103277a4592aa5bd206e93c0ec90e81c8928f63c",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+        "start": 0,
+        "end": 126,
+        "quote": "【活動三：國泰世華全卡友 12/18蝦皮商城汽機車商品加碼活動】 12/18當日以國泰世華銀行信用卡消費蝦皮商城汽機車商品/車用商品，單筆(含一次付清或分期)滿NT$50,000且於指定期間至蝦皮汽機車館完成登錄，即可享加碼回饋500蝦幣 (名額有限)"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "bd56d1c6c4ad53efea3d1548"
+      }
     ]
   },
   "source_links": [],
-  "source_headings": [],
-  "source_document": {},
+  "source_headings": [
+    "蝦皮購物2026/12_12月購物嘉年華"
+  ],
+  "source_document": {
+    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1",
+    "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "567c4b874523163d80c82ad1862ec22823d564054ed335c69ef592981239a8bc",
+    "fetched_at": "2026-11-30T16:35:08.990063+00:00"
+  },
   "source_listing": {},
   "source_extraction": {
     "method": "text_context",

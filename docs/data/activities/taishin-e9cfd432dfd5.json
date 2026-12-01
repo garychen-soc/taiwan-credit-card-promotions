@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-e9cfd432dfd5",
   "bank_id": "taishin",
   "title": "平日享正價套餐95折",
@@ -80,10 +80,58 @@
         "start": 38,
         "end": 54,
         "quote": "適用卡別：台新信用卡／簽帳金融卡"
+      },
+      {
+        "id": "00fb1e7748e160df9bb6d268",
+        "field": "offer_condition",
+        "document_hash": "407afbea3b5504880d94472e87be54f8ae7719af726321678aa308fc0530ba3e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250401161551428",
+        "start": 0,
+        "end": 10,
+        "quote": "平日享正價套餐95折"
+      },
+      {
+        "id": "3bec0eb9087bcb1b035239db",
+        "field": "offer_condition",
+        "document_hash": "407afbea3b5504880d94472e87be54f8ae7719af726321678aa308fc0530ba3e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250401161551428",
+        "start": 38,
+        "end": 54,
+        "quote": "適用卡別：台新信用卡／簽帳金融卡"
+      },
+      {
+        "id": "d0ac36c345cf85760482abbf",
+        "field": "offer_condition",
+        "document_hash": "407afbea3b5504880d94472e87be54f8ae7719af726321678aa308fc0530ba3e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250401161551428",
+        "start": 55,
+        "end": 100,
+        "quote": "於【呷哺鍋物】刷台新信用卡／簽帳金融卡消費，平日(週一至週五)點購正價套餐，享95折優惠！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "00fb1e7748e160df9bb6d268"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3bec0eb9087bcb1b035239db"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "d0ac36c345cf85760482abbf"
+      }
     ]
   },
   "source_links": [

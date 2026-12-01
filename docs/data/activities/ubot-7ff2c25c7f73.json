@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-7ff2c25c7f73",
   "bank_id": "ubot",
   "title": "饗食紓壓",
@@ -77,10 +77,42 @@
         "start": 65,
         "end": 69,
         "quote": "活動對象"
+      },
+      {
+        "id": "270bd6cd18159171dae32e6f",
+        "field": "offer_condition",
+        "document_hash": "173b3256ff0574d8c230cd2c912315ad4e1c8405cfc61264096dcae5639df7d9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa/funnow/index.htm",
+        "start": 65,
+        "end": 69,
+        "quote": "活動對象"
+      },
+      {
+        "id": "1b6d4dcde0464b96b74cf8ac",
+        "field": "offer_condition",
+        "document_hash": "173b3256ff0574d8c230cd2c912315ad4e1c8405cfc61264096dcae5639df7d9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa/funnow/index.htm",
+        "start": 1650,
+        "end": 1752,
+        "quote": "須於預訂頁面依指示登入並領取優惠碼方享有優惠資格，每月1日00:00開放領取，優惠碼每戶每月領取一次，優惠碼於領取後30日內有效，使用優惠碼預訂指定店家，單筆刷卡滿新台幣 2,000 元現折新台幣 400"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "270bd6cd18159171dae32e6f"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "1b6d4dcde0464b96b74cf8ac"
+      }
     ]
   },
   "source_links": [],

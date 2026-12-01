@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-c33bb137a9dc",
   "bank_id": "taishin",
   "title": "台新JCB信用卡，台灣虎航日韓機票享最高９折",
@@ -94,10 +94,119 @@
         "start": 572,
         "end": 590,
         "quote": "適用卡別：台新銀行信用卡、簽帳金融卡"
+      },
+      {
+        "id": "d513e7829fe2c49a15677739",
+        "field": "offer_condition",
+        "document_hash": "c455e7019526ff1637de3681cf01fc52df109cfbc1ca7bb98820a16dc9ccfff2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 0,
+        "end": 22,
+        "quote": "台新JCB信用卡，台灣虎航日韓機票享最高９折"
+      },
+      {
+        "id": "07f498590f9543fa6e042614",
+        "field": "offer_condition",
+        "document_hash": "c455e7019526ff1637de3681cf01fc52df109cfbc1ca7bb98820a16dc9ccfff2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 48,
+        "end": 150,
+        "quote": "於台灣虎航ｘJCB專屬頁面，刷台新JCB晶緻信用卡購買臺灣出發至日本、韓國來回機票(不含部分包機航線)，享最高9折之票價優惠，並享免費虎快客(tigerquicker)、虎厝邊(tigerbuddy)選位"
+      },
+      {
+        "id": "20dcc5e61e7f91012206447d",
+        "field": "offer_condition",
+        "document_hash": "c455e7019526ff1637de3681cf01fc52df109cfbc1ca7bb98820a16dc9ccfff2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 200,
+        "end": 243,
+        "quote": "*本活動限於台灣虎航ｘJCB專屬頁面購票，恕不適用於台灣虎航官網、APP或其他通路購票"
+      },
+      {
+        "id": "7a5fb277c39737bb542c6671",
+        "field": "offer_condition",
+        "document_hash": "c455e7019526ff1637de3681cf01fc52df109cfbc1ca7bb98820a16dc9ccfff2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 267,
+        "end": 286,
+        "quote": "中國東方航空，刷台新卡購票享最高92折"
+      },
+      {
+        "id": "b6a1d643c5c33186c5e223fd",
+        "field": "offer_condition",
+        "document_hash": "c455e7019526ff1637de3681cf01fc52df109cfbc1ca7bb98820a16dc9ccfff2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 483,
+        "end": 516,
+        "quote": "※以上優惠還可再輸入台新卡友促銷碼【TSIBMU26】再享94折！"
+      },
+      {
+        "id": "bbd651b5189472b689fe0723",
+        "field": "offer_condition",
+        "document_hash": "c455e7019526ff1637de3681cf01fc52df109cfbc1ca7bb98820a16dc9ccfff2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 572,
+        "end": 590,
+        "quote": "適用卡別：台新銀行信用卡、簽帳金融卡"
+      },
+      {
+        "id": "6a1324ecb132fe05dc938616",
+        "field": "offer_condition",
+        "document_hash": "c455e7019526ff1637de3681cf01fc52df109cfbc1ca7bb98820a16dc9ccfff2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251216140446887",
+        "start": 722,
+        "end": 762,
+        "quote": "※以上優惠刷台新信用卡/簽帳金融卡，再輸入促銷碼【TSIBMU26】再享94折！"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d513e7829fe2c49a15677739"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "07f498590f9543fa6e042614"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "20dcc5e61e7f91012206447d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7a5fb277c39737bb542c6671"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b6a1d643c5c33186c5e223fd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bbd651b5189472b689fe0723"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "6a1324ecb132fe05dc938616"
+      }
     ]
   },
   "source_links": [

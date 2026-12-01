@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-9351f480145d",
   "bank_id": "sinopac",
   "title": "KKday 全球商品滿4,000元折400元",
@@ -127,10 +127,57 @@
         "start": 576,
         "end": 737,
         "quote": "本活動優惠不適用Xpark、日本環球影城、新加坡環球影城、香港迪士尼、東京迪士尼、JR PASS、叢麗亞樂園及部分票券等商品，於結帳時輸入指定折扣碼後，若該筆交易符合優惠資格，即可立刻折抵訂單金額，以KKday 商品頁顯示是否適用本折價券為準。若系統無立即折抵訂單金額，請洽 KKday 客服確認該筆交易是否符合優惠資格。"
+      },
+      {
+        "id": "bd2101abb2f95e1544fa7131",
+        "field": "offer_condition",
+        "document_hash": "fc030ce08c9d1cffbed149b11d5fc044a0c332dc3a54a8cb64a432ee0150375b",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 76,
+        "end": 94,
+        "quote": "三、活動對象: 永豐銀行信用卡持卡人"
+      },
+      {
+        "id": "ca555efb52009129fbafa976",
+        "field": "offer_condition",
+        "document_hash": "fc030ce08c9d1cffbed149b11d5fc044a0c332dc3a54a8cb64a432ee0150375b",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 103,
+        "end": 182,
+        "quote": "於KKday X永豐銀行專屬網頁，以永豐信用卡預訂全球商品並支付全額，輸入折扣碼SINOPAC400，方可適用「單筆滿NT$4,000折扣NT$400」優惠！"
+      },
+      {
+        "id": "16c0784f6174af241c585cba",
+        "field": "offer_condition",
+        "document_hash": "fc030ce08c9d1cffbed149b11d5fc044a0c332dc3a54a8cb64a432ee0150375b",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 975,
+        "end": 1063,
+        "quote": "若以Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付、全支付等第三方支付綁定永豐銀行信用卡正、附卡方式結帳，不符合本次活動的支付方式"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "bd2101abb2f95e1544fa7131"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ca555efb52009129fbafa976"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "16c0784f6174af241c585cba"
+      }
     ]
   },
   "source_links": [

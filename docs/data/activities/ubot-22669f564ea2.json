@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ubot-22669f564ea2",
   "bank_id": "ubot",
   "title": "網購雙12購物節",
@@ -75,11 +75,28 @@
         "start": 40,
         "end": 72,
         "quote": "活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者"
+      },
+      {
+        "id": "ac9744157f85171750d5fe28",
+        "field": "offer_condition",
+        "document_hash": "1ba0dd4425ffad050001ded533b12e529383445813f212d48587504d895906d3",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261201ec/index.htm",
+        "start": 40,
+        "end": 72,
+        "quote": "活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ac9744157f85171750d5fe28"
+      }
     ]
   },
   "source_links": [],

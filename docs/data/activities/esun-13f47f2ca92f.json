@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-13f47f2ca92f",
   "bank_id": "esun",
   "title": "捷絲旅高雄中正館",
@@ -90,10 +90,43 @@
         "start": 1556,
         "end": 1609,
         "quote": "優惠不適用於農曆春節及連續假日不適用，加人加價、房型升等、平假日定義及特殊節日規定，詳情依捷絲旅規範為準。"
+      },
+      {
+        "id": "f84f5c65192c10a929ec68d4",
+        "field": "offer_condition",
+        "document_hash": "da4ae8a64460a0ca0f552d77191090303393ab95fa0e6741dea30492de7980f7",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3079",
+        "start": 1245,
+        "end": 1291,
+        "quote": "於捷絲旅官網一般訂房專案輸入折扣碼「JUSTBANK26」，享指定房型9折優惠，依房型贈早餐"
+      },
+      {
+        "id": "c8922561c4e2dc4b5f7d4a64",
+        "field": "offer_condition",
+        "document_hash": "da4ae8a64460a0ca0f552d77191090303393ab95fa0e6741dea30492de7980f7",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3079",
+        "start": 1417,
+        "end": 1473,
+        "quote": "優惠均須事前預約並主動告知使用玉山信用卡優惠，且於消費時刷卡支付全額費用優惠始能享有，未經預約恕不適用本活動優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "f84f5c65192c10a929ec68d4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c8922561c4e2dc4b5f7d4a64"
+      }
     ]
   },
   "source_links": [

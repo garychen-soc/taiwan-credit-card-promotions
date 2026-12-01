@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-b3b4a0198da1",
   "bank_id": "taipei_fubon",
   "title": "台北美福大飯店",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "6ef5c452751ce1187d915991"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -73,6 +73,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "6ef5c452751ce1187d915991",
+        "field": "spend_period",
+        "document_hash": "0f65d1b42a4a145f2eeaf8ad5a4d8f3bccbb96c46a7b7493407e923f3c70fbed",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000139",
+        "start": 78,
+        "end": 99,
+        "quote": "2026/01/01~2026/12/31"
+      },
       {
         "id": "d4072f23963f6f3733e0cbee",
         "field": "eligibility",
@@ -108,10 +117,58 @@
         "start": 867,
         "end": 931,
         "quote": "優惠適用平假日，恕不適用於農曆春節(除夕至初三)2/16-2/19及餐廳不定期邀請客座主廚、美食活動期間以及餐廳特殊主題活動等。"
+      },
+      {
+        "id": "86613d1c405665659bf1602f",
+        "field": "offer_condition",
+        "document_hash": "0f65d1b42a4a145f2eeaf8ad5a4d8f3bccbb96c46a7b7493407e923f3c70fbed",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000139",
+        "start": 69,
+        "end": 77,
+        "quote": "平假日88折優惠"
+      },
+      {
+        "id": "c1830abedcfdebc480e3b964",
+        "field": "offer_condition",
+        "document_hash": "0f65d1b42a4a145f2eeaf8ad5a4d8f3bccbb96c46a7b7493407e923f3c70fbed",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000139",
+        "start": 100,
+        "end": 144,
+        "quote": "於晴山日本料理、GMT義大利餐廳刷富邦Costco世界卡、尊御世界卡，享平假日88折優惠"
+      },
+      {
+        "id": "1d563ebe15b2715d2d5e6d22",
+        "field": "offer_condition",
+        "document_hash": "0f65d1b42a4a145f2eeaf8ad5a4d8f3bccbb96c46a7b7493407e923f3c70fbed",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000139",
+        "start": 155,
+        "end": 183,
+        "quote": "優惠限刷指定卡別方可享有，請於結帳前告知使用富邦銀行優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "86613d1c405665659bf1602f"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "c1830abedcfdebc480e3b964"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "1d563ebe15b2715d2d5e6d22"
+      }
     ]
   },
   "source_links": [],

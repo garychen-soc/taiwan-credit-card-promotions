@@ -1,12 +1,49 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-95487056e2a6",
   "bank_id": "taipei_fubon",
-  "title": "活動一",
+  "title": "10-12月電車保修活動｜活動一",
   "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
   "registration_text": "第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止，語音活動代碼:1010。 第二波登錄時間2026/11/20 14:00起至2026/11/30 23:59，額滿為止，語音活動代碼:1109。 第三波登錄時間2026/12/18 14:00起至2026/12/31 23:59，額滿為止，語音活動代碼:1208。",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-10-20T14:00:00+08:00",
+      "end": "2026-10-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止，語音活動代碼:1010。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "dca65610dc09c92b32ecf6d7",
+      "action_id": "f1e6e58f21d19300d690fb98"
+    },
+    {
+      "start": "2026-11-20T14:00:00+08:00",
+      "end": "2026-11-30T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "第二波登錄時間2026/11/20 14:00起至2026/11/30 23:59，額滿為止，語音活動代碼:1109。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "567d506e4eb68993d5182d6e",
+      "action_id": "9678e08f3199b1495cff8f92"
+    },
+    {
+      "start": "2026-12-18T14:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "第三波登錄時間2026/12/18 14:00起至2026/12/31 23:59，額滿為止，語音活動代碼:1208。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "e3ba72387c89bd31659aaf03",
+      "action_id": "9f6982c054f337f7e739a3c2"
+    }
+  ],
   "terms_raw": "【活動一】活動期間每戶最高擇優回饋乙次，上限1,000元刷卡金\n第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止，語音活動代碼:1010。\n第二波登錄時間2026/11/20 14:00起至2026/11/30 23:59，額滿為止，語音活動代碼:1109。\n第三波登錄時間2026/12/18 14:00起至2026/12/31 23:59，額滿為止，語音活動代碼:1208。",
   "terms_sections": {
     "period": "【活動一】活動期間每戶最高擇優回饋乙次，上限1,000元刷卡金\n第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止，語音活動代碼:1010。\n第二波登錄時間2026/11/20 14:00起至2026/11/30 23:59，額滿為止，語音活動代碼:1109。\n第三波登錄時間2026/12/18 14:00起至2026/12/31 23:59，額滿為止，語音活動代碼:1208。"
@@ -17,7 +54,7 @@
     "id": "taipei_fubon-95487056e2a6",
     "campaign_id": "taipei_fubon-3a9b74454aca",
     "bank_id": "taipei_fubon",
-    "title": "活動一",
+    "title": "10-12月電車保修活動｜活動一",
     "product_kind": "credit_card",
     "source": {
       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
@@ -45,7 +82,44 @@
       "verification": "unknown",
       "evidence_id": null
     },
-    "registration_actions": [],
+    "registration_actions": [
+      {
+        "id": "f1e6e58f21d19300d690fb98",
+        "offer_id": "taipei_fubon-95487056e2a6",
+        "kind": "open",
+        "opens_at": "2026-10-20T14:00:00+08:00",
+        "closes_at": "2026-10-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "dca65610dc09c92b32ecf6d7",
+        "calendar_uid": "f1e6e58f21d19300d690fb98@card-promotion-radar"
+      },
+      {
+        "id": "9678e08f3199b1495cff8f92",
+        "offer_id": "taipei_fubon-95487056e2a6",
+        "kind": "open",
+        "opens_at": "2026-11-20T14:00:00+08:00",
+        "closes_at": "2026-11-30T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "567d506e4eb68993d5182d6e",
+        "calendar_uid": "9678e08f3199b1495cff8f92@card-promotion-radar"
+      },
+      {
+        "id": "9f6982c054f337f7e739a3c2",
+        "offer_id": "taipei_fubon-95487056e2a6",
+        "kind": "open",
+        "opens_at": "2026-12-18T14:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "e3ba72387c89bd31659aaf03",
+        "calendar_uid": "9f6982c054f337f7e739a3c2@card-promotion-radar"
+      }
+    ],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
@@ -56,8 +130,44 @@
     "eligibility": [],
     "evidence": [
       {
+        "id": "dca65610dc09c92b32ecf6d7",
+        "field": "registration",
+        "document_hash": "69b79cbfe61691458614052765a1646e7f390cadccbf48291a337426b27ea9fc",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
+        "start": 32,
+        "end": 91,
+        "quote": "第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止，語音活動代碼:1010。"
+      },
+      {
+        "id": "567d506e4eb68993d5182d6e",
+        "field": "registration",
+        "document_hash": "69b79cbfe61691458614052765a1646e7f390cadccbf48291a337426b27ea9fc",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
+        "start": 92,
+        "end": 151,
+        "quote": "第二波登錄時間2026/11/20 14:00起至2026/11/30 23:59，額滿為止，語音活動代碼:1109。"
+      },
+      {
+        "id": "e3ba72387c89bd31659aaf03",
+        "field": "registration",
+        "document_hash": "69b79cbfe61691458614052765a1646e7f390cadccbf48291a337426b27ea9fc",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
+        "start": 152,
+        "end": 211,
+        "quote": "第三波登錄時間2026/12/18 14:00起至2026/12/31 23:59，額滿為止，語音活動代碼:1208。"
+      },
+      {
         "id": "9c183820dd3db3ec933026a7",
         "field": "reward_condition",
+        "document_hash": "69b79cbfe61691458614052765a1646e7f390cadccbf48291a337426b27ea9fc",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
+        "start": 0,
+        "end": 31,
+        "quote": "【活動一】活動期間每戶最高擇優回饋乙次，上限1,000元刷卡金"
+      },
+      {
+        "id": "0edc6011c2f179a0a4f8275b",
+        "field": "offer_condition",
         "document_hash": "69b79cbfe61691458614052765a1646e7f390cadccbf48291a337426b27ea9fc",
         "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
         "start": 0,
@@ -68,6 +178,19 @@
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "10-12月電車保修活動",
+      "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
+      "content_hash": "81e298b5ace0713595f15190a30c2a94c697fafa921133789579bd64e6f549be"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "0edc6011c2f179a0a4f8275b"
+      }
     ]
   },
   "source_links": [

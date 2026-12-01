@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-aa6f00941ed3",
   "bank_id": "esun",
   "title": "雄獅旅遊｜【獨家抽機票】買泰國行程滿額折500元，再抽曼谷來回機票",
@@ -95,9 +95,26 @@
         "start": 34,
         "end": 54,
         "quote": "2026/10/1~2026/12/31"
+      },
+      {
+        "id": "5282d1bbbaf3e9f8bd815fc1",
+        "field": "offer_condition",
+        "document_hash": "28ca49ec3882bc9977e38b29defd4c025d40f1b8ba1a591bd418510e17532866",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3112",
+        "start": 80,
+        "end": 136,
+        "quote": "玉山卡購買指定泰國團體行程，單筆滿25,000元，輸入折扣碼【ESUNT500】，現折500元，再抽曼谷來回機票"
       }
     ],
-    "issues": []
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "5282d1bbbaf3e9f8bd815fc1"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],

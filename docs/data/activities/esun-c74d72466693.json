@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-c74d72466693",
   "bank_id": "esun",
   "title": "台鋁影城",
@@ -90,10 +90,27 @@
         "start": 1352,
         "end": 1429,
         "quote": "本活動限使用實體玉山信用卡支付，使用第三方支付、電子支付錢包 (例如：LINE Pay、街口支付、悠遊付、橘子支付、全盈支付、全支付等)，恕不適用本活動。"
+      },
+      {
+        "id": "6b5eeee1ac88811e7355ec6a",
+        "field": "offer_condition",
+        "document_hash": "3b79f7bd40a17be72a505d3fcc0a4fb667220b470ea09283387603cedce13d4a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9045",
+        "start": 1236,
+        "end": 1285,
+        "quote": "週一至週日刷玉山信用卡，於高雄台鋁影城現場購票享卡友優惠價230元 (原價290元，約 79 折)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6b5eeee1ac88811e7355ec6a"
+      }
     ]
   },
   "source_links": [

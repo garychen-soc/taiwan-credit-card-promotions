@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-f82a758342ba",
   "bank_id": "esun",
   "title": "玉山Unicard最高享4.5%回饋",
@@ -48,7 +48,22 @@
       "evidence_id": "9e69f708f95a1313f90726e1"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.5,
+        "conditions": "【玉山Unicard最高享4.5%回饋】",
+        "unit": "percent",
+        "evidence_id": "366f7578c31064da7881da10"
+      },
+      {
+        "kind": "amount",
+        "value": 5000,
+        "conditions": "(歸戶每月回饋上限5,000點)",
+        "unit": "points",
+        "evidence_id": "9521a3b93d66117e5479987e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -74,10 +89,43 @@
         "start": 129,
         "end": 145,
         "quote": "(歸戶每月回饋上限5,000點)"
+      },
+      {
+        "id": "366f7578c31064da7881da10",
+        "field": "offer_condition",
+        "document_hash": "955b1b7d83baa41a9da250c603522716cee8b079f041dbfdee71311df9351a8e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0013",
+        "start": 0,
+        "end": 20,
+        "quote": "【玉山Unicard最高享4.5%回饋】"
+      },
+      {
+        "id": "9521a3b93d66117e5479987e",
+        "field": "offer_condition",
+        "document_hash": "955b1b7d83baa41a9da250c603522716cee8b079f041dbfdee71311df9351a8e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0013",
+        "start": 129,
+        "end": 145,
+        "quote": "(歸戶每月回饋上限5,000點)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "366f7578c31064da7881da10"
+      },
+      {
+        "fields": [
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "9521a3b93d66117e5479987e"
+      }
     ]
   },
   "source_links": [

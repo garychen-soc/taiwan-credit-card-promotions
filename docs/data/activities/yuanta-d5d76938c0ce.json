@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "yuanta-d5d76938c0ce",
   "bank_id": "yuanta",
   "title": "【可樂旅遊】高鐵假期9折優惠",
@@ -85,10 +85,89 @@
         "start": 225,
         "end": 281,
         "quote": "1.本優惠須使用元大信用卡支付全額消費款項方可享有(VISA金融卡不適用)，恕不得與其他優惠合併使用或兌換現金。"
+      },
+      {
+        "id": "cbfcae321025606843315624",
+        "field": "offer_condition",
+        "document_hash": "b05fe22f0770f1ff20553bca86ad60df3fd5a76c0743897bfc261d54225a6f78",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4f643d21c000000561c1",
+        "start": 72,
+        "end": 128,
+        "quote": "【優惠1】持元大信用卡至可樂旅遊官網訂購高鐵假期全系列商品，結帳時輸入優惠代碼「YUANTA2026」享9折優惠"
+      },
+      {
+        "id": "0139c8fe532d6b502142b6fa",
+        "field": "offer_condition",
+        "document_hash": "b05fe22f0770f1ff20553bca86ad60df3fd5a76c0743897bfc261d54225a6f78",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4f643d21c000000561c1",
+        "start": 130,
+        "end": 217,
+        "quote": "【優惠2】持元大信用卡至可樂旅遊網站購買國內外機票、國內訂房、國內外團體旅遊、全球自由行指定商品之旅客，完成下單付款後，加購高鐵車票可享優惠，詳細內容請洽可樂旅遊專員為您服務"
+      },
+      {
+        "id": "dec97ee11eed9e5ebb989224",
+        "field": "offer_condition",
+        "document_hash": "b05fe22f0770f1ff20553bca86ad60df3fd5a76c0743897bfc261d54225a6f78",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4f643d21c000000561c1",
+        "start": 225,
+        "end": 280,
+        "quote": "1.本優惠須使用元大信用卡支付全額消費款項方可享有(VISA金融卡不適用)，恕不得與其他優惠合併使用或兌換現金"
+      },
+      {
+        "id": "881073fa9920eea444b60e89",
+        "field": "offer_condition",
+        "document_hash": "b05fe22f0770f1ff20553bca86ad60df3fd5a76c0743897bfc261d54225a6f78",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4f643d21c000000561c1",
+        "start": 282,
+        "end": 337,
+        "quote": "2.本優惠使用限制及相關條件，可能因不可抗力、不可歸責等因素而有所調整，請依可樂旅遊官網公告為準，恕不另行通知"
+      },
+      {
+        "id": "59e021300aa2f2f160a2d10c",
+        "field": "offer_condition",
+        "document_hash": "b05fe22f0770f1ff20553bca86ad60df3fd5a76c0743897bfc261d54225a6f78",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4f643d21c000000561c1",
+        "start": 428,
+        "end": 442,
+        "quote": "持卡人不得因此拒付信用卡款項"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "cbfcae321025606843315624"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0139c8fe532d6b502142b6fa"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dec97ee11eed9e5ebb989224"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "881073fa9920eea444b60e89"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "59e021300aa2f2f160a2d10c"
+      }
     ]
   },
   "source_links": [

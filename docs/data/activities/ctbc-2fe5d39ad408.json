@@ -1,15 +1,15 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "ctbc-2fe5d39ad408",
   "bank_id": "ctbc",
   "title": "精選飯店/餐廳",
   "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
   "registration_text": "",
   "registration_windows": [],
-  "terms_raw": "LINE Pay支付 精選飯店/餐廳享LINE POINTS 5% 2026/7/1~2026/12/31 限綁定卡片並使用LINE Pay支付 活動詳情",
+  "terms_raw": "精選飯店/餐廳\n2026/7/1~2026/12/31\nLINE POINTS 5%\n限綁定卡片並使用LINE Pay支付",
   "terms_sections": {
-    "overview": "LINE Pay支付 精選飯店/餐廳享LINE POINTS 5% 2026/7/1~2026/12/31 限綁定卡片並使用LINE Pay支付 活動詳情"
+    "overview": "精選飯店/餐廳\n2026/7/1~2026/12/31\nLINE POINTS 5%\n限綁定卡片並使用LINE Pay支付"
   },
   "offer_v2": {
     "schema_version": 2,
@@ -21,39 +21,132 @@
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
-      "text_hash": "c3dbdb8d0c36965d7865d69137c2e0b97319b426d0eba0ab1d2d7fd58ffa6eb9",
+      "text_hash": "0b15580c9fb59a23c1c0687aec1e488b3d35595cc81b25fc0aaa1c3f9dfee8ed",
       "listing_aliases": [],
       "document": {
         "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
         "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "aa94a2f3b5186a14e6dd8c030988df36e8f2cb2c108cb29bc28f14d3a6e13662",
-        "fetched_at": "2026-11-30T16:19:56.377800+00:00"
+        "content_hash": "b2c64990df430f7394c4758a535c84f208270556d86f7923dc052c0978dbd1cb",
+        "fetched_at": "2026-11-30T16:35:11.042222+00:00"
       },
       "listing": {},
-      "extraction": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "b2c64990df430f7394c4758a535c84f208270556d86f7923dc052c0978dbd1cb",
+          "fetched_at": "2026-11-30T16:35:11.042222+00:00"
+        },
+        "text": "精選飯店/餐廳\n2026/7/1~2026/12/31\nLINE POINTS 5%\n限綁定卡片並使用LINE Pay支付",
+        "card_title": "精選飯店/餐廳",
+        "period": "2026/7/1~2026/12/31",
+        "headline": "LINE POINTS 5%",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/7/1~2026/12/31",
+          "reward_excerpts": [
+            "LINE POINTS 5%"
+          ]
+        }
+      },
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "2e64089eeb8fe776f631650b"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "LINE POINTS 5%",
+        "evidence_id": "5970415e1a3ca86d4ef1acb5",
+        "unit": "percent"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
-    "issues": [
-      "incomplete_terms_text",
-      "offer_conditions_unconfirmed"
+    "evidence": [
+      {
+        "id": "2e64089eeb8fe776f631650b",
+        "field": "spend_period",
+        "document_hash": "0b15580c9fb59a23c1c0687aec1e488b3d35595cc81b25fc0aaa1c3f9dfee8ed",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 8,
+        "end": 27,
+        "quote": "2026/7/1~2026/12/31"
+      },
+      {
+        "id": "5970415e1a3ca86d4ef1acb5",
+        "field": "reward",
+        "document_hash": "0b15580c9fb59a23c1c0687aec1e488b3d35595cc81b25fc0aaa1c3f9dfee8ed",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 28,
+        "end": 42,
+        "quote": "LINE POINTS 5%"
+      },
+      {
+        "id": "72dec86f773c5fbade2e6571",
+        "field": "offer_condition",
+        "document_hash": "0b15580c9fb59a23c1c0687aec1e488b3d35595cc81b25fc0aaa1c3f9dfee8ed",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 0,
+        "end": 7,
+        "quote": "精選飯店/餐廳"
+      },
+      {
+        "id": "89d20c43108b7886ef6d2a8c",
+        "field": "offer_condition",
+        "document_hash": "0b15580c9fb59a23c1c0687aec1e488b3d35595cc81b25fc0aaa1c3f9dfee8ed",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 28,
+        "end": 42,
+        "quote": "LINE POINTS 5%"
+      },
+      {
+        "id": "6ec5be330688f28e2487b127",
+        "field": "offer_condition",
+        "document_hash": "0b15580c9fb59a23c1c0687aec1e488b3d35595cc81b25fc0aaa1c3f9dfee8ed",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 43,
+        "end": 61,
+        "quote": "限綁定卡片並使用LINE Pay支付"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "72dec86f773c5fbade2e6571"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "89d20c43108b7886ef6d2a8c"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6ec5be330688f28e2487b127"
+      }
     ]
   },
   "source_links": [
@@ -127,11 +220,33 @@
     "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "aa94a2f3b5186a14e6dd8c030988df36e8f2cb2c108cb29bc28f14d3a6e13662",
-    "fetched_at": "2026-11-30T16:19:56.377800+00:00"
+    "content_hash": "b2c64990df430f7394c4758a535c84f208270556d86f7923dc052c0978dbd1cb",
+    "fetched_at": "2026-11-30T16:35:11.042222+00:00"
   },
   "source_listing": {},
-  "source_extraction": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "b2c64990df430f7394c4758a535c84f208270556d86f7923dc052c0978dbd1cb",
+      "fetched_at": "2026-11-30T16:35:11.042222+00:00"
+    },
+    "text": "精選飯店/餐廳\n2026/7/1~2026/12/31\nLINE POINTS 5%\n限綁定卡片並使用LINE Pay支付",
+    "card_title": "精選飯店/餐廳",
+    "period": "2026/7/1~2026/12/31",
+    "headline": "LINE POINTS 5%",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/7/1~2026/12/31",
+      "reward_excerpts": [
+        "LINE POINTS 5%"
+      ]
+    }
+  },
   "source_aliases": [],
   "source_alternate_evidence": []
 }

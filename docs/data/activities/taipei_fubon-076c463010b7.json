@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-076c463010b7",
   "bank_id": "taipei_fubon",
   "title": "全國加油站",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "d265545a8f5463b06de99a64"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -68,6 +68,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "d265545a8f5463b06de99a64",
+        "field": "spend_period",
+        "document_hash": "a7bef8996a3e4632f2e7c8027954aac4e72af1a69c5d83c31743697898552d40",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000074",
+        "start": 70,
+        "end": 91,
+        "quote": "2026/07/01~2026/12/31"
+      },
       {
         "id": "c758d1ce171b03a212e7f695",
         "field": "eligibility",
@@ -94,10 +103,42 @@
         "start": 289,
         "end": 493,
         "quote": "2. 優惠計算方式以該筆消費之加油公升數乘以依當日牌告油價換算之優惠價計算，惟本活動僅限加入單輛車輛油箱，加油降價優惠限於全國加油站刷卡加油，降價油品僅限汽油，其餘消費類別均不適用，且不得與其他優惠活動合併使用，每公升「降價」計算方式為油券、週三加油金及APP加油幣折抵後反推算之整數位加油公升數（不滿1公升者則不予降價）乘以每公升回饋之「降價金額」，累計之「降價金額」四捨五入後取整數位，小數點後不予累計。"
+      },
+      {
+        "id": "93e45eaf48a55ff67bee26ee",
+        "field": "offer_condition",
+        "document_hash": "a7bef8996a3e4632f2e7c8027954aac4e72af1a69c5d83c31743697898552d40",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000074",
+        "start": 156,
+        "end": 210,
+        "quote": "※每週三單筆汽油加滿25公升(含)以上折15元活動不適用油券及零元發票交易，且優惠後金額需超過16元方可抵用"
+      },
+      {
+        "id": "f6f1ada92fca41ed7f6b9176",
+        "field": "offer_condition",
+        "document_hash": "a7bef8996a3e4632f2e7c8027954aac4e72af1a69c5d83c31743697898552d40",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000074",
+        "start": 494,
+        "end": 644,
+        "quote": "3. 加油降價需加滿1公升(含)以上且限加入單輛汽機車油箱，並限以富邦信用卡支付加油消費之全額，小數點以下四捨五入；惟人工加油請於結帳前主動告知收銀人員為「富邦信用卡/簽帳金融卡」卡友方可享有優惠，自助加油降價優惠限全國加油站指定油站使用，依自助加油規範單筆最高交易限額為NT$2,250或100公升"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "93e45eaf48a55ff67bee26ee"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f6f1ada92fca41ed7f6b9176"
+      }
     ]
   },
   "source_links": [],

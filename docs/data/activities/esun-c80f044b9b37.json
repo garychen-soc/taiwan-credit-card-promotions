@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-c80f044b9b37",
   "bank_id": "esun",
   "title": "週週掃2筆，50元週週送",
@@ -61,10 +61,42 @@
         "start": 1263,
         "end": 1297,
         "quote": "活動期間：2026/11/2 (一) ~ 2026/12/6 (日)"
+      },
+      {
+        "id": "8f59f841176ee9ca46a41309",
+        "field": "offer_condition",
+        "document_hash": "21bb1ed278c162ba8826650087ce61d3235ca0f43151b0825bdef60151b21d79",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8021",
+        "start": 1365,
+        "end": 1412,
+        "quote": "活動共5週，每週限量回饋10,000張，總計50,000張；每人活動期間累計回饋上限為100元"
+      },
+      {
+        "id": "e6ce8e9cab44028f716ae8e4",
+        "field": "offer_condition",
+        "document_hash": "21bb1ed278c162ba8826650087ce61d3235ca0f43151b0825bdef60151b21d79",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8021",
+        "start": 2238,
+        "end": 2293,
+        "quote": "活動期間如多週符合回饋資格，獲得之「玉山Wallet購物金」面額將自動累加，每人活動期間累計回饋上限為100元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "8f59f841176ee9ca46a41309"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e6ce8e9cab44028f716ae8e4"
+      }
     ]
   },
   "source_links": [

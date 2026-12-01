@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-995321147ab9",
   "bank_id": "esun",
   "title": "Trip.com",
@@ -48,7 +48,15 @@
       "evidence_id": "5935b97ee760574609241c46"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 4.5,
+        "conditions": "刷玉山Unicard再享最高4.5% e point回饋 (1點＝1元)，最高11.5%優惠",
+        "unit": "percent",
+        "evidence_id": "017db1ecf0387bb8d641db02"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -141,10 +149,72 @@
         "start": 1820,
         "end": 1930,
         "quote": "Trip.com使用條款限制，凡透過玉山銀行專屬頁面訂房，於訂單成立結帳時，必須以新台幣刷卡付款方能適用折扣優惠，且不適用於行動支付付款之訂單。由於特約商店所在地為國外，交易須收取國外交易手續費，取消交易仍會收取手續費。"
+      },
+      {
+        "id": "81308a1bf6f56edcb0e04e63",
+        "field": "offer_condition",
+        "document_hash": "6e7c9974ba0360029a74fd45dd3391fe494153886a71d3e513bf3e9396fb609e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
+        "start": 9,
+        "end": 35,
+        "quote": "訂房、機票、租車刷玉山指定信用卡最高享12.5%優惠"
+      },
+      {
+        "id": "b4e6e414e3d6fdee02a02b3c",
+        "field": "offer_condition",
+        "document_hash": "6e7c9974ba0360029a74fd45dd3391fe494153886a71d3e513bf3e9396fb609e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
+        "start": 66,
+        "end": 91,
+        "quote": "訂房、機票刷玉山指定信用卡滿額最高享11.5%優惠"
+      },
+      {
+        "id": "017db1ecf0387bb8d641db02",
+        "field": "offer_condition",
+        "document_hash": "6e7c9974ba0360029a74fd45dd3391fe494153886a71d3e513bf3e9396fb609e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
+        "start": 630,
+        "end": 676,
+        "quote": "刷玉山Unicard再享最高4.5% e point回饋 (1點＝1元)，最高11.5%優惠"
+      },
+      {
+        "id": "d9fd05dff57d468464b15590",
+        "field": "offer_condition",
+        "document_hash": "6e7c9974ba0360029a74fd45dd3391fe494153886a71d3e513bf3e9396fb609e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
+        "start": 798,
+        "end": 823,
+        "quote": "※ 使用專屬折扣碼需刷玉山信用卡並以新台幣完成付款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "81308a1bf6f56edcb0e04e63"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b4e6e414e3d6fdee02a02b3c"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "017db1ecf0387bb8d641db02"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d9fd05dff57d468464b15590"
+      }
     ]
   },
   "source_links": [

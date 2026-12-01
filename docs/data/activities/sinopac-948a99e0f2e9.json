@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-948a99e0f2e9",
   "bank_id": "sinopac",
   "title": "王品瘋美食「瘋Pay」綁定永豐信用卡，最高享6%回饋!",
@@ -52,7 +52,15 @@
       "evidence_id": "0ffaa33481c4b161b8495e1a"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "王品瘋美食「瘋Pay」綁定永豐信用卡，最高享6%回饋!",
+        "unit": "percent",
+        "evidence_id": "bbd1ca7541086ab5d6ecd368"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -69,10 +77,43 @@
         "start": 28,
         "end": 53,
         "quote": "活動期間：2026/10/1-2026/12/31"
+      },
+      {
+        "id": "bbd1ca7541086ab5d6ecd368",
+        "field": "offer_condition",
+        "document_hash": "97e206104a192ab0e763cda14d19503437977b372100b509fdd57fac765c9d09",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 0,
+        "end": 27,
+        "quote": "王品瘋美食「瘋Pay」綁定永豐信用卡，最高享6%回饋!"
+      },
+      {
+        "id": "778b9babba6ffa831131e1c7",
+        "field": "offer_condition",
+        "document_hash": "97e206104a192ab0e763cda14d19503437977b372100b509fdd57fac765c9d09",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+        "start": 60,
+        "end": 115,
+        "quote": "活動期間於王品集團旗下實體餐廳消費，使用王品瘋美食「瘋Pay」電子錢包綁定永豐信用卡支付，最高享6%瘋點數回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "reward"
+        ],
+        "evidence_id": "bbd1ca7541086ab5d6ecd368"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "778b9babba6ffa831131e1c7"
+      }
     ]
   },
   "source_links": [

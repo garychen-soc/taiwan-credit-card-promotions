@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-b4063f89377b",
   "bank_id": "taishin",
   "title": "鴻金寶影城刷台新，優惠價270元",
@@ -46,7 +46,15 @@
       "evidence_id": "6ca7c9b8adf3038347cce887"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "Richart卡，切換「假日刷」，國內節假日消費再享最高2%回饋!(詳官網)",
+        "unit": "percent",
+        "evidence_id": "566f27cae853c90a0c2c5dbd"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -63,10 +71,27 @@
         "start": 178,
         "end": 204,
         "quote": "活動期間\n2026-01-01~2026-12-31"
+      },
+      {
+        "id": "566f27cae853c90a0c2c5dbd",
+        "field": "offer_condition",
+        "document_hash": "299bd252f1a2e0316a31aa882c95b3017916190bd3627064b8a90ad9607281b7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227190805600",
+        "start": 235,
+        "end": 273,
+        "quote": "Richart卡，切換「假日刷」，國內節假日消費再享最高2%回饋!(詳官網)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "566f27cae853c90a0c2c5dbd"
+      }
     ]
   },
   "source_links": [

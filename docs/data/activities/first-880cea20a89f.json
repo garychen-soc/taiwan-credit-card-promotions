@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-880cea20a89f",
   "bank_id": "first",
   "title": "TWQR趣台中新社區.大安區限定(活動已額滿)",
@@ -37,7 +37,22 @@
       "evidence_id": "3cdaa5370af1fa9c9d17e935"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "單筆消費不限金額享10%回饋",
+        "unit": "percent",
+        "evidence_id": "e7eb92a9eae78d2585c5c326"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "用戶於活動期間至活動地點消費，進行掃碼支付，參與機構支付採單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理",
+        "unit": "percent",
+        "evidence_id": "40de2338860de92ee3261198"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-01",
@@ -69,10 +84,58 @@
         "start": 658,
         "end": 737,
         "quote": "主、協辦單位就用戶之資格，交易成功與否等，保有審查之權利，經查核若有不符本活動之規定者，主、協辦單位得取消其參加資格，追回回饋金，若有損害，並得請求損害賠償。"
+      },
+      {
+        "id": "e7eb92a9eae78d2585c5c326",
+        "field": "offer_condition",
+        "document_hash": "c43ce7e4eb70579f16b1ac0ba133717ff5ec86e7f36429a396a5266efda0e2a5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713615395",
+        "start": 57,
+        "end": 71,
+        "quote": "單筆消費不限金額享10%回饋"
+      },
+      {
+        "id": "40de2338860de92ee3261198",
+        "field": "offer_condition",
+        "document_hash": "c43ce7e4eb70579f16b1ac0ba133717ff5ec86e7f36429a396a5266efda0e2a5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713615395",
+        "start": 72,
+        "end": 153,
+        "quote": "用戶於活動期間至活動地點消費，進行掃碼支付，參與機構支付採單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理"
+      },
+      {
+        "id": "cd72d28914e33c22810f8f07",
+        "field": "offer_condition",
+        "document_hash": "c43ce7e4eb70579f16b1ac0ba133717ff5ec86e7f36429a396a5266efda0e2a5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713615395",
+        "start": 197,
+        "end": 224,
+        "quote": "※回饋總金額上限5萬元，額滿為止，並公告於第一銀行官網"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "e7eb92a9eae78d2585c5c326"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "40de2338860de92ee3261198"
+      },
+      {
+        "fields": [
+          "channel",
+          "cap"
+        ],
+        "evidence_id": "cd72d28914e33c22810f8f07"
+      }
     ]
   },
   "source_links": [],

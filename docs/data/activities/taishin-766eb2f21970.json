@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-766eb2f21970",
   "bank_id": "taishin",
   "title": "活動二【網路商店滿額現折110元】",
@@ -75,10 +75,29 @@
         "start": 46,
         "end": 100,
         "quote": "➡️活動內容：於屈臣氏網路商店/APP刷台新信用卡，消費折扣後單筆滿1,200元，輸入折價代碼，現折110元"
+      },
+      {
+        "id": "ad18936245e9e4546eea5708",
+        "field": "offer_condition",
+        "document_hash": "ea8dee4058091f10e30a0cdec332a97b6a5477913c787d1bd129dec43a79d1d5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251201151211372",
+        "start": 46,
+        "end": 100,
+        "quote": "➡️活動內容：於屈臣氏網路商店/APP刷台新信用卡，消費折扣後單筆滿1,200元，輸入折價代碼，現折110元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "threshold"
+        ],
+        "evidence_id": "ad18936245e9e4546eea5708"
+      }
     ]
   },
   "source_links": [

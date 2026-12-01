@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "first-ed1871163f33",
   "bank_id": "first",
   "title": "一銀卡愛買！",
@@ -57,10 +57,74 @@
         "start": 7,
         "end": 32,
         "quote": "活動期間：2026.11.25~2027.2.11"
+      },
+      {
+        "id": "65f6a6b44de444107f2ed472",
+        "field": "offer_condition",
+        "document_hash": "80a8b91eeb8380d35863ec17e674f3f04cd3545cb2bcf3d8761274d67a7d3501",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691808165",
+        "start": 86,
+        "end": 95,
+        "quote": "單筆滿5,000元"
+      },
+      {
+        "id": "cefaf2ebc79ee6ca50c1d0dc",
+        "field": "offer_condition",
+        "document_hash": "80a8b91eeb8380d35863ec17e674f3f04cd3545cb2bcf3d8761274d67a7d3501",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691808165",
+        "start": 113,
+        "end": 125,
+        "quote": "單筆分期滿22,000元"
+      },
+      {
+        "id": "3e4d6875e48911f4240de981",
+        "field": "offer_condition",
+        "document_hash": "80a8b91eeb8380d35863ec17e674f3f04cd3545cb2bcf3d8761274d67a7d3501",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691808165",
+        "start": 142,
+        "end": 151,
+        "quote": "單筆滿2,000元"
+      },
+      {
+        "id": "0e508adcc6f0d6a437046767",
+        "field": "offer_condition",
+        "document_hash": "80a8b91eeb8380d35863ec17e674f3f04cd3545cb2bcf3d8761274d67a7d3501",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691808165",
+        "start": 447,
+        "end": 522,
+        "quote": "若為HAPPY GO會員，滿2,000元除100元現金抵用券外再打9折(9折部分回饋金額以現金抵用券贈送，每卡每波段限回饋一次，單筆最高回饋300元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "65f6a6b44de444107f2ed472"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "cefaf2ebc79ee6ca50c1d0dc"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3e4d6875e48911f4240de981"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "discount"
+        ],
+        "evidence_id": "0e508adcc6f0d6a437046767"
+      }
     ]
   },
   "source_links": [],

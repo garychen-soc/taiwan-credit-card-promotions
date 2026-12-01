@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-16d6fddbb292",
   "bank_id": "taipei_fubon",
   "title": "松本清藥妝最高享17%",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "verification": "supported",
+      "evidence_id": "8dc89fc2b5c2cf1d0fb2ee58"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-01",
+      "end": "2027-03-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -60,6 +60,15 @@
     ],
     "evidence": [
       {
+        "id": "8dc89fc2b5c2cf1d0fb2ee58",
+        "field": "spend_period",
+        "document_hash": "3a6bc2c54eeb589327bbebfbfae9236c726045194d8c0025715e76bed1cb9267",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000208",
+        "start": 96,
+        "end": 117,
+        "quote": "2026/04/01~2027/03/31"
+      },
+      {
         "id": "b4b18e6be4946770db9aa9cf",
         "field": "eligibility",
         "document_hash": "3a6bc2c54eeb589327bbebfbfae9236c726045194d8c0025715e76bed1cb9267",
@@ -67,10 +76,42 @@
         "start": 572,
         "end": 611,
         "quote": "優惠辦法或不適用商品請依各品牌規定辦理，活動商家保有調整及解釋活動內容之權利。"
+      },
+      {
+        "id": "0cba79dc36bd89425908483e",
+        "field": "offer_condition",
+        "document_hash": "3a6bc2c54eeb589327bbebfbfae9236c726045194d8c0025715e76bed1cb9267",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000208",
+        "start": 118,
+        "end": 196,
+        "quote": "【活動內容】活動期間到松本清藥妝全日本分店，刷富邦信用卡結帳同時出示優惠券(手機畫面或列印出)，享最高7%指定商品優惠，及10%現場退稅(需出示非日本護照)"
+      },
+      {
+        "id": "6bc662e43bc1bc0f7e52edfd",
+        "field": "offer_condition",
+        "document_hash": "3a6bc2c54eeb589327bbebfbfae9236c726045194d8c0025715e76bed1cb9267",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000208",
+        "start": 370,
+        "end": 410,
+        "quote": "優惠僅限各品牌指定門市使用，本優惠不可與店內其他優惠併用，詳細以現場店員公告為主"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0cba79dc36bd89425908483e"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6bc662e43bc1bc0f7e52edfd"
+      }
     ]
   },
   "source_links": [],

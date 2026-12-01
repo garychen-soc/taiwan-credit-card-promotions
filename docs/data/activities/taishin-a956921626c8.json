@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taishin-a956921626c8",
   "bank_id": "taishin",
   "title": "消費享指定飲品優惠",
@@ -89,10 +89,57 @@
         "start": 87,
         "end": 115,
         "quote": "單筆消費滿500元，贈「美式咖啡」乙杯！(價值100元)"
+      },
+      {
+        "id": "f6f2536cfaee2ff90a6fb488",
+        "field": "offer_condition",
+        "document_hash": "9f5d3fcbc8abffc1577202805da5a3f94d1e3302240bc9fb016faaa4c761e9f3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185154148",
+        "start": 35,
+        "end": 51,
+        "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "540edde14724e11804655fb3",
+        "field": "offer_condition",
+        "document_hash": "9f5d3fcbc8abffc1577202805da5a3f94d1e3302240bc9fb016faaa4c761e9f3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185154148",
+        "start": 52,
+        "end": 86,
+        "quote": "於【光一肆號/光一一個時間】餐廳用餐，刷台新信用卡/簽帳金融卡消費，"
+      },
+      {
+        "id": "3657ab8b61291b7340b6a957",
+        "field": "offer_condition",
+        "document_hash": "9f5d3fcbc8abffc1577202805da5a3f94d1e3302240bc9fb016faaa4c761e9f3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185154148",
+        "start": 87,
+        "end": 115,
+        "quote": "單筆消費滿500元，贈「美式咖啡」乙杯！(價值100元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f6f2536cfaee2ff90a6fb488"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "540edde14724e11804655fb3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "3657ab8b61291b7340b6a957"
+      }
     ]
   },
   "source_links": [

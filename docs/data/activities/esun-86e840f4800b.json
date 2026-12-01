@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-86e840f4800b",
   "bank_id": "esun",
   "title": "指定商品享現折優惠",
@@ -95,10 +95,27 @@
         "start": 270,
         "end": 331,
         "quote": "使用第三方支付、電子支付錢包 (例如：LINE Pay、街口支付、悠遊付、橘子支付、全盈支付、全支付等) 恕不適用本活動。"
+      },
+      {
+        "id": "74025079a318be721ff7a27b",
+        "field": "offer_condition",
+        "document_hash": "73c54f1a2ac7f4a1152e87d287a02a65b68c1df2f4ceb92400d84ad21f54e9e8",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0013",
+        "start": 76,
+        "end": 99,
+        "quote": "單筆分期滿22,000元以上，立享商品現折優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "74025079a318be721ff7a27b"
+      }
     ]
   },
   "source_links": [

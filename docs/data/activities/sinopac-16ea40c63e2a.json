@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-16ea40c63e2a",
   "bank_id": "sinopac",
   "title": "全聯福利中心",
@@ -53,7 +53,15 @@
       "evidence_id": "aabb9e638b9290d859053634"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 780,
+        "conditions": "以PX Pay、PX Pay Plus支付方式，活動期間每週六和週日全聯APP會員單筆消費滿1,300元贈780點福利點",
+        "unit": "points",
+        "evidence_id": "271232702e0174eb7ee1011e"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-10-30",
@@ -108,10 +116,104 @@
         "start": 95,
         "end": 155,
         "quote": "以PX Pay、PX Pay Plus支付方式，活動期間每週六和週日全聯APP會員單筆消費滿1,300元贈780點福利點"
+      },
+      {
+        "id": "174b8d4f4cb9ba5cce5b2808",
+        "field": "offer_condition",
+        "document_hash": "d176831110c380c4c5ba9a4efe61a880a19da700de8fa0eecae0984b44ba8210",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 13,
+        "end": 29,
+        "quote": "一、活動對象：永豐銀行信用卡卡友"
+      },
+      {
+        "id": "61fa2d4f49c1bd6a32b60acf",
+        "field": "offer_condition",
+        "document_hash": "d176831110c380c4c5ba9a4efe61a880a19da700de8fa0eecae0984b44ba8210",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 65,
+        "end": 94,
+        "quote": "三、活動辦法：於全聯福利中心刷永豐信用卡消費滿額享下列優惠"
+      },
+      {
+        "id": "271232702e0174eb7ee1011e",
+        "field": "offer_condition",
+        "document_hash": "d176831110c380c4c5ba9a4efe61a880a19da700de8fa0eecae0984b44ba8210",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 95,
+        "end": 155,
+        "quote": "以PX Pay、PX Pay Plus支付方式，活動期間每週六和週日全聯APP會員單筆消費滿1,300元贈780點福利點"
+      },
+      {
+        "id": "b8b766a2a13a83bcfb343e57",
+        "field": "offer_condition",
+        "document_hash": "d176831110c380c4c5ba9a4efe61a880a19da700de8fa0eecae0984b44ba8210",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 208,
+        "end": 262,
+        "quote": "全聯福利中心(以下簡稱全聯)店內刷卡消費非屬一般消費，恕無法享有信用卡紅利點數、現金回饋及各產品各項消費回饋"
+      },
+      {
+        "id": "806fc0afae228d4097e2f8c0",
+        "field": "offer_condition",
+        "document_hash": "d176831110c380c4c5ba9a4efe61a880a19da700de8fa0eecae0984b44ba8210",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 532,
+        "end": 628,
+        "quote": "上述活動限於活動期間內於全台全聯門市使用永豐銀行信用卡(限VISA/MasterCard/JCB)綁定PX Pay/PX Pay Plus之消費，方可獲得回饋資格，遇單日多重活動採擇優回饋乙次"
+      },
+      {
+        "id": "39a82493d958b08c433c5cd6",
+        "field": "offer_condition",
+        "document_hash": "d176831110c380c4c5ba9a4efe61a880a19da700de8fa0eecae0984b44ba8210",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+        "start": 862,
+        "end": 901,
+        "quote": "本活動回饋限有效卡，如有停卡、延滯繳款或其他違反信用卡契約之情事者，亦喪失資格"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "174b8d4f4cb9ba5cce5b2808"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "61fa2d4f49c1bd6a32b60acf"
+      },
+      {
+        "fields": [
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "271232702e0174eb7ee1011e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "b8b766a2a13a83bcfb343e57"
+      },
+      {
+        "fields": [
+          "card",
+          "channel"
+        ],
+        "evidence_id": "806fc0afae228d4097e2f8c0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "39a82493d958b08c433c5cd6"
+      }
     ]
   },
   "source_links": [

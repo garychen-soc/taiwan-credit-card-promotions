@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-f6bf472c46af",
   "bank_id": "esun",
   "title": "日本福岡機場免稅店",
@@ -95,12 +95,60 @@
         "start": 2085,
         "end": 2121,
         "quote": "適用及不適用商品隨品牌調整可能有所變動，依照日本福岡機場免稅店公告為準。"
+      },
+      {
+        "id": "254ad952a470c471eb2bb0b3",
+        "field": "offer_condition",
+        "document_hash": "7d3377622fbadd18cf27f3b708ab7e00e5679601e55b303667df1cff44c17c98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3125",
+        "start": 1262,
+        "end": 1325,
+        "quote": "於日本福岡機場免稅店購物享消費稅、關稅、菸酒稅全部免除優惠，使用玉山信用卡並於結帳前出示專屬優惠券，不限金額再享現折5%優惠！"
+      },
+      {
+        "id": "5c3c46edb87c195526f085bc",
+        "field": "offer_condition",
+        "document_hash": "7d3377622fbadd18cf27f3b708ab7e00e5679601e55b303667df1cff44c17c98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3125",
+        "start": 1560,
+        "end": 1656,
+        "quote": "本活動僅限日本福岡機場免稅店一般實體交易，需於結帳前出示專屬優惠券畫面供服務人員確認，僅限購物當天且結帳前辦理，若未能出示或於結帳後出示優惠券畫面， 則工作人員不予受理，將無法享有現折5%優惠"
+      },
+      {
+        "id": "d7a4680d7dc9c00666f9acf2",
+        "field": "offer_condition",
+        "document_hash": "7d3377622fbadd18cf27f3b708ab7e00e5679601e55b303667df1cff44c17c98",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3125",
+        "start": 1658,
+        "end": 1716,
+        "quote": "現折5%優惠可適用於伴手禮小町 (食品)、化妝品、香菸、酒等多種商品 (部分商品除外)，部分商店及商品不適用現折優惠"
       }
     ],
     "issues": [
       "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "254ad952a470c471eb2bb0b3"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5c3c46edb87c195526f085bc"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d7a4680d7dc9c00666f9acf2"
+      }
     ]
   },
   "source_links": [

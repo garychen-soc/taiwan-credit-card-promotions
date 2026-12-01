@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "taipei_fubon-21453b0364f4",
   "bank_id": "taipei_fubon",
   "title": "小蒙牛麻辣養生鍋 享百元券",
@@ -37,23 +37,65 @@
       "detail_fetched_at": "2026-12-01T00:19:14+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2025-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "f019edf6650421c0e8ac39b4"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2025-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "f019edf6650421c0e8ac39b4",
+        "field": "spend_period",
+        "document_hash": "35f632317bdef6c082af03cbdae1778c669936d58ba9f9091e217f349c8c9bf0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000011",
+        "start": 97,
+        "end": 118,
+        "quote": "2025/01/01~2026/12/31"
+      },
+      {
+        "id": "372d656a092ab4cc66ec1522",
+        "field": "offer_condition",
+        "document_hash": "35f632317bdef6c082af03cbdae1778c669936d58ba9f9091e217f349c8c9bf0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000011",
+        "start": 119,
+        "end": 163,
+        "quote": "店內消費刷富邦信用卡/簽帳金融卡享2人同行並加入小蒙牛餐飲會員，贈100元電子優惠券乙張"
+      },
+      {
+        "id": "f86a56825897bcd73dd9601e",
+        "field": "offer_condition",
+        "document_hash": "35f632317bdef6c082af03cbdae1778c669936d58ba9f9091e217f349c8c9bf0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000011",
+        "start": 257,
+        "end": 327,
+        "quote": "需使用富邦信用卡/簽帳金融卡全額支付結帳方，且加入小蒙牛餐飲會員領取優惠券，本活動不得與其他優惠合併使用，優惠券使用注意事項詳小蒙牛公告為準"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "372d656a092ab4cc66ec1522"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f86a56825897bcd73dd9601e"
+      }
     ]
   },
   "source_links": [],

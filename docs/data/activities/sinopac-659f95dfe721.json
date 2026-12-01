@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-659f95dfe721",
   "bank_id": "sinopac",
   "title": "Klook eSIM商品享85折",
@@ -113,10 +113,73 @@
         "start": 561,
         "end": 646,
         "quote": "優惠碼須透過指定連結進入方可適用，且數量有限換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。"
+      },
+      {
+        "id": "a2b04a6fae8443235f0ecfcb",
+        "field": "offer_condition",
+        "document_hash": "d7a9b20e55209b600afb1835d4ebcd563976d16745aa8f3697722ab05de25e94",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 0,
+        "end": 16,
+        "quote": "Klook eSIM商品享85折"
+      },
+      {
+        "id": "959a7a65e885742d567b0371",
+        "field": "offer_condition",
+        "document_hash": "d7a9b20e55209b600afb1835d4ebcd563976d16745aa8f3697722ab05de25e94",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 44,
+        "end": 62,
+        "quote": "二、活動對象: 永豐銀行信用卡持卡人"
+      },
+      {
+        "id": "e6af94904bc4e83c6f797499",
+        "field": "offer_condition",
+        "document_hash": "d7a9b20e55209b600afb1835d4ebcd563976d16745aa8f3697722ab05de25e94",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 63,
+        "end": 127,
+        "quote": "三、活動內容：於Klook刷永豐信用卡訂購Klook eSIM，付款並輸入指定優惠碼SINOPAC2685，可享「85折」優惠！"
+      },
+      {
+        "id": "dbe59218304ce35f92c4854c",
+        "field": "offer_condition",
+        "document_hash": "d7a9b20e55209b600afb1835d4ebcd563976d16745aa8f3697722ab05de25e94",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 349,
+        "end": 408,
+        "quote": "優惠碼限Klook台灣地區用戶使用，於Klook網站、APP預訂時綁定永豐信用卡結帳，並輸入指定活動優惠碼成功完成付款"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "a2b04a6fae8443235f0ecfcb"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "959a7a65e885742d567b0371"
+      },
+      {
+        "fields": [
+          "card",
+          "discount"
+        ],
+        "evidence_id": "e6af94904bc4e83c6f797499"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "dbe59218304ce35f92c4854c"
+      }
     ]
   },
   "source_links": [

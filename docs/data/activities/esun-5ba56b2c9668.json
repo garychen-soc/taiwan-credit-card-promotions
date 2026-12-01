@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "esun-5ba56b2c9668",
   "bank_id": "esun",
   "title": "ezfly易飛旅遊",
@@ -91,10 +91,42 @@
         "start": 1713,
         "end": 1748,
         "quote": "優惠代碼僅適用於指定行程，部分特價商品不適用，詳情以易飛旅遊公告為準。"
+      },
+      {
+        "id": "8a86c44f1a93e73a1c16049b",
+        "field": "offer_condition",
+        "document_hash": "3d05cc4e31a15931e52ff3134767cf70ddb9963ea216570bcaef61d8c7d2e788",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3070",
+        "start": 1248,
+        "end": 1258,
+        "quote": "適用卡別：玉山全卡友"
+      },
+      {
+        "id": "5135557b79dc010528771acd",
+        "field": "offer_condition",
+        "document_hash": "3d05cc4e31a15931e52ff3134767cf70ddb9963ea216570bcaef61d8c7d2e788",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3070",
+        "start": 1967,
+        "end": 2079,
+        "quote": "銀行限定折扣碼，請線上下單且結帳時訂單總金額全額刷該銀行或限定卡片方可使用折扣碼，若以易飛旅遊門市刷卡消費、傳真刷卡單或Apple Pay、Google Pay、LINE Pay等相關綁定行動載具 (APP) 支付恕無法參加"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8a86c44f1a93e73a1c16049b"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5135557b79dc010528771acd"
+      }
     ]
   },
   "source_links": [

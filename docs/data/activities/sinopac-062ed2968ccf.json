@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T00:27:34+08:00",
+  "generated_at": "2026-12-01T12:13:11+08:00",
   "activity_id": "sinopac-062ed2968ccf",
   "bank_id": "sinopac",
   "title": "2026年簽署我同意 享抽刷卡金",
@@ -54,7 +54,15 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 5000,
+        "conditions": "獎項：刷卡金5,000元",
+        "unit": "TWD",
+        "evidence_id": "73465dc52d4106819857b146"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -91,12 +99,59 @@
         "start": 1174,
         "end": 1303,
         "quote": "本活動注意事項載明於活動網頁中，持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，本行得取消其參加資格，並對於任何破壞本活動之行為保留相關權利(包含但不限於使用惡意程式登錄本行活動，將可能涉及《刑法》妨害電腦使用罪責)。"
+      },
+      {
+        "id": "c5e4062c01c92efb3e1c09b2",
+        "field": "offer_condition",
+        "document_hash": "305cc336fde30fa568a4ccf6dc8b98f9163b2fb72e39440d095757a76646d5eb",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
+        "start": 102,
+        "end": 106,
+        "quote": "活動對象"
+      },
+      {
+        "id": "73465dc52d4106819857b146",
+        "field": "offer_condition",
+        "document_hash": "305cc336fde30fa568a4ccf6dc8b98f9163b2fb72e39440d095757a76646d5eb",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
+        "start": 194,
+        "end": 206,
+        "quote": "獎項：刷卡金5,000元"
+      },
+      {
+        "id": "4dd5b8fe8bda12bedbd3a76d",
+        "field": "offer_condition",
+        "document_hash": "305cc336fde30fa568a4ccf6dc8b98f9163b2fb72e39440d095757a76646d5eb",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
+        "start": 1061,
+        "end": 1096,
+        "quote": "本活動贈送之「刷卡金」僅限折抵信用卡消費款，恕不得要求轉讓、提領或兌現"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown",
       "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c5e4062c01c92efb3e1c09b2"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "73465dc52d4106819857b146"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4dd5b8fe8bda12bedbd3a76d"
+      }
     ]
   },
   "source_links": [
