@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-813de046360e",
   "bank_id": "taipei_fubon",
   "title": "Costco聯名卡分期優惠",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "5751baa733c09b3eaa87de6bdcbaaef23f077a86ee83081227ca45c0386af25c",
-        "fetched_at": "2026-11-30T16:24:07.351995+00:00"
+        "fetched_at": "2026-12-01T09:13:01.099813+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -103,6 +103,15 @@
         "start": 671,
         "end": 751,
         "quote": "本活動之單筆分期限於該筆刷卡消費成功後至當期信用卡帳單結帳日前3個營業日(含)前完成申辦，且申辦時分期金額不得超過持卡人之信用卡固定信用額度(不含臨時調整額度)"
+      },
+      {
+        "id": "5368e83216a491b6ba1ecf32",
+        "field": "offer_condition",
+        "document_hash": "41a24b6abff9ef7258dd0b5ac7e2c414b221215c7c428b59f651db440e9f639e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000018",
+        "start": 81,
+        "end": 99,
+        "quote": "Costco店內消費分期享前3期免息"
       }
     ],
     "issues": [
@@ -112,7 +121,8 @@
       {
         "fields": [
           "card",
-          "threshold"
+          "threshold",
+          "installment"
         ],
         "evidence_id": "f2690fbe034ec438af04d8ab"
       },
@@ -133,6 +143,12 @@
           "card"
         ],
         "evidence_id": "bc5739abd3c0b2e5f423025d"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "5368e83216a491b6ba1ecf32"
       }
     ]
   },
@@ -154,7 +170,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "5751baa733c09b3eaa87de6bdcbaaef23f077a86ee83081227ca45c0386af25c",
-    "fetched_at": "2026-11-30T16:24:07.351995+00:00"
+    "fetched_at": "2026-12-01T09:13:01.099813+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-12966d67e8e5",
   "bank_id": "taipei_fubon",
   "title": "圓山大飯店",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "1f0dab2a04d821586d849709ab3d1351eb4f58ae925a389664759a86342bd6a8",
-        "fetched_at": "2026-11-30T16:24:17.446134+00:00"
+        "fetched_at": "2026-12-01T09:13:23.881180+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -139,6 +139,15 @@
         "start": 226,
         "end": 254,
         "quote": "優惠限刷指定卡別方可享有，請於結帳前告知使用富邦銀行優惠"
+      },
+      {
+        "id": "bbec203cf2fea1f6ced97ec5",
+        "field": "offer_condition",
+        "document_hash": "27e9c65c018e99b0103263a6e141aee3ea0898cb4d4f5b8e3e0ded728128c99a",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000134",
+        "start": 65,
+        "end": 71,
+        "quote": "最高9折優惠"
       }
     ],
     "issues": [
@@ -168,6 +177,12 @@
           "card"
         ],
         "evidence_id": "ec04de7c0b88a5e0cae90a0a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bbec203cf2fea1f6ced97ec5"
       }
     ]
   },
@@ -189,7 +204,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "1f0dab2a04d821586d849709ab3d1351eb4f58ae925a389664759a86342bd6a8",
-    "fetched_at": "2026-11-30T16:24:17.446134+00:00"
+    "fetched_at": "2026-12-01T09:13:23.881180+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

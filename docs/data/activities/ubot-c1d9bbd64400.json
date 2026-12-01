@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-c1d9bbd64400",
   "bank_id": "ubot",
   "title": "全國電子",
@@ -107,11 +107,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "35c81910a453fa728102b9eee855b7b3be43b170285cf1ae0a1ed3ea9d26a3bd",
-        "fetched_at": "2026-11-30T16:25:55.752441+00:00"
+        "fetched_at": "2026-12-01T09:16:05.929399+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -302,6 +302,15 @@
         "quote": "活動對象：聯邦銀行信用卡持卡人且完成登錄者"
       },
       {
+        "id": "af08e4e6c133f3e445ab26ac",
+        "field": "offer_condition",
+        "document_hash": "d5ad8272edb6a35df22e16fcf2e0e0da5bfd8d0e8a5290558ba466a3ce829e75",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607elife/index.htm",
+        "start": 59,
+        "end": 98,
+        "quote": "活動地點：全台全國電子實體門市及官網，排除百貨(秀泰百貨門市除外)及賣場店中店"
+      },
+      {
         "id": "e3e6be715e3b1a9f656bd500",
         "field": "offer_condition",
         "document_hash": "d5ad8272edb6a35df22e16fcf2e0e0da5bfd8d0e8a5290558ba466a3ce829e75",
@@ -404,6 +413,12 @@
       },
       {
         "fields": [
+          "channel"
+        ],
+        "evidence_id": "af08e4e6c133f3e445ab26ac"
+      },
+      {
+        "fields": [
           "threshold"
         ],
         "evidence_id": "e3e6be715e3b1a9f656bd500"
@@ -441,6 +456,7 @@
       },
       {
         "fields": [
+          "card",
           "cap",
           "reward"
         ],
@@ -485,7 +501,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "35c81910a453fa728102b9eee855b7b3be43b170285cf1ae0a1ed3ea9d26a3bd",
-    "fetched_at": "2026-11-30T16:25:55.752441+00:00"
+    "fetched_at": "2026-12-01T09:16:05.929399+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

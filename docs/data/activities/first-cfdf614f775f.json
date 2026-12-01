@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-cfdf614f775f",
   "bank_id": "first",
   "title": "電信通路分期滿額贈",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -147,6 +147,15 @@
         "quote": "單筆分期滿80,000元"
       },
       {
+        "id": "8d26dcb526f12716f05dd800",
+        "field": "offer_condition",
+        "document_hash": "fcfb6202d5ba93cbd5e0efa3adb977b5949a1a1b0323835ebe9b72e3a1ba628a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565694903259",
+        "start": 385,
+        "end": 419,
+        "quote": "活動以「交易日」為主，交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "cbdc7edd86097f7710968d44",
         "field": "offer_condition",
         "document_hash": "fcfb6202d5ba93cbd5e0efa3adb977b5949a1a1b0323835ebe9b72e3a1ba628a",
@@ -172,6 +181,15 @@
         "start": 873,
         "end": 923,
         "quote": "本活動以第一銀行信用卡會員於上述直營通路之新增消費為準，不含其設立於百貨公司、大賣場之專櫃通路等交易"
+      },
+      {
+        "id": "a6c54b6ddd0db296f19cbe30",
+        "field": "offer_condition",
+        "document_hash": "fcfb6202d5ba93cbd5e0efa3adb977b5949a1a1b0323835ebe9b72e3a1ba628a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565694903259",
+        "start": 37,
+        "end": 55,
+        "quote": "分期零利率 最高再享3,000元回饋"
       }
     ],
     "issues": [
@@ -217,6 +235,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "8d26dcb526f12716f05dd800"
+      },
+      {
+        "fields": [
           "cap"
         ],
         "evidence_id": "cbdc7edd86097f7710968d44"
@@ -232,6 +256,12 @@
           "channel"
         ],
         "evidence_id": "74839cc0ec273a3b251377e5"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "a6c54b6ddd0db296f19cbe30"
       }
     ]
   },

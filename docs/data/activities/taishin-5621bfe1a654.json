@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-5621bfe1a654",
   "bank_id": "taishin",
   "title": "海外/航空、旅行社消費分期享3.88%起優惠利率",
@@ -31,12 +31,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "284c24e0fe350b6d79245a3487fccafd4d8828a9af0e51e0747a609dac798391",
-        "fetched_at": "2026-11-30T16:24:43.443173+00:00"
+        "content_hash": "8b9e17916beccb946bd353b0f91907c8182b11a83dcedf3a56177d845cdb110b",
+        "fetched_at": "2026-12-01T09:14:04.780459+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -82,6 +82,15 @@
         "quote": "※ 分期限於信用卡永久額度內辦理"
       },
       {
+        "id": "4e0177d1d45f396b8bc38ca7",
+        "field": "offer_condition",
+        "document_hash": "98ca83b77d01a5bd856daefd0eee60dc0873372da910d878ac67ca4c9eee56ce",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
+        "start": 801,
+        "end": 838,
+        "quote": "持卡人須依其持有之正、附卡分別辦理單筆分期申請，申請最低限額1,000元起"
+      },
+      {
         "id": "66032aa4cfcecbc20fec9c96",
         "field": "offer_condition",
         "document_hash": "98ca83b77d01a5bd856daefd0eee60dc0873372da910d878ac67ca4c9eee56ce",
@@ -117,6 +126,12 @@
           "card"
         ],
         "evidence_id": "4fa4e08f6ededd9eb21e30dd"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4e0177d1d45f396b8bc38ca7"
       },
       {
         "fields": [
@@ -163,8 +178,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "284c24e0fe350b6d79245a3487fccafd4d8828a9af0e51e0747a609dac798391",
-    "fetched_at": "2026-11-30T16:24:43.443173+00:00"
+    "content_hash": "8b9e17916beccb946bd353b0f91907c8182b11a83dcedf3a56177d845cdb110b",
+    "fetched_at": "2026-12-01T09:14:04.780459+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

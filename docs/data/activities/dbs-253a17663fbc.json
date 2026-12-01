@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "dbs-253a17663fbc",
   "bank_id": "dbs",
   "title": "ViVa TV信用卡優惠",
@@ -71,11 +71,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "93dca4b693be725cca84ab825671c4374b874104afadb640e9a2d0c593976ddb",
-        "fetched_at": "2026-11-30T16:19:20.975835+00:00"
+        "fetched_at": "2026-12-01T09:08:32.128553+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -280,6 +280,33 @@
         "start": 1665,
         "end": 1709,
         "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行得取消其回饋資格"
+      },
+      {
+        "id": "f2d2d53901de3f938e2f2651",
+        "field": "offer_condition",
+        "document_hash": "ffaffd53873531d526f6d40e440c4eb5ac556e046594590d050cea0543172ca9",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_07.html",
+        "start": 462,
+        "end": 473,
+        "quote": "享美好禮券NT$300"
+      },
+      {
+        "id": "385c15f90979a793b45bddba",
+        "field": "offer_condition",
+        "document_hash": "ffaffd53873531d526f6d40e440c4eb5ac556e046594590d050cea0543172ca9",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_07.html",
+        "start": 504,
+        "end": 517,
+        "quote": "享美好禮券NT$1,000"
+      },
+      {
+        "id": "a4b5188ac000f24e4aaa4ce2",
+        "field": "offer_condition",
+        "document_hash": "ffaffd53873531d526f6d40e440c4eb5ac556e046594590d050cea0543172ca9",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_07.html",
+        "start": 547,
+        "end": 560,
+        "quote": "享美好禮券NT$2,500"
       }
     ],
     "issues": [
@@ -330,7 +357,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "voucher"
         ],
         "evidence_id": "5f51c311fbd019546aa6f1e4"
       },
@@ -345,6 +373,24 @@
           "card"
         ],
         "evidence_id": "c432b3d2ebc2d4cfe62fec42"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "f2d2d53901de3f938e2f2651"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "385c15f90979a793b45bddba"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "a4b5188ac000f24e4aaa4ce2"
       }
     ]
   },
@@ -361,7 +407,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "93dca4b693be725cca84ab825671c4374b874104afadb640e9a2d0c593976ddb",
-    "fetched_at": "2026-11-30T16:19:20.975835+00:00"
+    "fetched_at": "2026-12-01T09:08:32.128553+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

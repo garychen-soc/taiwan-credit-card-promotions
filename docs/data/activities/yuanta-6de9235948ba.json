@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "yuanta-6de9235948ba",
   "bank_id": "yuanta",
   "title": "馥蘭朵烏來/墾丁 酒店優惠85折起",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "c07cd969a4bd9acc27c440fbeacf4fc5efde923c681c4be8c6910df789d88460",
-        "fetched_at": "2026-11-30T16:20:06.318472+00:00"
+        "fetched_at": "2026-12-01T09:09:42.421327+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "c07cd969a4bd9acc27c440fbeacf4fc5efde923c681c4be8c6910df789d88460",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -101,6 +101,15 @@
         "quote": "6.農曆春節期間 2/16~2/20 不適用。"
       },
       {
+        "id": "4cda6767c6665578b90b5912",
+        "field": "offer_condition",
+        "document_hash": "1157de2d340830b389a8161212b3965c37c7c853b35b1a81c8cd6414f369f3e2",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6731077d980000017699",
+        "start": 60,
+        "end": 69,
+        "quote": "指定卡別：\n全卡友"
+      },
+      {
         "id": "ffa5c03ac19b64f5552576f5",
         "field": "offer_condition",
         "document_hash": "1157de2d340830b389a8161212b3965c37c7c853b35b1a81c8cd6414f369f3e2",
@@ -152,7 +161,14 @@
     "condition_clauses": [
       {
         "fields": [
-          "discount"
+          "card"
+        ],
+        "evidence_id": "4cda6767c6665578b90b5912"
+      },
+      {
+        "fields": [
+          "discount",
+          "gift"
         ],
         "evidence_id": "ffa5c03ac19b64f5552576f5"
       },
@@ -170,7 +186,8 @@
       },
       {
         "fields": [
-          "discount"
+          "discount",
+          "gift"
         ],
         "evidence_id": "fec5ec3da98fb8e0e1657352"
       },
@@ -257,7 +274,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "c07cd969a4bd9acc27c440fbeacf4fc5efde923c681c4be8c6910df789d88460",
-    "fetched_at": "2026-11-30T16:20:06.318472+00:00"
+    "fetched_at": "2026-12-01T09:09:42.421327+00:00"
   },
   "source_listing": {},
   "source_extraction": {

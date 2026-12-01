@@ -1,12 +1,25 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-328a0fa89930",
   "bank_id": "esun",
   "title": "蝦皮購物12 月網購活動｜活動一 12月全月活動，最高享16.5%回饋",
   "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2100_12",
   "registration_text": "單筆滿5,000元，享16.5%回饋：成功登錄活動一，享有活動一300點玉山e point＋玉山Unicard【UP選方案】4.5% (225點玉山e point)＋玉山Unicard蝦皮新申辦加碼8% (300點玉山e point)，總共825點回饋，825 / 5,000＝16.5%。 ※ 登錄辦法：2026/12/30 17:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄。 12/30登錄(限量2,000名)",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-12-30T17:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "※ 登錄辦法：2026/12/30 17:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "395517154fffc15ceeb615fe",
+      "action_id": "6bfce61ead3842008684c346"
+    }
+  ],
   "terms_raw": "【活動一】12月全月活動，最高享16.5%回饋\n活動期間：2026/12/1~2026/12/31\n單筆滿5,000元享300點玉山e point，1點＝1元 (一次付清或分期付款適用)。\n刷玉山Unicard最高享16.5%回饋 (試算詳下方說明)。\n※ 本活動限量登錄2,000名，限正卡人登錄，正附卡消費合併計算，每歸戶擇優回饋1次，最高回饋上限300點玉山e point。\n※ 正卡、附卡人參加本活動皆需下載玉山Wallet並註冊成功者始符合活動資格。\n※ 玉山U Bear信用卡網購最高享3%刷卡金回饋；分期享2%回饋 (上限150元)。>>活動詳情\n※ 玉山Unicard最高享4.5%回饋，分期消費享2%~3.5%回饋 (上限5,000點)。>>活動詳情\n※ 玉山e point，1點＝1元。折抵未出帳消費最高可折抵30%；實體門市 / 線上消費最高可折抵100%。>>詳情請見\n※ 刷玉山Unicard拿更多：\n單筆滿5,000元，享16.5%回饋：成功登錄活動一，享有活動一300點玉山e point＋玉山Unicard【UP選方案】4.5% (225點玉山e point)＋玉山Unicard蝦皮新申辦加碼8% (300點玉山e point)，總共825點回饋，825 / 5,000＝16.5%。\n※ 玉山Unicard新申辦加碼需透過蝦皮專屬連結首次申辦方可享有。\n※ 登錄辦法：2026/12/30 17:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄。\n※ 簽帳金融卡、公司卡及採購卡等，恕不適用。\n12/30登錄(限量2,000名)",
   "terms_sections": {
     "period": "活動期間：2026/12/1~2026/12/31\n單筆滿5,000元享300點玉山e point，1點＝1元 (一次付清或分期付款適用)。\n刷玉山Unicard最高享16.5%回饋 (試算詳下方說明)。\n※ 本活動限量登錄2,000名，限正卡人登錄，正附卡消費合併計算，每歸戶擇優回饋1次，最高回饋上限300點玉山e point。\n※ 正卡、附卡人參加本活動皆需下載玉山Wallet並註冊成功者始符合活動資格。\n※ 玉山U Bear信用卡網購最高享3%刷卡金回饋；分期享2%回饋 (上限150元)。>>活動詳情\n※ 玉山Unicard最高享4.5%回饋，分期消費享2%~3.5%回饋 (上限5,000點)。>>活動詳情\n※ 玉山e point，1點＝1元。折抵未出帳消費最高可折抵30%；實體門市 / 線上消費最高可折抵100%。>>詳情請見\n※ 刷玉山Unicard拿更多：\n單筆滿5,000元，享16.5%回饋：成功登錄活動一，享有活動一300點玉山e point＋玉山Unicard【UP選方案】4.5% (225點玉山e point)＋玉山Unicard蝦皮新申辦加碼8% (300點玉山e point)，總共825點回饋，825 / 5,000＝16.5%。\n※ 玉山Unicard新申辦加碼需透過蝦皮專屬連結首次申辦方可享有。\n※",
@@ -30,12 +43,12 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2100_12",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "730705bf78c0638b50a4a048b1e79adeeb90079f3bf9e9b146e483bcff84a82f",
-        "fetched_at": "2026-11-30T16:20:25.123442+00:00"
+        "content_hash": "fd5e1006fb0408916af132e5f3990c082724a2a9fe801e8099a309e877522a62",
+        "fetched_at": "2026-12-01T09:10:05.125634+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -43,7 +56,20 @@
       "verification": "supported",
       "evidence_id": "8460cac15039679c1b6f0639"
     },
-    "registration_actions": [],
+    "registration_actions": [
+      {
+        "id": "6bfce61ead3842008684c346",
+        "offer_id": "esun-328a0fa89930",
+        "kind": "open",
+        "opens_at": "2026-12-30T17:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "395517154fffc15ceeb615fe",
+        "calendar_uid": "6bfce61ead3842008684c346@card-promotion-radar"
+      }
+    ],
     "reward_rules": [
       {
         "kind": "percent",
@@ -129,6 +155,15 @@
         "start": 29,
         "end": 49,
         "quote": "2026/12/1~2026/12/31"
+      },
+      {
+        "id": "395517154fffc15ceeb615fe",
+        "field": "registration",
+        "document_hash": "e07e7841c400057734ad7f320f993bdca62187ee651a589cae9c30945ea963ed",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2100_12",
+        "start": 595,
+        "end": 676,
+        "quote": "※ 登錄辦法：2026/12/30 17:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄。"
       },
       {
         "id": "97ec1f498e69d7ce47746764",
@@ -224,6 +259,11 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動一】12月全月活動，最高享16.5%回饋",
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2100_12",
+      "content_hash": "fd5e1006fb0408916af132e5f3990c082724a2a9fe801e8099a309e877522a62"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -239,6 +279,7 @@
       },
       {
         "fields": [
+          "card",
           "cap",
           "reward"
         ],
@@ -314,8 +355,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2100_12",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "730705bf78c0638b50a4a048b1e79adeeb90079f3bf9e9b146e483bcff84a82f",
-    "fetched_at": "2026-11-30T16:20:25.123442+00:00"
+    "content_hash": "fd5e1006fb0408916af132e5f3990c082724a2a9fe801e8099a309e877522a62",
+    "fetched_at": "2026-12-01T09:10:05.125634+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

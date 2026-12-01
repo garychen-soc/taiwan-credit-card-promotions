@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-154dfbfaf8c1",
   "bank_id": "first",
   "title": "義享天地聯名卡迎賓好禮",
@@ -42,7 +42,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -180,6 +180,15 @@
         "quote": "透過數位通路申辦，核卡後45天內新增一般消費滿新臺幣1,500元(含)以上，且完成申請電子帳單"
       },
       {
+        "id": "122d9b6289b454e8381beb8e",
+        "field": "offer_condition",
+        "document_hash": "0c1bccd5d7a320a233998a7c2c4cd2e68b0aca476de828f3f041067641b6b798",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457",
+        "start": 318,
+        "end": 342,
+        "quote": "新戶首刷禮、舊戶數位首刷禮，每戶擇一身分限領乙份"
+      },
+      {
         "id": "99615a9a4bb722684fb75d04",
         "field": "offer_condition",
         "document_hash": "0c1bccd5d7a320a233998a7c2c4cd2e68b0aca476de828f3f041067641b6b798",
@@ -196,6 +205,15 @@
         "start": 555,
         "end": 619,
         "quote": "新戶係指核卡日前1年內未曾持有第一銀行任一張信用卡正卡，其餘則視為舊戶，曾停用義享天地聯名卡再重新申辦本聯名卡恕不適用首刷禮活動"
+      },
+      {
+        "id": "ff2710a87a6ccda63b47ce5b",
+        "field": "offer_condition",
+        "document_hash": "0c1bccd5d7a320a233998a7c2c4cd2e68b0aca476de828f3f041067641b6b798",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457",
+        "start": 740,
+        "end": 765,
+        "quote": "每戶限贈乙份，且每戶限選擇一次品項，選定後不可變更"
       }
     ],
     "issues": [
@@ -216,6 +234,12 @@
       },
       {
         "fields": [
+          "cap"
+        ],
+        "evidence_id": "122d9b6289b454e8381beb8e"
+      },
+      {
+        "fields": [
           "card"
         ],
         "evidence_id": "99615a9a4bb722684fb75d04"
@@ -225,6 +249,12 @@
           "card"
         ],
         "evidence_id": "8751c4dc0253a20114bda306"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "ff2710a87a6ccda63b47ce5b"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-0c14efeca6f6",
   "bank_id": "taipei_fubon",
   "title": "金色三麥經典大拼盤半價",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "c2769cbd7e14afc8122e96cd36d5c7d9b75632bec494a7beb7b36d7fc8a10b29",
-        "fetched_at": "2026-11-30T16:24:15.552150+00:00"
+        "fetched_at": "2026-12-01T09:13:19.569166+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -61,13 +61,29 @@
         "start": 91,
         "end": 112,
         "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "4e655e1327d234618ffae2cc",
+        "field": "offer_condition",
+        "document_hash": "9e8d1ab954b89e22ca9e406f65cf7fe2c2e8fd4e2e37f67e084f34bcbf8bf5f9",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000179",
+        "start": 173,
+        "end": 237,
+        "quote": "※7/12前憑金色三麥餐廳消費發票完成登錄，並參加國際足球賽事三強預測，有機會抽中亞洲不限航點經濟艙來回機票及防水音箱！立即登錄"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "4e655e1327d234618ffae2cc"
+      }
+    ]
   },
   "source_links": [
     {
@@ -92,7 +108,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "c2769cbd7e14afc8122e96cd36d5c7d9b75632bec494a7beb7b36d7fc8a10b29",
-    "fetched_at": "2026-11-30T16:24:15.552150+00:00"
+    "fetched_at": "2026-12-01T09:13:19.569166+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

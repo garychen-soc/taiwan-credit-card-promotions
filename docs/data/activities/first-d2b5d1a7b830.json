@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-d2b5d1a7b830",
   "bank_id": "first",
   "title": "iONEX 刷卡分期活動",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -140,6 +140,15 @@
         "quote": "活動需每季登錄，每季最高回饋刷卡金1,000元"
       },
       {
+        "id": "cb3046fec899ab80855c081f",
+        "field": "offer_condition",
+        "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
+        "start": 244,
+        "end": 267,
+        "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "02be1823e99f03db772bfa00",
         "field": "offer_condition",
         "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
@@ -156,6 +165,24 @@
         "start": 329,
         "end": 370,
         "quote": "一銀統一於活動結束後45天回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
+      },
+      {
+        "id": "6283bc5654bf6d48b10190eb",
+        "field": "offer_condition",
+        "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
+        "start": 38,
+        "end": 51,
+        "quote": "分期零利率 滿額再贈刷卡金"
+      },
+      {
+        "id": "b1c21de92cc2d8e9c2ed588c",
+        "field": "offer_condition",
+        "document_hash": "2afe002e8daa63d9e13c8dcbbaf744067d9b89bf79b556a3a94c114e920c97ca",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
+        "start": 72,
+        "end": 86,
+        "quote": "分期享12、24期分期0利率"
       }
     ],
     "issues": [
@@ -179,6 +206,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "cb3046fec899ab80855c081f"
+      },
+      {
+        "fields": [
           "reward"
         ],
         "evidence_id": "02be1823e99f03db772bfa00"
@@ -188,6 +221,18 @@
           "card"
         ],
         "evidence_id": "0b1500d2aa81c0f7a117b2bd"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "6283bc5654bf6d48b10190eb"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "b1c21de92cc2d8e9c2ed588c"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-1dde7eb920a9",
   "bank_id": "first",
   "title": "一風堂",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -118,6 +118,15 @@
         "start": 235,
         "end": 293,
         "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "f8245f8379d1f6afb88bdf6c",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 29,
+        "end": 36,
+        "quote": "滿額現折50元"
       }
     ],
     "issues": [
@@ -126,7 +135,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "feb6db6bb80ce0186f47f697"
       },
@@ -141,6 +151,12 @@
           "card"
         ],
         "evidence_id": "f53a77e5a1fd9e84ac820310"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f8245f8379d1f6afb88bdf6c"
       }
     ]
   },

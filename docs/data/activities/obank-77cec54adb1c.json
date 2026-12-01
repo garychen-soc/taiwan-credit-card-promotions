@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "obank-77cec54adb1c",
   "bank_id": "obank",
   "title": "王道刷保費 最高享3.5%現金回饋",
@@ -29,12 +29,12 @@
         "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "56968cd04ea0438c65c94a2b7796cd7804f1e049336813e14e8558b50b114a47",
-        "fetched_at": "2026-11-30T16:35:19.663834+00:00"
+        "content_hash": "0b36979cba9dab379d9ebb706e6d8cd3e3cb3ab2c3dbdcde32fa32bb72d4afb3",
+        "fetched_at": "2026-12-01T15:49:32.863316+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-09-10",
@@ -131,6 +131,15 @@
         "start": 164,
         "end": 243,
         "quote": "(持王道財富無限卡客戶免登錄) ※ 回饋加碼最高3.5%：無限卡卡友國內基本回饋1.5%（無上限）+王道刷保費活動加碼2% ※ 本活動不適用綁定行動支付之交易"
+      },
+      {
+        "id": "5bf53b11866c9e665acfabfb",
+        "field": "offer_condition",
+        "document_hash": "eec54c049c8ea904eec10bac7622a59b132c345fbcab4106ffde914b29c54f90",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
+        "start": 245,
+        "end": 270,
+        "quote": "※ 本活動於每月10日中午12 : 00起開放登錄"
       }
     ],
     "issues": [
@@ -139,7 +148,7 @@
     "title_source": {
       "quote": "王道刷保費 最高享3.5%現金回饋",
       "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_4",
-      "content_hash": "56968cd04ea0438c65c94a2b7796cd7804f1e049336813e14e8558b50b114a47"
+      "content_hash": "0b36979cba9dab379d9ebb706e6d8cd3e3cb3ab2c3dbdcde32fa32bb72d4afb3"
     },
     "condition_clauses": [
       {
@@ -147,16 +156,24 @@
           "card",
           "threshold",
           "cap",
-          "reward"
+          "reward",
+          "registration_scope"
         ],
         "evidence_id": "04d897536421997e9e175b92"
       },
       {
         "fields": [
           "cap",
-          "reward"
+          "reward",
+          "registration_scope"
         ],
         "evidence_id": "d64e4b3118f0ae823bc19f66"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "5bf53b11866c9e665acfabfb"
       }
     ]
   },
@@ -175,8 +192,8 @@
     "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "56968cd04ea0438c65c94a2b7796cd7804f1e049336813e14e8558b50b114a47",
-    "fetched_at": "2026-11-30T16:35:19.663834+00:00"
+    "content_hash": "0b36979cba9dab379d9ebb706e6d8cd3e3cb3ab2c3dbdcde32fa32bb72d4afb3",
+    "fetched_at": "2026-12-01T15:49:32.863316+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

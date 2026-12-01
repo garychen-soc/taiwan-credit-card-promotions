@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-fc392fb51c2f",
   "bank_id": "esun",
   "title": "Klook｜【熊本熊卡專屬】指定國內玩樂商品，滿額現折10%",
@@ -36,8 +36,8 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-        "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+        "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+        "fetched_at": "2026-12-01T09:10:06.027273+00:00"
       },
       "listing": {},
       "extraction": {
@@ -47,8 +47,8 @@
           "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-          "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+          "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+          "fetched_at": "2026-12-01T09:10:06.027273+00:00"
         },
         "selector": "l-cardDiscountContent__section",
         "selected_indices": [
@@ -70,7 +70,7 @@
           "summary": "【熊本熊卡專屬】指定國內玩樂商品，滿額現折10% 活動期間：2026/1/1~2026/12/31 適用卡別：玉山熊本熊卡 持玉山熊本熊卡購買Klook指定國內玩樂商品，單筆消費滿2,000元以上，並輸入指定優惠碼，現折200元。每月限量1,000 組，活動期間共12,000組，每位會員於活動期間每月可使用1次。 ※ 持卡人必須在Klook的手機App或官方網頁訂購並使用玉山熊本熊卡，方才適用本優惠。其他第三方支付、手機支付、電子支付方式，如 Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付…等恕不適用於本優惠。 前往獨享禮遇；商家折扣／優惠券，非刷卡金；適用卡別、門檻與日期條件依本方案。"
         }
       },
-      "detail_fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "detail_fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -180,6 +180,15 @@
         "start": 62,
         "end": 114,
         "quote": "持玉山熊本熊卡購買Klook指定國內玩樂商品，單筆消費滿2,000元以上，並輸入指定優惠碼，現折200元"
+      },
+      {
+        "id": "6e3efc25779a62c8c4c129bc",
+        "field": "offer_condition",
+        "document_hash": "b3eddeb658744a0387a57f104916b2c400b007c8fe0fc398f73d60d96c4cdd1f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 366,
+        "end": 455,
+        "quote": "本活動優惠碼須在優惠碼適用期間內消費指定國內玩樂商品，單筆訂單滿新台幣 (下同) 2,000 元或以上，使用玉山熊本熊卡付款，並輸入該月份指定之優惠碼，即享該筆訂單現折抵200元"
       }
     ],
     "issues": [],
@@ -198,9 +207,16 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "c1336323ca418443c911c17d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6e3efc25779a62c8c4c129bc"
       }
     ]
   },
@@ -211,8 +227,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-    "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+    "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+    "fetched_at": "2026-12-01T09:10:06.027273+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -222,8 +238,8 @@
       "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-      "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+      "fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "selector": "l-cardDiscountContent__section",
     "selected_indices": [

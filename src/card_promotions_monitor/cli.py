@@ -577,15 +577,16 @@ def _write_public_artifacts(payload: dict, output_path: Path, *, versioned: bool
     if versioned and payload.get("data_model") == "evidence_bound_offers_v2":
         # All lazy-loaded files are bound to one immutable release. Switch the
         # pointer only after the content and its manifest have been written.
-        identity = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        references = [output_path.name, *bank_files.values(), *("activities/" + name for name in sorted(detail_names))]
+        feed_text = build_registration_feed(payload)
+        manifest_files = {ref: hashlib.sha256((data_root / ref).read_bytes()).hexdigest() for ref in references}
+        manifest_files["registration.ics"] = hashlib.sha256(feed_text.encode("utf-8")).hexdigest()
+        identity = json.dumps(manifest_files, sort_keys=True, separators=(",", ":"))
         release_id = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:20]
         release_root = data_root / "releases" / release_id
-        _write_public_artifacts(payload, release_root / "promotions.json", versioned=False)
-        write_text_atomic(release_root / "registration.ics", build_registration_feed(payload))
-        manifest_files = {
-            path.relative_to(release_root).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
-            for path in sorted(release_root.rglob("*")) if path.is_file() and path.name != "manifest.json"
-        }
+        for ref in references:
+            write_text_atomic(release_root / ref, (data_root / ref).read_text(encoding="utf-8"))
+        write_text_atomic(release_root / "registration.ics", feed_text)
         write_json_atomic(release_root / "manifest.json", {
             "schema_version": 2, "release_id": release_id,
             "generated_at": generated_at, "files": manifest_files,
@@ -892,7 +893,6 @@ def build_payload(
 
     if not from_checkpoints:
         refresh_pending_documents(activities, previous_payload, config["sources"], now)
-    restore_pending_offers(activities, previous_payload, now)
     retain_failed_source_activities(
         activities,
         health,
@@ -913,6 +913,16 @@ def build_payload(
             activity["registration_url"] = ""
 
     activities = compile_public_catalog(activities, health)
+    # The live source may generate children only during compilation. Restore
+    # missing registration records after those current identities are known.
+    current_ids = {a["id"] for a in activities}
+    current_ids.update(alias.get("id") for row in activities for alias in row.get("source_aliases", []))
+    pending = []
+    remaining = [a for a in (previous_payload or {}).get("activities", [])
+                 if a["id"] not in current_ids]
+    restore_pending_offers(pending, {"activities": remaining}, now)
+    if pending:
+        activities.extend(a for a in compile_public_catalog(pending, health) if a["id"] not in current_ids)
     activities = deduplicate_exact_promotions(activities)
     for activity in activities:
         activity["lifecycle"] = _lifecycle_for(activity, now.date())

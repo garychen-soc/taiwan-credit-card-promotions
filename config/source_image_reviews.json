@@ -1,24 +1,27 @@
 {
   "https://www.sunnybank.com.tw/activityevent/115eatwell/web.html": {
-    "review_method": "agent OCR semantic scope review; source images archived; not bank approval",
+    "review_method": "官方活動圖面及注意事項逐項比對 OCR",
     "scope": "single",
     "period_kind": "spending",
     "registration_kind": "campaign",
-    "suppress_reward": true,
-    "reward_excerpts": [],
-    "summary": "官網標示餐飲最高5%，但主圖與細則對基礎回饋及上限單位不一致；回饋數值暫停，登錄為每月10日10:00。",
+    "suppress_reward": false,
+    "reward_excerpts": [
+      "國內餐飲消費3.9%"
+    ],
+    "summary": "陽信一卡通聯名鈦金卡國內指定餐飲單筆滿2,000元，每月10日上午10時起至月底登錄，每月600名。主圖與細則均列加碼3.9%、每月歸戶上限200點；基本回饋分別列1.1%與1%，總回饋以銀行確認為準。",
     "image_hashes": [
-      "f07d7a15044954ce51d6938022d502d61937bbe24b20762544b000ffaf8a72e9",
+      "bc958322ca75420eb5984752fdfac1fb218c53f75240af8c6fbbdc76fe072fe8",
       "ab780565fa5325b1e1db2e0b13f540ab453fabf37abc39c870d3fa6af871abae",
       "9386bab868c3f247adfb0b8ac5a5892eb9aa2eebe3050aa18567e31966b15513"
     ],
     "ocr_hashes": [
-      "7cddf7c57b0dbefef18012d8bf868cd51cdbc96e1a51bc455f32f54d40b9aa8b",
+      "160251e5744a70d56a0e0b997ca80351ce966909c6d257766b4f879389e6640d",
       "7565250ca554c8e5f0b6998240f766cbce22e8c40b4dc27dc00c41115d058983",
       "9af43f59b667939c0466a9664d9623a5a61a1ed1130632bde7e36819a8ce9569"
     ],
-    "review_issue": "source_terms_conflict",
-    "display_title": "陽信一卡通餐飲優惠（官網回饋條款不一致）"
+    "period_excerpt": "115/11/1~115/12/31",
+    "display_title": "陽信一卡通聯名卡「呷好逗相報」",
+    "review_issue": "source_terms_conflict"
   },
   "https://www.sunnybank.com.tw/activityevent/2026Q4JCBdrugstore/web.html": {
     "review_method": "agent OCR semantic scope review; source images archived; not bank approval",
@@ -965,5 +968,64 @@
     ],
     "period_kind": "service",
     "summary": "信用卡每筆消費即時簡訊為每月25元付費服務；正卡人向客服申請，隔日生效，非消費回饋或限量活動登錄。"
+  },
+  "https://www.sunnybank.com.tw/activityevent/115visa121/web.html": {
+    "review_method": "官方活動圖面及注意事項逐項比對 OCR",
+    "scope": "single",
+    "period_kind": "spending",
+    "registration_kind": "campaign",
+    "suppress_reward": true,
+    "reward_excerpts": [],
+    "summary": "VISA曜晶卡單月海外一般消費累積滿新臺幣20,000元，正卡持卡人當月登錄可獲500元電子禮券。每月1日上午10時開放至月底，每月限600名，每歸戶活動期間最多三份、合計1,500元。",
+    "image_hashes": [
+      "2ed826560a1f22e16f09569489cfa9052fdf0c017c85dae947617477fa82caf5",
+      "2bbe9fec226b24ed58030ff53bd49967a3b5ff126f1e6d1259e234ef445bfd92",
+      "757d7ca4c56610a3c80fc2d99a65b707070b851b2bc9797f5f2f3abe69b8643c"
+    ],
+    "ocr_hashes": [
+      "e75e6e87023ecfd1e530dfa952df39a95a541133379910b9f7f4cd175e6b49e3",
+      "28eba91af185bfd130b1bfbbf40dff298471715964eeeaafd14e085ed89a4962",
+      "a732e9afb2296cbf6e848caea57013ff5af81724641e5ab1bd7585e889398222"
+    ],
+    "period_excerpt": "115年12月1日至116年2月28日",
+    "benefit_kind": "voucher"
+  },
+  "https://www.sunnybank.com.tw/activityevent/115visa122/web.html": {
+    "review_method": "官方活動圖面及注意事項逐項比對 OCR",
+    "scope": "single",
+    "period_kind": "application",
+    "registration_kind": "not_detected",
+    "suppress_reward": true,
+    "reward_excerpts": [],
+    "summary": "新戶於申辦期內申辦VISA曜晶卡，須於2027年6月30日前核卡。核卡後30天內一般消費累積滿2,000元可獲600元電子禮券一份，正附卡分開計算，總名額600名。",
+    "image_hashes": [
+      "92b7a54efe87284adc01c3fdd05af4737529f8cb17413568993596d9b9d03234",
+      "a1b9d482b2b982be1902f584b49d788b82bfae0a8975e5885495be15d5d6bed4",
+      "0a1a49da9c99af15ea0a83d03b137a05b6a4aa079699ba005139e0fc9807c244"
+    ],
+    "ocr_hashes": [
+      "cf3d419de96a1a3903541f3194121c4cd97b590aa09c31cb5a818720e56ebd45",
+      "e525ce73b4f5131c847be0a726b1856fd32a323b0b701522831dfc3c1c890e02",
+      "a996d526d2b575087206134bf1360f23b05774d6d08bf9d5fbbdfe4879ae899d"
+    ],
+    "period_excerpt": "115年12月1日至116年5月31日",
+    "benefit_kind": "voucher"
+  },
+  "https://www.sunnybank.com.tw/activityevent/115newyearluck/web.html": {
+    "review_method": "官方活動圖面及注意事項逐項比對 OCR",
+    "scope": "single",
+    "period_kind": "spending",
+    "registration_kind": "campaign",
+    "suppress_reward": true,
+    "reward_excerpts": [],
+    "summary": "陽信信用卡單月新增一般消費每滿10,000元可抽獎一次。正卡持卡人須逐月登錄，每月1日15時開放至當月底。獎項含手機、耳機及刷卡金，刷卡金須中獎才可獲得。",
+    "image_hashes": [
+      "abd6ccb7e7c2d6225dd0344a84e14b1a7d53272da0c37ec69b9fc5d059b8f0a4"
+    ],
+    "ocr_hashes": [
+      "9f3e59fbc79e3e0da1431dbf2ff2e1afba5db855730480638c309d2a7ea96e06"
+    ],
+    "period_excerpt": "115年12月1日至116年2月28日",
+    "benefit_kind": "lottery"
   }
 }

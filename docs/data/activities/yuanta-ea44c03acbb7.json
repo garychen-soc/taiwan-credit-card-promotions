@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "yuanta-ea44c03acbb7",
   "bank_id": "yuanta",
   "title": "【已額滿】Mastercard信用卡綁定Apple Pay支付消費達檻滿額享200元刷卡金",
@@ -33,7 +33,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "8f9f792cba9efe609596daa20d92ff9cbc9cd96920bdea2a52668c3f62a9bb54",
-        "fetched_at": "2026-11-30T16:20:04.266806+00:00"
+        "fetched_at": "2026-12-01T09:09:39.722649+00:00"
       },
       "listing": {},
       "extraction": {
@@ -45,13 +45,13 @@
         "document_hash": "8f9f792cba9efe609596daa20d92ff9cbc9cd96920bdea2a52668c3f62a9bb54",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-08-18",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "715b777b32f625df1aeb3e0d"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -79,12 +79,21 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-08-18",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
+      {
+        "id": "715b777b32f625df1aeb3e0d",
+        "field": "spend_period",
+        "document_hash": "3fa410c74fc889603282f5aade1f6c84bdf0956ff91a29b09ed862cff10451b7",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b55dc41fe00000642b6",
+        "start": 55,
+        "end": 82,
+        "quote": "活動時間：\n2026/08/18~2026/12/31"
+      },
       {
         "id": "f3c1d0a19176ad1a2302ef81",
         "field": "reward_condition",
@@ -102,6 +111,15 @@
         "start": 0,
         "end": 45,
         "quote": "【已額滿】Mastercard信用卡綁定Apple Pay支付消費達檻滿額享200元刷卡金"
+      },
+      {
+        "id": "642344f34b792863a7cbaf9c",
+        "field": "offer_condition",
+        "document_hash": "3fa410c74fc889603282f5aade1f6c84bdf0956ff91a29b09ed862cff10451b7",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b55dc41fe00000642b6",
+        "start": 83,
+        "end": 102,
+        "quote": "指定卡別：\nMastercard信用卡"
       },
       {
         "id": "32aa9dc6e4d538c641c7ee16",
@@ -183,6 +201,15 @@
         "start": 1319,
         "end": 1446,
         "quote": "9.元大銀行有權檢視是否涉嫌人為操作、違反元大銀行信用卡約定條款、詐欺、以任何其他不正當的方式進行交易，且元大銀行保有取消回饋資格之權利，持卡人並同意元大銀行得逕行以持卡人所有之信用卡收取相當於元大銀行已回饋之金額，並得依法對該持卡人提起相關法律訴訟程序"
+      },
+      {
+        "id": "74cde6cdf9a9ed43110e5a45",
+        "field": "offer_condition",
+        "document_hash": "3fa410c74fc889603282f5aade1f6c84bdf0956ff91a29b09ed862cff10451b7",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b55dc41fe00000642b6",
+        "start": 176,
+        "end": 220,
+        "quote": "登錄期間：2026/8/18 14:00~2026/12/31 23:59止 (已額滿)"
       }
     ],
     "issues": [
@@ -196,6 +223,12 @@
           "reward"
         ],
         "evidence_id": "3f6e4bd38bd2f682ddf2e67f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "642344f34b792863a7cbaf9c"
       },
       {
         "fields": [
@@ -221,7 +254,8 @@
       },
       {
         "fields": [
-          "channel"
+          "channel",
+          "registration_scope"
         ],
         "evidence_id": "a7a97f6f13cbe0308fed9d40"
       },
@@ -255,6 +289,12 @@
           "card"
         ],
         "evidence_id": "2027cea3a91d0e06ce4f2f9f"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "74cde6cdf9a9ed43110e5a45"
       }
     ]
   },
@@ -337,7 +377,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "8f9f792cba9efe609596daa20d92ff9cbc9cd96920bdea2a52668c3f62a9bb54",
-    "fetched_at": "2026-11-30T16:20:04.266806+00:00"
+    "fetched_at": "2026-12-01T09:09:39.722649+00:00"
   },
   "source_listing": {},
   "source_extraction": {

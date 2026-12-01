@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-b4063f89377b",
   "bank_id": "taishin",
   "title": "鴻金寶影城刷台新，優惠價270元",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227190805600",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "36ac5b90ef7780b3d50e52f2ff3ac34799ebfa9299d503914cd0362d499dbb8d",
-        "fetched_at": "2026-11-30T16:24:52.492446+00:00"
+        "content_hash": "a4acaadf29adb84066bed7e61e436678412b3496c00ad91e6437d1ed6122af14",
+        "fetched_at": "2026-12-01T09:14:32.877041+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -80,6 +80,15 @@
         "start": 235,
         "end": 273,
         "quote": "Richart卡，切換「假日刷」，國內節假日消費再享最高2%回饋!(詳官網)"
+      },
+      {
+        "id": "712e75526fd3bc1082786838",
+        "field": "offer_condition",
+        "document_hash": "299bd252f1a2e0316a31aa882c95b3017916190bd3627064b8a90ad9607281b7",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227190805600",
+        "start": 317,
+        "end": 339,
+        "quote": "★附贈爆米花餐乙份：1中份爆米花和1中杯冷飲"
       }
     ],
     "issues": [
@@ -91,6 +100,12 @@
           "reward"
         ],
         "evidence_id": "566f27cae853c90a0c2c5dbd"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "712e75526fd3bc1082786838"
       }
     ]
   },
@@ -125,8 +140,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227190805600",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "36ac5b90ef7780b3d50e52f2ff3ac34799ebfa9299d503914cd0362d499dbb8d",
-    "fetched_at": "2026-11-30T16:24:52.492446+00:00"
+    "content_hash": "a4acaadf29adb84066bed7e61e436678412b3496c00ad91e6437d1ed6122af14",
+    "fetched_at": "2026-12-01T09:14:32.877041+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

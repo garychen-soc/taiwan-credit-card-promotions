@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "megabank-871a1964a6ec",
   "bank_id": "megabank",
   "title": "Mega One、BT21信用卡 優惠自由選享加碼1%",
@@ -71,18 +71,18 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4ftc",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "1a688d3781059a3db741f7ec75e6b5c428357582822b2103db0d793a414b047d",
-        "fetched_at": "2026-11-30T16:26:04.802882+00:00"
+        "content_hash": "680acf0af098d8506b36b3d6d26dd74fdea9a5baa753e833f8d0939264d12a4b",
+        "fetched_at": "2026-12-01T09:16:15.688583+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "89d5e950559f27d10e212e56"
     },
     "registration_actions": [
       {
@@ -175,9 +175,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -187,6 +187,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "89d5e950559f27d10e212e56",
+        "field": "spend_period",
+        "document_hash": "acc4c56caa7a2d4c8abf0ca80f9fc79c021991251d325af1d0e38730752a9ab0",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4ftc",
+        "start": 1934,
+        "end": 1948,
+        "quote": "115/10/1~12/31"
+      },
       {
         "id": "991f35ebe141214bc673c25d",
         "field": "registration",
@@ -296,6 +305,15 @@
         "quote": "加碼1%現金回饋認列之消費，限為成功完成活動登錄當月(當月1日至當月之末日)於登錄之指定通路以「宇宙明星BT21信用卡」或「Mega One信用卡」刷卡消費且最遲應於次月15日前請款，不得跨月累計"
       },
       {
+        "id": "38a3ac1803403a3d47656579",
+        "field": "offer_condition",
+        "document_hash": "acc4c56caa7a2d4c8abf0ca80f9fc79c021991251d325af1d0e38730752a9ab0",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4ftc",
+        "start": 4426,
+        "end": 4474,
+        "quote": "本活動之消費均以新台幣計算，累計消費正、附卡合併計算，交易消費日以信用卡帳單所載之「消費日」為準"
+      },
+      {
         "id": "19c1857a48a8e6993b3c2f3b",
         "field": "offer_condition",
         "document_hash": "acc4c56caa7a2d4c8abf0ca80f9fc79c021991251d325af1d0e38730752a9ab0",
@@ -395,6 +413,7 @@
       },
       {
         "fields": [
+          "card",
           "cap"
         ],
         "evidence_id": "a7e9554b407ec7156e22ac3a"
@@ -411,6 +430,12 @@
           "reward"
         ],
         "evidence_id": "6443cdae89bd4f24e524c451"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "38a3ac1803403a3d47656579"
       },
       {
         "fields": [
@@ -470,8 +495,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4ftc",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "1a688d3781059a3db741f7ec75e6b5c428357582822b2103db0d793a414b047d",
-    "fetched_at": "2026-11-30T16:26:04.802882+00:00"
+    "content_hash": "680acf0af098d8506b36b3d6d26dd74fdea9a5baa753e833f8d0939264d12a4b",
+    "fetched_at": "2026-12-01T09:16:15.688583+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

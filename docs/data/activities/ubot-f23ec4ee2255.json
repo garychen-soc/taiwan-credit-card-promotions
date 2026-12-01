@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-f23ec4ee2255",
   "bank_id": "ubot",
   "title": "暢遊名古屋",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "6a5678754febeb9bd222191454429a549a1b210470f54e29a8f1bacc2eb8558e",
-        "fetched_at": "2026-11-30T16:25:51.704193+00:00"
+        "fetched_at": "2026-12-01T09:16:00.888674+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -163,6 +163,33 @@
         "start": 1242,
         "end": 1278,
         "quote": "實際回饋至持卡人信用卡帳單明細之日期依本行與JCB消費清算之作業時程為準"
+      },
+      {
+        "id": "0d514b3f90b049e5eb21e7bd",
+        "field": "offer_condition",
+        "document_hash": "37638b541a77f4b31b7b967639571199d09df230036b15bc41752b0a45182613",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/nagoya/index.htm",
+        "start": 186,
+        "end": 228,
+        "quote": "指定購票網站消費期間：2026年8月1日 日本時間00:00～2026年10月24日"
+      },
+      {
+        "id": "ab422dbdd135cbc6abc64c17",
+        "field": "offer_condition",
+        "document_hash": "37638b541a77f4b31b7b967639571199d09df230036b15bc41752b0a45182613",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/nagoya/index.htm",
+        "start": 324,
+        "end": 359,
+        "quote": "指定現場售票櫃台消費期間：2026年9月18日～2026年10月24日"
+      },
+      {
+        "id": "c9fb29450643fc149021af46",
+        "field": "offer_condition",
+        "document_hash": "37638b541a77f4b31b7b967639571199d09df230036b15bc41752b0a45182613",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/nagoya/index.htm",
+        "start": 480,
+        "end": 508,
+        "quote": "指定消費期間：2026年9月18日～2027年3月31日"
       }
     ],
     "issues": [
@@ -224,6 +251,24 @@
           "card"
         ],
         "evidence_id": "90aac430ee8e5dbac9a9ca7d"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "0d514b3f90b049e5eb21e7bd"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "ab422dbdd135cbc6abc64c17"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "c9fb29450643fc149021af46"
       }
     ]
   },
@@ -240,7 +285,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "6a5678754febeb9bd222191454429a549a1b210470f54e29a8f1bacc2eb8558e",
-    "fetched_at": "2026-11-30T16:25:51.704193+00:00"
+    "fetched_at": "2026-12-01T09:16:00.888674+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

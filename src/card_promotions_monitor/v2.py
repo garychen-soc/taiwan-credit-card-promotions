@@ -292,7 +292,14 @@ def compile_offer(activity: dict, *, source_status: str = "complete") -> dict:
         item["source_aliases"] = [*item.get("source_aliases", []), {"id": item["id"], "title": item["title"]}]
         item["title"] = reviewed["display_title"]
     item.setdefault("observed_at", "")
+    from .offer_conditions import bind_issuer_header
+    header_period = bind_issuer_header(item)
     raw = str(item.get("terms_raw") or "")
+    if item.get("bank_id") == "chb" and "PGh0bWw+" in raw and raw.startswith("彰化銀行-優惠訊息-\n"):
+        # A removed detail page can return the entire site menu and no offer.
+        if item["title"].split("】")[-1].strip() not in raw:
+            raw = ""
+            item["source_document"] = {**item.get("source_document", {}), "text_coverage":"listing_only"}
     url = item["source_url"]
     proofs, issues = [], []
     # Related-offer carousels are outside the campaign body.
@@ -301,7 +308,7 @@ def compile_offer(activity: dict, *, source_status: str = "complete") -> dict:
     derivation_raw = scoped_derivation_text(raw, item["title"])
     periods = labelled_periods(derivation_raw)
     from .offer_conditions import fubon_purchase_period
-    native_period = fubon_purchase_period(item)
+    native_period = header_period or fubon_purchase_period(item)
     if native_period:
         periods = list(re.finditer("(" + re.escape(native_period) + ")", derivation_raw))
     if reviewed.get('period_excerpt'):
@@ -387,7 +394,7 @@ def compile_offer(activity: dict, *, source_status: str = "complete") -> dict:
     else:
         issues.append("spend_period_unknown")
         item["activity_periods"] = []
-    service = informational_service(item['title']) or (reviewed.get('period_kind') in {'donation_service','service'} and (extraction.get('method') == 'linked_html' and bool(extraction.get('sources')) or extraction.get('method') == 'image_ocr' and bool(extraction.get('documents'))))
+    service = informational_service(item['title']) or (reviewed.get('period_kind') in {'donation_service','service'} and (extraction.get('method') in {'linked_html','issuer_partner'} and bool(extraction.get('sources')) or extraction.get('method') == 'image_ocr' and bool(extraction.get('documents'))))
     if service:
         period_kind = "service"
         issues = [i for i in issues if i != "spend_period_unknown"]
@@ -438,6 +445,8 @@ def compile_offer(activity: dict, *, source_status: str = "complete") -> dict:
         amount = max((r["value"] for r in rules if r["kind"] == "amount" and r["unit"] == unit), default=None)
         if amount is not None:
             label_parts.append(f"NT${amount:,}" if unit == "TWD" else f"{amount:,} 點／幣" + ("（1點＝1元）" if parity else "（價值依官方規則）") if unit == "points" else f"{unit} {amount:,}")
+    if extraction.get("method") == "native_table" and item["max_reward_percent"] and item["max_reward_amount_twd"] and any("回饋上限" in r["conditions"] for r in rules):
+        label_parts = [f'{item["max_reward_percent"]:g}%（上限 NT${item["max_reward_amount_twd"]:,}）']
     item["reward_label"] = " / ".join(label_parts)
     item["high_return"] = bool((not rate_points or parity) and (item["max_reward_percent"] or 0) >= 10 or (item["max_reward_amount_twd"] or 0) >= 500)
     if item.get("reward_tiers"):
@@ -851,7 +860,7 @@ def compile_catalog(activities: list[dict], health: list[dict]) -> list[dict]:
     result = {}
     for activity in scoped:
         receipt = receipt_for(activity["source_url"])
-        if receipt and activity.get('source_extraction',{}).get('method') not in {'aem_components','linked_html','html_components'}:
+        if receipt and activity.get('source_extraction',{}).get('method') not in {'aem_components','linked_html','issuer_partner','html_components'}:
             existing = activity.get("source_document", {})
             activity["source_document"] = {**receipt, **existing} if existing.get("fetched_at", "") > receipt.get("fetched_at", "") else {**existing, **receipt}
             page = parse_page(read_captured(receipt), activity["source_url"])
@@ -1016,6 +1025,9 @@ def compile_public_catalog(activities, health):
     for bank, rows in by_bank.items():
         if bank == "ctbc":
             bind_ctbc(rows)
+        elif bank == "hncb":
+            from .offer_conditions import bind_partners
+            bind_partners(rows)
         elif bank == "tcbbank":
             bind_tcb(rows)
         try:
@@ -1067,6 +1079,8 @@ def compile_public_catalog(activities, health):
         apply_public_evidence(item, field_checks.get(item["id"]))
         match_source_title(item)
         enrich_conditions(item)
+        from .offer_conditions import classify_source_terms
+        classify_source_terms(item)
         validate_offer(item)
     return result
 
@@ -1114,7 +1128,7 @@ def apply_public_evidence(item, check=None):
                 continue
             explicit_period = item["offer_v2"]["offer_period"]["verification"] == "supported"
             if (w.get("verification") == "supported" and len(quote) <= 280 and
-                    re.search(r"登錄(?:期間|時間|日期)|開放登錄|開始登錄|登錄開放", quote) and
+                    re.search(r"登錄(?:期間|時間|日期|辦法)|開放登錄|開始登錄|登錄開放", quote) and
                     (re.search(r"(?:20\d{2}|1\d{2})[./年-]\d", quote) or
                      explicit_period and re.search(r"每月\s*\d{1,2}\s*(?:號|日)", quote)) and
                     not re.search(r"範例|舉例|取消|抽獎|兌換|(?:活動|方案)[一二三四五六]", quote)):
@@ -1156,7 +1170,7 @@ def apply_public_evidence(item, check=None):
                     item["summary"] = "官方條款摘錄：" + quote
                     fields["reward_condition_excerpt"] = True
                     break
-    if not windows and not (fields["scope"] == "supported" and item["registration_required"]
+    if not windows and fields["registration_requirement"] not in {"not_required","not_applicable"} and not (fields["scope"] == "supported" and item["registration_required"]
                             and re.search(r"(?:需|須)(?:於.{0,35})?(?:完成)?登錄", raw)):
         fields["registration_requirement"] = "unknown"
     period = offer["spend_period"]
@@ -1164,7 +1178,9 @@ def apply_public_evidence(item, check=None):
     # Only a labelled, unique range for this purpose can establish the
     # spending dates of an automatically extracted offer.
     matches = labelled_periods(raw)
-    dates = {m.group(1) for m in matches}
+    from .extractors import _normalize_roc_dates, _parse_period
+    dates = {_parse_period(_normalize_roc_dates(m[1]), int(str(item.get("start_date") or "2026")[:4])) for m in matches}
+    dates.discard(None)
     direct = len(dates) == 1 and any(proof.get("quote") in {m.group(), m.group(1)} for m in matches)
     if item["bank_id"] == "ctbc" and len(raw.splitlines()) >= 2:
         dateline = raw.splitlines()[1].strip()
@@ -1177,8 +1193,8 @@ def apply_public_evidence(item, check=None):
                 item["summary"] = "官方條款摘錄：" + discount
                 offer["evidence"].append(evidence(raw, discount, "reward_condition", item["source_url"]))
                 fields["reward_condition_excerpt"] = True
-    from .offer_conditions import fubon_purchase_period
-    if proof.get("quote") and proof["quote"] == fubon_purchase_period(item):
+    from .offer_conditions import bind_issuer_header, fubon_purchase_period
+    if proof.get("quote") and proof["quote"] in (fubon_purchase_period(item), bind_issuer_header(item)):
         direct = True
     competing = re.search(r"入住期限|預訂期限|預訂期間|各檔期|各館別", raw)
     if not (direct and not competing and fields["scope"] == "supported" or

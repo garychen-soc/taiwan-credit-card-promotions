@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-f5c75615f8d2",
   "bank_id": "first",
   "title": "一銀卡推薦友禮大放送",
@@ -29,7 +29,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
@@ -185,6 +185,15 @@
         "quote": "(6)被推薦人限最遲於2026年12月31日前完成線上申辦且核准，且核卡日前一年未持有第一銀行信用卡正卡者"
       },
       {
+        "id": "40eb34ed47f8f4ded1cc0928",
+        "field": "offer_condition",
+        "document_hash": "05c81a6ef0cc089270cd5d811e9c9f49dcd9ad844ee8f936303e0d4103af81cb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710985337",
+        "start": 1040,
+        "end": 1129,
+        "quote": "核卡後30天內須新增1筆不限金額之一般消費(排除新臺幣1元交易)，該卡片於回饋金結算發放前，無逾期繳款、強制停用、申請停用、掛失不補發、到期不續卡或其他違反信用卡約定條款之情況者"
+      },
+      {
         "id": "73e77258fae85b880e19b941",
         "field": "offer_condition",
         "document_hash": "05c81a6ef0cc089270cd5d811e9c9f49dcd9ad844ee8f936303e0d4103af81cb",
@@ -233,6 +242,7 @@
       },
       {
         "fields": [
+          "threshold",
           "reward"
         ],
         "evidence_id": "5f83a58d51524d1747b4515b"
@@ -251,6 +261,7 @@
       },
       {
         "fields": [
+          "threshold",
           "reward"
         ],
         "evidence_id": "363c8a98ee84ac60abbc4df5"
@@ -266,6 +277,12 @@
           "card"
         ],
         "evidence_id": "e2563175d3b62819aa21d11d"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "40eb34ed47f8f4ded1cc0928"
       },
       {
         "fields": [

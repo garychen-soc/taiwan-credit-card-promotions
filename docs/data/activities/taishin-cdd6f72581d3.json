@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-cdd6f72581d3",
   "bank_id": "taishin",
   "title": "台新Richart卡，日本三越・伊勢丹百貨最高8.3%",
@@ -33,12 +33,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "0266da634141e12fb03631c2d64f37ed70d24c0fc0de00464316df0eac98dd56",
-        "fetched_at": "2026-11-30T16:24:44.105423+00:00"
+        "content_hash": "a1c88a94f7edead90851d5e552b577006cb71ee843705de8d0014f54bb7f3447",
+        "fetched_at": "2026-12-01T09:14:06.253042+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -314,6 +314,15 @@
         "start": 1319,
         "end": 1361,
         "quote": "本活動為事後回饋，實際回饋至持卡人信用卡帳單明細之日期，依海外消費清算之作業時程為準"
+      },
+      {
+        "id": "2c394ad8572f8d82dcfd993c",
+        "field": "offer_condition",
+        "document_hash": "0d258c8d65ee57814dbd2d1ce4f8777b3d82e5433b07b8bc8a15024dc4bbe907",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
+        "start": 1079,
+        "end": 1084,
+        "quote": "活動免登錄"
       }
     ],
     "issues": [
@@ -392,6 +401,12 @@
           "card"
         ],
         "evidence_id": "b13dc21cb2cb0302307d69a4"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "2c394ad8572f8d82dcfd993c"
       }
     ]
   },
@@ -426,8 +441,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260223113511810",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "0266da634141e12fb03631c2d64f37ed70d24c0fc0de00464316df0eac98dd56",
-    "fetched_at": "2026-11-30T16:24:44.105423+00:00"
+    "content_hash": "a1c88a94f7edead90851d5e552b577006cb71ee843705de8d0014f54bb7f3447",
+    "fetched_at": "2026-12-01T09:14:06.253042+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

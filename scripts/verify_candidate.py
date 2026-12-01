@@ -174,7 +174,7 @@ def verify(candidate_path: Path, data_root: Path, baseline_path: Path, captures:
                     require(all(line in context['text'] for line in alternate['terms_raw'].splitlines() if line.strip()), 'alternate terms absent from parent context')
                 else:
                     raise ValueError('unsupported canonical source alias method')
-            if extraction.get('method') == 'linked_html':
+            if extraction.get('method') in {'linked_html','issuer_partner'}:
                 from urllib.parse import urldefrag
                 for source in extraction['sources']:
                     document = read(ROOT/'data/source_documents'/(source['document']['content_hash']+'.json'))

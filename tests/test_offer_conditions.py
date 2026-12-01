@@ -32,3 +32,18 @@ class OfferConditionTests(unittest.TestCase):
         windows = _registration_windows("登錄期間：2026/10/1 (10:00) – 12/31 (23:59)", 2026)
         self.assertEqual([(w.start, w.end) for w in windows],
                          [("2026-10-01T10:00:00+08:00", "2026-12-31T23:59:00+08:00")])
+
+    def test_japan_registration_midnight_rolls_back_to_previous_day(self):
+        windows = _registration_windows("登錄期間：2026年12月1日00:30至2026年12月5日12:00（日本時間）", 2026)
+        self.assertEqual([(w.start, w.end) for w in windows],
+                         [("2026-11-30T23:30:00+08:00", "2026-12-05T11:00:00+08:00")])
+
+    def test_other_benefits_keep_prizes_out_of_numeric_rankings(self):
+        from card_promotions_monitor.offer_conditions import classify_source_terms
+        row = self.activity("消費滿千享抽獎機會，中獎獲500元刷卡金。分期享零利率。每桌贈保溫杯乙個")
+        row["verification"].update(title="supported", spend_period="unknown",
+                                   registration="unknown", registration_requirement="unknown")
+        enrich_conditions(row)
+        classify_source_terms(row)
+        self.assertEqual(row["offer_v2"]["reward_rules"], [])
+        self.assertEqual(set(row["verification"]["benefit_types"]), {"gift", "installment", "lottery"})

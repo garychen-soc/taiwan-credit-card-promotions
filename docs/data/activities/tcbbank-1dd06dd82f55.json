@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "tcbbank-1dd06dd82f55",
   "bank_id": "tcbbank",
   "title": "e起轉動新生活",
@@ -284,6 +284,33 @@
         "start": 2192,
         "end": 2239,
         "quote": "於台中銀行全年度累積所得總額達新臺幣1,000元以上者,台中銀行將於次年度依法開立扣繳憑單,並"
+      },
+      {
+        "id": "ef4687213e7d133f1f848bb3",
+        "field": "offer_condition",
+        "document_hash": "7a9143dc512d6128117bfa6485f4c4a6c7944f2583fdbdee1ca257843d8c2955",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+        "start": 745,
+        "end": 788,
+        "quote": "卡金新臺幣1,000元抽獎機會1次;每戶累積抽獎機會最高以10次為限(每戶限中獎乙次)"
+      },
+      {
+        "id": "61b93072d5d4991dd1c0c20b",
+        "field": "offer_condition",
+        "document_hash": "7a9143dc512d6128117bfa6485f4c4a6c7944f2583fdbdee1ca257843d8c2955",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+        "start": 763,
+        "end": 771,
+        "quote": "每戶累積抽獎機會"
+      },
+      {
+        "id": "994b7912e583595cc184e0c9",
+        "field": "offer_condition",
+        "document_hash": "7a9143dc512d6128117bfa6485f4c4a6c7944f2583fdbdee1ca257843d8c2955",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=779",
+        "start": 915,
+        "end": 923,
+        "quote": "可獲1次抽獎機會"
       }
     ],
     "issues": [
@@ -298,6 +325,7 @@
       },
       {
         "fields": [
+          "cap",
           "reward"
         ],
         "evidence_id": "bdedd39b2f7526363b5ea7a4"
@@ -355,6 +383,24 @@
           "threshold"
         ],
         "evidence_id": "4cce64b23d0b05deccea0cc9"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "ef4687213e7d133f1f848bb3"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "61b93072d5d4991dd1c0c20b"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "994b7912e583595cc184e0c9"
       }
     ]
   },

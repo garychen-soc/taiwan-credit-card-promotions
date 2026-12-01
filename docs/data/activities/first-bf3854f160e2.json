@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-bf3854f160e2",
   "bank_id": "first",
   "title": "電信通路分期滿額贈-肯驛國際Apple Rewards Store",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -138,6 +138,15 @@
         "quote": "單筆分期滿80,000元"
       },
       {
+        "id": "ba9d6c58a1a64b610dedd135",
+        "field": "offer_condition",
+        "document_hash": "b72011b0a1cb469dcf6f3c73e7eff8acd3c40a74e7862f46f3d9d2a1dfe0540d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700013377",
+        "start": 295,
+        "end": 329,
+        "quote": "活動以「交易日」為主，交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "9e1de737768f73ba98580038",
         "field": "offer_condition",
         "document_hash": "b72011b0a1cb469dcf6f3c73e7eff8acd3c40a74e7862f46f3d9d2a1dfe0540d",
@@ -163,6 +172,15 @@
         "start": 769,
         "end": 819,
         "quote": "本活動以第一銀行信用卡會員於上述直營通路之新增消費為準，不含其設立於百貨公司、大賣場之專櫃通路等交易"
+      },
+      {
+        "id": "c3bad50e27c7f6afeec0ad5d",
+        "field": "offer_condition",
+        "document_hash": "b72011b0a1cb469dcf6f3c73e7eff8acd3c40a74e7862f46f3d9d2a1dfe0540d",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700013377",
+        "start": 61,
+        "end": 81,
+        "quote": "分期0利率， 最高再享3,000元刷卡金"
       }
     ],
     "issues": [
@@ -201,6 +219,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "ba9d6c58a1a64b610dedd135"
+      },
+      {
+        "fields": [
           "cap"
         ],
         "evidence_id": "9e1de737768f73ba98580038"
@@ -216,6 +240,12 @@
           "channel"
         ],
         "evidence_id": "bc16f79b02f5ef275f542b50"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "c3bad50e27c7f6afeec0ad5d"
       }
     ]
   },

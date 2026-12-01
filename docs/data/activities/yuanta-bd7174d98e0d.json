@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "yuanta-bd7174d98e0d",
   "bank_id": "yuanta",
   "title": "元大信用卡 × 全盈＋PAY滿168元享5%刷卡金回饋",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "51ec1c9f33442c671b0424c5cd76bd405ea9dc8b1b5332cbc369f27d81fffc4e",
-        "fetched_at": "2026-11-30T16:20:05.122663+00:00"
+        "fetched_at": "2026-12-01T09:09:40.985680+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "51ec1c9f33442c671b0424c5cd76bd405ea9dc8b1b5332cbc369f27d81fffc4e",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -132,6 +132,15 @@
         "start": 0,
         "end": 27,
         "quote": "元大信用卡 × 全盈＋PAY滿168元享5%刷卡金回饋"
+      },
+      {
+        "id": "44c365559e6a758905f2caa9",
+        "field": "offer_condition",
+        "document_hash": "6488511f84d40e25ed0837995cc0a403a01d55abe0acee6a96e172795ee022cb",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d360ec40000070ad1",
+        "start": 65,
+        "end": 78,
+        "quote": "指定卡別：\n元大銀行信用卡"
       },
       {
         "id": "fe71d9647c33f84415a857a0",
@@ -242,6 +251,12 @@
           "reward"
         ],
         "evidence_id": "d6ff49696fb4a8b934fbe4e4"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "44c365559e6a758905f2caa9"
       },
       {
         "fields": [
@@ -389,7 +404,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "51ec1c9f33442c671b0424c5cd76bd405ea9dc8b1b5332cbc369f27d81fffc4e",
-    "fetched_at": "2026-11-30T16:20:05.122663+00:00"
+    "fetched_at": "2026-12-01T09:09:40.985680+00:00"
   },
   "source_listing": {},
   "source_extraction": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-8bfe701a71e3",
   "bank_id": "taishin",
   "title": "寒居酒店，刷台新指定信用卡，享美饌85折",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214195007331",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "f8df08e62016508f6ff5343aec6308e9d7a25491da06aad6de4d9a8e148f4e87",
-        "fetched_at": "2026-11-30T16:24:48.813053+00:00"
+        "content_hash": "62202519031f5696b4bb8b2a7cb43dae29088be1aedd2bd475e19f370e6eb5ad",
+        "fetched_at": "2026-12-01T09:14:22.240786+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -171,6 +171,15 @@
         "quote": "限直接使用實體信用卡之消費；行動支付等非直接使用實體台新信用卡之交易恕不適用本活動"
       },
       {
+        "id": "da0adbb50a06eea8b7f18702",
+        "field": "offer_condition",
+        "document_hash": "212d53a422b3ef86eea94a37b880c8bf50d9099feaa0c7011766374ba708df8d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214195007331",
+        "start": 684,
+        "end": 746,
+        "quote": "每卡每桌於同一用餐時段限使用乙次優惠，每次優惠人數限6(含)位以內，須含持卡本人消費，正、附卡不得同時使用，且不得拆單或併桌"
+      },
+      {
         "id": "fa6b2eedf207a99044c20417",
         "field": "offer_condition",
         "document_hash": "212d53a422b3ef86eea94a37b880c8bf50d9099feaa0c7011766374ba708df8d",
@@ -234,6 +243,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "da0adbb50a06eea8b7f18702"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "fa6b2eedf207a99044c20417"
       }
     ]
@@ -270,8 +285,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214195007331",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "f8df08e62016508f6ff5343aec6308e9d7a25491da06aad6de4d9a8e148f4e87",
-    "fetched_at": "2026-11-30T16:24:48.813053+00:00"
+    "content_hash": "62202519031f5696b4bb8b2a7cb43dae29088be1aedd2bd475e19f370e6eb5ad",
+    "fetched_at": "2026-12-01T09:14:22.240786+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-7aa727b3ede1",
   "bank_id": "sunny",
   "title": "陽信現金紅利點亮您的質感生活！",
@@ -30,7 +30,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "4afad30512106ebee63708120b268ab985c103598f501e72331fd67ed8c1aef2",
-        "fetched_at": "2026-11-30T16:21:13.893108+00:00",
+        "fetched_at": "2026-12-01T09:15:37.397050+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -41,11 +41,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -80,7 +80,7 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -97,11 +97,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "827b7c5e91e91a015e69c207",
+        "field": "offer_condition",
+        "document_hash": "33d01e894069f4c1923e513ec70df0019845cf1901359abfc6cb5c7aa8172901",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026_Points/web.html",
+        "start": 16,
+        "end": 34,
+        "quote": "活動期間:即日起-115/12/31"
+      }
+    ],
     "issues": [
       "spend_period_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "827b7c5e91e91a015e69c207"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],
@@ -111,7 +128,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "4afad30512106ebee63708120b268ab985c103598f501e72331fd67ed8c1aef2",
-    "fetched_at": "2026-11-30T16:21:13.893108+00:00",
+    "fetched_at": "2026-12-01T09:15:37.397050+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -122,11 +139,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

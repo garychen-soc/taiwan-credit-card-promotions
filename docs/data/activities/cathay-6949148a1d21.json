@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "cathay-6949148a1d21",
   "bank_id": "cathay",
   "title": "【童樂匯專屬】TutorABC限定獨家禮遇",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -180,6 +180,15 @@
         "quote": "✔️ 條件二：客戶須持有有效CUBE信用卡正卡"
       },
       {
+        "id": "cf323ce5464943b48d7dc4cc",
+        "field": "offer_condition",
+        "document_hash": "249c6a86fdbef5ce93a3e68391208ea4e51c149a7878d7cb432aacf6526238e7",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/2026H2tutorabcstudy.html",
+        "start": 1504,
+        "end": 1584,
+        "quote": "• 符合本活動資格之CUBE信用卡正卡持卡人限領乙份，並以課程使用者之身分證字號認定，每一身分證字號就同一類別課程（成人英文或青少兒英文）限領乙次，不得重複領取"
+      },
+      {
         "id": "8dbc04e628bffaf5709b72f1",
         "field": "offer_condition",
         "document_hash": "249c6a86fdbef5ce93a3e68391208ea4e51c149a7878d7cb432aacf6526238e7",
@@ -223,6 +232,15 @@
         "start": 2376,
         "end": 2459,
         "quote": "持卡人因信用額度異動，致當月份有不同之消費日當日信用額度時，其調整後金額上限，不溯及適用至當月已核發小樹點(信用卡)之消費，超出此限額之消費僅適用一般消費0.3%回饋"
+      },
+      {
+        "id": "1a53472bdac5b4205e448f7a",
+        "field": "offer_condition",
+        "document_hash": "249c6a86fdbef5ce93a3e68391208ea4e51c149a7878d7cb432aacf6526238e7",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/2026H2tutorabcstudy.html",
+        "start": 22,
+        "end": 163,
+        "quote": "新解鎖童樂匯權益客戶，若符合 TutorABC 新戶資格，家長及子女分別可免費獲得「真人外師英文課禮包或口說課」及購物金3,000元! 全體童樂匯客戶另享有TutorABC遊留學 VIP 福利! 切換【童樂匯】權益於TutorABC Junior再享最高10%小樹點(信用卡)回饋！"
       }
     ],
     "issues": [
@@ -263,6 +281,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "cf323ce5464943b48d7dc4cc"
+      },
+      {
+        "fields": [
           "card",
           "reward"
         ],
@@ -292,6 +316,12 @@
           "reward"
         ],
         "evidence_id": "e6a300b8622a04fe3b1aaf75"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "1a53472bdac5b4205e448f7a"
       }
     ]
   },

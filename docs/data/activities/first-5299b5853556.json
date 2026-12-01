@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-5299b5853556",
   "bank_id": "first",
   "title": "生活百貨通路滿額享回饋-小北百貨",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -151,6 +151,15 @@
         "quote": "本活動優惠僅適用於台灣地區小北百貨實體門市(排除百貨門市及量販門市)，活動以消費日為準，分期交易金額以該筆分期總額計算"
       },
       {
+        "id": "997d5d631918dadea31a84f4",
+        "field": "offer_condition",
+        "document_hash": "4deef4b2a186bbc05dbe0645156dccca946ce7258aaa007d40b7ffa069c4f810",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705739288",
+        "start": 297,
+        "end": 320,
+        "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "e5ad4cdb3bb677251239ca14",
         "field": "offer_condition",
         "document_hash": "4deef4b2a186bbc05dbe0645156dccca946ce7258aaa007d40b7ffa069c4f810",
@@ -209,6 +218,12 @@
           "channel"
         ],
         "evidence_id": "28139dd5a57711799d6b31e7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "997d5d631918dadea31a84f4"
       },
       {
         "fields": [

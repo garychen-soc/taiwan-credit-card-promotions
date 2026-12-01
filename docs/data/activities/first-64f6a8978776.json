@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-64f6a8978776",
   "bank_id": "first",
   "title": "理想旅遊 X 璽寶遊輪",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -66,13 +66,44 @@
         "start": 774,
         "end": 898,
         "quote": "本優惠可能因疫情、不可抗力或不可歸責因素而調整，相關活動辦法、未盡事宜或變更，依理想旅遊網站公告為準。持卡人於參加本活動之同時，即同意接受本活動注意事項之規範，如有違反本活動注意事項之行為，得取消其參加資格，並對於任何破壞本活動之行為保留相關權利。"
+      },
+      {
+        "id": "ba7ffed29cd54368114170bf",
+        "field": "offer_condition",
+        "document_hash": "a6bdfa4398d71312ab74fd3f5dfad93ec7b1d8fd45721ea8fad64b948482a8ad",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711700601",
+        "start": 12,
+        "end": 25,
+        "quote": "活動期間：即日起~售完為止"
+      },
+      {
+        "id": "a103ff73c849a6a9c7b9f19e",
+        "field": "offer_condition",
+        "document_hash": "a6bdfa4398d71312ab74fd3f5dfad93ec7b1d8fd45721ea8fad64b948482a8ad",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711700601",
+        "start": 26,
+        "end": 41,
+        "quote": "指定行程最高現折60,000元"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "ba7ffed29cd54368114170bf"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "a103ff73c849a6a9c7b9f19e"
+      }
+    ]
   },
   "source_links": [
     {

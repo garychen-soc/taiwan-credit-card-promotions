@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-1ed03fb1b52a",
   "bank_id": "taipei_fubon",
   "title": "長榮酒店(連鎖系列)",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "46d32deefc7d326169d9fb64f476dfb073cd92d0768a7816643460f06f31935d",
-        "fetched_at": "2026-11-30T16:24:16.225854+00:00"
+        "fetched_at": "2026-12-01T09:13:21.264740+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -153,6 +153,15 @@
         "quote": "農曆春節期間(2026/2/16-2/19)恕不適用。"
       },
       {
+        "id": "d861639519860bb14e3c7cf8",
+        "field": "offer_condition",
+        "document_hash": "f38b4b23e5ee7c2fe18d7327047aed3402bcdc41a6cc1c237fa6c59a537b4fe5",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000286",
+        "start": 75,
+        "end": 82,
+        "quote": "全卡友住宿優惠"
+      },
+      {
         "id": "7cd7cb93fa591405b71d55f9",
         "field": "offer_condition",
         "document_hash": "f38b4b23e5ee7c2fe18d7327047aed3402bcdc41a6cc1c237fa6c59a537b4fe5",
@@ -184,6 +193,12 @@
       "offer_conditions_unconfirmed"
     ],
     "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d861639519860bb14e3c7cf8"
+      },
       {
         "fields": [
           "discount"
@@ -222,7 +237,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "46d32deefc7d326169d9fb64f476dfb073cd92d0768a7816643460f06f31935d",
-    "fetched_at": "2026-11-30T16:24:16.225854+00:00"
+    "fetched_at": "2026-12-01T09:13:21.264740+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

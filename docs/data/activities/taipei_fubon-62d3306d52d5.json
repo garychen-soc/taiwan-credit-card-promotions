@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-62d3306d52d5",
   "bank_id": "taipei_fubon",
   "title": "Honda分期送好禮",
@@ -29,12 +29,12 @@
         "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000325",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "78e085d96981b6299d4d2385018c9484404d2a66c0fb890bccdc98a0048ecefe",
-        "fetched_at": "2026-11-30T16:24:07.347142+00:00"
+        "content_hash": "54f32c6428726e76dc7e73aabaf05ecfe97411985864caaf20ece473624ac278",
+        "fetched_at": "2026-12-01T09:13:01.045068+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -84,6 +84,15 @@
         "start": 146,
         "end": 198,
         "quote": "另單筆分期滿NT$7,000(含)以上， 送『掌廚可樂膳 輕量不銹鋼防燙馬克杯』乙份(限量2,000份)"
+      },
+      {
+        "id": "a3139b6dada2b507cd21a49e",
+        "field": "offer_condition",
+        "document_hash": "59e8076195dae8d9798ceab19865ca70e1b92a911529e2a6eae12c75542fa80e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000325",
+        "start": 109,
+        "end": 145,
+        "quote": "持富邦信用卡至全台 Honda Cars 服務廠進廠維修消費享3期0利率"
       }
     ],
     "issues": [
@@ -92,9 +101,16 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "gift"
         ],
         "evidence_id": "62ac086f0dcdf3158fc6bce3"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "a3139b6dada2b507cd21a49e"
       }
     ]
   },
@@ -104,10 +120,10 @@
     "保養維修分期滿額送好禮",
     "3C家電滿額回饋",
     "指定3C家電分期滿額最高送3500元",
-    "momo新會員歡迎禮",
-    "限時辦mo卡享店內最高10%",
-    "momo卡11月店內活動",
-    "雙11滿額最高送12,111",
+    "J卡LINE Pay優惠",
+    "指定通路消費享5%回饋",
+    "myfone網路門市加碼",
+    "Open Possible卡好好刷",
     "謹慎理財 信用無價"
   ],
   "source_document": {
@@ -115,8 +131,8 @@
     "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000325",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "78e085d96981b6299d4d2385018c9484404d2a66c0fb890bccdc98a0048ecefe",
-    "fetched_at": "2026-11-30T16:24:07.347142+00:00"
+    "content_hash": "54f32c6428726e76dc7e73aabaf05ecfe97411985864caaf20ece473624ac278",
+    "fetched_at": "2026-12-01T09:13:01.045068+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

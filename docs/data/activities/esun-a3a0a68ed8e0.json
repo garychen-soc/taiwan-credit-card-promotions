@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-a3a0a68ed8e0",
   "bank_id": "esun",
   "title": "可樂旅遊｜【玉山公務人員國民旅遊卡】最高現折12,000元",
@@ -35,8 +35,8 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-        "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+        "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+        "fetched_at": "2026-12-01T09:10:14.611308+00:00"
       },
       "listing": {},
       "extraction": {
@@ -46,8 +46,8 @@
           "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-          "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+          "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+          "fetched_at": "2026-12-01T09:10:14.611308+00:00"
         },
         "selector": "l-cardDiscountContent__section",
         "selected_indices": [
@@ -69,7 +69,7 @@
           "summary": "【玉山公務人員國民旅遊卡】最高現折12,000元 活動期間：2026/11/1~2027/12/31 出發效期：2026/11/1~2028/9/30 玉山公務人員國民旅遊卡訂購可樂旅遊團體旅遊、自由行、訂房、票券商品輸入專屬優惠代碼最高現折12,000元，刷玉山國旅卡再享最高1.2%回饋 (1%現金回饋＋0.2%玉山e point回饋)，專屬優惠立即省！ 訂購【國外短線團體旅遊】指定商品 兩人 (含) 以上同行之訂單消費達6.5萬並輸入優惠代碼【TTCS2】，現折2,000元，限量600組。 訂購【國外短線團體旅遊】指定商品 四人 (含) 以上同行之訂單消費達16萬並輸入優惠代碼【TTCS4】，現折5,000元，限量70組。 訂購【國外長線團體旅遊】指定商品 兩人 (含) 以上同行之訂單消費達18萬並輸入優惠代碼【TTCL2】，現折5,600元，限量300組。 訂購【國外長線團體旅遊】指定商品 四人 (含) 以上同行之訂單消費達38萬並輸入優惠代碼【TTCL4】，現折12,000元，限量50組。 訂購【團體自由行】指定商品 訂單消費達3萬並輸入優惠代碼【TTCXC】，現折2,000元"
         }
       },
-      "detail_fetched_at": "2026-11-30T07:56:16.487645+00:00"
+      "detail_fetched_at": "2026-12-01T09:10:14.611308+00:00"
     },
     "spend_period": {
       "start": "2026-11-01",
@@ -265,75 +265,116 @@
         "start": 786,
         "end": 824,
         "quote": "訂單消費達10萬並輸入優惠代碼【TTCFIT】，現折5,000元，限量50組"
+      },
+      {
+        "id": "d7685d834eb850fcf43fa25b",
+        "field": "offer_condition",
+        "document_hash": "eaad7f4f64ba8a5e19c01223432845b413a11dd915dcd9f24d0857ce7a3e21f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
+        "start": 0,
+        "end": 24,
+        "quote": "【玉山公務人員國民旅遊卡】最高現折12,000元"
+      },
+      {
+        "id": "9018e4df7c76e362fdf403c7",
+        "field": "offer_condition",
+        "document_hash": "eaad7f4f64ba8a5e19c01223432845b413a11dd915dcd9f24d0857ce7a3e21f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
+        "start": 76,
+        "end": 179,
+        "quote": "玉山公務人員國民旅遊卡訂購可樂旅遊團體旅遊、自由行、訂房、票券商品輸入專屬優惠代碼最高現折12,000元，刷玉山國旅卡再享最高1.2%回饋 (1%現金回饋＋0.2%玉山e point回饋)，專屬優惠立即省！"
       }
     ],
     "issues": [],
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "57eb5d8d54ad4479a66ed53d"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "75a4767af197eb19438413c0"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "fb10cc49a0eefcd67eb8532a"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "dd6904c0362ebce936e001f0"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "da8ee5bdb50004f72807f2f5"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "ee0623340977fc1ff7de8254"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "7f317da8d114fa51d5213de5"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "d5e373653fb2e35851225e46"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "7f6b5d40672587d959460108"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "c13c4292d612e5cf0eea0dae"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "6f3628edb78dc186f212d62d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d7685d834eb850fcf43fa25b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9018e4df7c76e362fdf403c7"
       }
     ]
   },
@@ -344,8 +385,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-    "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+    "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+    "fetched_at": "2026-12-01T09:10:14.611308+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -355,8 +396,8 @@
       "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-      "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+      "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+      "fetched_at": "2026-12-01T09:10:14.611308+00:00"
     },
     "selector": "l-cardDiscountContent__section",
     "selected_indices": [

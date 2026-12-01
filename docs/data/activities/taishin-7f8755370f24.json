@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-7f8755370f24",
   "bank_id": "taishin",
   "title": "行健旅遊刷Richart卡，指定行程折1千元，再享3.3%",
@@ -33,12 +33,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217171924259",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "da120175979ae0961ba628972cd77586b11f7b2938a598bdf36dc3388d2184e3",
-        "fetched_at": "2026-11-30T16:24:44.144587+00:00"
+        "content_hash": "f7d0c0d22f05116d4c547ec641828dad647162efb7a68c289945de09d6a666bc",
+        "fetched_at": "2026-12-01T09:14:06.789638+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -197,6 +197,33 @@
         "start": 652,
         "end": 703,
         "quote": "*適用2026/7/1-2027/3/31之消費，需完成指定任務，限使用實體信用卡(含線上輸入卡號)，"
+      },
+      {
+        "id": "0561beeda0a19c694ab07840",
+        "field": "offer_condition",
+        "document_hash": "69e32b6f33ec5bf1c6d7a74178d54074aa9aa0838bfbec13db8e89cee306109a",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217171924259",
+        "start": 784,
+        "end": 822,
+        "quote": "【團體行程折1,000元】活動限台新Richart卡持卡人參加(含正、附卡)"
+      },
+      {
+        "id": "e0ea44798680e373ca2b4f57",
+        "field": "offer_condition",
+        "document_hash": "69e32b6f33ec5bf1c6d7a74178d54074aa9aa0838bfbec13db8e89cee306109a",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217171924259",
+        "start": 585,
+        "end": 617,
+        "quote": "特店分期及單筆消費分期0利率之本金、手續費或利息不列入點數回饋計"
+      },
+      {
+        "id": "afe78172378174b326e43d80",
+        "field": "offer_condition",
+        "document_hash": "69e32b6f33ec5bf1c6d7a74178d54074aa9aa0838bfbec13db8e89cee306109a",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217171924259",
+        "start": 1238,
+        "end": 1305,
+        "quote": "台新銀行持卡人之特約商店分期付款及單筆消費分期0利率之本金、手續費或利息將不列入現金回饋、點數、里程數及廠商回饋計算，以各卡別公告為準"
       }
     ],
     "issues": [
@@ -238,6 +265,24 @@
           "card"
         ],
         "evidence_id": "15b797745a5f64d0362bfd78"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0561beeda0a19c694ab07840"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "e0ea44798680e373ca2b4f57"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "afe78172378174b326e43d80"
       }
     ]
   },
@@ -273,8 +318,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217171924259",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "da120175979ae0961ba628972cd77586b11f7b2938a598bdf36dc3388d2184e3",
-    "fetched_at": "2026-11-30T16:24:44.144587+00:00"
+    "content_hash": "f7d0c0d22f05116d4c547ec641828dad647162efb7a68c289945de09d6a666bc",
+    "fetched_at": "2026-12-01T09:14:06.789638+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

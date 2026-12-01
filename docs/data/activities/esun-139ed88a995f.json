@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-139ed88a995f",
   "bank_id": "esun",
   "title": "Klook｜【結帳完成加碼贈】",
@@ -36,8 +36,8 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-        "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+        "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+        "fetched_at": "2026-12-01T09:10:06.027273+00:00"
       },
       "listing": {},
       "extraction": {
@@ -47,8 +47,8 @@
           "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-          "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+          "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+          "fetched_at": "2026-12-01T09:10:06.027273+00:00"
         },
         "selector": "l-cardDiscountContent__section",
         "selected_indices": [
@@ -72,7 +72,7 @@
           "period_excerpt": "2026/1/1~2026/12/31"
         }
       },
-      "detail_fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "detail_fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -210,6 +210,24 @@
         "start": 864,
         "end": 919,
         "quote": "優惠碼限用於Klook台灣地區用戶使用Klook預訂，綁定玉山銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款"
+      },
+      {
+        "id": "93f9edc14b9a3292f0a839cf",
+        "field": "offer_condition",
+        "document_hash": "464f0084702210d0bfc8b627e8a27a455bb2706bc23d25bf382c11df265a8f5a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 114,
+        "end": 157,
+        "quote": "全站滿2,500元現折200元折扣碼將立即自動拋送至上述符合資格之卡友Klook帳戶中"
+      },
+      {
+        "id": "7c950c5b56abbc14f0f9bfbe",
+        "field": "offer_condition",
+        "document_hash": "464f0084702210d0bfc8b627e8a27a455bb2706bc23d25bf382c11df265a8f5a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 412,
+        "end": 449,
+        "quote": "【週三玉山日】全站滿4,000元現折333元，結帳後再加碼贈200元優惠碼"
       }
     ],
     "issues": [],
@@ -222,7 +240,8 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "43af62ada0e4e20aa220f597"
       },
@@ -235,7 +254,8 @@
       {
         "fields": [
           "threshold",
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "1ed29d8110c5309e0bfbcb92"
       },
@@ -244,6 +264,18 @@
           "card"
         ],
         "evidence_id": "aab14b193203b5ce6c8b5aab"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "93f9edc14b9a3292f0a839cf"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7c950c5b56abbc14f0f9bfbe"
       }
     ]
   },
@@ -254,8 +286,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-    "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+    "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+    "fetched_at": "2026-12-01T09:10:06.027273+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -265,8 +297,8 @@
       "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-      "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+      "fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "selector": "l-cardDiscountContent__section",
     "selected_indices": [

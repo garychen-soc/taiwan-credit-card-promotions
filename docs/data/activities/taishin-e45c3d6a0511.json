@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-e45c3d6a0511",
   "bank_id": "taishin",
   "title": "賓士聯名卡卡友入住台南晶英酒店，最優享一泊二食7999元",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "cb91974ac87577865429a67a63fd49a39420796f7bda292cd94d41d47b239a79",
-        "fetched_at": "2026-11-30T16:24:45.728814+00:00"
+        "content_hash": "8eabf151664407fe46b0d07503b865c1d6a423d87be97eed083e0818255d9e98",
+        "fetched_at": "2026-12-01T09:14:11.841809+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -180,6 +180,15 @@
         "start": 1507,
         "end": 1604,
         "quote": "為確保使用權益，若透過電話訂房，請向飯店表明參加「台新Mercedes-Benz信用卡優惠住房專案」再行預訂，並於結帳時告知飯店服務人員欲使用「台新Mercedes-Benz信用卡優惠住房專案」"
+      },
+      {
+        "id": "8f82abe759083ecc580aa6e5",
+        "field": "offer_condition",
+        "document_hash": "229a8b5ffa9a2c1f91daac0040752cfe87d6b2a1687e19f1558f6a48de664945",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
+        "start": 373,
+        "end": 392,
+        "quote": "活動期間：2026/1/2-12/31"
       }
     ],
     "issues": [
@@ -211,6 +220,12 @@
           "card"
         ],
         "evidence_id": "c38d3ccc77b77b19f211687e"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "8f82abe759083ecc580aa6e5"
       }
     ]
   },
@@ -247,8 +262,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "cb91974ac87577865429a67a63fd49a39420796f7bda292cd94d41d47b239a79",
-    "fetched_at": "2026-11-30T16:24:45.728814+00:00"
+    "content_hash": "8eabf151664407fe46b0d07503b865c1d6a423d87be97eed083e0818255d9e98",
+    "fetched_at": "2026-12-01T09:14:11.841809+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "dbs-e2993e4e1144",
   "bank_id": "dbs",
   "title": "星展PChome Prime聯名卡優惠",
@@ -46,11 +46,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "e9f6c761c8397252039ee508932623a0870bd402c01c01216eac4bffba66c6ef",
-        "fetched_at": "2026-11-30T16:19:17.288036+00:00"
+        "fetched_at": "2026-12-01T09:08:27.718699+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -206,6 +206,24 @@
         "quote": "本活動限於PChome24h購物刷星展信用卡消費達指定門檻及期數，於指定期間內完成登錄成功，即可享限量P幣回饋"
       },
       {
+        "id": "441aad3f299ed323c12d5fed",
+        "field": "offer_condition",
+        "document_hash": "07a2f2d3aa00735d3f2296bfac41382a21ed08a1c88cc91a749a701d5991fa57",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html",
+        "start": 1280,
+        "end": 1358,
+        "quote": "正、附卡消費合併計算，以上本月所有門檻除累積分期加碼活動及APPLE旗艦館加碼活動以外每一正卡持卡人每月限擇優回饋一次，累積分期加碼活動亦不適用於機車館活動"
+      },
+      {
+        "id": "003c6453cec05c8508b7038d",
+        "field": "offer_condition",
+        "document_hash": "07a2f2d3aa00735d3f2296bfac41382a21ed08a1c88cc91a749a701d5991fa57",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html",
+        "start": 1359,
+        "end": 1451,
+        "quote": "上述活動優惠須先登入PChome會員方可進行登錄，且須先消費滿額方可登錄，登錄時間以PChome24h購物系統顯示為準，需於消費當月至指定網站於指定時間完成登錄，登錄額滿活動即提前終止"
+      },
+      {
         "id": "fa5aff74dcfc15199130718e",
         "field": "offer_condition",
         "document_hash": "07a2f2d3aa00735d3f2296bfac41382a21ed08a1c88cc91a749a701d5991fa57",
@@ -284,6 +302,18 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "441aad3f299ed323c12d5fed"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "003c6453cec05c8508b7038d"
+      },
+      {
+        "fields": [
           "channel"
         ],
         "evidence_id": "fa5aff74dcfc15199130718e"
@@ -321,7 +351,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "e9f6c761c8397252039ee508932623a0870bd402c01c01216eac4bffba66c6ef",
-    "fetched_at": "2026-11-30T16:19:17.288036+00:00"
+    "fetched_at": "2026-12-01T09:08:27.718699+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

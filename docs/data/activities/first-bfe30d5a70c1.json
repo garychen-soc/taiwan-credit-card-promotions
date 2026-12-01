@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-bfe30d5a70c1",
   "bank_id": "first",
   "title": "東森購物",
@@ -29,7 +29,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -302,6 +302,15 @@
         "quote": "※加碼1%每月帳單回饋上限500元"
       },
       {
+        "id": "0a38daa073879b98ae61f89b",
+        "field": "offer_condition",
+        "document_hash": "9a7cc81bea86d5ff98b9e5a85c1e42f2a20303761e437e64b0205d44919ba1ce",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701879669",
+        "start": 891,
+        "end": 918,
+        "quote": "本活動之交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "616a8072b10171905b801353",
         "field": "offer_condition",
         "document_hash": "9a7cc81bea86d5ff98b9e5a85c1e42f2a20303761e437e64b0205d44919ba1ce",
@@ -391,6 +400,7 @@
       },
       {
         "fields": [
+          "cap",
           "reward"
         ],
         "evidence_id": "48767e8ed4d2c00e6f0e225b"
@@ -401,6 +411,12 @@
           "reward"
         ],
         "evidence_id": "3a0412f3b53de99c83415e5e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0a38daa073879b98ae61f89b"
       },
       {
         "fields": [

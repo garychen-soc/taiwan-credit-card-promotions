@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "tcbbank-369a3529ce7c",
   "bank_id": "tcbbank",
   "title": "暖冬回饋季，刷卡抽好禮",
@@ -150,6 +150,15 @@
         "quote": "獎人,並於116年1月20日將得獎名單公告於本行官網"
       },
       {
+        "id": "5acf220e34eebae9f53c7c8f",
+        "field": "offer_condition",
+        "document_hash": "b8576090819b0dc97a0b3ed252481c294fd3f5d104227c0a602c52905bb838f8",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=799",
+        "start": 864,
+        "end": 900,
+        "quote": "2.本活動以正、附卡消費總金額合併歸戶計算且排除退貨交易,每戶限獲乙次抽"
+      },
+      {
         "id": "04083c256e652c556fb4f465",
         "field": "offer_condition",
         "document_hash": "b8576090819b0dc97a0b3ed252481c294fd3f5d104227c0a602c52905bb838f8",
@@ -175,6 +184,33 @@
         "start": 1377,
         "end": 1411,
         "quote": "卡人若有未符合或違反本活動規定事項者或持有本行信用卡遭限制使用或停卡"
+      },
+      {
+        "id": "ddc05572cadb7cfb3ed0763a",
+        "field": "offer_condition",
+        "document_hash": "b8576090819b0dc97a0b3ed252481c294fd3f5d104227c0a602c52905bb838f8",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=799",
+        "start": 88,
+        "end": 97,
+        "quote": "每戶限1次抽獎機會"
+      },
+      {
+        "id": "0ea9747a73f12292c28471e3",
+        "field": "offer_condition",
+        "document_hash": "b8576090819b0dc97a0b3ed252481c294fd3f5d104227c0a602c52905bb838f8",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=799",
+        "start": 311,
+        "end": 341,
+        "quote": "上,即可獲得抽獎機會乙次(每位正卡持卡人限獲得乙次抽獎機會)"
+      },
+      {
+        "id": "9d43db8dcd3b0d13c493ff69",
+        "field": "offer_condition",
+        "document_hash": "b8576090819b0dc97a0b3ed252481c294fd3f5d104227c0a602c52905bb838f8",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=799",
+        "start": 379,
+        "end": 419,
+        "quote": "2. 本行將於116年1月18日,自符合抽獎資格之持卡人中,以電腦隨機方式抽出得"
       }
     ],
     "issues": [
@@ -203,6 +239,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "5acf220e34eebae9f53c7c8f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "04083c256e652c556fb4f465"
       },
       {
@@ -216,6 +258,24 @@
           "card"
         ],
         "evidence_id": "6a461baa96188be9888d2fab"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "ddc05572cadb7cfb3ed0763a"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "0ea9747a73f12292c28471e3"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "9d43db8dcd3b0d13c493ff69"
       }
     ]
   },

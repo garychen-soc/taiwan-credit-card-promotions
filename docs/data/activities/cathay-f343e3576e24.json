@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "cathay-f343e3576e24",
   "bank_id": "cathay",
   "title": "屈臣氏官方網路商店/APP 刷CUBE信用卡最高享5.3%回饋",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -321,6 +321,15 @@
         "quote": "※本活動敘明之CUBE信用卡「樂饗購」權益方案回饋率3.3%係以Level 3權益等級計算，若為Level 1享2%回饋、Level 2享3%回饋，上述回饋皆已包含一般消費回饋0.3%"
       },
       {
+        "id": "959fb8621cfe6b6dc676b8f3",
+        "field": "offer_condition",
+        "document_hash": "f98de81e4594f835645af0a903ff5fa904835889debd9d9b98108fab141986ad",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202607/2026-watsons-ec-cube-h2.html",
+        "start": 1042,
+        "end": 1050,
+        "quote": "正、附卡合併計算"
+      },
+      {
         "id": "6ad2c1ede78287bc8dddca9a",
         "field": "offer_condition",
         "document_hash": "f98de81e4594f835645af0a903ff5fa904835889debd9d9b98108fab141986ad",
@@ -355,6 +364,15 @@
         "start": 1726,
         "end": 1806,
         "quote": "持卡人於計算回饋時須持有效卡，且上一期無逾期未繳款之紀錄；若持卡人終止信用卡或遭停止使用信用卡權利、延滯繳款或其他違反信用卡約定條款等情事時，將喪失活動回饋資格"
+      },
+      {
+        "id": "da231737d063a459b0b203dc",
+        "field": "offer_condition",
+        "document_hash": "f98de81e4594f835645af0a903ff5fa904835889debd9d9b98108fab141986ad",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202607/2026-watsons-ec-cube-h2.html",
+        "start": 921,
+        "end": 1041,
+        "quote": "參加領券活動需於2026/7/1~2026/12/31登入CUBE App完成領取優惠券，且將以活動領取日後(含當日)之新增消費實際成功扣款金額方符合回饋計算，消費計算以活動期間內「消費日」內為準，且入帳日需於 2027/1/10 (含)前"
       }
     ],
     "issues": [
@@ -405,7 +423,9 @@
         "fields": [
           "card",
           "channel",
-          "reward"
+          "cap",
+          "reward",
+          "voucher"
         ],
         "evidence_id": "f0f2298a24baed6e894709c3"
       },
@@ -433,6 +453,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "959fb8621cfe6b6dc676b8f3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "6ad2c1ede78287bc8dddca9a"
       },
       {
@@ -452,6 +478,13 @@
           "card"
         ],
         "evidence_id": "012341d7c59bc99621db43c8"
+      },
+      {
+        "fields": [
+          "voucher",
+          "period_scope"
+        ],
+        "evidence_id": "da231737d063a459b0b203dc"
       }
     ]
   },

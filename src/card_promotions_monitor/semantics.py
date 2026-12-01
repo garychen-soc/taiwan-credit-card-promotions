@@ -21,7 +21,7 @@ def reward_claims(text: str) -> list[dict]:
                 continue
             if any(word in value for word in ("折抵", "利率", "利息", "團費", "交通工具費", "手續費", "活儲", "存款")):
                 continue
-            if not (re.search(r"(?:回饋|刷卡金|現金|加碼|mo幣|POINTS|點數)", value, re.I)
+            if not (re.search(r"(?:回饋|刷卡金|現金|加碼|mo幣|mo點|全點|P幣|蝦幣|POINT|點數)", value, re.I)
                     or re.search(r"最高(?:再)?(?:享|達)?\s*$", before)):
                 continue
             # A payment ratio, discount or redeemed points are not earned rewards.
@@ -32,6 +32,9 @@ def reward_claims(text: str) -> list[dict]:
                            "end": clause.start() + match.end(), "quote": match.group(),
                            "context": value.strip()})
         patterns = (
+            r"(?:新戶|舊戶|附卡|上限|加贈|贈|送|回饋)\s*(?:為|新臺幣|NT\$)?\s*([\d,]+)\s*元刷卡金",
+            r"(?:享|贈|送|回饋|加碼贈)\s*(?:一卡通綠點|環保綠點|紅利點數)\s*([\d,]+)\s*點",
+            r"(?:贈|送|回饋|加碼贈)\s*([\d,]+)\s*(?:全點|P幣|蝦幣|mo幣)",
             r"(?:LINE POINTS|小樹點|玉山e point)\s*([\d,]+)\s*點",
             r"(?:回饋|獲得|加碼|享|送|贈)\s*(?:新臺幣|NT\$)?\s*([\d,]+)\s*(?:元)?刷卡金",
             r"(?:最高(?:可)?(?:再)?(?:享|贈|回饋)?|加贈|贈|送|享)\s*(?:賞利點|現金紅利點數|全聯福利點數)?\s*(?:NT\$|\$)?\s*([\d,]+)\s*(?:元|點|mo幣|(?=刷卡金))(?:刷卡金|現折|回饋|玉山)?",
@@ -61,6 +64,9 @@ def reward_claims(text: str) -> list[dict]:
         claims.append({"kind": "percent" if match[2] == "%" else "amount",
                        "value": float(match[1].replace(",", "")), "start": match.start(1),
                        "end": match.end(2), "quote": match[1] + match[2], "context": match[0]})
+    for match in re.finditer(r"(?:單筆|累積)[^\n。]{0,40}(?:滿|達)[^\n。]{1,24}\n([\d,]+)\s*(元刷卡金|點小樹點)", text):
+        claims.append({"kind":"amount","value":int(match[1].replace(",","")),"start":match.start(1),
+                       "end":match.end(),"quote":match[1]+match[2],"context":match[0]})
     unique = {(item["kind"], item["start"], item["end"]): item for item in claims}
     return list(unique.values())
 
@@ -80,4 +86,4 @@ def reward_unit(claim: dict) -> str:
     for unit, pattern in (("CNY", r"人民幣|RMB|CNY"), ("JPY", r"日圓|日元|JPY"), ("USD", r"美元|美金|USD|US\$"), ("HKD", r"港幣|港元|HKD")):
         if re.search(pattern, text, re.I):
             return unit
-    return "points" if re.search(r"點|mo幣|mo點|蝦幣|POINT", text, re.I) else "TWD"
+    return "points" if re.search(r"點|mo幣|mo點|蝦幣|P幣|POINT", text, re.I) else "TWD"

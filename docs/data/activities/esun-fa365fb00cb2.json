@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-fa365fb00cb2",
   "bank_id": "esun",
   "title": "五福旅遊",
@@ -35,8 +35,8 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3119",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "b8d2a51b3ed641cd1b9922cbfa27f59821cdcf7633dd457feeec01f8511ef248",
-        "fetched_at": "2026-11-30T07:56:14.915281+00:00"
+        "content_hash": "442f1d2ba80f5df9700809bd3aa8db02d776c993a65e3830a5194b727c8278bf",
+        "fetched_at": "2026-12-01T09:10:10.115018+00:00"
       },
       "listing": {},
       "extraction": {
@@ -46,8 +46,8 @@
           "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3119",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "b8d2a51b3ed641cd1b9922cbfa27f59821cdcf7633dd457feeec01f8511ef248",
-          "fetched_at": "2026-11-30T07:56:14.915281+00:00"
+          "content_hash": "442f1d2ba80f5df9700809bd3aa8db02d776c993a65e3830a5194b727c8278bf",
+          "fetched_at": "2026-12-01T09:10:10.115018+00:00"
         },
         "selector": "l-cardDiscountContent__section",
         "selected_indices": [
@@ -69,7 +69,7 @@
           "summary": "活動期間：2026/7/1~2026/12/31 適用卡別：玉山全卡友 於五福旅遊購買「北海道團體行程」並刷全額團費，即可享每卡折抵1,000元優惠。 於五福旅遊購買「釜山團體行程」並刷全額團費，即可享每卡折抵500元優惠。 前往北海道 前往釜山；商家折扣／優惠券，非刷卡金；適用卡別、門檻與日期條件依本方案。"
         }
       },
-      "detail_fetched_at": "2026-11-30T07:56:14.915281+00:00"
+      "detail_fetched_at": "2026-12-01T09:10:10.115018+00:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -119,6 +119,15 @@
         "start": 25,
         "end": 35,
         "quote": "適用卡別：玉山全卡友"
+      },
+      {
+        "id": "6f9f48a21759feb92436312a",
+        "field": "offer_condition",
+        "document_hash": "e511d7866ebaa37d42e0a02c9a259d8b698e34673a006284600c148cbf840f00",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3119",
+        "start": 210,
+        "end": 274,
+        "quote": "包含任何折扣減價以及一口價 / 買一送一 / 早鳥優惠 / 超值團 / 特惠團 / 促銷團 / 下殺團 / 優惠團 / 客製包團"
       }
     ],
     "issues": [],
@@ -128,6 +137,12 @@
           "card"
         ],
         "evidence_id": "476f1ef9976f3fa714cc8328"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6f9f48a21759feb92436312a"
       }
     ]
   },
@@ -138,8 +153,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3119",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "b8d2a51b3ed641cd1b9922cbfa27f59821cdcf7633dd457feeec01f8511ef248",
-    "fetched_at": "2026-11-30T07:56:14.915281+00:00"
+    "content_hash": "442f1d2ba80f5df9700809bd3aa8db02d776c993a65e3830a5194b727c8278bf",
+    "fetched_at": "2026-12-01T09:10:10.115018+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -149,8 +164,8 @@
       "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3119",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "b8d2a51b3ed641cd1b9922cbfa27f59821cdcf7633dd457feeec01f8511ef248",
-      "fetched_at": "2026-11-30T07:56:14.915281+00:00"
+      "content_hash": "442f1d2ba80f5df9700809bd3aa8db02d776c993a65e3830a5194b727c8278bf",
+      "fetched_at": "2026-12-01T09:10:10.115018+00:00"
     },
     "selector": "l-cardDiscountContent__section",
     "selected_indices": [

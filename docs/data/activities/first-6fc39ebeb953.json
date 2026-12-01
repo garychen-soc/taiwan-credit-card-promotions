@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-6fc39ebeb953",
   "bank_id": "first",
   "title": "全聯卡友日｜2026/10/30~12/3 PX Pay／全支付行動會員滿額禮（限每週六、日）",
@@ -244,6 +244,15 @@
         "quote": "贈全聯福利點數780點(=78元)"
       },
       {
+        "id": "d57d94e7598ce58f262bcb0b",
+        "field": "offer_condition",
+        "document_hash": "4fd76c9e45b4458d4f2dc368271a9e4530b6c49efb73d7bf18134d83135a450b",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 0,
+        "end": 11,
+        "quote": "全聯週年慶、卡友日加碼"
+      },
+      {
         "id": "13afa6b9f8043aadd40c4bac",
         "field": "offer_condition",
         "document_hash": "4fd76c9e45b4458d4f2dc368271a9e4530b6c49efb73d7bf18134d83135a450b",
@@ -273,6 +282,12 @@
     ],
     "issues": [],
     "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "d57d94e7598ce58f262bcb0b"
+      },
       {
         "fields": [
           "threshold"

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "scsb-6e86e6016e1e",
   "bank_id": "scsb",
   "title": "台灣行動支付登錄加碼筆筆消費享5%回饋",
@@ -59,17 +59,17 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "911e7828d81fae5aff58f258524ea501caa21261cab37356d99a1ed3bc909040",
-        "fetched_at": "2026-11-30T16:20:00.956500+00:00"
+        "fetched_at": "2026-12-01T09:09:32.350782+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "verification": "supported",
-      "evidence_id": "7a56f2b79ade376d97cb8b8b"
+      "evidence_id": "eccc9fbbed3a7ae9638814a6"
     },
     "registration_actions": [
       {
@@ -123,7 +123,7 @@
     "offer_period": {
       "kind": "spending",
       "start": "2026-04-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "verification": "supported"
     },
     "eligibility": [
@@ -135,13 +135,13 @@
     ],
     "evidence": [
       {
-        "id": "7a56f2b79ade376d97cb8b8b",
+        "id": "eccc9fbbed3a7ae9638814a6",
         "field": "spend_period",
         "document_hash": "83460e57170d46b5ca18bdff25565a76e85d37c82da21f0775848bd391844a8b",
         "url": "https://www.scsb.com.tw/content/card/hotPage/5623",
-        "start": 143,
-        "end": 167,
-        "quote": "活動時間：2026/4/1~2026/12/31"
+        "start": 51,
+        "end": 72,
+        "quote": "2026/04/01~2027/01/31"
       },
       {
         "id": "ed669d10a86d0dd48a2e1518",
@@ -243,6 +243,15 @@
         "quote": "回饋之刷卡金僅限折抵信用卡刷卡一般消費，不得要求折換現金、其他利益、轉讓他人或以溢繳款方式領回"
       },
       {
+        "id": "5929139b4aa77178876a9ec2",
+        "field": "offer_condition",
+        "document_hash": "83460e57170d46b5ca18bdff25565a76e85d37c82da21f0775848bd391844a8b",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5623",
+        "start": 767,
+        "end": 863,
+        "quote": "(1)本活動之本活動所稱「消費」，僅限正卡人國內一般消費計算 (以下簡稱每戶)，一般消費排除項目除分期付款交易可計入外，其他均同本行公告之不回饋紅利點數及現金回饋之項目「現金回饋消費排除項目」"
+      },
+      {
         "id": "3a2c54815bf917bb80b11856",
         "field": "offer_condition",
         "document_hash": "83460e57170d46b5ca18bdff25565a76e85d37c82da21f0775848bd391844a8b",
@@ -316,6 +325,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "5929139b4aa77178876a9ec2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "3a2c54815bf917bb80b11856"
       },
       {
@@ -347,7 +362,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "911e7828d81fae5aff58f258524ea501caa21261cab37356d99a1ed3bc909040",
-    "fetched_at": "2026-11-30T16:20:00.956500+00:00"
+    "fetched_at": "2026-12-01T09:09:32.350782+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

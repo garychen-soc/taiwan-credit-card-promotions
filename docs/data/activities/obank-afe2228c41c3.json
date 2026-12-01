@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "obank-afe2228c41c3",
   "bank_id": "obank",
   "title": "新光產險刷王道 享幸運抽",
@@ -28,12 +28,12 @@
         "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_5",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "9d9734c1833deb8f471cdce6497b495486103082afb72e7f597262237437a2ea",
-        "fetched_at": "2026-11-30T16:35:19.873938+00:00"
+        "content_hash": "7f16f4efeb632fdb8d07db71f2b111590f2c56936720d1811f5ca9de7f9ba53d",
+        "fetched_at": "2026-12-01T15:49:33.586436+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-08-20",
@@ -83,6 +83,33 @@
         "start": 239,
         "end": 317,
         "quote": "（活動期間每月抽出2名） *同時還可享王道財富無限卡國內基本回饋1.5%（無上限）、一般卡國內外基本回饋1%（無上限）、王道刷保費活動加碼2% 活動詳情>>"
+      },
+      {
+        "id": "2d65bd161b325c208ade4792",
+        "field": "offer_condition",
+        "document_hash": "a6d6c15accfa6ba60e3fc33cf0e22c92c22b4ce0aa17e68ba60a7f295abcc4b6",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_5",
+        "start": 0,
+        "end": 138,
+        "quote": "活動期間 : 2026/08/20～2026/12/31 活動對象 : 王道銀行簽帳金融卡持卡人 活動內容 : (1) 持卡人於活動期間透過*王道銀行專屬投保連結，網路投保新光產險的*指定六大險種任一項，每張成功投保之保單可享Autopass 新台幣200元加油金抽獎機會乙次"
+      },
+      {
+        "id": "c33cf46740007adae9bafc5d",
+        "field": "offer_condition",
+        "document_hash": "a6d6c15accfa6ba60e3fc33cf0e22c92c22b4ce0aa17e68ba60a7f295abcc4b6",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_5",
+        "start": 139,
+        "end": 238,
+        "quote": "（活動期間共抽出30名） (2) 持卡人於活動期間透過*王道銀行專屬投保連結，網路投保新光產險「國外旅遊綜合險」(國外旅平險 + 不便險)，每張成功投保保單可享TMS全鋒機場接送服務乙次抽獎機會乙次"
+      },
+      {
+        "id": "2110d3096b7a98876d34e536",
+        "field": "offer_condition",
+        "document_hash": "a6d6c15accfa6ba60e3fc33cf0e22c92c22b4ce0aa17e68ba60a7f295abcc4b6",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_5",
+        "start": 239,
+        "end": 317,
+        "quote": "（活動期間每月抽出2名） *同時還可享王道財富無限卡國內基本回饋1.5%（無上限）、一般卡國內外基本回饋1%（無上限）、王道刷保費活動加碼2% 活動詳情>>"
       }
     ],
     "issues": [
@@ -91,9 +118,28 @@
     "title_source": {
       "quote": "新光產險刷王道 享幸運抽",
       "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_5",
-      "content_hash": "9d9734c1833deb8f471cdce6497b495486103082afb72e7f597262237437a2ea"
+      "content_hash": "7f16f4efeb632fdb8d07db71f2b111590f2c56936720d1811f5ca9de7f9ba53d"
     },
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "2d65bd161b325c208ade4792"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "c33cf46740007adae9bafc5d"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "2110d3096b7a98876d34e536"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [
@@ -110,8 +156,8 @@
     "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_5",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "9d9734c1833deb8f471cdce6497b495486103082afb72e7f597262237437a2ea",
-    "fetched_at": "2026-11-30T16:35:19.873938+00:00"
+    "content_hash": "7f16f4efeb632fdb8d07db71f2b111590f2c56936720d1811f5ca9de7f9ba53d",
+    "fetched_at": "2026-12-01T15:49:33.586436+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

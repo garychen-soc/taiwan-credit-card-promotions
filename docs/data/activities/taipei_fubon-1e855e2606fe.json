@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-1e855e2606fe",
   "bank_id": "taipei_fubon",
   "title": "日本三大交通卡最高10%",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492",
-        "fetched_at": "2026-11-30T16:24:12.741372+00:00"
+        "fetched_at": "2026-12-01T09:13:15.966199+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
@@ -163,6 +163,15 @@
         "quote": "回饋之刷卡金將入至正卡持卡人信用卡帳上，持卡人不得要求折換現金或轉讓予他人"
       },
       {
+        "id": "aa86f97deaa1b57ee2b88cf5",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 1577,
+        "end": 1598,
+        "quote": "正、附卡消費合併計算，活動以「消費日」為準"
+      },
+      {
         "id": "67a06cc72d573108c5146a8e",
         "field": "offer_condition",
         "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
@@ -170,6 +179,15 @@
         "start": 1642,
         "end": 1705,
         "quote": "被回饋客戶所持之富邦信用卡於回饋當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失本活動資格"
+      },
+      {
+        "id": "1ce6a6799962cb09de3633e5",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 240,
+        "end": 328,
+        "quote": "※此活動每季僅需登錄一次即符合當季活動資格，不需每月重覆登錄(ex.4月登錄成功，4月~6月之日本交通卡消費皆符合活動資格)各月登錄人數上限及登錄時間請詳閱下方活動注意事項說明"
       }
     ],
     "issues": [
@@ -221,7 +239,19 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "aa86f97deaa1b57ee2b88cf5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "67a06cc72d573108c5146a8e"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "1ce6a6799962cb09de3633e5"
       }
     ]
   },
@@ -248,7 +278,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492",
-    "fetched_at": "2026-11-30T16:24:12.741372+00:00"
+    "fetched_at": "2026-12-01T09:13:15.966199+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

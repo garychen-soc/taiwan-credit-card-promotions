@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-30879341d03d",
   "bank_id": "ubot",
   "title": "昇恆昌免稅店",
@@ -70,11 +70,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "bb73c563d41710e5e045809f0083078c4307d992c52fb0841bdf9c9be8bbfcb8",
-        "fetched_at": "2026-11-30T16:25:56.791319+00:00"
+        "fetched_at": "2026-12-01T09:16:07.638089+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -214,6 +214,15 @@
         "quote": "活動對象：聯邦銀行信用卡持卡人且於指定期間完成登錄者"
       },
       {
+        "id": "e95d265f98ce25252fa076ae",
+        "field": "offer_condition",
+        "document_hash": "eb1394c7dec10a34d58abddd1d7c86ef79d53ca6aeccbb2c9ff149c42e8fa42a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026q4everrich/index.htm",
+        "start": 66,
+        "end": 90,
+        "quote": "活動地點：昇恆昌(含金坊/澎坊/宅配網/預購網)"
+      },
+      {
         "id": "94406b9d8562d9add0da1511",
         "field": "offer_condition",
         "document_hash": "eb1394c7dec10a34d58abddd1d7c86ef79d53ca6aeccbb2c9ff149c42e8fa42a",
@@ -280,6 +289,12 @@
       },
       {
         "fields": [
+          "channel"
+        ],
+        "evidence_id": "e95d265f98ce25252fa076ae"
+      },
+      {
+        "fields": [
           "cap"
         ],
         "evidence_id": "94406b9d8562d9add0da1511"
@@ -334,7 +349,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "bb73c563d41710e5e045809f0083078c4307d992c52fb0841bdf9c9be8bbfcb8",
-    "fetched_at": "2026-11-30T16:25:56.791319+00:00"
+    "fetched_at": "2026-12-01T09:16:07.638089+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-06d9c7cbbc1b",
   "bank_id": "esun",
   "title": "可樂旅遊｜【玉山公務人員國民旅遊卡】最高享10%折扣無上限",
@@ -35,8 +35,8 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-        "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+        "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+        "fetched_at": "2026-12-01T09:10:14.611308+00:00"
       },
       "listing": {},
       "extraction": {
@@ -46,8 +46,8 @@
           "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-          "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+          "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+          "fetched_at": "2026-12-01T09:10:14.611308+00:00"
         },
         "selector": "l-cardDiscountContent__section",
         "selected_indices": [
@@ -69,7 +69,7 @@
           "summary": "【玉山公務人員國民旅遊卡】最高享10%折扣無上限 活動期間：2026/1/1~2026/12/31 出發效期：2026/1/1~2027/12/31 玉山公務人員國民旅遊卡訂購可樂旅遊團體旅遊、自由行、訂房、票券商品輸入專屬優惠代碼最高享10%折扣無上限優惠，刷玉山國旅卡再享最高1.2%回饋 (1%現金回饋＋0.2%玉山e point回饋)，專屬優惠立即省！ 長線 (歐洲、美加、紐澳) 團體旅遊-輸入優惠代碼【TTCLH2026】，每人折1,000元。 短線 (日韓、港澳、東南亞等) 團體旅遊-輸入優惠代碼【TTCSH2026】，每人折500元。 高鐵假期-輸入優惠代碼【ESUN2026】，折10%。 Club Med精緻全包式假期系列商品-輸入優惠代碼【ESUNCM2026】，折5%。 國內外自由行-輸入優惠代碼【TTC2026】，折6% (單筆訂單上限折500元)。 全球訂房-輸入優惠代碼【TTC2026】，折5% (單筆訂單上限折400元)。 國內團體旅遊-輸入優惠代碼【TTC2026】，折3% (單筆訂單上限折400元)。 國內外票券-輸入優惠代碼【TTC2026】，折2% ("
         }
       },
-      "detail_fetched_at": "2026-11-30T07:56:16.487645+00:00"
+      "detail_fetched_at": "2026-12-01T09:10:14.611308+00:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -138,10 +138,26 @@
         "start": 1176,
         "end": 1215,
         "quote": "本活動適用或不適用之詳細優惠商品悉依可樂旅遊官網說明與本活動服務專員回答為準。"
+      },
+      {
+        "id": "3692dcc0d561762fd00781f7",
+        "field": "offer_condition",
+        "document_hash": "116776a2c7d7d317b5760c70a03c592e7868f8d40f22c6fcbf000e31178cd1b1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
+        "start": 944,
+        "end": 1098,
+        "quote": "本活動不得與可樂旅遊官網信用卡活動、企業優惠 (如：國泰憑證、各式禮券)、其他優惠折扣 (如：早鳥優惠、LINE旅遊、旅展優惠、旅遊兌換券、旅遊抵用券、兌換憑證) 等合併適用，並排除使用行動支付 (如：Google Pay、Apple Pay) 及第三方支付平台付款之交易 (如：LINE Pay、街口支付)"
       }
     ],
     "issues": [],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "3692dcc0d561762fd00781f7"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [],
@@ -150,8 +166,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-    "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+    "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+    "fetched_at": "2026-12-01T09:10:14.611308+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -161,8 +177,8 @@
       "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3121",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "c8bc160e89c98d982a99d2023c08cdf40ad6cad858cfbdfcde83104b91bb47bf",
-      "fetched_at": "2026-11-30T07:56:16.487645+00:00"
+      "content_hash": "043fb81811c30fa833c46e3ba96c00da319d5eb6810829550c24eaba8b9c8223",
+      "fetched_at": "2026-12-01T09:10:14.611308+00:00"
     },
     "selector": "l-cardDiscountContent__section",
     "selected_indices": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "scsb-d4161075263a",
   "bank_id": "scsb",
   "title": "小小兵看電影 六大國內指定影城，購票最高享12%",
@@ -32,17 +32,17 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "e9967f7025b5331b0e725dc9710ee26edc85196825559a6579c163e174086bd9",
-        "fetched_at": "2026-11-30T16:20:00.985514+00:00"
+        "fetched_at": "2026-12-01T09:09:32.325205+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
       "end": "2026-12-31",
       "verification": "supported",
-      "evidence_id": "04d2377cb7bd4d4fd56f5fbc"
+      "evidence_id": "a5819a2b44146cb44102924d"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -70,13 +70,13 @@
     "eligibility": [],
     "evidence": [
       {
-        "id": "04d2377cb7bd4d4fd56f5fbc",
+        "id": "a5819a2b44146cb44102924d",
         "field": "spend_period",
         "document_hash": "ff6d4e5d859f931f28bea7c6c5b221dff254f11fbc8dcb94cde88c8ef4eca7cf",
         "url": "https://www.scsb.com.tw/content/card/hotPage/5046",
-        "start": 145,
-        "end": 170,
-        "quote": "活動期間： 2026/7/1-2026/12/31"
+        "start": 51,
+        "end": 72,
+        "quote": "2026/07/01~2026/12/31"
       },
       {
         "id": "9207f0c60010b52efc82ff82",
@@ -95,6 +95,15 @@
         "start": 221,
         "end": 252,
         "quote": "，最高享12%現金回饋 (每期帳單每歸戶回饋上限NT$200)"
+      },
+      {
+        "id": "95bb9657df8a7c96e13f2936",
+        "field": "offer_condition",
+        "document_hash": "ff6d4e5d859f931f28bea7c6c5b221dff254f11fbc8dcb94cde88c8ef4eca7cf",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/5046",
+        "start": 402,
+        "end": 484,
+        "quote": "1.本活動僅限上海商銀（下稱本行）小小兵回饋卡持卡人參加，正、附卡消費合併計算，活動之回饋金以正卡人為歸戶（以正卡人ID歸戶，以下簡稱每戶）回饋，其他卡別恕無法參加"
       },
       {
         "id": "f21d285f05cd4e7a2cb72f91",
@@ -146,6 +155,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "95bb9657df8a7c96e13f2936"
+      },
+      {
+        "fields": [
           "card",
           "cap"
         ],
@@ -181,7 +196,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "e9967f7025b5331b0e725dc9710ee26edc85196825559a6579c163e174086bd9",
-    "fetched_at": "2026-11-30T16:20:00.985514+00:00"
+    "fetched_at": "2026-12-01T09:09:32.325205+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

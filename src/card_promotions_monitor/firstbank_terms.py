@@ -48,7 +48,8 @@ def native_offers(base, html, receipt, plan):
         id=plan.get('keep_ids',{}).get(key) or 'first-'+hashlib.sha256((url+'|'+key).encode()).hexdigest()[:12]
         item=deepcopy(base);item['id']=id;item['parent_activity_id']=base['id']
         merchant=body.text.splitlines()[0]
-        day_label='11/11當日下單｜' if '限當日下單' in period else ''
+        day = re.fullmatch(r'(\d{1,2})\.(\d{1,2})\s*\(限當日下單\)', period)
+        day_label = f'{day[1]}/{day[2]}當日下單｜' if day else ''
         item['title']=f'{merchant}｜{day_label}{kind}滿{threshold}元，回饋{rate}（上限{cap}元）'
         item['source_aliases']=[{'id':base['id'],'title':base['title']}]
         item['terms_raw']=raw;item['registration_windows']=[];item['source_document']=receipt

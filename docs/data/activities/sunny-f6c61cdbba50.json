@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-f6c61cdbba50",
   "bank_id": "sunny",
   "title": "115年度學費分期輕鬆繳",
@@ -31,7 +31,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "75f1abee049049083320304557cb52e9223a908dd37dfc6b980618ac26c7b380",
-        "fetched_at": "2026-11-30T16:21:14.359570+00:00",
+        "fetched_at": "2026-12-01T09:15:39.035015+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -42,11 +42,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -105,7 +105,7 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -137,7 +137,7 @@
         "start": 13,
         "end": 35,
         "quote": "活動期間:115/1/1-115/12/31",
-        "source_document_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4"
+        "source_document_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb"
       },
       {
         "id": "ac36e310ffb9c39bd55b8bda",
@@ -179,6 +179,15 @@
         "quote": "單筆分期限於信用卡永久額度內辦理"
       },
       {
+        "id": "fc48d34658d9ce67e4ffe6e4",
+        "field": "offer_condition",
+        "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tuition/web.html",
+        "start": 741,
+        "end": 783,
+        "quote": "3.正、附卡之消費均可申請,申請時已使用額度不得超過持卡人信用額度(不計算臨時調額)"
+      },
+      {
         "id": "7f9c15c8b285664e26a8deaf",
         "field": "offer_condition",
         "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
@@ -195,6 +204,15 @@
         "start": 964,
         "end": 986,
         "quote": "未清償之餘額將佔用持卡人信用卡帳戶的信用額度"
+      },
+      {
+        "id": "5f2274387d3c3cdc9ef8562e",
+        "field": "offer_condition",
+        "document_hash": "f7136f0bac8792f38433f67100192bc88ab1e4c231a54b74aa8bd6675ceaa6c1",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026tuition/web.html",
+        "start": 70,
+        "end": 83,
+        "quote": "最高享12期分期0利率優惠"
       }
     ],
     "issues": [],
@@ -219,6 +237,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "fc48d34658d9ce67e4ffe6e4"
+      },
+      {
+        "fields": [
           "threshold"
         ],
         "evidence_id": "7f9c15c8b285664e26a8deaf"
@@ -228,6 +252,12 @@
           "card"
         ],
         "evidence_id": "ca7c91906b06ee803cee2840"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "5f2274387d3c3cdc9ef8562e"
       }
     ]
   },
@@ -239,7 +269,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "75f1abee049049083320304557cb52e9223a908dd37dfc6b980618ac26c7b380",
-    "fetched_at": "2026-11-30T16:21:14.359570+00:00",
+    "fetched_at": "2026-12-01T09:15:39.035015+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -250,11 +280,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

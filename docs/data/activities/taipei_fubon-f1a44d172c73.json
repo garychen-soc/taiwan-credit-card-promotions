@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-f1a44d172c73",
   "bank_id": "taipei_fubon",
   "title": "台中福華大飯店",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "15f1696be63665dcefc65062f56f585726e25da78a4cc0df19fef439dc18a572",
-        "fetched_at": "2026-11-30T16:24:17.142485+00:00"
+        "fetched_at": "2026-12-01T09:13:23.612943+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -145,6 +145,15 @@
         "start": 404,
         "end": 449,
         "quote": "本優惠僅限透過福華電話訂房之指定銀行信用卡卡友使用，不適用於網路訂房及透過其他通路訂房者，"
+      },
+      {
+        "id": "5c26cc770fdf449222bb655b",
+        "field": "offer_condition",
+        "document_hash": "4c96470de87ebc0e8ae6a08522d615cbc2df9dfbb21b3eff698c5ba10276a823",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000144",
+        "start": 69,
+        "end": 86,
+        "quote": "住宿最高35折、餐飲最高85折優惠"
       }
     ],
     "issues": [
@@ -175,6 +184,12 @@
           "channel"
         ],
         "evidence_id": "5608be415bd41c5c3373fcab"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5c26cc770fdf449222bb655b"
       }
     ]
   },
@@ -196,7 +211,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "15f1696be63665dcefc65062f56f585726e25da78a4cc0df19fef439dc18a572",
-    "fetched_at": "2026-11-30T16:24:17.142485+00:00"
+    "fetched_at": "2026-12-01T09:13:23.612943+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

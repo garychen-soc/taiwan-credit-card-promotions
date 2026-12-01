@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-44230596c34a",
   "bank_id": "first",
   "title": "2026年獨享禮遇JCB晶緻卡-食在日系",
@@ -41,7 +41,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -156,6 +156,15 @@
         "quote": "刷第一銀行JCB晶緻卡，透過本活動登錄網頁（恕不接受電話客服登錄），登錄成功並取得『食在日系優惠序號』後，於序號有效期間內持該序號至合作品牌指定門市消費，並使用與登錄之卡號相同的實體第一銀行JCB晶緻卡結帳，即可以於結帳時折抵交易金額50元，一優惠序號僅提供單筆消費折抵乙次，恕不累折，單筆交易不得拆刷"
       },
       {
+        "id": "e7ad15594aedcc4b76c57f28",
+        "field": "offer_condition",
+        "document_hash": "57d27e66f825a1766943e4964fe1d37bb3351ff75b6e95089cd0fb8543aeae0a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709007832",
+        "start": 799,
+        "end": 840,
+        "quote": "正、附卡可分開使用，且所持有之JCB卡須為有效卡方可享有本優惠(已停卡者恕不適用)"
+      },
+      {
         "id": "112d77bd91c4a5becda4811f",
         "field": "offer_condition",
         "document_hash": "57d27e66f825a1766943e4964fe1d37bb3351ff75b6e95089cd0fb8543aeae0a",
@@ -172,6 +181,15 @@
         "start": 1329,
         "end": 1387,
         "quote": "本活動僅適用於直接使用實體JCB晶緻等級以上信用卡或簽帳卡結帳之消費； 行動支付、電子支付或第三方支付恕不適用本活動"
+      },
+      {
+        "id": "80dae2dde1419ca0f20ecf49",
+        "field": "offer_condition",
+        "document_hash": "57d27e66f825a1766943e4964fe1d37bb3351ff75b6e95089cd0fb8543aeae0a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709007832",
+        "start": 46,
+        "end": 54,
+        "quote": "享結帳折抵50元"
       }
     ],
     "issues": [
@@ -186,7 +204,14 @@
       },
       {
         "fields": [
-          "channel"
+          "card"
+        ],
+        "evidence_id": "e7ad15594aedcc4b76c57f28"
+      },
+      {
+        "fields": [
+          "channel",
+          "discount"
         ],
         "evidence_id": "112d77bd91c4a5becda4811f"
       },
@@ -195,6 +220,12 @@
           "card"
         ],
         "evidence_id": "7f0ccca597dfb9c7941ad760"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "80dae2dde1419ca0f20ecf49"
       }
     ]
   },

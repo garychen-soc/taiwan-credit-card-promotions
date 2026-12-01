@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "obank-e66da39b1b99",
   "bank_id": "obank",
   "title": "王道數位券，好康享起來（一）(活動額滿)",
@@ -29,12 +29,12 @@
         "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026103005",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "6bbf65657fc94a48d9454f56def1823d189f6f633c6510dd6a4a4ba15e2a3e5b",
-        "fetched_at": "2026-11-30T16:35:18.015484+00:00"
+        "content_hash": "cc06d4c3a42027731d88fc9da3e9a58e95f48aaf218e2ce4f350d5219f74e52a",
+        "fetched_at": "2026-12-01T15:49:31.299967+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-11-01",
@@ -84,6 +84,15 @@
         "start": 0,
         "end": 64,
         "quote": "活動期間：2026/11/01-2026/12/31 活動對象：於2026/09/01尚未開通王道銀行數位券匣之本國自然人存款戶"
+      },
+      {
+        "id": "98171307f5572dae66b3e25d",
+        "field": "offer_condition",
+        "document_hash": "aeda3be98ced81814c75f8d5e8efaaef41b5ec8630fdfec7313f4edc901803a7",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026103005",
+        "start": 66,
+        "end": 132,
+        "quote": "活動內容：本活動限本行存款戶參加，符合資格者可透過王道銀行APP領取新臺幣50元數位券1張，限量2,000名，每戶限領1次，額滿為止"
       }
     ],
     "issues": [
@@ -92,7 +101,7 @@
     "title_source": {
       "quote": "王道數位券，好康享起來（一）(活動額滿)",
       "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026103005",
-      "content_hash": "6bbf65657fc94a48d9454f56def1823d189f6f633c6510dd6a4a4ba15e2a3e5b"
+      "content_hash": "cc06d4c3a42027731d88fc9da3e9a58e95f48aaf218e2ce4f350d5219f74e52a"
     },
     "condition_clauses": [
       {
@@ -100,6 +109,12 @@
           "card"
         ],
         "evidence_id": "88ac52187e8d211e606dd564"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "98171307f5572dae66b3e25d"
       }
     ]
   },
@@ -118,8 +133,8 @@
     "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026103005",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "6bbf65657fc94a48d9454f56def1823d189f6f633c6510dd6a4a4ba15e2a3e5b",
-    "fetched_at": "2026-11-30T16:35:18.015484+00:00"
+    "content_hash": "cc06d4c3a42027731d88fc9da3e9a58e95f48aaf218e2ce4f350d5219f74e52a",
+    "fetched_at": "2026-12-01T15:49:31.299967+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

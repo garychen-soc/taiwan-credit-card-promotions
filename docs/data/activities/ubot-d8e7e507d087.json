@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-d8e7e507d087",
   "bank_id": "ubot",
   "title": "高鐵商務車廂升等優惠",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "3113c5e16688e18f7c385b160bce75f3f83dcf53bdcbdbd6f42f4ca3f72a9f0b",
-        "fetched_at": "2026-11-30T16:25:49.019476+00:00"
+        "fetched_at": "2026-12-01T09:15:57.850381+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -173,6 +173,15 @@
         "start": 538,
         "end": 561,
         "quote": "活動對象：聯邦銀行信用卡持卡人且持有紅利點數者"
+      },
+      {
+        "id": "d2401d3715b2c8c38c1140c4",
+        "field": "offer_condition",
+        "document_hash": "63a59f2d4c9702cc280e6c9db48df851843c145fa62fed7d20c2f40a597d8319",
+        "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+        "start": 655,
+        "end": 692,
+        "quote": "聯邦信用卡正卡持卡人需具高鐵TGo會員資格，方可參加高鐵TGo點數兌換活動"
       }
     ],
     "issues": [
@@ -214,6 +223,12 @@
           "card"
         ],
         "evidence_id": "188594c52e6d57fd801aa2de"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d2401d3715b2c8c38c1140c4"
       }
     ]
   },
@@ -237,7 +252,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "3113c5e16688e18f7c385b160bce75f3f83dcf53bdcbdbd6f42f4ca3f72a9f0b",
-    "fetched_at": "2026-11-30T16:25:49.019476+00:00"
+    "fetched_at": "2026-12-01T09:15:57.850381+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

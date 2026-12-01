@@ -1,12 +1,25 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-4edad652826b",
   "bank_id": "taipei_fubon",
   "title": "J卡限時!最高享30%回饋",
   "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000332",
   "registration_text": "於指定登錄期間，透過「My Japan+ by JCB」APP完成活動線上登錄，並於指定消費期間內於博多/札幌指定商店刷富邦J卡消費，享最高5,000日圓現金回饋（最高30%回饋）。 指定登錄期間：2026年9月15日10:00 ～ 2026年12月31日23:59（日本標準時間）",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-09-15T09:00:00+08:00",
+      "end": "2026-12-31T22:59:00+08:00",
+      "label": "活動登錄期間（日本時間換算）",
+      "source_text": "指定登錄期間：2026年9月15日10:00 ～ 2026年12月31日23:59（日本標準時間）",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "b94df598faf00a2dd72498e6",
+      "action_id": "e19f91977b35d8fbf8511fb6"
+    }
+  ],
   "terms_raw": "富邦信用卡 - J卡限時!最高享30%回饋\n美食饗宴\n運動娛樂\n旅遊探索\n購物禮遇\n數位生活\n量販超商\n回到優惠首頁\n回上頁\n回上頁\nJ卡限時!最高享30%回饋\n下載APP登錄於特定商店消費即享優惠\n2026/09/15~2026/12/31\n於指定登錄期間，透過「My Japan+ by JCB」APP完成活動線上登錄，並於指定消費期間內於博多/札幌指定商店刷富邦J卡消費，享最高5,000日圓現金回饋（最高30%回饋）。\n指定登錄期間：2026年9月15日10:00 ～ 2026年12月31日23:59（日本標準時間）\n指定消費期間：2026年9月15日 ～ 2026年12月31日（日本標準時間）\n活動期間內每卡回饋總額之每卡回饋金額上限為5,000日圓。\n立即下載Myjapan+\n注意事項\n1. 本活動必須使用富邦J卡實體卡或綁定J卡於 Apple Pay、QUICPay、Google Pay 於日本境內實體店面支付成功之消費方為回饋對象。其他行動支付、電子支付或第三方支付恕不適用本活動。另須注意，各店家是否可使用Apple Pay、QUICPay或Google Pay，將依各店家現場之設備與系統為準，部分店家可能無法提供上述支付方式，敬請留意。JCB International Co., Ltd.與台北富邦銀行不負責提供各店家門市營業狀況及支付方式；持卡人應逕自確認欲前往消費之店家門市營業狀況是否提供上述支付方式。\n2. 除獲JCB方面或特店許可，本活動不得與任何其他優惠或服務合併使用。\n3. 本活動所規定消費門檻之消費金額與回饋金額，悉依交易當下已扣除稅金或其他可併用優惠折扣後之最終實際支付金額來累積計算。\n4. 本優惠恕無法轉讓他人或折現。\n5. 活動內容及條款如有變更，恕不另行通知。\n6. 本活動包含「My Japan+ by JCB」APP限定！刷JCB博多指定商店最高30%回饋及「My Japan+ by JCB」APP限定！刷JCB札幌指定商店最高30%回饋兩項活動，各活動期間總回饋上限皆為70萬日圓；符合活動資格之回饋將透過JCB辦理，預計於2027年1月下旬起陸續回饋入帳，實際回饋時間仍依JCB作業時程為準。\n7. 本活動及相關注意事項之款項及細則，如有未盡事宜以JCB官方網站說明為主，如有疑義或爭議，JCB International Co., Ltd.與台北富邦銀行均擁有最終解釋權及決定權；JCB International Co., Ltd.與台北富邦銀行亦對本活動之參加資格、兌換資格等，保留最終審核權及修正、暫停與終止之權利。",
   "terms_sections": {
     "period": "活動期間內每卡回饋總額之每卡回饋金額上限為5,000日圓。\n立即下載Myjapan+",
@@ -32,11 +45,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "ff8d7b39a6d62c61997a473510d6ef1902986a03a5033585fcade3e38fda04eb",
-        "fetched_at": "2026-11-30T16:24:09.583766+00:00"
+        "fetched_at": "2026-12-01T09:13:08.970891+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-09-15",
@@ -44,7 +57,20 @@
       "verification": "supported",
       "evidence_id": "6d8342b457f7ca7a83f85b62"
     },
-    "registration_actions": [],
+    "registration_actions": [
+      {
+        "id": "e19f91977b35d8fbf8511fb6",
+        "offer_id": "taipei_fubon-4edad652826b",
+        "kind": "open",
+        "opens_at": "2026-09-15T09:00:00+08:00",
+        "closes_at": "2026-12-31T22:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "b94df598faf00a2dd72498e6",
+        "calendar_uid": "e19f91977b35d8fbf8511fb6@card-promotion-radar"
+      }
+    ],
     "reward_rules": [
       {
         "kind": "percent",
@@ -109,6 +135,15 @@
         "start": 266,
         "end": 295,
         "quote": "消費期間：2026年9月15日 ～ 2026年12月31日"
+      },
+      {
+        "id": "b94df598faf00a2dd72498e6",
+        "field": "registration",
+        "document_hash": "94de9eda41613a48ade040f5f505e1a1f9fc1ba1983d64329c892485f5f3a8cb",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000332",
+        "start": 214,
+        "end": 263,
+        "quote": "指定登錄期間：2026年9月15日10:00 ～ 2026年12月31日23:59（日本標準時間）"
       },
       {
         "id": "f8e21c962f508bfafbdd1a88",
@@ -193,8 +228,7 @@
       }
     ],
     "issues": [
-      "offer_conditions_unconfirmed",
-      "registration_time_unknown"
+      "offer_conditions_unconfirmed"
     ],
     "condition_clauses": [
       {
@@ -262,7 +296,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "ff8d7b39a6d62c61997a473510d6ef1902986a03a5033585fcade3e38fda04eb",
-    "fetched_at": "2026-11-30T16:24:09.583766+00:00"
+    "fetched_at": "2026-12-01T09:13:08.970891+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

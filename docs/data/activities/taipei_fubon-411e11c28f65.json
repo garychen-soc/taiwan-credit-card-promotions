@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-411e11c28f65",
   "bank_id": "taipei_fubon",
   "title": "momo卡回饋上限翻倍",
@@ -30,12 +30,12 @@
         "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "c94f985402261c2bb2e6373c7ab0d9facc20e17578e42331d38bcfdaade36e69",
-        "fetched_at": "2026-11-30T16:24:09.246656+00:00"
+        "content_hash": "40b5f2c79c8cec6c9571082c3e675ddc738e9bb0517e393a932b0e8ed8783d02",
+        "fetched_at": "2026-12-01T09:13:08.805250+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -47,10 +47,45 @@
     "reward_rules": [
       {
         "kind": "percent",
+        "value": 3.0,
+        "conditions": "活動內容：momo聯名信用卡momo通路消費3% mo幣回饋，每期帳單回饋上限從1,000 mo幣調升至2,000 mo幣",
+        "unit": "percent",
+        "evidence_id": "76dceee7d8fb9bed901bceae"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "momo通路消費最高3% mo幣，歸戶每期帳單回饋上限1,000 mo幣，並自2026年10月~2027年1月結帳帳單調高至上限2,000 mo幣，惟如當期帳單消費於結帳後後續有刷退等情形，致回饋金額變動，將於次次月底重新結算(多退少補)並陸續回饋(或扣回)至正卡持卡人momo會員帳戶",
+        "unit": "percent",
+        "evidence_id": "d704fecbf7b9335b5d7a3592"
+      },
+      {
+        "kind": "amount",
+        "value": 1000,
+        "conditions": "momo通路消費最高3% mo幣，歸戶每期帳單回饋上限1,000 mo幣，並自2026年10月~2027年1月結帳帳單調高至上限2,000 mo幣，惟如當期帳單消費於結帳後後續有刷退等情形，致回饋金額變動，將於次次月底重新結算(多退少補)並陸續回饋(或扣回)至正卡持卡人momo會員帳戶",
+        "unit": "points",
+        "evidence_id": "d704fecbf7b9335b5d7a3592"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "momo卡綁定國際行動支付(如Apple Pay、Google Pay、Samsung Pay)於momo通路消費之交易同享momo通路3% mo幣回饋",
+        "unit": "percent",
+        "evidence_id": "b3297e33e528069bcf471ad2"
+      },
+      {
+        "kind": "percent",
         "value": 1.0,
         "conditions": "momo卡使用第三方支付平台(如LINE Pay、街口支付)之交易(含LINE Pay綁定momo卡於momo通路消費)皆視為一般消費回饋1%現金回饋",
         "unit": "percent",
         "evidence_id": "e79e17b0f4f05191a5a25d99"
+      },
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "momo卡正卡持卡人及附卡持卡人參加「momo通路消費享最高3%mo幣回饋」活動，將不再累積紅利點數，亦不適用本行『信用卡紅利積點回饋辦法及條款』、『現金回饋計劃』、『哩程數累計辦法』及『LINE POINTS回饋計劃』等活動辦法",
+        "unit": "percent",
+        "evidence_id": "db2e0632c2bd29892a95b6c5"
       }
     ],
     "offer_period": {
@@ -120,6 +155,24 @@
         "start": 1382,
         "end": 1457,
         "quote": "momo卡使用第三方支付平台(如LINE Pay、街口支付)之交易(含LINE Pay綁定momo卡於momo通路消費)皆視為一般消費回饋1%現金回饋"
+      },
+      {
+        "id": "397e229674f4160de2afb826",
+        "field": "offer_condition",
+        "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
+        "start": 1585,
+        "end": 1642,
+        "quote": "mo幣回饋計畫：(1)正、附卡之mo幣合併計算，回饋至已驗證之正卡持卡人momo購物網會員帳戶(下稱momo帳戶)"
+      },
+      {
+        "id": "db2e0632c2bd29892a95b6c5",
+        "field": "offer_condition",
+        "document_hash": "1f51c457f1e7a90bffb95ff2b5b395640fb21a14c77126acf3725c0e0214e2c6",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
+        "start": 2562,
+        "end": 2677,
+        "quote": "momo卡正卡持卡人及附卡持卡人參加「momo通路消費享最高3%mo幣回饋」活動，將不再累積紅利點數，亦不適用本行『信用卡紅利積點回饋辦法及條款』、『現金回饋計劃』、『哩程數累計辦法』及『LINE POINTS回饋計劃』等活動辦法"
       }
     ],
     "issues": [
@@ -128,19 +181,22 @@
     "condition_clauses": [
       {
         "fields": [
-          "cap"
+          "cap",
+          "reward"
         ],
         "evidence_id": "76dceee7d8fb9bed901bceae"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "reward"
         ],
         "evidence_id": "d704fecbf7b9335b5d7a3592"
       },
       {
         "fields": [
-          "channel"
+          "channel",
+          "reward"
         ],
         "evidence_id": "b3297e33e528069bcf471ad2"
       },
@@ -150,6 +206,18 @@
           "reward"
         ],
         "evidence_id": "e79e17b0f4f05191a5a25d99"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "397e229674f4160de2afb826"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "db2e0632c2bd29892a95b6c5"
       }
     ]
   },
@@ -159,10 +227,10 @@
     "自2026年10月起結帳帳單適用",
     "3C家電滿額回饋",
     "指定3C家電分期滿額最高送3500元",
+    "J卡LINE Pay優惠",
+    "指定通路消費享5%回饋",
     "Honda分期送好禮",
     "保養維修分期滿額送好禮",
-    "momo新會員歡迎禮",
-    "限時辦mo卡享店內最高10%",
     "謹慎理財 信用無價"
   ],
   "source_document": {
@@ -170,8 +238,8 @@
     "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000298",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "c94f985402261c2bb2e6373c7ab0d9facc20e17578e42331d38bcfdaade36e69",
-    "fetched_at": "2026-11-30T16:24:09.246656+00:00"
+    "content_hash": "40b5f2c79c8cec6c9571082c3e675ddc738e9bb0517e393a932b0e8ed8783d02",
+    "fetched_at": "2026-12-01T09:13:08.805250+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

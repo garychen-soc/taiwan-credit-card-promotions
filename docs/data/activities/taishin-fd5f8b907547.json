@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-fd5f8b907547",
   "bank_id": "taishin",
   "title": "裕元花園酒店，刷台新指定信用卡，享美饌二人同行5折起",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214194431138",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "c422afe456230e4df8376a218e847cdb98f4aa8bb9cdda2f13e6c8f2b706dff6",
-        "fetched_at": "2026-11-30T16:24:48.648715+00:00"
+        "content_hash": "6617833b94103317ead8cd4444cfc6b86d98b64c3a16ee4948fc528d86b2f3fb",
+        "fetched_at": "2026-12-01T09:14:21.750609+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -207,6 +207,15 @@
         "quote": "限直接使用實體信用卡之消費；行動支付等非直接使用實體台新信用卡之交易恕不適用本活動"
       },
       {
+        "id": "25dffd9ab712cc55d7f8bbe6",
+        "field": "offer_condition",
+        "document_hash": "f3d598c48aa55f2f44939107bcc9df97cefeb858587634ed0ced89c78f866473",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214194431138",
+        "start": 993,
+        "end": 1056,
+        "quote": "每卡每桌於同一用餐時段限使用乙次優惠，每次優惠人數限12(含)位以內，須含持卡本人消費，正、附卡不得同時使用，且不得拆單或併桌"
+      },
+      {
         "id": "15c72ed1ef430dceb0462c49",
         "field": "offer_condition",
         "document_hash": "f3d598c48aa55f2f44939107bcc9df97cefeb858587634ed0ced89c78f866473",
@@ -294,6 +303,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "25dffd9ab712cc55d7f8bbe6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "15c72ed1ef430dceb0462c49"
       }
     ]
@@ -330,8 +345,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214194431138",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "c422afe456230e4df8376a218e847cdb98f4aa8bb9cdda2f13e6c8f2b706dff6",
-    "fetched_at": "2026-11-30T16:24:48.648715+00:00"
+    "content_hash": "6617833b94103317ead8cd4444cfc6b86d98b64c3a16ee4948fc528d86b2f3fb",
+    "fetched_at": "2026-12-01T09:14:21.750609+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

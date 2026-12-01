@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-13da42243b4e",
   "bank_id": "ubot",
   "title": "Trip.com",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "559c88144bf1e8362370d5cab381af77b0747b97d713b0353cd8eaae5c0af304",
-        "fetched_at": "2026-11-30T16:25:58.413526+00:00"
+        "fetched_at": "2026-12-01T09:16:10.445636+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -119,6 +119,15 @@
         "quote": "單筆滿新台幣NT$16,000享 NT$400 折扣"
       },
       {
+        "id": "49e4224a2f341827666f4872",
+        "field": "offer_condition",
+        "document_hash": "548c8c8cb7223f79089ea81705085d9460c1860facce802e96e07cc9c0facf80",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610tripcom/index.htm",
+        "start": 300,
+        "end": 313,
+        "quote": "單筆不限金額享 5% 折扣"
+      },
+      {
         "id": "90aff482b8db2da1ee57adc8",
         "field": "offer_condition",
         "document_hash": "548c8c8cb7223f79089ea81705085d9460c1860facce802e96e07cc9c0facf80",
@@ -162,6 +171,24 @@
         "start": 1171,
         "end": 1314,
         "quote": "凡於活動期間、回饋前或回饋後，信用卡正附卡有遭強制停用、申請停用、結清銷戶、掛失不補發、逾期繳款、參加債務協商、聲請更生清算或破產、到期不續卡者、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，刷卡金或贈品如已回饋，將於次期帳單扣回等值金額"
+      },
+      {
+        "id": "dadc7cafa90651ed8a054ccb",
+        "field": "offer_condition",
+        "document_hash": "548c8c8cb7223f79089ea81705085d9460c1860facce802e96e07cc9c0facf80",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610tripcom/index.htm",
+        "start": 21,
+        "end": 46,
+        "quote": "活動期間：115年10月1日至115年12月31日"
+      },
+      {
+        "id": "f0278e1948e93abfc863d7ea",
+        "field": "offer_condition",
+        "document_hash": "548c8c8cb7223f79089ea81705085d9460c1860facce802e96e07cc9c0facf80",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610tripcom/index.htm",
+        "start": 726,
+        "end": 793,
+        "quote": "活動期間：115年10月1日至115年12月31日，旅遊期間：115年10月1日至116年3月31日（機票出發日期 / 飯店入住日期）"
       }
     ],
     "issues": [
@@ -185,6 +212,12 @@
           "threshold"
         ],
         "evidence_id": "768bf9ae729666943f874eae"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "49e4224a2f341827666f4872"
       },
       {
         "fields": [
@@ -215,6 +248,18 @@
           "card"
         ],
         "evidence_id": "b2d14c16e6011066c4a4ebec"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "dadc7cafa90651ed8a054ccb"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "f0278e1948e93abfc863d7ea"
       }
     ]
   },
@@ -237,7 +282,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "559c88144bf1e8362370d5cab381af77b0747b97d713b0353cd8eaae5c0af304",
-    "fetched_at": "2026-11-30T16:25:58.413526+00:00"
+    "fetched_at": "2026-12-01T09:16:10.445636+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

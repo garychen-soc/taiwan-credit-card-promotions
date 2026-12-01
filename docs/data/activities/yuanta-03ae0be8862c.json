@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "yuanta-03ae0be8862c",
   "bank_id": "yuanta",
   "title": "卡友享台北漢普頓酒店餐飲部優惠",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "19fe8a6093bdd9e6da0a39125d9e806ca3f94a668994bbe2cad17a06d0ebeb4b",
-        "fetched_at": "2026-11-30T16:20:06.355315+00:00"
+        "fetched_at": "2026-12-01T09:09:42.352785+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "19fe8a6093bdd9e6da0a39125d9e806ca3f94a668994bbe2cad17a06d0ebeb4b",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -115,6 +115,15 @@
         "quote": "5、優惠不適用日期：元旦(1/1)、西洋情人節晚餐(2/14) 、農曆春節期間(2/14~2/22)、228假期(2/27~3/1)、清明節及兒童節(4/3~4/6)、勞動節(5/1~5/3)、母親節(5/9~5/10)、端午節(6/19~6/21)、父親節晚餐(8/8)、七夕情人節(8/19)、中秋節(9/25~9/28)、國慶日(10/9~10/11)、聖誕節晚餐(12/24~12/25)、跨年晚餐及倒數派對(12/31)、餐廳不定期邀請之客座主廚等美食節活動期大銀行與台北漢普頓酒店保留活動之解釋、修改、調整、終止等相關權利，詳細辦法、變更事項或未盡事宜則以元大銀行官網及台北漢普頓酒店餐廳內公告為主。間，其他不適用時間依餐廳官網或現場公告為準。"
       },
       {
+        "id": "f198dd205537aa991e4ab235",
+        "field": "offer_condition",
+        "document_hash": "c4f236f94e702babc940b7c2d7d6d4f1ea42412b52b42cb6f48030bf7dd3835a",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=671c15269100000507be",
+        "start": 58,
+        "end": 66,
+        "quote": "指定卡別：\n全卡"
+      },
+      {
         "id": "09a58acc8a68d980917157a1",
         "field": "offer_condition",
         "document_hash": "c4f236f94e702babc940b7c2d7d6d4f1ea42412b52b42cb6f48030bf7dd3835a",
@@ -137,6 +146,12 @@
       "offer_conditions_unconfirmed"
     ],
     "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f198dd205537aa991e4ab235"
+      },
       {
         "fields": [
           "discount"
@@ -226,7 +241,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "19fe8a6093bdd9e6da0a39125d9e806ca3f94a668994bbe2cad17a06d0ebeb4b",
-    "fetched_at": "2026-11-30T16:20:06.355315+00:00"
+    "fetched_at": "2026-12-01T09:09:42.352785+00:00"
   },
   "source_listing": {},
   "source_extraction": {

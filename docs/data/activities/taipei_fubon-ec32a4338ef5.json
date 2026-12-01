@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-ec32a4338ef5",
   "bank_id": "taipei_fubon",
   "title": "網路投保刷富邦信用卡",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "79483740147aedb7bcbe6aa17016f6dcddab4bdc119fb43e43343e35261ec3a3",
-        "fetched_at": "2026-11-30T16:24:09.512751+00:00"
+        "fetched_at": "2026-12-01T09:13:08.931595+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -93,6 +93,13 @@
         "conditions": "1.本活動（指「加碼1.5%回饋」，下同）限於活動期間以富邦信用卡成功扣繳本國各網路平台投保之保單",
         "unit": "percent",
         "evidence_id": "5dbcff7902330970c7db1a29"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "刷卡回饋上限200元刷卡金，採四捨五入法計算至新臺幣元",
+        "unit": "TWD",
+        "evidence_id": "07f629241d15a1f8b5fa0575"
       },
       {
         "kind": "amount",
@@ -198,6 +205,15 @@
         "quote": "1.本活動（指「加碼1.5%回饋」，下同）限於活動期間以富邦信用卡成功扣繳本國各網路平台投保之保單"
       },
       {
+        "id": "b175fe3fbde1a73dc217ab71",
+        "field": "offer_condition",
+        "document_hash": "f2113517a8b0a8d6c49897cb89d173a58a9e591e5f350fed733b95126fad0ab3",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000039",
+        "start": 254,
+        "end": 292,
+        "quote": "2.本活動採正、附卡消費合併計算，以正卡持卡人為受贈者，並以實際刷卡金額為主"
+      },
+      {
         "id": "07f629241d15a1f8b5fa0575",
         "field": "offer_condition",
         "document_hash": "f2113517a8b0a8d6c49897cb89d173a58a9e591e5f350fed733b95126fad0ab3",
@@ -205,6 +221,15 @@
         "start": 348,
         "end": 375,
         "quote": "刷卡回饋上限200元刷卡金，採四捨五入法計算至新臺幣元"
+      },
+      {
+        "id": "f8f9fec107252d76ab304f5a",
+        "field": "offer_condition",
+        "document_hash": "f2113517a8b0a8d6c49897cb89d173a58a9e591e5f350fed733b95126fad0ab3",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000039",
+        "start": 377,
+        "end": 449,
+        "quote": "3.本活動須以信用卡正卡持卡人資料登錄始符合回饋活動資格，每月限量登錄500名，活動期間登錄乙次即可，不需重複登錄，每月登錄額滿為止，不另行通知"
       },
       {
         "id": "14611c7e291e20dab149936a",
@@ -279,10 +304,22 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "b175fe3fbde1a73dc217ab71"
+      },
+      {
+        "fields": [
           "cap",
           "reward"
         ],
         "evidence_id": "07f629241d15a1f8b5fa0575"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f8f9fec107252d76ab304f5a"
       },
       {
         "fields": [
@@ -327,7 +364,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "79483740147aedb7bcbe6aa17016f6dcddab4bdc119fb43e43343e35261ec3a3",
-    "fetched_at": "2026-11-30T16:24:09.512751+00:00"
+    "fetched_at": "2026-12-01T09:13:08.931595+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-1665ef291b73",
   "bank_id": "ubot",
   "title": "Klook",
@@ -33,11 +33,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "512e284f8289cbd89db06d87d9e0b5ed89f02cd7a1deb9fbdb223020c2298232",
-        "fetched_at": "2026-11-30T16:25:52.296870+00:00"
+        "fetched_at": "2026-12-01T09:16:00.829034+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -222,6 +222,15 @@
         "start": 457,
         "end": 518,
         "quote": "聯邦銀行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商家提供之商品或服務內容有任何爭議，請逕與各指定通路尋求協助"
+      },
+      {
+        "id": "c03b6f3b031f00d5380640ed",
+        "field": "offer_condition",
+        "document_hash": "54aaa8e80156c846a774a6934682138bbcec0f5e5b7388993ffe19a32d4a47a0",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607klook/index.htm",
+        "start": 970,
+        "end": 988,
+        "quote": "活動期間：115/7/1-12/31"
       }
     ],
     "issues": [
@@ -248,6 +257,12 @@
           "channel"
         ],
         "evidence_id": "eaa511252693488c41fe8aeb"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "c03b6f3b031f00d5380640ed"
       }
     ]
   },
@@ -271,7 +286,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "512e284f8289cbd89db06d87d9e0b5ed89f02cd7a1deb9fbdb223020c2298232",
-    "fetched_at": "2026-11-30T16:25:52.296870+00:00"
+    "fetched_at": "2026-12-01T09:16:00.829034+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

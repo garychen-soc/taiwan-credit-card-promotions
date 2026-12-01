@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-d7dc33f8887a",
   "bank_id": "taipei_fubon",
   "title": "J卡KLOOK優惠",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b",
-        "fetched_at": "2026-11-30T16:24:10.921285+00:00"
+        "fetched_at": "2026-12-01T09:13:12.466382+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -99,6 +99,42 @@
         "start": 1644,
         "end": 1687,
         "quote": "2.優惠碼限用於Klook台灣地區用戶使用Klook預訂，並以富邦J卡全額付款方可折抵"
+      },
+      {
+        "id": "30cae57dea3e54232221c8ed",
+        "field": "offer_condition",
+        "document_hash": "927cb8011e8bb50ebc44e937a711dfafee7825fad37d4a575f1718f5b648e53d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+        "start": 156,
+        "end": 195,
+        "quote": "優惠一: 韓國鐵路最高享75折優惠，每月限量200組，每戶每月折抵上限200元"
+      },
+      {
+        "id": "d8bba551dccc6e9cf6645516",
+        "field": "offer_condition",
+        "document_hash": "927cb8011e8bb50ebc44e937a711dfafee7825fad37d4a575f1718f5b648e53d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+        "start": 196,
+        "end": 238,
+        "quote": "優惠二: 日本星野集團指定飯店享9折優惠，每月限量100組，每戶每月折抵上限500元"
+      },
+      {
+        "id": "8c6569532cf40ed8546f6fb4",
+        "field": "offer_condition",
+        "document_hash": "927cb8011e8bb50ebc44e937a711dfafee7825fad37d4a575f1718f5b648e53d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+        "start": 239,
+        "end": 279,
+        "quote": "優惠三: 指定海外商品享95折優惠，每月限量30組，每戶每月折抵上限1,000元"
+      },
+      {
+        "id": "7986393f23d011dfe911c537",
+        "field": "offer_condition",
+        "document_hash": "927cb8011e8bb50ebc44e937a711dfafee7825fad37d4a575f1718f5b648e53d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+        "start": 280,
+        "end": 327,
+        "quote": "優惠四: 指定日韓一日遊商品享9折優惠，活動期間限量1,440組，每人限用乙次折抵上限200元"
       }
     ],
     "issues": [
@@ -116,6 +152,30 @@
           "card"
         ],
         "evidence_id": "dcab036e2b25fd0e9d8946b9"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "30cae57dea3e54232221c8ed"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d8bba551dccc6e9cf6645516"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8c6569532cf40ed8546f6fb4"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7986393f23d011dfe911c537"
       }
     ]
   },
@@ -137,7 +197,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b",
-    "fetched_at": "2026-11-30T16:24:10.921285+00:00"
+    "fetched_at": "2026-12-01T09:13:12.466382+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "dbs-a7cc022e4294",
   "bank_id": "dbs",
   "title": "網購星精彩 分期0%利率",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "825e7c3a50cfc5e01051b79ed96eb1c030bf51ae54f1818a36095ee6359c62bb",
-        "fetched_at": "2026-11-30T16:19:27.281398+00:00"
+        "fetched_at": "2026-12-01T09:08:36.432081+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -248,6 +248,15 @@
         "start": 1962,
         "end": 2006,
         "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行得取消其回饋資格"
+      },
+      {
+        "id": "f450e1cb5a76d262d670179c",
+        "field": "offer_condition",
+        "document_hash": "76e79cacb60dc00af3304cc0a3a21bce6605f2e8d9dc262a7804dc8f24535958",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_5.html",
+        "start": 997,
+        "end": 1123,
+        "quote": "* 本活動每月須至「星展Card+信用卡數位服務」進行登錄：需選擇登錄名稱「網購星精彩」活動，10月活動於10/23上午11點整開始登錄； 11月活動於11/23登錄上午11點整開始登錄； 12月活動於12/23上午11點整開始登錄，名額有限，額滿即止"
       }
     ],
     "issues": [
@@ -330,6 +339,12 @@
           "card"
         ],
         "evidence_id": "8963bfc449f105c3241adff6"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "f450e1cb5a76d262d670179c"
       }
     ]
   },
@@ -346,7 +361,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "825e7c3a50cfc5e01051b79ed96eb1c030bf51ae54f1818a36095ee6359c62bb",
-    "fetched_at": "2026-11-30T16:19:27.281398+00:00"
+    "fetched_at": "2026-12-01T09:08:36.432081+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

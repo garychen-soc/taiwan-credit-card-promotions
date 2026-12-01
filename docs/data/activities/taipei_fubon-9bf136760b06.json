@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-9bf136760b06",
   "bank_id": "taipei_fubon",
   "title": "10-12月家居分期回饋",
@@ -67,12 +67,12 @@
         "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000313",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "86a84547c6de67ba8cff159526645da2ff4a2b990106ba07c794990d0924e901",
-        "fetched_at": "2026-11-30T16:24:08.794624+00:00"
+        "content_hash": "164503920fde89316927db18d3f6aea34dd4396f145be03bfef452efdc559d95",
+        "fetched_at": "2026-12-01T09:13:07.830971+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -139,6 +139,13 @@
         "conditions": "滿NT$ 100,000，即可獲得NT$2,200刷卡金回饋（限量30份）",
         "unit": "TWD",
         "evidence_id": "6603910559383e754eda8c29"
+      },
+      {
+        "kind": "amount",
+        "value": 2200,
+        "conditions": "採正、附卡消費合併計算，並以消費先後順序為回饋依據，活動期間每戶限擇優回饋乙次，各門檻不得重覆回饋，上限2,200元刷卡金",
+        "unit": "TWD",
+        "evidence_id": "4c6dc73d71d1c917d16f846b"
       }
     ],
     "offer_period": {
@@ -334,7 +341,9 @@
       },
       {
         "fields": [
-          "cap"
+          "card",
+          "cap",
+          "reward"
         ],
         "evidence_id": "4c6dc73d71d1c917d16f846b"
       },
@@ -363,10 +372,10 @@
     "指定家居分期滿額最高送2,200元",
     "3C家電滿額回饋",
     "指定3C家電分期滿額最高送3500元",
+    "J卡LINE Pay優惠",
+    "指定通路消費享5%回饋",
     "Honda分期送好禮",
     "保養維修分期滿額送好禮",
-    "momo新會員歡迎禮",
-    "限時辦mo卡享店內最高10%",
     "謹慎理財 信用無價"
   ],
   "source_document": {
@@ -374,8 +383,8 @@
     "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000313",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "86a84547c6de67ba8cff159526645da2ff4a2b990106ba07c794990d0924e901",
-    "fetched_at": "2026-11-30T16:24:08.794624+00:00"
+    "content_hash": "164503920fde89316927db18d3f6aea34dd4396f145be03bfef452efdc559d95",
+    "fetched_at": "2026-12-01T09:13:07.830971+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

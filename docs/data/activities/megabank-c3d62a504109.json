@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "megabank-c3d62a504109",
   "bank_id": "megabank",
   "title": "指定信用卡自動分期設定",
@@ -30,12 +30,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "c3f93af562d37c2f5f38c3bb35b6fb91838ee70c4b2b229c52172376829f61d0",
-        "fetched_at": "2026-11-30T16:26:26.089586+00:00"
+        "content_hash": "90e5a1cd9ecde54c155bfed2874c8ebf4d938e522a7bd46dd2d2802f9428ab90",
+        "fetched_at": "2026-12-01T09:16:27.325606+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -237,6 +237,60 @@
         "start": 1734,
         "end": 1754,
         "quote": "Trip.com·機票/訂房最高現折7%"
+      },
+      {
+        "id": "caa8423e37fb18b1f1df31b7",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 115,
+        "end": 187,
+        "quote": "★ 登錄說明：僅適用上述有提供滿額自動分期服務之卡別，自動分期0利率功能開啟/關閉登錄服務，如欲確認自動分期0利率適用範圍與期數請至各產品頁查詢"
+      },
+      {
+        "id": "08109e969e3538ccaa39efac",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 519,
+        "end": 609,
+        "quote": "3.如完成分期開啟登錄，生效日起入帳之各指定卡別適用消費，符合單筆滿額將會自動享有分期0利率；若係登錄分期關閉功能，生效日起入帳之各指定卡別適用消費，符合單筆滿額仍以原消費金額出帳"
+      },
+      {
+        "id": "436e4de9921206dda01b8c26",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 913,
+        "end": 972,
+        "quote": "6.當自動分期 0 利率功能啟用後，您原先登錄的「保費刷兆豐 0 利率分期輕鬆繳」活動將不再適用，該活動資格將同步終止"
+      },
+      {
+        "id": "40fccbe94c88863ede943d9e",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1015,
+        "end": 1029,
+        "quote": "滿額自動分3期0利率0手續費"
+      },
+      {
+        "id": "a975a30d329a409f88802318",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1379,
+        "end": 1392,
+        "quote": "保費滿額享12期分期0利率"
+      },
+      {
+        "id": "3d6d9682a110b0a7d4a30770",
+        "field": "offer_condition",
+        "document_hash": "b3cb66b47bcdb3b9476491520857ebac17de8882e66c64592a96b435d90aad62",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+        "start": 1657,
+        "end": 1675,
+        "quote": "活動期間：115/1/1~12/31"
       }
     ],
     "issues": [
@@ -299,6 +353,7 @@
       },
       {
         "fields": [
+          "threshold",
           "discount"
         ],
         "evidence_id": "9086433124d93bbfd3acb442"
@@ -308,6 +363,42 @@
           "discount"
         ],
         "evidence_id": "b5062e6f819d078a321caae9"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "caa8423e37fb18b1f1df31b7"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "08109e969e3538ccaa39efac"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "436e4de9921206dda01b8c26"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "40fccbe94c88863ede943d9e"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "a975a30d329a409f88802318"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "3d6d9682a110b0a7d4a30770"
       }
     ]
   },
@@ -329,8 +420,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "c3f93af562d37c2f5f38c3bb35b6fb91838ee70c4b2b229c52172376829f61d0",
-    "fetched_at": "2026-11-30T16:26:26.089586+00:00"
+    "content_hash": "90e5a1cd9ecde54c155bfed2874c8ebf4d938e522a7bd46dd2d2802f9428ab90",
+    "fetched_at": "2026-12-01T09:16:27.325606+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

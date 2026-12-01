@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "dbs-4cb5996d5572",
   "bank_id": "dbs",
   "title": "momo購物網( LINE Pay 用戶優惠適用一次付清消費方式)(不含mofun旅遊網富昇旅行社、momo摩天商城、電視購物、型錄)信用卡優惠",
@@ -69,11 +69,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "e04e7c44ed6fc53cf955b9657eddecc1dace33c7adde512d461fa4f4707353bb",
-        "fetched_at": "2026-11-30T16:19:17.810201+00:00"
+        "fetched_at": "2026-12-01T09:08:28.735583+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -154,6 +154,13 @@
         "conditions": "加碼享NT$2,000刷卡金",
         "unit": "TWD",
         "evidence_id": "ad848885de3f9b330b9b2922"
+      },
+      {
+        "kind": "amount",
+        "value": 7500,
+        "conditions": "單筆分12期以上滿NT$60,000\n享7,500 mo幣",
+        "unit": "points",
+        "evidence_id": "dfa4675240aea9c69a372448"
       }
     ],
     "offer_period": {
@@ -375,6 +382,15 @@
         "quote": "本活動限星展銀行（台灣）發行之星展信用卡正卡持卡人參加，於momo購物網（不含mo店+、mofun旅遊網富昇旅行社、電視購物、型錄）刷星展信用卡分期消費達指定門檻及期數，請於活動指定期間至「星展Card+信用卡數位服務」進行登錄"
       },
       {
+        "id": "15a4f3d49347b30b407dbb9f",
+        "field": "offer_condition",
+        "document_hash": "bbefefa799a55ce2e759659ce53f2a1a8e83c91c41638b741fff2c9e468f420b",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html",
+        "start": 1123,
+        "end": 1159,
+        "quote": "正、附卡消費合併計算，每一正卡持卡人除累積加碼活動以外每月限擇優回饋一次"
+      },
+      {
         "id": "a55285fa68b127c65931edfa",
         "field": "offer_condition",
         "document_hash": "bbefefa799a55ce2e759659ce53f2a1a8e83c91c41638b741fff2c9e468f420b",
@@ -400,6 +416,15 @@
         "start": 1796,
         "end": 1841,
         "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行亦得取消其回饋資格"
+      },
+      {
+        "id": "3dadb795f5666b2d48c0f0ee",
+        "field": "offer_condition",
+        "document_hash": "bbefefa799a55ce2e759659ce53f2a1a8e83c91c41638b741fff2c9e468f420b",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html",
+        "start": 1880,
+        "end": 1945,
+        "quote": "活動期間若持卡人持有多張卡於本優惠商店消費，將以最高刷卡金額之卡別計算回饋（正附卡消費合併計算），且每正卡人每月限擇一優惠回饋乙次"
       }
     ],
     "issues": [
@@ -460,7 +485,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "dfa4675240aea9c69a372448"
       },
@@ -486,6 +512,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "15a4f3d49347b30b407dbb9f"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "a55285fa68b127c65931edfa"
       },
       {
@@ -499,6 +531,12 @@
           "card"
         ],
         "evidence_id": "bb0b4244267ead126e5fcaba"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3dadb795f5666b2d48c0f0ee"
       }
     ]
   },
@@ -520,7 +558,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "e04e7c44ed6fc53cf955b9657eddecc1dace33c7adde512d461fa4f4707353bb",
-    "fetched_at": "2026-11-30T16:19:17.810201+00:00"
+    "fetched_at": "2026-12-01T09:08:28.735583+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

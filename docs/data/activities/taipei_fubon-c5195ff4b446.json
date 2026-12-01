@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-c5195ff4b446",
   "bank_id": "taipei_fubon",
   "title": "J卡KKday優惠",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "57bb4b83b9dd8a430dda4b3e80dbaa3d73f8320fb41ff07710ccfe85ea7a96fb",
-        "fetched_at": "2026-11-30T16:24:13.448129+00:00"
+        "fetched_at": "2026-12-01T09:13:17.678282+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -217,6 +217,33 @@
         "start": 2510,
         "end": 2605,
         "quote": "以 Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付、全支付等第三方支付綁定台北富邦J卡正、附卡方式結帳，不符合本次活動的支付方式，則無法享有優惠"
+      },
+      {
+        "id": "87b426e6ff3b78ae2f315cb9",
+        "field": "offer_condition",
+        "document_hash": "3ef27c11148b2cf397022cbb826aa120ed55d0e232358334197838bae1cd0a48",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000323",
+        "start": 73,
+        "end": 91,
+        "quote": "J卡購買指定日本機票現折1,000元"
+      },
+      {
+        "id": "373f38359e58cfbf3a8af0d4",
+        "field": "offer_condition",
+        "document_hash": "3ef27c11148b2cf397022cbb826aa120ed55d0e232358334197838bae1cd0a48",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000323",
+        "start": 77,
+        "end": 91,
+        "quote": "指定日本機票現折1,000元"
+      },
+      {
+        "id": "56e0e186d8095fb9032a5e01",
+        "field": "offer_condition",
+        "document_hash": "3ef27c11148b2cf397022cbb826aa120ed55d0e232358334197838bae1cd0a48",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000323",
+        "start": 1055,
+        "end": 1082,
+        "quote": "精選日本機加酒組合商品滿10,000元現折1,200元"
       }
     ],
     "issues": [
@@ -226,32 +253,37 @@
       {
         "fields": [
           "card",
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "fcdc5c34a5f75004c9e1293a"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "68e6c610c7edc2832e3f7dca"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "a11211847f2966f1dfa5d135"
       },
       {
         "fields": [
           "threshold",
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "fa884acc83770c3f065f1fbf"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "e426b6a71812fc913544a23c"
       },
@@ -270,25 +302,29 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "2c2111fec67c43e4cde58054"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "6be676ca5daccef76c2337cc"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "51406ad6516f589e852914e9"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "e011bc035fed8cce0cc2ff68"
       },
@@ -304,6 +340,24 @@
           "card"
         ],
         "evidence_id": "4f4629e9303cd0f5120a121b"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "87b426e6ff3b78ae2f315cb9"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "373f38359e58cfbf3a8af0d4"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "56e0e186d8095fb9032a5e01"
       }
     ]
   },
@@ -325,7 +379,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "57bb4b83b9dd8a430dda4b3e80dbaa3d73f8320fb41ff07710ccfe85ea7a96fb",
-    "fetched_at": "2026-11-30T16:24:13.448129+00:00"
+    "fetched_at": "2026-12-01T09:13:17.678282+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

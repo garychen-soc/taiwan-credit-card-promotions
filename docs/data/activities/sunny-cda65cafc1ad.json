@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-cda65cafc1ad",
   "bank_id": "sunny",
   "title": "115年小北百貨 陽信卡友日 單筆滿300元贈30元刷卡金",
@@ -31,7 +31,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "151901d476f0cea13d4968b329d8bf137e4700fbe98047a27e7bb0e6e2d1c1cb",
-        "fetched_at": "2026-11-30T16:21:14.140048+00:00",
+        "fetched_at": "2026-12-01T09:15:39.065595+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -42,11 +42,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -83,7 +83,7 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -117,7 +117,7 @@
         "start": 30,
         "end": 52,
         "quote": "活動期間:115/1/1-115/12/31",
-        "source_document_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4"
+        "source_document_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb"
       },
       {
         "id": "b087664b65bff83c52320f68",
@@ -150,15 +150,6 @@
         "quote": "刷陽信信用卡或Visa金融卡"
       },
       {
-        "id": "99c11e86137cb8b496a9a3be",
-        "field": "offer_condition",
-        "document_hash": "7ab0185361605ed8e2165646f29e85ccaedb58176b8ddee234df03ea07e6c1b0",
-        "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1939",
-        "start": 169,
-        "end": 178,
-        "quote": "即贈30元刷卡金!"
-      },
-      {
         "id": "0d2db355a7625385f5d64fec",
         "field": "offer_condition",
         "document_hash": "7ab0185361605ed8e2165646f29e85ccaedb58176b8ddee234df03ea07e6c1b0",
@@ -181,8 +172,7 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold",
-          "reward"
+          "threshold"
         ],
         "evidence_id": "6e37448f261875887e8c60b4"
       },
@@ -191,12 +181,6 @@
           "card"
         ],
         "evidence_id": "bf415621d5811e531c78379b"
-      },
-      {
-        "fields": [
-          "reward"
-        ],
-        "evidence_id": "99c11e86137cb8b496a9a3be"
       },
       {
         "fields": [
@@ -233,7 +217,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "151901d476f0cea13d4968b329d8bf137e4700fbe98047a27e7bb0e6e2d1c1cb",
-    "fetched_at": "2026-11-30T16:21:14.140048+00:00",
+    "fetched_at": "2026-12-01T09:15:39.065595+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -244,11 +228,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

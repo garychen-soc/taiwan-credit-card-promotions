@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-5c261d126f4b",
   "bank_id": "ubot",
   "title": "聯邦好友健康力免費送",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "6ca796e1b7d3186a03d703aba862821d7399372c7fe2f8a8f79ed2efff103a87",
-        "fetched_at": "2026-11-30T16:25:49.024565+00:00"
+        "fetched_at": "2026-12-01T09:15:57.905573+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -77,6 +77,24 @@
         "start": 52,
         "end": 67,
         "quote": "活動對象：聯邦信用卡正附卡卡友"
+      },
+      {
+        "id": "a8a488ae7f6949dd4028d7ea",
+        "field": "offer_condition",
+        "document_hash": "00e35e6c4de69a560de775a54257eb8982ed2bd500f803c4dfe0fe3e1ec89606",
+        "url": "https://activity.ubot.com.tw/aws_act/2025/20251114010/index.htm",
+        "start": 140,
+        "end": 177,
+        "quote": "本活動主辦單位為健康力，免費索取活動為特殊優惠套組，每人每手機號碼限領乙次"
+      },
+      {
+        "id": "e0021c95011c723c51dff343",
+        "field": "offer_condition",
+        "document_hash": "00e35e6c4de69a560de775a54257eb8982ed2bd500f803c4dfe0fe3e1ec89606",
+        "url": "https://activity.ubot.com.tw/aws_act/2025/20251114010/index.htm",
+        "start": 33,
+        "end": 51,
+        "quote": "活動期間：即日起~115/12/31"
       }
     ],
     "issues": [
@@ -89,6 +107,18 @@
           "card"
         ],
         "evidence_id": "fbbc914b21ecff57fb4ab943"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a8a488ae7f6949dd4028d7ea"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "e0021c95011c723c51dff343"
       }
     ]
   },
@@ -106,7 +136,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "6ca796e1b7d3186a03d703aba862821d7399372c7fe2f8a8f79ed2efff103a87",
-    "fetched_at": "2026-11-30T16:25:49.024565+00:00"
+    "fetched_at": "2026-12-01T09:15:57.905573+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-99adbb00aa54",
   "bank_id": "ubot",
   "title": "屈臣氏｜銀行日刷卡金",
@@ -110,7 +110,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "30d99aa19a7f9fac7f99d21faec02243f0ad2bf199ee692b215c1f9a84b312db",
-        "fetched_at": "2026-11-30T16:25:53.221021+00:00"
+        "fetched_at": "2026-12-01T09:16:03.041059+00:00"
       },
       "listing": {},
       "extraction": {
@@ -140,7 +140,7 @@
           "summary": "2026/7/1–12/31屈臣氏實體（排除百貨與賣場店中店）及官網／APP，單筆滿888元：週日至週五5%、週六10%刷卡金；正附卡歸戶每月上限120元。每月5日14:00開放6,000名，須當月登錄、當月消費；實體卡及指定行動支付適用，LINE Pay等第三方支付除外。網購88元折扣碼為另一方案。"
         }
       },
-      "detail_fetched_at": "2026-11-30T16:25:53.221021+00:00"
+      "detail_fetched_at": "2026-12-01T09:16:03.041059+00:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -236,6 +236,13 @@
         "conditions": "週六單筆滿888元 登錄享10%刷卡金",
         "evidence_id": "f35b9a27bdfef03fcf5ddbd9",
         "unit": "percent"
+      },
+      {
+        "kind": "amount",
+        "value": 120,
+        "conditions": "每戶每月回饋上限120元刷卡金",
+        "evidence_id": "913a4bb95cb8bd7629095696",
+        "unit": "TWD"
       },
       {
         "kind": "amount",
@@ -389,6 +396,15 @@
         "quote": "活動對象：聯邦銀行信用卡持卡人且完成登錄者(限當月登錄)"
       },
       {
+        "id": "8a825885bbc3b8916bcd3deb",
+        "field": "offer_condition",
+        "document_hash": "e66bb12364905e7e33cb644fb5380906ace9a6f09dad54dacbe1cb78ef30f58f",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm",
+        "start": 29,
+        "end": 64,
+        "quote": "活動地點：屈臣氏實體門市(不含百貨門市及賣場店中店)及官網/官方APP"
+      },
+      {
         "id": "d7892d770a103e9b1209194b",
         "field": "offer_condition",
         "document_hash": "e66bb12364905e7e33cb644fb5380906ace9a6f09dad54dacbe1cb78ef30f58f",
@@ -489,6 +505,12 @@
       },
       {
         "fields": [
+          "channel"
+        ],
+        "evidence_id": "8a825885bbc3b8916bcd3deb"
+      },
+      {
+        "fields": [
           "threshold",
           "reward"
         ],
@@ -503,6 +525,7 @@
       },
       {
         "fields": [
+          "card",
           "cap",
           "reward"
         ],
@@ -602,7 +625,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "30d99aa19a7f9fac7f99d21faec02243f0ad2bf199ee692b215c1f9a84b312db",
-    "fetched_at": "2026-11-30T16:25:53.221021+00:00"
+    "fetched_at": "2026-12-01T09:16:03.041059+00:00"
   },
   "source_listing": {},
   "source_extraction": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "dbs-8b60e9db0492",
   "bank_id": "dbs",
   "title": "綠界科技 信用卡優惠",
@@ -32,17 +32,17 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "2137c7fe9566393dd484b19d34c5316c90b5b91d4bf99d8d15dbcdc076be07eb",
-        "fetched_at": "2026-11-30T16:19:27.875489+00:00"
+        "fetched_at": "2026-12-01T09:08:38.129182+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "677e9fd004df546678109aec"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -77,9 +77,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -104,6 +104,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "677e9fd004df546678109aec",
+        "field": "spend_period",
+        "document_hash": "05394767604aac267e5daa04125d8aeee4cee038cef2cf6f243ccc27e780032e",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html",
+        "start": 350,
+        "end": 375,
+        "quote": "活動期間：2026/10/1～2026/12/31"
+      },
       {
         "id": "3f6cd853700e1734d7c185d6",
         "field": "eligibility",
@@ -330,7 +339,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "2137c7fe9566393dd484b19d34c5316c90b5b91d4bf99d8d15dbcdc076be07eb",
-    "fetched_at": "2026-11-30T16:19:27.875489+00:00"
+    "fetched_at": "2026-12-01T09:08:38.129182+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

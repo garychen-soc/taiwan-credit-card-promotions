@@ -191,8 +191,23 @@ def _registration_windows(
         r":\1",
         normalized_text,
     )
-    if re.search(r"日本時間|日本當地時間|\bJST\b", normalized_text, re.I):
-        return []
+    japan_zone = r"(?:日本(?:當地|標準)?時間|JST)"
+    if re.search(japan_zone, normalized_text, re.I):
+        # Reparse only explicitly labelled local intervals and convert both boundaries.
+        result = {}
+        stamp = r"20\d{2}(?:年|/)\d{1,2}(?:月|/)\d{1,2}日?\s*\d{1,2}:\d{2}"
+        for match in re.finditer(r"登錄(?:期間|時間)[：:\s]*("+stamp+r")\s*~\s*("+stamp+r")\s*\(?" + japan_zone, normalized_text, re.I):
+            dates = []
+            for value in match.groups():
+                parts = [int(n) for n in re.findall(r"\d+", value)]
+                try:
+                    dates.append(datetime(*parts, tzinfo=ZoneInfo("Asia/Tokyo")).astimezone(TAIPEI).isoformat())
+                except ValueError:
+                    break
+            if len(dates) == 2 and dates[0] <= dates[1]:
+                result[tuple(dates)] = RegistrationWindow(*dates, "活動登錄期間（日本時間換算）", match[0])
+        return list(result.values())
+    normalized_text = re.sub(r"(20\d{2})年(\d{1,2})月(\d{1,2})日(?=\s*\d{1,2}:)", r"\1/\2/\3 ", normalized_text)
     normalized_text = re.sub(r"\((\d{1,2}:\d{2})\)", r"\1", normalized_text)
     normalized_text = re.sub(r"(?<=\d)\s*\([一二三四五六日天]\)\s*(?=\d{1,2}:)", " ", normalized_text)
     normalized_text = re.sub(r"(?<=\d)\s*-\s*(?=(?:20\d{2}/)?\d{1,2}/\d{1,2})", "~", normalized_text)
@@ -485,7 +500,7 @@ def _registration_windows(
             explicit_dates_found = True
 
     monthly_day_pattern = re.compile(
-        r"每月\s*(\d{1,2})\s*[號日]\s*(上午|下午|中午)?\s*(\d{1,2})"
+        r"每月\s*((?:\d{1,2}[號日]、)*\d{1,2})\s*[號日]\s*(上午|早上|下午|中午)?\s*(\d{1,2})"
         r"(?:\s*:\s*(\d{2})|[點時](?:整)?)\s*(?:起)?"
     )
     for match in ([] if explicit_dates_found else monthly_day_pattern.finditer(normalized)):
@@ -496,16 +511,13 @@ def _registration_windows(
             # A Gregorian weekday calendar does not establish bank holidays.
             # Only the explicitly announced dates above can support reminders.
             continue
-        day_of_month = int(match.group(1))
+        days_of_month = [int(day) for day in re.findall(r"\d+", match.group(1))]
         hour, minute = _time_parts(match.group(3), match.group(4), match.group(2))
         year, month = period_start.year, period_start.month
         while (year, month) <= (period_end.year, period_end.month):
-            try:
-                recurring_day = date(year, month, day_of_month)
-            except ValueError:
-                recurring_day = None
-            if recurring_day:
-                add_recurring(recurring_day, hour, minute, "每月登錄開放", context)
+            for day_of_month in days_of_month:
+                if 1 <= day_of_month <= calendar.monthrange(year, month)[1]:
+                    add_recurring(date(year, month, day_of_month), hour, minute, "每月登錄開放", context)
             month += 1
             if month == 13:
                 year += 1
@@ -3786,6 +3798,14 @@ def extract_hncb(
             message,
             source["entry_url"],
         )]
+    from .offer_conditions import partner_plans
+    # Only follow previously reviewed publisher URLs still linked by this issuer.
+    for card in cards:
+        if card["url"] in partner_plans():
+            try:
+                fetch_text(card["url"], [urlsplit(card["url"]).hostname], attempts=1)
+            except RuntimeError:
+                continue
     detail_url_counts: dict[str, int] = {}
     for card in cards:
         if card["fetch_detail"]:

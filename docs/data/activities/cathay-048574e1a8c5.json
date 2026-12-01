@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "cathay-048574e1a8c5",
   "bank_id": "cathay",
   "title": "蝦皮購物聯名卡加碼",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -44,7 +44,36 @@
       "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 650,
+        "conditions": "2026/12/1~2026/12/31於蝦皮購物刷蝦皮購物聯名卡達以下門檻，登錄成功享蝦幣回饋： ◎單筆消費(含一次付清及分期付款)滿NT$6,500(含)以上， 贈650蝦幣 ◎單筆且須分期付款(限3/6/24期)滿NT$15,000(含)以上， 贈2,700蝦幣 *2026/12/18 16:00至23:59於本行官網登錄專區及國泰優惠App開放登錄，限量登錄1,500名，額滿即關閉",
+        "unit": "points",
+        "evidence_id": "061d5a4f2f7762e1d3805747"
+      },
+      {
+        "kind": "amount",
+        "value": 2700,
+        "conditions": "2026/12/1~2026/12/31於蝦皮購物刷蝦皮購物聯名卡達以下門檻，登錄成功享蝦幣回饋： ◎單筆消費(含一次付清及分期付款)滿NT$6,500(含)以上， 贈650蝦幣 ◎單筆且須分期付款(限3/6/24期)滿NT$15,000(含)以上， 贈2,700蝦幣 *2026/12/18 16:00至23:59於本行官網登錄專區及國泰優惠App開放登錄，限量登錄1,500名，額滿即關閉",
+        "unit": "points",
+        "evidence_id": "061d5a4f2f7762e1d3805747"
+      },
+      {
+        "kind": "amount",
+        "value": 2700,
+        "conditions": "*每戶回饋上限為2,700蝦幣且與本行蝦皮購物當月全卡友促刷活動限擇優回饋乙次",
+        "unit": "points",
+        "evidence_id": "a283bae17392c5d095a3884e"
+      },
+      {
+        "kind": "amount",
+        "value": 2700,
+        "conditions": "每戶限回饋乙次且最高回饋上限為2,700蝦幣",
+        "unit": "points",
+        "evidence_id": "b9d53ce003fd6d0651c8864b"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": null,
@@ -151,6 +180,15 @@
         "quote": "每戶限回饋乙次且最高回饋上限為2,700蝦幣"
       },
       {
+        "id": "531f3d8b4f94f5a7f401ec0f",
+        "field": "offer_condition",
+        "document_hash": "23aaf05602bc4a2b4e1c91ccf752168dc037b1a0efe02fb4af88b152994c8146",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202410/sp-permonth.html",
+        "start": 739,
+        "end": 765,
+        "quote": "本活動與本行蝦皮購物當月全卡友促刷活動限擇優回饋乙次"
+      },
+      {
         "id": "e8e6fb5f68a82b4cf43ffdc8",
         "field": "offer_condition",
         "document_hash": "23aaf05602bc4a2b4e1c91ccf752168dc037b1a0efe02fb4af88b152994c8146",
@@ -193,7 +231,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "channel"
+          "channel",
+          "registration_scope"
         ],
         "evidence_id": "5fc8820e920187f987e7da06"
       },
@@ -201,13 +240,17 @@
         "fields": [
           "card",
           "channel",
-          "threshold"
+          "threshold",
+          "reward",
+          "registration_scope"
         ],
         "evidence_id": "061d5a4f2f7762e1d3805747"
       },
       {
         "fields": [
-          "cap"
+          "card",
+          "cap",
+          "reward"
         ],
         "evidence_id": "a283bae17392c5d095a3884e"
       },
@@ -225,9 +268,16 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "reward"
         ],
         "evidence_id": "b9d53ce003fd6d0651c8864b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "531f3d8b4f94f5a7f401ec0f"
       },
       {
         "fields": [

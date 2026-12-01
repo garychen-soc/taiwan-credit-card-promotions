@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-8f801e77cb4e",
   "bank_id": "taishin",
   "title": "臺中勤美洲際酒店，刷台新指定信用卡，享美饌二人同行5折起",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250908143404956",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "0fc875ff47a536058c5534a7a55a8c6fd6949b1517943926ddd3706ae13a8acc",
-        "fetched_at": "2026-11-30T16:24:47.693523+00:00"
+        "content_hash": "78e29733ca1ff559608548164fc1886ef6c35967e87232e9c03abbf0c5772d11",
+        "fetched_at": "2026-12-01T09:14:19.478333+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -243,6 +243,15 @@
         "quote": "*適用卡片：環球無限卡、財富無限卡、昇恆昌無限卡、國泰航空世界卡、Mercedes-Benz無限卡、尊爵世界卡、台新商務卡"
       },
       {
+        "id": "95ff0952b8ce8e08c341fac8",
+        "field": "offer_condition",
+        "document_hash": "665c5ea9d1cc4458a0604bd599be2213d2ff39b578a384cd198f12e83764add4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250908143404956",
+        "start": 689,
+        "end": 694,
+        "quote": "全卡友9折"
+      },
+      {
         "id": "8163a2797068d81fb2f198a6",
         "field": "offer_condition",
         "document_hash": "665c5ea9d1cc4458a0604bd599be2213d2ff39b578a384cd198f12e83764add4",
@@ -277,6 +286,15 @@
         "start": 990,
         "end": 1031,
         "quote": "限直接使用實體信用卡之消費；行動支付等非直接使用實體台新信用卡之交易恕不適用本活動"
+      },
+      {
+        "id": "71dccea56119cc76878b0c5a",
+        "field": "offer_condition",
+        "document_hash": "665c5ea9d1cc4458a0604bd599be2213d2ff39b578a384cd198f12e83764add4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250908143404956",
+        "start": 1086,
+        "end": 1169,
+        "quote": "每卡每桌於同一用餐時段限使用乙次優惠，除卓富無限卡優惠折扣依用餐人數計算，各餐廳每次優惠人數限6(含)位以內，須含持卡本人消費，正、附卡不得同時使用，且不得拆單或併桌"
       },
       {
         "id": "e9497f3ee5aed624f960f120",
@@ -373,6 +391,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "95ff0952b8ce8e08c341fac8"
+      },
+      {
+        "fields": [
           "card",
           "discount"
         ],
@@ -395,6 +419,12 @@
           "card"
         ],
         "evidence_id": "ae457d51e5f073eb69f82b58"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "71dccea56119cc76878b0c5a"
       },
       {
         "fields": [
@@ -444,8 +474,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250908143404956",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "0fc875ff47a536058c5534a7a55a8c6fd6949b1517943926ddd3706ae13a8acc",
-    "fetched_at": "2026-11-30T16:24:47.693523+00:00"
+    "content_hash": "78e29733ca1ff559608548164fc1886ef6c35967e87232e9c03abbf0c5772d11",
+    "fetched_at": "2026-12-01T09:14:19.478333+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-9a4a3faba2e9",
   "bank_id": "esun",
   "title": "酷澎Coupang 12月網購活動｜活動一 全月活動",
@@ -30,12 +30,12 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2028_12",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "b1eed0135a6d0b523fb940cc4d211580c7867b3aad42153d91b5c447befadd12",
-        "fetched_at": "2026-11-30T16:20:20.181793+00:00"
+        "content_hash": "73ffeba5cc610adddf86af88c52e6abf4bfa5937bd0f8caf9c6a01b1480961f1",
+        "fetched_at": "2026-12-01T09:10:01.409491+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -160,6 +160,11 @@
       "registration_time_unknown",
       "registration_without_local_evidence"
     ],
+    "title_source": {
+      "quote": "【活動一】全月活動",
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2028_12",
+      "content_hash": "73ffeba5cc610adddf86af88c52e6abf4bfa5937bd0f8caf9c6a01b1480961f1"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -194,13 +199,15 @@
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "discount"
         ],
         "evidence_id": "e86634d00155c3622946d6cc"
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "discount"
         ],
         "evidence_id": "c43c3f8fc8f94b4cbf3c5797"
       }
@@ -243,8 +250,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2028_12",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "b1eed0135a6d0b523fb940cc4d211580c7867b3aad42153d91b5c447befadd12",
-    "fetched_at": "2026-11-30T16:20:20.181793+00:00"
+    "content_hash": "73ffeba5cc610adddf86af88c52e6abf4bfa5937bd0f8caf9c6a01b1480961f1",
+    "fetched_at": "2026-12-01T09:10:01.409491+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

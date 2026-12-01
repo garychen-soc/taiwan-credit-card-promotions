@@ -1,12 +1,25 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-9f89f84fef3d",
   "bank_id": "esun",
   "title": "活動二：雙12年終回饋優惠",
   "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2021_12",
   "registration_text": "※ 登錄辦法：2026/12/23 13:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄 (限量500名，每歸戶僅限登錄1次)。 12/23 13:00開放登錄 (限量500名) 成功登錄活動一與活動二，並於2026/12/4~2026/12/13於淘寶單筆消費達33,000元，可獲得活動一回饋1,700點玉山e point、活動二回饋1,000點玉山e point，以及玉山Unicard【UP選】方案最高可享4.5%回饋1,485點玉山e point (1點＝1元)，共享4,185元回饋。",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-12-23T13:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "※ 登錄辦法：2026/12/23 13:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄 (限量500名，每歸戶僅限登錄1次)。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "3606475de85eb701997c58c4",
+      "action_id": "88e2bfeae055fa136d28e00a"
+    }
+  ],
   "terms_raw": "【活動二：雙12年終回饋優惠】\n活動期間：2026/12/4~2026/12/13\n活動期間內刷玉山信用卡，單筆滿33,000元贈1,000點玉山e point。\n※ 限量登錄500名，額滿為止，登錄成功且下載玉山Wallet並註冊成功者始符合回饋資格，每歸戶回饋上限1,000點玉山e point。\n※ 登錄辦法：2026/12/23 13:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄 (限量500名，每歸戶僅限登錄1次)。\n※ 以上活動淘寶網、天貓同享優惠。\n※ 玉山e point，1點＝1元。折抵未出帳消費最高可折抵30%；實體門市 / 線上消費最高可折抵100%。(詳情請見)\n12/23 13:00開放登錄 (限量500名)\n【優惠這樣拿】\n成功登錄活動一與活動二，並於2026/12/4~2026/12/13於淘寶單筆消費達33,000元，可獲得活動一回饋1,700點玉山e point、活動二回饋1,000點玉山e point，以及玉山Unicard【UP選】方案最高可享4.5%回饋1,485點玉山e point (1點＝1元)，共享4,185元回饋。",
   "terms_sections": {
     "period": "活動期間：2026/12/4~2026/12/13\n活動期間內刷玉山信用卡，單筆滿33,000元贈1,000點玉山e point。",
@@ -31,12 +44,12 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2021_12",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "3b940ef86a091ed8920245e37091696df10faf60a6e57a20aea45fd499b90592",
-        "fetched_at": "2026-11-30T16:20:24.927490+00:00"
+        "content_hash": "06801395e1a000e594080b3867a7a59d8761e341609172246de3aee542874625",
+        "fetched_at": "2026-12-01T09:10:05.867470+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-04",
@@ -44,7 +57,20 @@
       "verification": "supported",
       "evidence_id": "1afac9bf8feecab5aba5c41c"
     },
-    "registration_actions": [],
+    "registration_actions": [
+      {
+        "id": "88e2bfeae055fa136d28e00a",
+        "offer_id": "esun-9f89f84fef3d",
+        "kind": "open",
+        "opens_at": "2026-12-23T13:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "3606475de85eb701997c58c4",
+        "calendar_uid": "88e2bfeae055fa136d28e00a@card-promotion-radar"
+      }
+    ],
     "reward_rules": [
       {
         "kind": "amount",
@@ -77,6 +103,15 @@
         "start": 21,
         "end": 41,
         "quote": "2026/12/4~2026/12/13"
+      },
+      {
+        "id": "3606475de85eb701997c58c4",
+        "field": "registration",
+        "document_hash": "f3d75ad26713f0fe56f32bb0348450f9ae93429dc806b0d6233a8dc3bffe491b",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2021_12",
+        "start": 151,
+        "end": 251,
+        "quote": "※ 登錄辦法：2026/12/23 13:00:00~2026/12/31 23:59:00統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄 (限量500名，每歸戶僅限登錄1次)。"
       },
       {
         "id": "ef7c80e39810f1a6be453f3e",
@@ -118,6 +153,11 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動二：雙12年終回饋優惠】",
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2021_12",
+      "content_hash": "06801395e1a000e594080b3867a7a59d8761e341609172246de3aee542874625"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -175,8 +215,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2021_12",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "3b940ef86a091ed8920245e37091696df10faf60a6e57a20aea45fd499b90592",
-    "fetched_at": "2026-11-30T16:20:24.927490+00:00"
+    "content_hash": "06801395e1a000e594080b3867a7a59d8761e341609172246de3aee542874625",
+    "fetched_at": "2026-12-01T09:10:05.867470+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

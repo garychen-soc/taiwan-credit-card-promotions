@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-ed1871163f33",
   "bank_id": "first",
   "title": "一銀卡愛買！",
@@ -31,7 +31,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-11-25",
@@ -93,6 +93,15 @@
         "start": 447,
         "end": 522,
         "quote": "若為HAPPY GO會員，滿2,000元除100元現金抵用券外再打9折(9折部分回饋金額以現金抵用券贈送，每卡每波段限回饋一次，單筆最高回饋300元)"
+      },
+      {
+        "id": "f86e2484378f0875cff4a1a5",
+        "field": "offer_condition",
+        "document_hash": "80a8b91eeb8380d35863ec17e674f3f04cd3545cb2bcf3d8761274d67a7d3501",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691808165",
+        "start": 33,
+        "end": 47,
+        "quote": "尾牙新春採購 刷滿額送抵用券"
       }
     ],
     "issues": [
@@ -121,9 +130,16 @@
         "fields": [
           "threshold",
           "cap",
-          "discount"
+          "discount",
+          "voucher"
         ],
         "evidence_id": "0e508adcc6f0d6a437046767"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "f86e2484378f0875cff4a1a5"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "megabank-e25fd878cf7b",
   "bank_id": "megabank",
   "title": "生日刷兆豐卡享好利！消費享最高10%回饋",
@@ -29,12 +29,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "59cbe7fc14d1c81637d62bce387e1084c5e45da399fb15e50fce2e9631cbd588",
-        "fetched_at": "2026-11-30T16:26:07.923660+00:00"
+        "content_hash": "f2402c24ca5d354238d2a3f1e484b0e65133d0bff8e722c302e05a4b7245dc8d",
+        "fetched_at": "2026-12-01T09:16:21.370260+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -149,6 +149,15 @@
         "quote": "本活動限直接使用兆豐信用卡刷卡，或綁定Apple Pay /Samsung Pay/Google Pay/台灣Pay（主掃/被掃，不含NFC感應式交易）消費，不適用第三方支付（如街口支付、LINE Pay、全支付、Pi拍錢包、icash Pay、悠遊付等）"
       },
       {
+        "id": "e6ca38f3b14b68b5931e8309",
+        "field": "offer_condition",
+        "document_hash": "9ad2483a4840a61f7172763709308feaeef3000568d19c7aa8a906a30d572edf",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
+        "start": 877,
+        "end": 950,
+        "quote": "本活動回饋需完成登錄（登錄與消費完成順序不影響回饋資格），本行分別於每月第一個銀行營業日上午10:30開放登錄，限正卡持卡人登錄，恕不受理人工登錄"
+      },
+      {
         "id": "1e0fb9e69b1ffe4143b39578",
         "field": "offer_condition",
         "document_hash": "9ad2483a4840a61f7172763709308feaeef3000568d19c7aa8a906a30d572edf",
@@ -165,6 +174,15 @@
         "start": 2680,
         "end": 2799,
         "quote": "「刷卡金」將於116/3/31前匯入正卡持卡人信用卡帳戶，實際回饋時間皆依本行作業時間為準，並自刷卡金入帳後連續抵用三期帳單之新增消費款及消費帳款分期之每期應付分期本金（不含帳單分期帳款），未抵扣完則歸零，恕不得要求折現或以溢繳款方式領回"
+      },
+      {
+        "id": "0ab08b5451e48b07bc7685b0",
+        "field": "offer_condition",
+        "document_hash": "9ad2483a4840a61f7172763709308feaeef3000568d19c7aa8a906a30d572edf",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
+        "start": 2861,
+        "end": 2933,
+        "quote": "持卡人於本活動期間內至刷卡金贈送時須為正常繳款之有效卡，如獲回饋資格之正、附卡有停卡、延滯繳款或違反本行信用卡契約等情事者，將喪失本活動回饋資格"
       },
       {
         "id": "81e6d74b16f435823cd29635",
@@ -184,11 +202,12 @@
     "title_source": {
       "quote": "生日刷兆豐卡享好利！消費享最高10%回饋",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
-      "content_hash": "59cbe7fc14d1c81637d62bce387e1084c5e45da399fb15e50fce2e9631cbd588"
+      "content_hash": "f2402c24ca5d354238d2a3f1e484b0e65133d0bff8e722c302e05a4b7245dc8d"
     },
     "condition_clauses": [
       {
         "fields": [
+          "threshold",
           "cap",
           "reward"
         ],
@@ -219,6 +238,13 @@
       {
         "fields": [
           "card",
+          "registration_scope"
+        ],
+        "evidence_id": "e6ca38f3b14b68b5931e8309"
+      },
+      {
+        "fields": [
+          "card",
           "channel"
         ],
         "evidence_id": "1e0fb9e69b1ffe4143b39578"
@@ -228,6 +254,12 @@
           "card"
         ],
         "evidence_id": "9fbb03ed7dfa6f1a8baa677b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0ab08b5451e48b07bc7685b0"
       },
       {
         "fields": [
@@ -255,8 +287,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "59cbe7fc14d1c81637d62bce387e1084c5e45da399fb15e50fce2e9631cbd588",
-    "fetched_at": "2026-11-30T16:26:07.923660+00:00"
+    "content_hash": "f2402c24ca5d354238d2a3f1e484b0e65133d0bff8e722c302e05a4b7245dc8d",
+    "fetched_at": "2026-12-01T09:16:21.370260+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-1347b29f519c",
   "bank_id": "first",
   "title": "大稻埕迪化商圈Pay你吃喝玩樂",
@@ -28,7 +28,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-04-20",
@@ -122,6 +122,15 @@
         "quote": "※回饋總金額上限60萬元，如達回饋總金額上限，即停止回饋，並公告於第一銀行及台灣Pay官網"
       },
       {
+        "id": "2855fde6eadbda9bc9dbe7a0",
+        "field": "offer_condition",
+        "document_hash": "8199718bf94be00d5c044d84a74024a4c11b46e649615e1b933afa82824bc986",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698928931",
+        "start": 205,
+        "end": 230,
+        "quote": "活動地點：大稻埕迪化商圈受理「TWQR」交易之商家"
+      },
+      {
         "id": "a25142097e89c70a810d00b7",
         "field": "offer_condition",
         "document_hash": "8199718bf94be00d5c044d84a74024a4c11b46e649615e1b933afa82824bc986",
@@ -129,6 +138,15 @@
         "start": 437,
         "end": 555,
         "quote": "回饋金撥入用戶之金融卡/帳戶/信用卡，倘持卡人有停卡（含信用卡強制停用、申請停用、掛失不補發）、無效卡、延滯繳款、到期不續卡、取消交易、帳戶已結清銷戶、警示戶、違反與參與金融機構間契約或其他因素致無法撥入等情事者，視同用戶放棄其回饋資格"
+      },
+      {
+        "id": "56cfc6c3f8b6f81c1dda6adb",
+        "field": "offer_condition",
+        "document_hash": "8199718bf94be00d5c044d84a74024a4c11b46e649615e1b933afa82824bc986",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698928931",
+        "start": 563,
+        "end": 662,
+        "quote": "各參與金融機構與財金資訊股份有限公司並未介入商品、服務之提供或交付、或商品服務買賣等實體法律關係，不負擔任何瑕疵擔保或賠償責任，相關商品退換貨或瑕疵擔保所衍生之爭議事宜，用戶請洽活動指定門市尋求解決"
       }
     ],
     "issues": [
@@ -137,6 +155,7 @@
     "condition_clauses": [
       {
         "fields": [
+          "threshold",
           "reward"
         ],
         "evidence_id": "8f977b0ab13806563d9123bb"
@@ -144,6 +163,8 @@
       {
         "fields": [
           "card",
+          "channel",
+          "threshold",
           "cap",
           "reward"
         ],
@@ -158,9 +179,21 @@
       },
       {
         "fields": [
+          "channel"
+        ],
+        "evidence_id": "2855fde6eadbda9bc9dbe7a0"
+      },
+      {
+        "fields": [
           "card"
         ],
         "evidence_id": "a25142097e89c70a810d00b7"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "56cfc6c3f8b6f81c1dda6adb"
       }
     ]
   },

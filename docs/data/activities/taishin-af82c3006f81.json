@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-af82c3006f81",
   "bank_id": "taishin",
   "title": "維多麗亞酒店，刷台新指定信用卡，享美饌二人同行5折起",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214192906198",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "509eed990a5bcb9f214a2e7edd8442c277a889ff4a802a5ed6cb423d370ed2c6",
-        "fetched_at": "2026-11-30T16:24:48.357883+00:00"
+        "content_hash": "a5d60edd34c83f158137996306398959d9cbc6ddbe671cae5db4532055399a74",
+        "fetched_at": "2026-12-01T09:14:21.284874+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -189,6 +189,24 @@
         "quote": "限直接使用實體信用卡之消費；行動支付等非直接使用實體台新信用卡之交易恕不適用本活動"
       },
       {
+        "id": "9095e2de943f4c5776b42841",
+        "field": "offer_condition",
+        "document_hash": "d4d924427fd3974808e790e8926360fde24eca1837b440a633ed37e0277e3233",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214192906198",
+        "start": 861,
+        "end": 908,
+        "quote": "每卡每桌於同一用餐時段限使用乙次優惠，須含持卡本人消費，正、附卡不得同時使用，且不得拆單或併桌"
+      },
+      {
+        "id": "ad69e828d57d76f87e28bc98",
+        "field": "offer_condition",
+        "document_hash": "d4d924427fd3974808e790e8926360fde24eca1837b440a633ed37e0277e3233",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214192906198",
+        "start": 944,
+        "end": 959,
+        "quote": "全卡友每次優惠人數限6位(含)"
+      },
+      {
         "id": "0487a065d643aed99819fb3d",
         "field": "offer_condition",
         "document_hash": "d4d924427fd3974808e790e8926360fde24eca1837b440a633ed37e0277e3233",
@@ -265,6 +283,18 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "9095e2de943f4c5776b42841"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "ad69e828d57d76f87e28bc98"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "0487a065d643aed99819fb3d"
       }
     ]
@@ -301,8 +331,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214192906198",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "509eed990a5bcb9f214a2e7edd8442c277a889ff4a802a5ed6cb423d370ed2c6",
-    "fetched_at": "2026-11-30T16:24:48.357883+00:00"
+    "content_hash": "a5d60edd34c83f158137996306398959d9cbc6ddbe671cae5db4532055399a74",
+    "fetched_at": "2026-12-01T09:14:21.284874+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-09b9b5610ccc",
   "bank_id": "sunny",
   "title": "115年尊寵生日獻禮",
@@ -177,7 +177,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "042e103e0476d7105b4fd93cd6cc02534284a7b03c4753376e3951d1611cca86",
-        "fetched_at": "2026-11-30T16:21:14.019625+00:00",
+        "fetched_at": "2026-12-01T09:15:38.196589+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -188,11 +188,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -229,7 +229,7 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -419,7 +419,7 @@
         "start": 11,
         "end": 33,
         "quote": "活動期間:115/1/1-115/12/31",
-        "source_document_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4"
+        "source_document_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb"
       },
       {
         "id": "bce61be05bdbbbd40d316692",
@@ -479,15 +479,6 @@
         "quote": "正卡人生日富月,新增一般消費累積滿1萬元(含)以上,"
       },
       {
-        "id": "d79342338775b1b3087f8e3f",
-        "field": "offer_condition",
-        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
-        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
-        "start": 202,
-        "end": 221,
-        "quote": "並於生日當月完成登錄•贈500元刷卡金"
-      },
-      {
         "id": "f5a74e5e29fde2242a880145",
         "field": "offer_condition",
         "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
@@ -495,6 +486,15 @@
         "start": 388,
         "end": 439,
         "quote": "本活動限正卡人生日當月,正附卡新增一般消費滿新臺幣1萬元(含)以上,並於生日當月完成登錄,方享回饋資格"
+      },
+      {
+        "id": "587b021698350e4d8e87191c",
+        "field": "offer_condition",
+        "document_hash": "4d13e88a49232b0a7502717de5e98f2c664746a06d74d57fe8bcf002a88c8efe",
+        "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
+        "start": 774,
+        "end": 803,
+        "quote": "3 本活動限正卡人登錄,每月1日上午10點開放當月壽星登鑠"
       },
       {
         "id": "0af0d814a17704e9a6872ff7",
@@ -543,15 +543,16 @@
       },
       {
         "fields": [
-          "reward"
-        ],
-        "evidence_id": "d79342338775b1b3087f8e3f"
-      },
-      {
-        "fields": [
+          "card",
           "threshold"
         ],
         "evidence_id": "f5a74e5e29fde2242a880145"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "587b021698350e4d8e87191c"
       },
       {
         "fields": [
@@ -587,7 +588,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "042e103e0476d7105b4fd93cd6cc02534284a7b03c4753376e3951d1611cca86",
-    "fetched_at": "2026-11-30T16:21:14.019625+00:00",
+    "fetched_at": "2026-12-01T09:15:38.196589+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -598,11 +599,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-9d1c1a21bdc6",
   "bank_id": "taipei_fubon",
   "title": "統一超商自動加值贈50元",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "911ff49e666d921088ccd2c721a162cc363b8c6fdd5739fc200e52f2bb7d92fa",
-        "fetched_at": "2026-11-30T16:24:07.842029+00:00"
+        "fetched_at": "2026-12-01T09:13:03.646488+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-11-06",
@@ -113,6 +113,15 @@
         "start": 669,
         "end": 726,
         "quote": "額滿將於悠遊卡官網活動網頁公告，額滿之公告時間並不等同活動實際額滿之時間，實際額滿時間依悠遊卡公司系統紀錄判定為準"
+      },
+      {
+        "id": "7b503a05e7a3a95eaec19379",
+        "field": "offer_condition",
+        "document_hash": "9d99f5ab9e20d7b2d8822b76e08556e04daab91fe664218619e1391f1c682961",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000022",
+        "start": 1091,
+        "end": 1132,
+        "quote": "悠遊付現金回饋券將於符合回饋資格之次月底前匯入符合資格之活動參加人悠遊付優惠券票夾"
       }
     ],
     "issues": [
@@ -143,6 +152,12 @@
           "channel"
         ],
         "evidence_id": "336815c61fd558be64b84a01"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "7b503a05e7a3a95eaec19379"
       }
     ]
   },
@@ -164,7 +179,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "911ff49e666d921088ccd2c721a162cc363b8c6fdd5739fc200e52f2bb7d92fa",
-    "fetched_at": "2026-11-30T16:24:07.842029+00:00"
+    "fetched_at": "2026-12-01T09:13:03.646488+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

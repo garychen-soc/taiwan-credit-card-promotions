@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-49d1a8e3efc4",
   "bank_id": "taishin",
   "title": "台北文華東方酒店，刷台新指定信用卡，享美饌85折",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251231170251650",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "59734d9fae46d6f75b60212b292217e16fadedc835f2356a28aa375733abc955",
-        "fetched_at": "2026-11-30T16:24:47.871394+00:00"
+        "content_hash": "f9776f8c2b9ef40cdc26f146f56ada71e91afb2bfea16b66e8530073229d7f99",
+        "fetched_at": "2026-12-01T09:14:19.159964+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -185,6 +185,15 @@
         "quote": "限直接使用實體信用卡之消費；行動支付等非直接使用實體台新信用卡之交易恕不適用本活動"
       },
       {
+        "id": "a03b287a91c7a8275aaa4c61",
+        "field": "offer_condition",
+        "document_hash": "c245c812fa336cf5b385f83f2421921a6d0d7e0b7281b6eb4e381cff3b1f12ab",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251231170251650",
+        "start": 761,
+        "end": 808,
+        "quote": "每卡每桌於同一用餐時段限使用乙次優惠，須含持卡本人消費，正、附卡不得同時使用，且不得拆單或併桌"
+      },
+      {
         "id": "d8b5021bb98b4edba3369f85",
         "field": "offer_condition",
         "document_hash": "c245c812fa336cf5b385f83f2421921a6d0d7e0b7281b6eb4e381cff3b1f12ab",
@@ -248,6 +257,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "a03b287a91c7a8275aaa4c61"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "d8b5021bb98b4edba3369f85"
       }
     ]
@@ -284,8 +299,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251231170251650",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "59734d9fae46d6f75b60212b292217e16fadedc835f2356a28aa375733abc955",
-    "fetched_at": "2026-11-30T16:24:47.871394+00:00"
+    "content_hash": "f9776f8c2b9ef40cdc26f146f56ada71e91afb2bfea16b66e8530073229d7f99",
+    "fetched_at": "2026-12-01T09:14:19.159964+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

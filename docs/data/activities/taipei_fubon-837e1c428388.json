@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-837e1c428388",
   "bank_id": "taipei_fubon",
   "title": "充電刷OP卡最高享10%",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "fea7c014f1eaa324b3a62716a4c83f1b50ce7bc948f7458fe38c32a28d275685",
-        "fetched_at": "2026-11-30T16:24:10.015197+00:00"
+        "fetched_at": "2026-12-01T09:13:09.798204+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-08-01",
@@ -179,6 +179,15 @@
         "quote": "本活動最高10%計算方式：當期帳單累計消費滿新台幣5,000元時，於MyCharge消費新台幣1~60,000元，最高回饋10%(含加碼1%每期帳單回饋上限NT$600)；於MyCharge消費新台幣60,001元以上，最高回饋9%無上限"
       },
       {
+        "id": "44f0d143aae0da4f480cebd6",
+        "field": "offer_condition",
+        "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000326",
+        "start": 604,
+        "end": 638,
+        "quote": "正、附卡消費合併計算，分期消費於首期認列總分期金額，每歸戶限贈送乙次"
+      },
+      {
         "id": "ca2e306f7aa29406881b4843",
         "field": "offer_condition",
         "document_hash": "a8cc9e486219c5993f53c2da3e0a92e01a0633fb4c02caa8e20b3bffc2a76014",
@@ -225,6 +234,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "44f0d143aae0da4f480cebd6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "ca2e306f7aa29406881b4843"
       }
     ]
@@ -247,7 +262,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "fea7c014f1eaa324b3a62716a4c83f1b50ce7bc948f7458fe38c32a28d275685",
-    "fetched_at": "2026-11-30T16:24:10.015197+00:00"
+    "fetched_at": "2026-12-01T09:13:09.798204+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

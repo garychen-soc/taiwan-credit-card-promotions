@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-b714ab9c79f8",
   "bank_id": "first",
   "title": "傑昇愛用台灣Pay",
@@ -29,7 +29,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-09-09",
@@ -98,6 +98,15 @@
         "quote": "傑昇愛用台灣Pay 獨享10%回饋"
       },
       {
+        "id": "7c7e8b2957cf197e064bbd0e",
+        "field": "offer_condition",
+        "document_hash": "6e796ecc430cfef0ae52b039ca98f66f71fe51fe99df1647a97a8e027f209c88",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713573982",
+        "start": 53,
+        "end": 124,
+        "quote": "活動地點：傑昇通信受理「台灣 Pay」之指定實體門市(參與本活動之門市詳如附表，如有更新將以第一銀行官網、傑昇通信官網公告為準，恕不另行通知)"
+      },
+      {
         "id": "9038574a85e1bb0dd5d3557b",
         "field": "offer_condition",
         "document_hash": "6e796ecc430cfef0ae52b039ca98f66f71fe51fe99df1647a97a8e027f209c88",
@@ -137,7 +146,15 @@
       },
       {
         "fields": [
-          "threshold"
+          "channel"
+        ],
+        "evidence_id": "7c7e8b2957cf197e064bbd0e"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "discount"
         ],
         "evidence_id": "9038574a85e1bb0dd5d3557b"
       },

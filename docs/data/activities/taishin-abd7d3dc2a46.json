@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-abd7d3dc2a46",
   "bank_id": "taishin",
   "title": "杏一醫療享最高3.3%，天天刷Richart卡",
@@ -33,18 +33,18 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230133858569",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "5dac817943f645c6108ca1b47d44be9f41fff86fa2e73d6353ccecc27d8d8313",
-        "fetched_at": "2026-11-30T16:24:59.926786+00:00"
+        "content_hash": "d57f7b628250576c1c9e6461f5a6a861ef3a3e83595ac98c966f33153921c29a",
+        "fetched_at": "2026-12-01T09:14:36.403459+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2027-03-31",
+      "verification": "supported",
+      "evidence_id": "867169b998234b693d4e59f3"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -72,9 +72,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2027-03-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -89,6 +89,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "867169b998234b693d4e59f3",
+        "field": "spend_period",
+        "document_hash": "cacccf244b3df4f0ec44fbb8a87c0aaea9036753141f24f3193785740b86733c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230133858569",
+        "start": 223,
+        "end": 249,
+        "quote": "活動期間\n2026-07-01~2027-03-31"
+      },
       {
         "id": "449dff79f113c3ce517ad982",
         "field": "eligibility",
@@ -160,6 +169,15 @@
         "start": 782,
         "end": 810,
         "quote": "(2)使用悠遊卡或其他APP綁定信用卡儲值加值交易之消費"
+      },
+      {
+        "id": "421b6ea340d757f7df0aa63d",
+        "field": "offer_condition",
+        "document_hash": "cacccf244b3df4f0ec44fbb8a87c0aaea9036753141f24f3193785740b86733c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230133858569",
+        "start": 899,
+        "end": 949,
+        "quote": "5.台新銀行持卡人之特約商店分期付款及單筆消費分期0利率之本金、手續費或利息不列入點數及廠商回饋計算"
       }
     ],
     "issues": [
@@ -202,6 +220,12 @@
           "card"
         ],
         "evidence_id": "0713571828e563ca8a1bee2f"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "421b6ea340d757f7df0aa63d"
       }
     ]
   },
@@ -235,8 +259,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251230133858569",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "5dac817943f645c6108ca1b47d44be9f41fff86fa2e73d6353ccecc27d8d8313",
-    "fetched_at": "2026-11-30T16:24:59.926786+00:00"
+    "content_hash": "d57f7b628250576c1c9e6461f5a6a861ef3a3e83595ac98c966f33153921c29a",
+    "fetched_at": "2026-12-01T09:14:36.403459+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

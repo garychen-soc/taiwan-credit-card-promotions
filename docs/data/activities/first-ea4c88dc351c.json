@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-ea4c88dc351c",
   "bank_id": "first",
   "title": "康是美週四週五滿額贈",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -171,6 +171,15 @@
         "quote": "單筆結帳金額滿1,288元(須以折扣後之金額計算)付款方式選擇「信用卡一次付清」，以「第一銀行信用卡」全額支付方可享現折88元活動優惠(不可用第三方支付，如icash Pay、LINE Pay及街口支付)，不得與其它付款方式合併計算(單筆不累折、不拆帳)"
       },
       {
+        "id": "c5689472f0bd90d46e7c18ee",
+        "field": "offer_condition",
+        "document_hash": "d80d0f4265d08b3991a1ef77e4ef420ead54fde1cbb33e3cfe544566a59c9406",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696427597",
+        "start": 1064,
+        "end": 1141,
+        "quote": "活動不得與銀行滿額折扣、滿仟折佰、不限金額折扣、限時優惠、品類現折、會員品類折扣、icash滿額折扣、抵用券/折價券等其它折價券面額及其他行銷活動同時使用"
+      },
+      {
         "id": "1e8ee3d42a2ff00ddac6b7a4",
         "field": "offer_condition",
         "document_hash": "d80d0f4265d08b3991a1ef77e4ef420ead54fde1cbb33e3cfe544566a59c9406",
@@ -222,7 +231,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "voucher"
         ],
         "evidence_id": "33cb4eb048182c42d9798719"
       },
@@ -240,14 +250,23 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "205e6a0dda81af9e27b94edd"
       },
       {
         "fields": [
+          "threshold",
+          "voucher"
+        ],
+        "evidence_id": "c5689472f0bd90d46e7c18ee"
+      },
+      {
+        "fields": [
           "card",
-          "channel"
+          "channel",
+          "voucher"
         ],
         "evidence_id": "1e8ee3d42a2ff00ddac6b7a4"
       },

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "yuanta-25b351118b04",
   "bank_id": "yuanta",
   "title": "元大信用卡 × 悠遊付消費滿168元享5%刷卡金",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "4f12854219139d46bb3584a65f723fabd563130873087930d82b835eb1e6a85e",
-        "fetched_at": "2026-11-30T16:20:05.242904+00:00"
+        "fetched_at": "2026-12-01T09:09:41.430556+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "4f12854219139d46bb3584a65f723fabd563130873087930d82b835eb1e6a85e",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -125,6 +125,15 @@
         "start": 0,
         "end": 24,
         "quote": "元大信用卡 × 悠遊付消費滿168元享5%刷卡金"
+      },
+      {
+        "id": "314af65caf030369d3defeda",
+        "field": "offer_condition",
+        "document_hash": "ceaacca1415662e348d066695d2a6b328d4481a8904ae58ad0a45d481cd3993f",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c5d3c8f1c000007791e",
+        "start": 62,
+        "end": 73,
+        "quote": "指定卡別：\n元大信用卡"
       },
       {
         "id": "5984ac3f00f22256c9c107a7",
@@ -209,6 +218,12 @@
           "reward"
         ],
         "evidence_id": "5b3907c67dc22d8bede4481c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "314af65caf030369d3defeda"
       },
       {
         "fields": [
@@ -338,7 +353,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "4f12854219139d46bb3584a65f723fabd563130873087930d82b835eb1e6a85e",
-    "fetched_at": "2026-11-30T16:20:05.242904+00:00"
+    "fetched_at": "2026-12-01T09:09:41.430556+00:00"
   },
   "source_listing": {},
   "source_extraction": {

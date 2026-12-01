@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-bef6bd53b606",
   "bank_id": "first",
   "title": "居家好生活-睡眠王國",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -212,6 +212,15 @@
         "start": 784,
         "end": 882,
         "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
+      },
+      {
+        "id": "273d6121843bfd138512d09e",
+        "field": "offer_condition",
+        "document_hash": "bef4fc17a96743864bfb501b233b75816f308970e71d5783d1cf6e1b5f2d4da5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703194064",
+        "start": 38,
+        "end": 56,
+        "quote": "分期零利率 最高再享4,500元回饋"
       }
     ],
     "issues": [
@@ -269,6 +278,7 @@
       },
       {
         "fields": [
+          "card",
           "cap"
         ],
         "evidence_id": "bd020edd333d32ca498c58f6"
@@ -284,6 +294,12 @@
           "card"
         ],
         "evidence_id": "b58128e77e79f72c0e8d72c7"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "273d6121843bfd138512d09e"
       }
     ]
   },

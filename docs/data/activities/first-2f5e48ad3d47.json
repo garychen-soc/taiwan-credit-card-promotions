@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-2f5e48ad3d47",
   "bank_id": "first",
   "title": "2026年7月~12月減碳綠色消費樂集點",
@@ -42,7 +42,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -63,7 +63,22 @@
         "evidence_id": "fb526846f52c99b879d53516"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 3000,
+        "conditions": "贈環保綠點3,000點，限量前1,000名",
+        "unit": "points",
+        "evidence_id": "87deefe9ab8ae8e3f401a966"
+      },
+      {
+        "kind": "amount",
+        "value": 3000,
+        "conditions": "活動對象於精選綠色消費通路刷卡消費，單筆刷卡滿新臺幣300元(含)以上，贈環保綠點3,000點，每戶限回饋乙份，限量前1,000名(需登錄及於環保集點APP及輸入企業環保集點序號3QG4FB",
+        "unit": "points",
+        "evidence_id": "61ed37482e1c651b60b8f963"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -143,6 +158,15 @@
         "quote": "活動對象於精選綠色消費通路刷卡消費，單筆刷卡滿新臺幣300元(含)以上，贈環保綠點3,000點，每戶限回饋乙份，限量前1,000名(需登錄及於環保集點APP及輸入企業環保集點序號3QG4FB"
       },
       {
+        "id": "87deefe9ab8ae8e3f401a966",
+        "field": "offer_condition",
+        "document_hash": "b78dd5db523612e3accc4fe1d621bc380555a0357cf22fe6f262c2086fd6bd3a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711838220",
+        "start": 72,
+        "end": 93,
+        "quote": "贈環保綠點3,000點，限量前1,000名"
+      },
+      {
         "id": "61ed37482e1c651b60b8f963",
         "field": "offer_condition",
         "document_hash": "b78dd5db523612e3accc4fe1d621bc380555a0357cf22fe6f262c2086fd6bd3a",
@@ -176,10 +200,17 @@
     "condition_clauses": [
       {
         "fields": [
+          "reward"
+        ],
+        "evidence_id": "87deefe9ab8ae8e3f401a966"
+      },
+      {
+        "fields": [
           "card",
           "channel",
           "threshold",
-          "cap"
+          "cap",
+          "reward"
         ],
         "evidence_id": "61ed37482e1c651b60b8f963"
       },

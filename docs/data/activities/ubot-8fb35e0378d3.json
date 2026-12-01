@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-8fb35e0378d3",
   "bank_id": "ubot",
   "title": "ＫＫｄａｙ趣亞太",
@@ -33,25 +33,25 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "051690089a1f47d4525ce018fa38aa550ae2663bfd4caf80078552bed72c1da3",
-        "fetched_at": "2026-11-30T16:25:55.563019+00:00"
+        "fetched_at": "2026-12-01T09:16:04.754636+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "a358d5b39b819c5345ed4923"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -66,6 +66,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "a358d5b39b819c5345ed4923",
+        "field": "spend_period",
+        "document_hash": "db39e56222fcd1e546d41d3a3f910c3399a26501d7a419c47da3bea0952d7ce7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+        "start": 52,
+        "end": 70,
+        "quote": "活動期間\n115/1/1-12/31"
+      },
       {
         "id": "b152bfb3888b8ae8c3dec5f8",
         "field": "eligibility",
@@ -137,6 +146,15 @@
         "start": 2222,
         "end": 2330,
         "quote": "其他第三方支付、手機支付、電子支付方式，如 Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付、全支付等第三方支付綁定JCB信用卡及簽帳金融卡方式結帳不符合本次活動的支付方式"
+      },
+      {
+        "id": "bfb85a83933dcadeef30ddea",
+        "field": "offer_condition",
+        "document_hash": "db39e56222fcd1e546d41d3a3f910c3399a26501d7a419c47da3bea0952d7ce7",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+        "start": 1030,
+        "end": 1123,
+        "quote": "於活動期間內消費指定日本、韓國、泰國、越南、香港、澳門玩樂商品，單筆訂單滿新台幣(下同) 2,000 元或以上，使用聯邦JCB卡付款，並輸入該月份指定之優惠碼，即享該筆訂單現折抵200元"
       }
     ],
     "issues": [
@@ -163,7 +181,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "2a65423fa9c5fc110db4dc15"
       },
@@ -172,6 +191,12 @@
           "card"
         ],
         "evidence_id": "eee9ccefed5e870031bc0909"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bfb85a83933dcadeef30ddea"
       }
     ]
   },
@@ -187,7 +212,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "051690089a1f47d4525ce018fa38aa550ae2663bfd4caf80078552bed72c1da3",
-    "fetched_at": "2026-11-30T16:25:55.563019+00:00"
+    "fetched_at": "2026-12-01T09:16:04.754636+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-890d1363f964",
   "bank_id": "taishin",
   "title": "漢堡王享小華堡買一送一，台新Richart卡再享最高3.8%",
@@ -33,12 +33,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012144010934",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "2fb5af678084a92852ca69a53ddbba09b56a33bb94af25e67b3789b706411064",
-        "fetched_at": "2026-11-30T16:24:46.679991+00:00"
+        "content_hash": "a21f598b8f52ea0e0f6e5834e4f857a5e612d6fc9037f9f5597deaf38f8cf6a5",
+        "fetched_at": "2026-12-01T09:14:16.323459+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-11-01",
@@ -220,6 +220,42 @@
         "start": 1400,
         "end": 1455,
         "quote": "持卡人對於提供服務內容如有任何爭議，請逕洽漢堡王門市服務人員，或漢堡王客服(0800-251-286)尋求協助"
+      },
+      {
+        "id": "7d6009bc8e48f8f97b53a580",
+        "field": "offer_condition",
+        "document_hash": "32191f45ac5f9010e533db3c5b6eaafb06e85c75d5966c32bfe00d99bb279096",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012144010934",
+        "start": 0,
+        "end": 37,
+        "quote": "漢堡王享小華堡買一送一，台新Richart卡再享最高3.8% ： 台新銀行"
+      },
+      {
+        "id": "04f480ecb17abbebf6d55e9a",
+        "field": "offer_condition",
+        "document_hash": "32191f45ac5f9010e533db3c5b6eaafb06e85c75d5966c32bfe00d99bb279096",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012144010934",
+        "start": 0,
+        "end": 30,
+        "quote": "漢堡王享小華堡買一送一，台新Richart卡再享最高3.8%"
+      },
+      {
+        "id": "a44004a05772280c8ab09b11",
+        "field": "offer_condition",
+        "document_hash": "32191f45ac5f9010e533db3c5b6eaafb06e85c75d5966c32bfe00d99bb279096",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012144010934",
+        "start": 252,
+        "end": 268,
+        "quote": "1. 台新卡友享🍔小華堡買一送一"
+      },
+      {
+        "id": "9f0a8495e4074fdcda1e9e98",
+        "field": "offer_condition",
+        "document_hash": "32191f45ac5f9010e533db3c5b6eaafb06e85c75d5966c32bfe00d99bb279096",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012144010934",
+        "start": 441,
+        "end": 453,
+        "quote": "台新卡獨享小華堡買一送一"
       }
     ],
     "issues": [
@@ -240,7 +276,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "discount"
         ],
         "evidence_id": "eb6ec75e295988094898d9b6"
       },
@@ -253,7 +290,9 @@
       {
         "fields": [
           "card",
-          "channel"
+          "channel",
+          "voucher",
+          "discount"
         ],
         "evidence_id": "b23bfc2688766cfb3eb8e739"
       },
@@ -292,6 +331,30 @@
           "channel"
         ],
         "evidence_id": "febb0f55fd3fa4dac5b2ddb8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7d6009bc8e48f8f97b53a580"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "04f480ecb17abbebf6d55e9a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "a44004a05772280c8ab09b11"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9f0a8495e4074fdcda1e9e98"
       }
     ]
   },
@@ -328,8 +391,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261012144010934",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "2fb5af678084a92852ca69a53ddbba09b56a33bb94af25e67b3789b706411064",
-    "fetched_at": "2026-11-30T16:24:46.679991+00:00"
+    "content_hash": "a21f598b8f52ea0e0f6e5834e4f857a5e612d6fc9037f9f5597deaf38f8cf6a5",
+    "fetched_at": "2026-12-01T09:14:16.323459+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

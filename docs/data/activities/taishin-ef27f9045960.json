@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-ef27f9045960",
   "bank_id": "taishin",
   "title": "保費刷台新信用卡，不限金額分12期0利率",
@@ -46,12 +46,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "3d0f5b646cab56090880b4e35b9e75cc79e0b94657b24902c31280c14b1a4712",
-        "fetched_at": "2026-11-30T16:24:54.991336+00:00"
+        "content_hash": "19619db73f1700d59e2c0cab7ccd7ad1d48bc215fb5a5dd242c20c077e0f1575",
+        "fetched_at": "2026-12-01T09:14:34.989208+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -173,6 +173,60 @@
         "start": 1152,
         "end": 1205,
         "quote": "如信用卡已設定指定卡片分期交易，參加本活動須先進線客服取消指定卡片分期設定，並登錄本活動，方能享有分期優惠"
+      },
+      {
+        "id": "3b19f69ea1d9faef2afe721f",
+        "field": "offer_condition",
+        "document_hash": "66b466182ff8214174be8ba87abd83ba7d6560f5c0885e4f536c99a7980bde1b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
+        "start": 0,
+        "end": 27,
+        "quote": "保費刷台新信用卡，不限金額分12期0利率 ： 台新銀行"
+      },
+      {
+        "id": "886f815d913ae402ba45359e",
+        "field": "offer_condition",
+        "document_hash": "66b466182ff8214174be8ba87abd83ba7d6560f5c0885e4f536c99a7980bde1b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
+        "start": 0,
+        "end": 20,
+        "quote": "保費刷台新信用卡，不限金額分12期0利率"
+      },
+      {
+        "id": "c1250edb7ce9426c18d252f0",
+        "field": "offer_condition",
+        "document_hash": "66b466182ff8214174be8ba87abd83ba7d6560f5c0885e4f536c99a7980bde1b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
+        "start": 263,
+        "end": 292,
+        "quote": "【不限金額，分12期0利率】、【分18期，最優5.88%】"
+      },
+      {
+        "id": "17ddb13076adec752de7e2a5",
+        "field": "offer_condition",
+        "document_hash": "66b466182ff8214174be8ba87abd83ba7d6560f5c0885e4f536c99a7980bde1b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
+        "start": 293,
+        "end": 311,
+        "quote": "單筆不限金額，分3、6、12期0利率"
+      },
+      {
+        "id": "be251aebad60a4f9a19a9a5d",
+        "field": "offer_condition",
+        "document_hash": "66b466182ff8214174be8ba87abd83ba7d6560f5c0885e4f536c99a7980bde1b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
+        "start": 1207,
+        "end": 1377,
+        "quote": "持卡人如欲參加「2026年7-12月保費分期」活動，須於2026/6/10(三) 10:00-2026/12/31(四) 23:59 於台新銀行Richart Life APP或台新銀行官網完成活動登錄作業，始得享有自登錄日起至2026/12/31每筆保費自動分3、6、12期0利率，或自登錄日起至2026/12/31享18-30期優惠利率"
+      },
+      {
+        "id": "b561069d945b01e6fb7e18cb",
+        "field": "offer_condition",
+        "document_hash": "66b466182ff8214174be8ba87abd83ba7d6560f5c0885e4f536c99a7980bde1b",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
+        "start": 1455,
+        "end": 1521,
+        "quote": "台新銀行持卡人之特約商店分期付款及單筆消費分期0利率之本金、手續費或利息不列入現金回饋、點數、里程數及廠商回饋計算，以各卡別公告為準"
       }
     ],
     "issues": [
@@ -208,6 +262,42 @@
           "card"
         ],
         "evidence_id": "86cb94884f78be9c3ce9c538"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "3b19f69ea1d9faef2afe721f"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "886f815d913ae402ba45359e"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "c1250edb7ce9426c18d252f0"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "17ddb13076adec752de7e2a5"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "be251aebad60a4f9a19a9a5d"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "b561069d945b01e6fb7e18cb"
       }
     ]
   },
@@ -244,8 +334,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251126124921069",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "3d0f5b646cab56090880b4e35b9e75cc79e0b94657b24902c31280c14b1a4712",
-    "fetched_at": "2026-11-30T16:24:54.991336+00:00"
+    "content_hash": "19619db73f1700d59e2c0cab7ccd7ad1d48bc215fb5a5dd242c20c077e0f1575",
+    "fetched_at": "2026-12-01T09:14:34.989208+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

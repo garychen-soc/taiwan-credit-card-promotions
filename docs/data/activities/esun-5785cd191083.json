@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-5785cd191083",
   "bank_id": "esun",
   "title": "秋楓冬雪漫遊趣",
@@ -70,11 +70,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "6d86fdfa46479df0443c436845181746b7137a04a121dd1acccd872e8a6dc2b9",
-        "fetched_at": "2026-11-30T16:20:16.551105+00:00"
+        "fetched_at": "2026-12-01T09:09:58.799697+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -344,6 +344,42 @@
         "start": 2714,
         "end": 2741,
         "quote": "Hotels.com、Expedia線上訂房現折10%"
+      },
+      {
+        "id": "554a082a67a9a6bdb335d68f",
+        "field": "offer_condition",
+        "document_hash": "b7891e1bc82af8216d8132ba2dada0c0a09bd790c7326dec5e94f80d04132314",
+        "url": "https://event.esunbank.com.tw/credit/travel-campaign/index.html",
+        "start": 2838,
+        "end": 2859,
+        "quote": "易遊網線上消費2% eMoney回饋無上限"
+      },
+      {
+        "id": "2fd9b733248c197eb3711a4e",
+        "field": "offer_condition",
+        "document_hash": "b7891e1bc82af8216d8132ba2dada0c0a09bd790c7326dec5e94f80d04132314",
+        "url": "https://event.esunbank.com.tw/credit/travel-campaign/index.html",
+        "start": 1539,
+        "end": 1618,
+        "quote": "好禮即享券發放以正卡人留存本行之手機號碼發放，若尚未使用玉山Wallet，可自行下載安裝玉山Wallet並綁定留存本行之手機號碼，即可於兌換券專區查看電子禮券"
+      },
+      {
+        "id": "2647090850234ba74f196e6d",
+        "field": "offer_condition",
+        "document_hash": "b7891e1bc82af8216d8132ba2dada0c0a09bd790c7326dec5e94f80d04132314",
+        "url": "https://event.esunbank.com.tw/credit/travel-campaign/index.html",
+        "start": 2771,
+        "end": 2793,
+        "quote": "星宇航空官方網站 / App購票最高9折優惠"
+      },
+      {
+        "id": "bf2c08416153c89357b3a78b",
+        "field": "offer_condition",
+        "document_hash": "b7891e1bc82af8216d8132ba2dada0c0a09bd790c7326dec5e94f80d04132314",
+        "url": "https://event.esunbank.com.tw/credit/travel-campaign/index.html",
+        "start": 2821,
+        "end": 2837,
+        "quote": "首購禮機票、訂房現折1,000元"
       }
     ],
     "issues": [
@@ -378,7 +414,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "voucher"
         ],
         "evidence_id": "09eb4d68311bd2cffbdb68f7"
       },
@@ -441,6 +478,30 @@
           "discount"
         ],
         "evidence_id": "d395199de451341192f14b20"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "554a082a67a9a6bdb335d68f"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "2fd9b733248c197eb3711a4e"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2647090850234ba74f196e6d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bf2c08416153c89357b3a78b"
       }
     ]
   },
@@ -480,7 +541,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "6d86fdfa46479df0443c436845181746b7137a04a121dd1acccd872e8a6dc2b9",
-    "fetched_at": "2026-11-30T16:20:16.551105+00:00"
+    "fetched_at": "2026-12-01T09:09:58.799697+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

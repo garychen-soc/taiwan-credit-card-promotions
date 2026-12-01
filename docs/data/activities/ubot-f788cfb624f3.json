@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-f788cfb624f3",
   "bank_id": "ubot",
   "title": "訂閱新生活",
@@ -70,11 +70,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "4b43c8d81ba113aab1eceb4a94d3c41cc96280748e33d389b2ec257a5bdacc7b",
-        "fetched_at": "2026-11-30T16:25:47.473282+00:00"
+        "fetched_at": "2026-12-01T09:15:55.434725+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -143,10 +143,24 @@
         "evidence_id": "1c44e88e0cb2c37e2ebb89a5"
       },
       {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "正附卡合併計算，每月每戶擇優回饋乙次，最高享10%回饋、上限200元刷卡金(刷卡金以元為單位，元以下尾數一律捨去)，將於消費月次月底前回饋",
+        "unit": "TWD",
+        "evidence_id": "1c44e88e0cb2c37e2ebb89a5"
+      },
+      {
         "kind": "percent",
         "value": 10.0,
         "conditions": "正附卡合併計算，每月每戶擇優回饋乙次，最高享10%回饋、上限200元刷卡金，刷卡金以元為單位，元以下尾數一律捨去，將於消費月次月底前統一回饋至正卡持卡人信用卡帳戶，實際回饋時間依本行作業時間為準",
         "unit": "percent",
+        "evidence_id": "9954beeccbde17550a8eb4a7"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "正附卡合併計算，每月每戶擇優回饋乙次，最高享10%回饋、上限200元刷卡金，刷卡金以元為單位，元以下尾數一律捨去，將於消費月次月底前統一回饋至正卡持卡人信用卡帳戶，實際回饋時間依本行作業時間為準",
+        "unit": "TWD",
         "evidence_id": "9954beeccbde17550a8eb4a7"
       }
     ],
@@ -236,6 +250,15 @@
         "start": 33,
         "end": 54,
         "quote": "活動對象：聯邦銀行信用卡持卡人且完成登錄者"
+      },
+      {
+        "id": "8e9c5cb59e7f8e6f24269848",
+        "field": "offer_condition",
+        "document_hash": "c8dd9ee893a998846a7f6bb1ae87439d623fb295133cca308f954e5a6154a4ce",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610sub/index.htm",
+        "start": 279,
+        "end": 285,
+        "quote": "消費不限金額"
       },
       {
         "id": "7f73532fea0407e425044358",
@@ -340,6 +363,12 @@
       },
       {
         "fields": [
+          "threshold"
+        ],
+        "evidence_id": "8e9c5cb59e7f8e6f24269848"
+      },
+      {
+        "fields": [
           "reward"
         ],
         "evidence_id": "7f73532fea0407e425044358"
@@ -422,7 +451,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "4b43c8d81ba113aab1eceb4a94d3c41cc96280748e33d389b2ec257a5bdacc7b",
-    "fetched_at": "2026-11-30T16:25:47.473282+00:00"
+    "fetched_at": "2026-12-01T09:15:55.434725+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

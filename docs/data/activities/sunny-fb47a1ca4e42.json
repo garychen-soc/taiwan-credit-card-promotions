@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-fb47a1ca4e42",
   "bank_id": "sunny",
   "title": "Sunny Life賞利點卡 回饋無上限",
@@ -31,7 +31,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "fb1bf5e94db82ec8070a40c4bc8e24c71f41414f7ce75fdec755f6c0d3fb0e14",
-        "fetched_at": "2026-11-30T16:21:14.135447+00:00",
+        "fetched_at": "2026-12-01T09:15:38.197705+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -42,11 +42,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -83,7 +83,7 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -124,7 +124,7 @@
         "start": 21,
         "end": 43,
         "quote": "活動期間:115/1/1-115/12/31",
-        "source_document_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4"
+        "source_document_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb"
       },
       {
         "id": "ed516bdfb27a5352589dfb7b",
@@ -139,13 +139,31 @@
         "ocr_sha256": "9c8e88ff780fb41214b7cc7892ffd792167fd4bd9fdbd7e2f6611538344ef5d8"
       },
       {
-        "id": "acf75e7f9dcb4ca948dc81e1",
+        "id": "66b63bf8c045cb13d03bb242",
         "field": "offer_condition",
         "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
         "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
-        "start": 167,
-        "end": 178,
-        "quote": "(含國內基本1%回饋)"
+        "start": 0,
+        "end": 20,
+        "quote": "Sunny Life賞利點卡 回饋無上限"
+      },
+      {
+        "id": "791963d3cf24d5ff05b91451",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 113,
+        "end": 123,
+        "quote": "→賞利點回饋無上限一"
+      },
+      {
+        "id": "c117d7a716d6be2c86366609",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 546,
+        "end": 570,
+        "quote": "一般消費享國內1%、國外1.5%賞利點回饋無上限"
       },
       {
         "id": "7dafaecfe468bb574db80e46",
@@ -182,15 +200,45 @@
         "start": 1241,
         "end": 1280,
         "quote": "• 持卡人於回饋前有停卡、延滯繳款或其他達反信用卡契約之情事者,將喪失回饋資格"
+      },
+      {
+        "id": "3b2dd8d71f6912a6dd242d9a",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 187,
+        "end": 190,
+        "quote": "免登錄"
+      },
+      {
+        "id": "6ffb48204352e5a7d463aae3",
+        "field": "offer_condition",
+        "document_hash": "3914581a1ca9a81971faee8c9a443a05533863a7e1199eeab10bc8c88c306a15",
+        "url": "https://www.sunnybank.com.tw/activityevent/11501SunnyLifeCard/web.html",
+        "start": 318,
+        "end": 360,
+        "quote": "*此優惠由陽信商店街提供,須於陽信商店街網站-賞利點卡友過三免運專區領取免運優惠券,"
       }
     ],
     "issues": [],
     "condition_clauses": [
       {
         "fields": [
-          "reward"
+          "cap"
         ],
-        "evidence_id": "acf75e7f9dcb4ca948dc81e1"
+        "evidence_id": "66b63bf8c045cb13d03bb242"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "791963d3cf24d5ff05b91451"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "c117d7a716d6be2c86366609"
       },
       {
         "fields": [
@@ -215,6 +263,18 @@
           "card"
         ],
         "evidence_id": "93df670656f5188787b6fd2a"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "3b2dd8d71f6912a6dd242d9a"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "6ffb48204352e5a7d463aae3"
       }
     ]
   },
@@ -226,7 +286,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "fb1bf5e94db82ec8070a40c4bc8e24c71f41414f7ce75fdec755f6c0d3fb0e14",
-    "fetched_at": "2026-11-30T16:21:14.135447+00:00",
+    "fetched_at": "2026-12-01T09:15:38.197705+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -237,11 +297,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

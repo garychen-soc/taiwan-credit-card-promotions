@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "megabank-5032bbb469a1",
   "bank_id": "megabank",
-  "title": "Gogoro分期購車滿額禮",
+  "title": "Gogoro 購車分期滿額禮",
   "source_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
   "registration_text": "※活動登錄開放期間：115/7/1~9/30開放1,000名、115/10/1~12/31開放1,000名。 ※115/7/1~9/30完成登錄者須於115/9/30前完成分期交易。115/10/1~12/31完成登錄者須於115/12/31前完成分期交易。 持卡人最晚須於115/12/31前於本行網站完成登錄，115/7/1~9/30登錄符合資格之持卡人刷卡金將於115年11月底前回饋至正卡持卡人信用卡帳戶，115/10/1~12/31登錄符合資格之持卡人刷卡金將於116年2月底前回饋至正卡持卡人信用卡帳戶，實際回饋時間依本行作業為準。持卡人不得指定回饋月份、轉讓或兌換其他商品。刷卡金限折抵回饋當月及次二個月帳單新增一般消費總金額(消費分期交易僅限抵首期)，無法折換現金，逾期未抵用完畢則視同放棄。逾期未登錄或資料輸入錯誤者，視同放棄及未符合活動回饋資格，恕無法補登參加。 本活動消費金額之計算係以交易日介於登錄期間內(交易日以帳單所載之『消費日』為準，幣別以新臺幣計)，115/7/1~9/30登錄者廠商請款入帳日須於115/10/10前，115/10/1~12/31登錄者廠商請款入帳日須於116/1/10前。消費金額依活動期間內實際消費淨額(扣除退貨金額)計算，正、附卡消費合併計算，分期消費於首期認列總分期金額，不包含活動期間前交易之分期每期出帳金額。本活動正、附卡合併，每戶(以正卡人身分證字號歸戶計算)最高回饋NT$500刷卡金。 登錄期間",
   "registration_windows": [],
@@ -20,7 +20,7 @@
     "id": "megabank-5032bbb469a1",
     "campaign_id": "megabank-5032bbb469a1",
     "bank_id": "megabank",
-    "title": "Gogoro分期購車滿額禮",
+    "title": "Gogoro 購車分期滿額禮",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
@@ -31,18 +31,18 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "5699044a84c852d882dcd56b3686ce020ea6a5a5ea56ec1e276d82194c18ea76",
-        "fetched_at": "2026-11-30T16:26:12.430861+00:00"
+        "content_hash": "bc40671c524369b79296b3743fdff7d0296e7c3b9d84ef5534df63ff9db1d87d",
+        "fetched_at": "2026-12-01T09:16:23.436961+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
       "end": "2026-12-31",
       "verification": "supported",
-      "evidence_id": "c3391da388f7afebb3311a58"
+      "evidence_id": "31ed2c2c6e62ff5b945f5902"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -105,13 +105,13 @@
     "eligibility": [],
     "evidence": [
       {
-        "id": "c3391da388f7afebb3311a58",
+        "id": "31ed2c2c6e62ff5b945f5902",
         "field": "spend_period",
         "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
         "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
-        "start": 37,
+        "start": 42,
         "end": 55,
-        "quote": "活動期間：115/7/1~12/31"
+        "quote": "115/7/1~12/31"
       },
       {
         "id": "5a799a273998a7481ef6785d",
@@ -148,6 +148,15 @@
         "start": 556,
         "end": 697,
         "quote": "持卡人最晚須於115/12/31前於本行網站完成登錄，115/7/1~9/30登錄符合資格之持卡人刷卡金將於115年11月底前回饋至正卡持卡人信用卡帳戶，115/10/1~12/31登錄符合資格之持卡人刷卡金將於116年2月底前回饋至正卡持卡人信用卡帳戶，實際回饋時間依本行作業為準"
+      },
+      {
+        "id": "00e7c45dbaddd317421e8481",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 938,
+        "end": 1010,
+        "quote": "消費金額依活動期間內實際消費淨額(扣除退貨金額)計算，正、附卡消費合併計算，分期消費於首期認列總分期金額，不包含活動期間前交易之分期每期出帳金額"
       },
       {
         "id": "0be068fb35c5d41c728fd4d9",
@@ -202,6 +211,42 @@
         "start": 1530,
         "end": 1572,
         "quote": "持卡人持有之本行其他信用卡已遭停用，或持卡人有延遲繳款及其他違反本活動注意事項之情事"
+      },
+      {
+        "id": "0a46c29d07050259b38cfbb5",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 188,
+        "end": 223,
+        "quote": "※115/7/1~9/30完成登錄者須於115/9/30前完成分期交易"
+      },
+      {
+        "id": "3f3a9432ff2238b4bc479b0c",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 224,
+        "end": 261,
+        "quote": "115/10/1~12/31完成登錄者須於115/12/31前完成分期交易"
+      },
+      {
+        "id": "2d466089546597e3d85b5a3d",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 263,
+        "end": 309,
+        "quote": "※Gogoro聯名卡購買Gogoro享全車系分 12期 / 24期 / 30期 0利率優惠！"
+      },
+      {
+        "id": "4029beb9e6bc96c6bc310dbf",
+        "field": "offer_condition",
+        "document_hash": "74ecd7dc8460603ded6049d3fba68e8826332ff1f67bd98866d27557bb57fba2",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+        "start": 818,
+        "end": 937,
+        "quote": "本活動消費金額之計算係以交易日介於登錄期間內(交易日以帳單所載之『消費日』為準，幣別以新臺幣計)，115/7/1~9/30登錄者廠商請款入帳日須於115/10/10前，115/10/1~12/31登錄者廠商請款入帳日須於116/1/10前"
       }
     ],
     "issues": [
@@ -209,9 +254,9 @@
       "registration_time_unknown"
     ],
     "title_source": {
-      "quote": "Gogoro分期購車滿額禮",
+      "quote": "Gogoro 購車分期滿額禮",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
-      "content_hash": "5699044a84c852d882dcd56b3686ce020ea6a5a5ea56ec1e276d82194c18ea76"
+      "content_hash": "bc40671c524369b79296b3743fdff7d0296e7c3b9d84ef5534df63ff9db1d87d"
     },
     "condition_clauses": [
       {
@@ -237,12 +282,20 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "registration_scope"
         ],
         "evidence_id": "6c9a7a62796f3caa6f60a14f"
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "00e7c45dbaddd317421e8481"
+      },
+      {
+        "fields": [
+          "card",
           "cap",
           "reward"
         ],
@@ -278,6 +331,30 @@
           "card"
         ],
         "evidence_id": "2b6f92033f992efd35535e59"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "0a46c29d07050259b38cfbb5"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "3f3a9432ff2238b4bc479b0c"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "2d466089546597e3d85b5a3d"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "4029beb9e6bc96c6bc310dbf"
       }
     ]
   },
@@ -299,8 +376,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "5699044a84c852d882dcd56b3686ce020ea6a5a5ea56ec1e276d82194c18ea76",
-    "fetched_at": "2026-11-30T16:26:12.430861+00:00"
+    "content_hash": "bc40671c524369b79296b3743fdff7d0296e7c3b9d84ef5534df63ff9db1d87d",
+    "fetched_at": "2026-12-01T09:16:23.436961+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

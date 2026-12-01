@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-f1fa39d99a97",
   "bank_id": "ubot",
   "title": "順發３Ｃ首刷禮",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "ca36c0b221d47a219059f25bb221b84e3306d1a675acdaa8026c3ec848ad920e",
-        "fetched_at": "2026-11-30T16:25:58.284810+00:00"
+        "fetched_at": "2026-12-01T09:16:09.933601+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -179,6 +179,15 @@
         "start": 1096,
         "end": 1154,
         "quote": "申請人於活動期間同時參與本行其它卡別新戶首刷優惠活動，則以本行優先核發信用卡所適用之回饋活動為準(依本行核卡日為準)"
+      },
+      {
+        "id": "fff3f740d78975732d5916d0",
+        "field": "offer_condition",
+        "document_hash": "c2f3e9b437d3cc10cad56c7927a144935779b6997f1942108858a13b59b0659a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+        "start": 323,
+        "end": 355,
+        "quote": "店內不限商品單筆消費滿1,000元(含)以上可享12期分期0利率"
       }
     ],
     "issues": [
@@ -234,6 +243,12 @@
           "card"
         ],
         "evidence_id": "571429187665ba4d81ce7980"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "fff3f740d78975732d5916d0"
       }
     ]
   },
@@ -259,7 +274,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "ca36c0b221d47a219059f25bb221b84e3306d1a675acdaa8026c3ec848ad920e",
-    "fetched_at": "2026-11-30T16:25:58.284810+00:00"
+    "fetched_at": "2026-12-01T09:16:09.933601+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

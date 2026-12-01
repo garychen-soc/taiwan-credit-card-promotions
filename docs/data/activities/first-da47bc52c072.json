@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-da47bc52c072",
   "bank_id": "first",
   "title": "【FUN旅遊】",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -202,6 +202,15 @@
         "start": 323,
         "end": 494,
         "quote": "雄獅、可樂、東南、山富、五福、鳳凰、易遊網、易飛網、燦星、喜鴻、旅天下（限直營門市）、長汎、凱旋、加利利、品冠、理想、華友、上順、良友、世邦、太平洋、時報、百威、高豐、富友、永達、永勁、信安、大興、金龍永盛、誠翔運通、找到了、晴天、晴日、統一、新進、新中、大腳、巨匠、金鑫、賓士、西北、睿煬、異數風格、丘山、大榮、吉帝、世興、行健、泰永、何時"
+      },
+      {
+        "id": "e96ee186628f6ecbb9ee50fa",
+        "field": "offer_condition",
+        "document_hash": "5ec4ab4c4c7c7d3a9c4a3ea6c77f2da31fc599704c59618ee47121d3228a8637",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709773007",
+        "start": 33,
+        "end": 53,
+        "quote": "分期零利率 滿額最高享回饋8,500元！"
       }
     ],
     "issues": [
@@ -211,7 +220,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "cap"
+          "cap",
+          "registration_scope"
         ],
         "evidence_id": "a3c91233296941c2b064239f"
       },
@@ -268,6 +278,12 @@
           "channel"
         ],
         "evidence_id": "1c64ee674a46a46a61079717"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "e96ee186628f6ecbb9ee50fa"
       }
     ]
   },

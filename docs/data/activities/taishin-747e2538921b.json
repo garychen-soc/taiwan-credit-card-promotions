@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-747e2538921b",
   "bank_id": "taishin",
   "title": "美麗獻禮首選老行家，刷台新信用卡贈好禮",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260810172826679",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "97934f2992ff693f4a3a9322b6f8c6fa23ee3fade2efbe4b2439576191557793",
-        "fetched_at": "2026-11-30T16:24:53.906335+00:00"
+        "content_hash": "8db0cf151e6af5377823069f2ac0de4abf50cf01df5707758775adbc6a9bdf15",
+        "fetched_at": "2026-12-01T09:14:35.727918+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -159,6 +159,33 @@
         "start": 901,
         "end": 939,
         "quote": "持卡人對於提供商品或服務內容如有任何爭議，請逕洽老行家各門市服務人員尋求協助"
+      },
+      {
+        "id": "81d9d00ec1b2ebf342f236d6",
+        "field": "offer_condition",
+        "document_hash": "934a4ee3f330f8ebd7236554642855a9f44d9591a8e91dd262dd61f93e2dc409",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260810172826679",
+        "start": 323,
+        "end": 347,
+        "quote": "贈【老行家彈力珍珠膠原蛋白粉或晚安珍珠粉】2入組"
+      },
+      {
+        "id": "8f2d0c9e15b964b55fdf1069",
+        "field": "offer_condition",
+        "document_hash": "934a4ee3f330f8ebd7236554642855a9f44d9591a8e91dd262dd61f93e2dc409",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260810172826679",
+        "start": 540,
+        "end": 579,
+        "quote": "*特店分期及單筆消費分期0利率之本金、手續費或利息不列入現金回饋、點數回饋計算"
+      },
+      {
+        "id": "c6a4f18af1e56a16b025a746",
+        "field": "offer_condition",
+        "document_hash": "934a4ee3f330f8ebd7236554642855a9f44d9591a8e91dd262dd61f93e2dc409",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260810172826679",
+        "start": 725,
+        "end": 785,
+        "quote": "「出示優惠券 消費享好禮」活動，優惠券不得轉換現金及找零，影印、翻拍、塗改無效，結帳前須出示並由老行家服務人員回收/核銷"
       }
     ],
     "issues": [
@@ -180,7 +207,8 @@
       {
         "fields": [
           "card",
-          "channel"
+          "channel",
+          "threshold"
         ],
         "evidence_id": "e4fbf6d490aa957d0b3dce98"
       },
@@ -192,7 +220,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "gift"
         ],
         "evidence_id": "daf0123387faafc6a89068b9"
       },
@@ -210,7 +239,8 @@
       },
       {
         "fields": [
-          "channel"
+          "channel",
+          "gift"
         ],
         "evidence_id": "36bb7ab7a4dea41c49b839cf"
       },
@@ -219,6 +249,24 @@
           "channel"
         ],
         "evidence_id": "d3faab4497c58a79c2e53452"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "81d9d00ec1b2ebf342f236d6"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "8f2d0c9e15b964b55fdf1069"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "c6a4f18af1e56a16b025a746"
       }
     ]
   },
@@ -256,8 +304,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260810172826679",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "97934f2992ff693f4a3a9322b6f8c6fa23ee3fade2efbe4b2439576191557793",
-    "fetched_at": "2026-11-30T16:24:53.906335+00:00"
+    "content_hash": "8db0cf151e6af5377823069f2ac0de4abf50cf01df5707758775adbc6a9bdf15",
+    "fetched_at": "2026-12-01T09:14:35.727918+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

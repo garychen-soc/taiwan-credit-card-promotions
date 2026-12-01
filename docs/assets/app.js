@@ -356,8 +356,12 @@
     return `${start}－${shortDateFmt.format(parseDate(activity.end_date, true))}`;
   }
 
+  const benefitNames = {discount:"商家折扣", gift:"贈品", lottery:"抽獎", installment:"分期優惠", voucher:"優惠券／禮券"};
+
   function rewardLabel(activity) {
     if (activity.verification?.version === 2 && activity.verification.reward !== "supported") {
+      const benefits = (activity.verification.benefit_types || []).map(k => benefitNames[k]).filter(Boolean);
+      if (benefits.length) return benefits.join("、") + "（詳見條款）";
       return ({discount: "商家折扣（見適用條件）", voucher: "商家禮券（見適用條件）", points: "點數方案（見適用條件）"})[activity.verification.benefit_kind] || "回饋條件待核對";
     }
     if (activity.reward_label) return activity.reward_label;
@@ -373,6 +377,11 @@
     const badges = [];
     if (activity.official_status === "registration_closed") badges.push(["登錄已額滿", "is-review"]);
     else if (activity.registration_required) badges.push([activity.verification?.version === 2 && activity.verification.registration_requirement === "unknown" ? "登錄條件待確認" : "重點登錄", "is-registration"]);
+    if (activity.verification?.reward === "supported") {
+      for (const kind of activity.verification.benefit_types || []) {
+        if (benefitNames[kind]) badges.push([benefitNames[kind], ""]);
+      }
+    }
     if (activity.high_return) badges.push(["高回饋", "is-high"]);
     if (activity.needs_review) badges.push(["需人工確認", "is-review"]);
     if (activity.lifecycle === "upcoming") badges.push(["即將開始", "is-upcoming"]);
@@ -466,7 +475,7 @@
         }
         const clauses = detail.offer_v2?.condition_clauses || [];
         const proofs = new Map((detail.offer_v2?.evidence || []).map(p => [p.id, p.quote]));
-        const fieldNames = {card:"適用卡別", channel:"適用通路", threshold:"消費門檻", reward:"回饋數值", cap:"每戶或每期上限", discount:"商家折扣"};
+        const fieldNames = {card:"適用卡別", channel:"適用通路", threshold:"消費門檻", reward:"回饋數值", cap:"每戶或每期上限", discount:"商家折扣", period_scope:"分項日期", registration_scope:"登錄條件", ...benefitNames};
         const sections = detail.source_extraction?.method === "reviewed_revision" ? detail.source_extraction.sections : [];
         if (sections.length) {
           for (const text of sections) {
@@ -498,8 +507,15 @@
           if (missing.length) {
             const pending = document.createElement("p");
             pending.className = "data-review";
-            pending.textContent = missing.map(k => fieldNames[k]).join("、") + (sections.length ? "：請逐項查看銀行分項條款。" : "：待核對。");
+            pending.textContent = missing.map(k => fieldNames[k]).join("、") + (sections.length ? "：請逐項查看銀行分項條款。" : "：" + (activity.verification?.review_notes?.conditions || "待核對。"));
             section.append(pending);
+          }
+          const notes = activity.verification?.review_notes || {};
+          for (const [key,label] of Object.entries({title:"標題",spend_period:"消費期間",registration:"登錄",reward:"數值回饋"})) {
+            if (!notes[key]) continue;
+            const reason = document.createElement("p");
+            reason.textContent = label + "：" + notes[key];
+            section.append(reason);
           }
           details.append(section);
         }

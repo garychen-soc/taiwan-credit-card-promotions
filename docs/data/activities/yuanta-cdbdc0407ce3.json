@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "yuanta-cdbdc0407ce3",
   "bank_id": "yuanta",
   "title": "指定地方稅費 分期0利率優惠",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "e3a8e9ff8cc0ec1d0f63d03125732b975e07610cc192e6c498e43a5fb65e0b2c",
-        "fetched_at": "2026-11-30T16:20:05.251878+00:00"
+        "fetched_at": "2026-12-01T09:09:41.824531+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,21 +44,21 @@
         "document_hash": "e3a8e9ff8cc0ec1d0f63d03125732b975e07610cc192e6c498e43a5fb65e0b2c",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "4433c98a4faaa241bd30deb9"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -69,6 +69,15 @@
     ],
     "evidence": [
       {
+        "id": "4433c98a4faaa241bd30deb9",
+        "field": "spend_period",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 29,
+        "end": 56,
+        "quote": "活動時間：\n2026/04/01~2026/12/31"
+      },
+      {
         "id": "4066b583846c2729457cc416",
         "field": "eligibility",
         "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
@@ -76,6 +85,15 @@
         "start": 1198,
         "end": 1231,
         "quote": "8.本專案不適用各類點數及現金回饋，亦不得以任何項目折抵繳稅金額。"
+      },
+      {
+        "id": "3ef688c290dc46ecb57f8ebb",
+        "field": "offer_condition",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 57,
+        "end": 66,
+        "quote": "指定卡別：\n全卡友"
       },
       {
         "id": "ba229bdd8f8e31191ca5bf44",
@@ -121,12 +139,27 @@
         "start": 1095,
         "end": 1168,
         "quote": "7.持卡人按月繳付信用卡帳款若有溢繳情形時，該溢繳之金額將無息列入持卡人信用卡帳單上，供扣抵下期信用卡帳單之應付款項，不會提前清償本專案之本金部分"
+      },
+      {
+        "id": "493a8e469aabd5a79b2d92f2",
+        "field": "offer_condition",
+        "document_hash": "cc4d491bab2cc780d520f4c50c236f1c563f9fb30bab4cf0ca4ab8977da633c9",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=60f883a931000006764f",
+        "start": 0,
+        "end": 14,
+        "quote": "指定地方稅費 分期0利率優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
     "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3ef688c290dc46ecb57f8ebb"
+      },
       {
         "fields": [
           "card"
@@ -156,6 +189,12 @@
           "card"
         ],
         "evidence_id": "61ed4b0839bcb37864ad45f6"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "493a8e469aabd5a79b2d92f2"
       }
     ]
   },
@@ -234,7 +273,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "e3a8e9ff8cc0ec1d0f63d03125732b975e07610cc192e6c498e43a5fb65e0b2c",
-    "fetched_at": "2026-11-30T16:20:05.251878+00:00"
+    "fetched_at": "2026-12-01T09:09:41.824531+00:00"
   },
   "source_listing": {},
   "source_extraction": {

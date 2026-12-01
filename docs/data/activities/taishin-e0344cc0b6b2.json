@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-e0344cc0b6b2",
   "bank_id": "taishin",
   "title": "撈王消費贈雪花牛/梅花豬，Richart卡再享最高3.8%",
@@ -33,12 +33,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028132709790",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "384b732bd7dd9cfbe8f4acbb5c86f3a89c236b01b7132d2a6cd3945310977b10",
-        "fetched_at": "2026-11-30T16:24:47.029811+00:00"
+        "content_hash": "c143ad636a9c0aa9380742d42f605f6422b7958cde475127720967acb2c7928d",
+        "fetched_at": "2026-12-01T09:14:17.186138+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-11-01",
@@ -106,6 +106,15 @@
         "start": 1138,
         "end": 1171,
         "quote": "本活動限正、附卡持卡人以台新信用卡/簽帳金融卡支付全額款項始得享有"
+      },
+      {
+        "id": "4ea45a7686e0e8974bb36328",
+        "field": "offer_condition",
+        "document_hash": "802eb7702a8961844bb4589711297950ccc59e63b1d86aee9dc057a63a4baad3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028132709790",
+        "start": 249,
+        "end": 282,
+        "quote": "1. 阿爾法餐飲ｘ台新卡友【加肉祭】～撈王🍻贈雪花牛或梅花豬乙份！"
       }
     ],
     "issues": [
@@ -120,7 +129,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "gift"
         ],
         "evidence_id": "5237f382d2c314ba769b9cae"
       },
@@ -129,6 +139,12 @@
           "card"
         ],
         "evidence_id": "77280f5a65682342320a8061"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "4ea45a7686e0e8974bb36328"
       }
     ]
   },
@@ -164,8 +180,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028132709790",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "384b732bd7dd9cfbe8f4acbb5c86f3a89c236b01b7132d2a6cd3945310977b10",
-    "fetched_at": "2026-11-30T16:24:47.029811+00:00"
+    "content_hash": "c143ad636a9c0aa9380742d42f605f6422b7958cde475127720967acb2c7928d",
+    "fetched_at": "2026-12-01T09:14:17.186138+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

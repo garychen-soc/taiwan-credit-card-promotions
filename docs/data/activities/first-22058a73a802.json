@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-22058a73a802",
   "bank_id": "first",
   "title": "GREEN & SAFE真食物專賣店",
@@ -29,7 +29,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-20",
@@ -95,6 +95,24 @@
         "quote": "活動內容：活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費金額滿新臺幣(以下同)1,500元(含)以上，即享現折300元優惠(單筆不得拆單、不累折)"
       },
       {
+        "id": "de947903a6890600c6858126",
+        "field": "offer_condition",
+        "document_hash": "d6f037b253bab70fed23de114428af9bd03ece907ac5da2351d965d905a6ff8a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714261805",
+        "start": 55,
+        "end": 156,
+        "quote": "活動地點：GREEN & SAFE 永豐餘生技受理「台灣Pay」之指定實體門市(參與本活動之門市資訊請詳附表，如有更新以臺灣銀行官網公告為主，惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)"
+      },
+      {
+        "id": "1c3197a2e1e1591b19d52190",
+        "field": "offer_condition",
+        "document_hash": "d6f037b253bab70fed23de114428af9bd03ece907ac5da2351d965d905a6ff8a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714261805",
+        "start": 158,
+        "end": 255,
+        "quote": "活動內容：活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費金額滿新臺幣(以下同)1,500元(含)以上，即享現折300元優惠(單筆不得拆單、不累折)"
+      },
+      {
         "id": "b2e1d6353cd20d87e627d623",
         "field": "offer_condition",
         "document_hash": "d6f037b253bab70fed23de114428af9bd03ece907ac5da2351d965d905a6ff8a",
@@ -108,6 +126,19 @@
       "offer_conditions_unconfirmed"
     ],
     "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "de947903a6890600c6858126"
+      },
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "1c3197a2e1e1591b19d52190"
+      },
       {
         "fields": [
           "channel",

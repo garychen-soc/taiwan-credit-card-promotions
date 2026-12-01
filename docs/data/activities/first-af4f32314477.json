@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-af4f32314477",
   "bank_id": "first",
   "title": "台灣樂天市場",
@@ -30,7 +30,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -152,6 +152,15 @@
         "quote": "原卡片權益0.5%回饋無上限；活動加碼1%，每期帳單回饋上限500元"
       },
       {
+        "id": "98784c02781ba6e00bdca737",
+        "field": "offer_condition",
+        "document_hash": "1f91063f9d347a61d3854c1e5d2de29db431a7bb37d574047ccfe999b145e696",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712294135",
+        "start": 647,
+        "end": 674,
+        "quote": "本活動之交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "df38ddee5cb6201a04a6e23f",
         "field": "offer_condition",
         "document_hash": "1f91063f9d347a61d3854c1e5d2de29db431a7bb37d574047ccfe999b145e696",
@@ -199,6 +208,12 @@
           "reward"
         ],
         "evidence_id": "0e8fe071b7b3723f532ee9d1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "98784c02781ba6e00bdca737"
       },
       {
         "fields": [

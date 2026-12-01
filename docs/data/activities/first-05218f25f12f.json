@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-05218f25f12f",
   "bank_id": "first",
   "title": "新戶綁定數位帳戶扣繳卡費最高享13%回饋",
@@ -28,7 +28,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -358,6 +358,15 @@
         "start": 2285,
         "end": 2322,
         "quote": "本專案活動與其他專案優惠不得併用，包括但不限於各信用卡通路特案活動、旅展等"
+      },
+      {
+        "id": "ace9726bfb29e15e96c5c055",
+        "field": "offer_condition",
+        "document_hash": "86dd1b6a41f4940ccad7fab89cf37fb653436039fdecb4b63ed899b9d4675303",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565691547459",
+        "start": 305,
+        "end": 325,
+        "quote": "贈Uber抵用券100元(每戶回饋乙次)"
       }
     ],
     "issues": [
@@ -466,6 +475,12 @@
           "channel"
         ],
         "evidence_id": "8a41cd6afa0ce118cfb5703e"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "ace9726bfb29e15e96c5c055"
       }
     ]
   },

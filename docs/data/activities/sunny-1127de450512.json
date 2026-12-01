@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-1127de450512",
   "bank_id": "sunny",
   "title": "陽信一卡通聯名卡、逢甲人認同卡 暢遊中國精彩、細品香港好味",
@@ -30,7 +30,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "2a2bf195137367ffe43bd9977e5102f9abe0d5fb94264ef40d855531e9f94432",
-        "fetched_at": "2026-11-30T16:21:13.802552+00:00",
+        "fetched_at": "2026-12-01T09:15:37.411887+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -41,11 +41,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -80,7 +80,7 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": null,
@@ -126,6 +126,15 @@
         "quote": "2.輸入優惠代碼 MCTW8 預訂指定飯店享92折"
       },
       {
+        "id": "512a947532640bf3db8e97a6",
+        "field": "offer_condition",
+        "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
+        "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+        "start": 422,
+        "end": 460,
+        "quote": "※活動期間內,每卡每季僅限享一次現金回饋 ※每月名額有限,先到先得,發完即止"
+      },
+      {
         "id": "78361cf53d8cb28347d09706",
         "field": "offer_condition",
         "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
@@ -133,6 +142,24 @@
         "start": 640,
         "end": 665,
         "quote": "最高可享100%票價回饋,單筆最高回饋人民幣20元"
+      },
+      {
+        "id": "4170ab4aa9e0842851dfe42f",
+        "field": "offer_condition",
+        "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
+        "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+        "start": 30,
+        "end": 48,
+        "quote": "活動期間:即日起-115/12/31"
+      },
+      {
+        "id": "bef0f4b0760b3e1fc37793a8",
+        "field": "offer_condition",
+        "document_hash": "bcdb793b67773da1cad4a553376715e90f3687248dd960a76211a127f09681ea",
+        "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+        "start": 914,
+        "end": 926,
+        "quote": "送HKD 100現金禮券"
       }
     ],
     "issues": [
@@ -161,9 +188,28 @@
       },
       {
         "fields": [
+          "cap",
+          "period_scope"
+        ],
+        "evidence_id": "512a947532640bf3db8e97a6"
+      },
+      {
+        "fields": [
           "cap"
         ],
         "evidence_id": "78361cf53d8cb28347d09706"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "4170ab4aa9e0842851dfe42f"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "bef0f4b0760b3e1fc37793a8"
       }
     ]
   },
@@ -175,7 +221,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "2a2bf195137367ffe43bd9977e5102f9abe0d5fb94264ef40d855531e9f94432",
-    "fetched_at": "2026-11-30T16:21:13.802552+00:00",
+    "fetched_at": "2026-12-01T09:15:37.411887+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -186,11 +232,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

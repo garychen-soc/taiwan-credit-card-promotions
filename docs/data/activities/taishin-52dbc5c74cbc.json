@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-52dbc5c74cbc",
   "bank_id": "taishin",
   "title": "刷台新Ｍastercard，海外消費享最高11%回饋",
@@ -33,12 +33,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250730175629417",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "63b1eb2c4f6a27ed4cdb05ee7dee5fd84a28da9c81fa0976116dc6cde20a4006",
-        "fetched_at": "2026-11-30T16:24:42.855908+00:00"
+        "content_hash": "3d61c572ef225a7a40623ef0c55e8c0a86cf0cc59b624cb50ec37a5df538ca8f",
+        "fetched_at": "2026-12-01T09:14:02.560521+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -640,6 +640,24 @@
         "start": 2465,
         "end": 2538,
         "quote": "所有優惠活動相關訊息、辦法或其他未盡事宜，請依Mastercard官方網站公告為準，如有變更活動內容或條款及細則等亦將於上述官網公告，恕不另行通知"
+      },
+      {
+        "id": "484e06d630cb50e830785156",
+        "field": "offer_condition",
+        "document_hash": "860c0fdbe3c6a06e9e5b0c42283279ca17d76fe959f54ad260b469b8ad71a420",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250730175629417",
+        "start": 290,
+        "end": 309,
+        "quote": "Grab App免費兌換乘車券最高5折"
+      },
+      {
+        "id": "ec60257ee9f63a4bcc58d2d1",
+        "field": "offer_condition",
+        "document_hash": "860c0fdbe3c6a06e9e5b0c42283279ca17d76fe959f54ad260b469b8ad71a420",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250730175629417",
+        "start": 1310,
+        "end": 1358,
+        "quote": "使用Grab App綁定萬事達卡，輸入優惠碼「MastercardTW」，免費兌換乘車券最高5折"
       }
     ],
     "issues": [
@@ -942,6 +960,18 @@
           "channel"
         ],
         "evidence_id": "e7da0c3a01b13fe908ec0828"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "484e06d630cb50e830785156"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ec60257ee9f63a4bcc58d2d1"
       }
     ]
   },
@@ -978,8 +1008,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250730175629417",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "63b1eb2c4f6a27ed4cdb05ee7dee5fd84a28da9c81fa0976116dc6cde20a4006",
-    "fetched_at": "2026-11-30T16:24:42.855908+00:00"
+    "content_hash": "3d61c572ef225a7a40623ef0c55e8c0a86cf0cc59b624cb50ec37a5df538ca8f",
+    "fetched_at": "2026-12-01T09:14:02.560521+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

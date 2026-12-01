@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-4fe1ed2c7ad6",
   "bank_id": "taishin",
   "title": "衛武營：購票95折，好饗刷Richart卡再享最高3.3%",
@@ -32,26 +32,26 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251210185402316",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "332dd07ef9174a6d668aea7ab259c9f856e91598fb391e5af7db123e50a274b8",
-        "fetched_at": "2026-11-30T16:24:51.565047+00:00"
+        "content_hash": "ad33ecf71bdbdf2bc1b9cf516f76646a90f2cb4dc919959f4667f50711180865",
+        "fetched_at": "2026-12-01T09:14:29.789979+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2027-12-31",
+      "verification": "supported",
+      "evidence_id": "a92b6509438631f5b50fc76c"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2027-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -61,6 +61,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "a92b6509438631f5b50fc76c",
+        "field": "spend_period",
+        "document_hash": "91e5cfee0c8c06b48b8bbaf516519f3f822056fb79e7688d833ae455e4cfd4f4",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251210185402316",
+        "start": 247,
+        "end": 273,
+        "quote": "活動期間\n2026-01-01~2027-12-31"
+      },
       {
         "id": "2a4faf4f72f6b5a677385df8",
         "field": "eligibility",
@@ -172,8 +181,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251210185402316",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "332dd07ef9174a6d668aea7ab259c9f856e91598fb391e5af7db123e50a274b8",
-    "fetched_at": "2026-11-30T16:24:51.565047+00:00"
+    "content_hash": "ad33ecf71bdbdf2bc1b9cf516f76646a90f2cb4dc919959f4667f50711180865",
+    "fetched_at": "2026-12-01T09:14:29.789979+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

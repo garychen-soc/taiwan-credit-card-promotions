@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-d495d3ba4b60",
   "bank_id": "taipei_fubon",
   "title": "115年學費分期優惠",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "c72af7b049cf408e31ca28fead7b7154ad784056664ff1c64799e37ef216d1c2",
-        "fetched_at": "2026-11-30T16:24:14.215142+00:00"
+        "fetched_at": "2026-12-01T09:13:18.925997+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-02-01",
@@ -121,6 +121,15 @@
         "start": 1034,
         "end": 1101,
         "quote": "獲得利息退款客戶所持之富邦信用卡於退款入帳當時需為有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，將喪失回饋資格"
+      },
+      {
+        "id": "068f18d10c4a2d6e3a7eb341",
+        "field": "offer_condition",
+        "document_hash": "35ec3578a2e9cb7e9a5990d70ff51836ed933c3e4ccafd6cfa5bb864395ff4a8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000021",
+        "start": 185,
+        "end": 206,
+        "quote": "成功申辦單筆分期12期-30期享前3期免息"
       }
     ],
     "issues": [
@@ -141,7 +150,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "channel"
         ],
         "evidence_id": "1d656c3891c8e08e00a07e26"
       },
@@ -156,6 +166,12 @@
           "card"
         ],
         "evidence_id": "275c74ffb746a9d8e066eb99"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "068f18d10c4a2d6e3a7eb341"
       }
     ]
   },
@@ -177,7 +193,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "c72af7b049cf408e31ca28fead7b7154ad784056664ff1c64799e37ef216d1c2",
-    "fetched_at": "2026-11-30T16:24:14.215142+00:00"
+    "fetched_at": "2026-12-01T09:13:18.925997+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-ab431c1d0485",
   "bank_id": "taipei_fubon",
   "title": "J卡亞洲精選最高享6%",
@@ -120,11 +120,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "daa757a0c0bc8906116bc1aa8cc40076c421f9c810905e22d9de3b9fd638ba8f",
-        "fetched_at": "2026-11-30T16:24:12.672990+00:00"
+        "fetched_at": "2026-12-01T09:13:15.909373+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
@@ -289,6 +289,24 @@
         "start": 1512,
         "end": 1560,
         "quote": "惟發送時持卡人之J卡正卡需為有效卡，且無遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事"
+      },
+      {
+        "id": "362e80285c6f626bf045b46c",
+        "field": "offer_condition",
+        "document_hash": "964d1d3df7de1fd8d34aa0170768c30fef6820c1c06f6bb611b61bbc56c1e8ac",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000306",
+        "start": 327,
+        "end": 406,
+        "quote": "本活動須以正卡持卡人資料完成登錄，且消費達指定門檻後始符合回饋活動資格，每戶每月限回饋NT$300即享券乙張，每月限量登錄10,000名，額滿為止，不另行通知"
+      },
+      {
+        "id": "1a1fd4044d0d4b6f93ee434c",
+        "field": "offer_condition",
+        "document_hash": "964d1d3df7de1fd8d34aa0170768c30fef6820c1c06f6bb611b61bbc56c1e8ac",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000306",
+        "start": 1355,
+        "end": 1385,
+        "quote": "符合以上活動回饋資格者，將於2026/6月底起陸續回饋即享券"
       }
     ],
     "issues": [
@@ -299,13 +317,15 @@
       {
         "fields": [
           "card",
-          "threshold"
+          "threshold",
+          "voucher"
         ],
         "evidence_id": "b05a5bf9e0c68814090439c8"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "voucher"
         ],
         "evidence_id": "678501bd4635600d7b22c2c6"
       },
@@ -326,6 +346,18 @@
           "card"
         ],
         "evidence_id": "69391c63312268961b4cf48c"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "362e80285c6f626bf045b46c"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "1a1fd4044d0d4b6f93ee434c"
       }
     ]
   },
@@ -352,7 +384,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "daa757a0c0bc8906116bc1aa8cc40076c421f9c810905e22d9de3b9fd638ba8f",
-    "fetched_at": "2026-11-30T16:24:12.672990+00:00"
+    "fetched_at": "2026-12-01T09:13:15.909373+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

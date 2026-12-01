@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-c1b298a073e6",
   "bank_id": "first",
   "title": "Gogoro 刷卡分期購",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -156,6 +156,15 @@
         "quote": "僅提供予自2026.1.1~2026.12.31止，於Gogoro 實體門市 (不含家樂福、大全聯等通路) 購買Gogoro 全車系，單筆新增消費金額滿50,000元(含)且結帳時辦理分期，並於第一銀行官網登錄完畢者可享刷卡金1,000元"
       },
       {
+        "id": "05c35bf85dc2338d020b3d86",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 358,
+        "end": 381,
+        "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "7550480ea1c957e33001a876",
         "field": "offer_condition",
         "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
@@ -172,6 +181,24 @@
         "start": 443,
         "end": 484,
         "quote": "一銀統一於活動結束後45天回饋至持卡人信用卡帳戶，持卡人不得轉讓他人亦不得轉換現金"
+      },
+      {
+        "id": "019ec08c3a616df1e48eec8a",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 38,
+        "end": 51,
+        "quote": "分期零利率 滿額再贈刷卡金"
+      },
+      {
+        "id": "618fb459830c719c19f1b6f0",
+        "field": "offer_condition",
+        "document_hash": "407b70e177200d9873441f9e62a2b353e64f80580bc75e4b833552e2189762ee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
+        "start": 74,
+        "end": 79,
+        "quote": "分期0利率"
       }
     ],
     "issues": [
@@ -203,6 +230,12 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "05c35bf85dc2338d020b3d86"
+      },
+      {
+        "fields": [
           "reward"
         ],
         "evidence_id": "7550480ea1c957e33001a876"
@@ -212,6 +245,18 @@
           "card"
         ],
         "evidence_id": "bd46ead871ccdb8bc8fd57fd"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "019ec08c3a616df1e48eec8a"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "618fb459830c719c19f1b6f0"
       }
     ]
   },

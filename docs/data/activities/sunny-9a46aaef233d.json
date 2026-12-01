@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-9a46aaef233d",
   "bank_id": "sunny",
   "title": "115年陽信JCB晶緻卡 日韓泰3%無上限",
@@ -31,7 +31,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "792c0dc0deaee6e4c8eb7a721572604c3e3b31e3adc5a54e4d8d73595c4c7fe6",
-        "fetched_at": "2026-11-30T16:21:14.020266+00:00",
+        "fetched_at": "2026-12-01T09:15:38.089670+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -42,11 +42,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -105,7 +105,7 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": null,
@@ -158,6 +158,33 @@
         "start": 201,
         "end": 233,
         "quote": "消費合計加碼7%回饋(正附卡合併計算,活動期間回饋上限200點)"
+      },
+      {
+        "id": "506337459a91f6711e61ba01",
+        "field": "offer_condition",
+        "document_hash": "05b26a842315ddf390f5a85c50f75326ced8113f7af9a551c7a9e0cb914ecc72",
+        "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+        "start": 303,
+        "end": 310,
+        "quote": "消費回饋無上限"
+      },
+      {
+        "id": "0d86a276919e16479893998d",
+        "field": "offer_condition",
+        "document_hash": "05b26a842315ddf390f5a85c50f75326ced8113f7af9a551c7a9e0cb914ecc72",
+        "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+        "start": 326,
+        "end": 340,
+        "quote": "享1%現金紅利點數回饋無上限"
+      },
+      {
+        "id": "44fb1f2479ec80ada7d64fa3",
+        "field": "offer_condition",
+        "document_hash": "05b26a842315ddf390f5a85c50f75326ced8113f7af9a551c7a9e0cb914ecc72",
+        "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+        "start": 433,
+        "end": 447,
+        "quote": "享3%現金紅利點數回饋無上限"
       },
       {
         "id": "17117267dd26c2b312914f52",
@@ -257,6 +284,33 @@
         "start": 2756,
         "end": 2794,
         "quote": "6持卡人於回饋前有停卡、延滯繳款或其他達反信用卡契約之情事者,將喪失回饋資格"
+      },
+      {
+        "id": "25804246bcc272eba1653c19",
+        "field": "offer_condition",
+        "document_hash": "05b26a842315ddf390f5a85c50f75326ced8113f7af9a551c7a9e0cb914ecc72",
+        "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+        "start": 22,
+        "end": 44,
+        "quote": "活動期間:115/1/1-115/12/31"
+      },
+      {
+        "id": "3d131b83bf7e1ad75210fe04",
+        "field": "offer_condition",
+        "document_hash": "05b26a842315ddf390f5a85c50f75326ced8113f7af9a551c7a9e0cb914ecc72",
+        "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+        "start": 235,
+        "end": 283,
+        "quote": "※活動需登錄,登錄時間為115/10/1上午10:00起至115/12/31下午23:59止,活"
+      },
+      {
+        "id": "0c465bc32d4a23940168e45b",
+        "field": "offer_condition",
+        "document_hash": "05b26a842315ddf390f5a85c50f75326ced8113f7af9a551c7a9e0cb914ecc72",
+        "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+        "start": 1172,
+        "end": 1232,
+        "quote": "(2)活動需登錄,登錄時間為115/10/1上午10:00起至115/12/31下午23:59止,活動期間僅須登錄乙次,"
       }
     ],
     "issues": [
@@ -277,6 +331,24 @@
           "cap"
         ],
         "evidence_id": "bd51924181ceb6d9783f84d4"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "506337459a91f6711e61ba01"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "0d86a276919e16479893998d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "44fb1f2479ec80ada7d64fa3"
       },
       {
         "fields": [
@@ -343,6 +415,25 @@
           "card"
         ],
         "evidence_id": "6c47a2673400a3512ea62647"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "25804246bcc272eba1653c19"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "3d131b83bf7e1ad75210fe04"
+      },
+      {
+        "fields": [
+          "period_scope",
+          "registration_scope"
+        ],
+        "evidence_id": "0c465bc32d4a23940168e45b"
       }
     ]
   },
@@ -354,7 +445,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "792c0dc0deaee6e4c8eb7a721572604c3e3b31e3adc5a54e4d8d73595c4c7fe6",
-    "fetched_at": "2026-11-30T16:21:14.020266+00:00",
+    "fetched_at": "2026-12-01T09:15:38.089670+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -365,11 +456,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

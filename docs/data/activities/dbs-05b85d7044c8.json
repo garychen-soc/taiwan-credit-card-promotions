@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "dbs-05b85d7044c8",
   "bank_id": "dbs",
   "title": "蝦皮購物信用卡優惠",
@@ -33,11 +33,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "442586a1fb6bc0039794bb0f09d83439ca6ec3daad7c0228da42ef3c46b1578a",
-        "fetched_at": "2026-11-30T16:19:18.168378+00:00"
+        "fetched_at": "2026-12-01T09:08:29.126356+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -397,6 +397,69 @@
         "start": 3671,
         "end": 3715,
         "quote": "回饋時如遇持卡人有延滯繳款、停卡或其它違反本行信用卡約定條款之情事，本行得取消其回饋資格"
+      },
+      {
+        "id": "67b0a58193e12a1f6b1b4a74",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 505,
+        "end": 533,
+        "quote": "* 活動一於2026/12/28 上午11:00開放登錄"
+      },
+      {
+        "id": "fedc362a5c5ea62428df38d9",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 638,
+        "end": 665,
+        "quote": "* 活動二於2026/12/28 下午2:00開放登錄"
+      },
+      {
+        "id": "6935ca787aeae2f45c989070",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 730,
+        "end": 757,
+        "quote": "* 活動三於2026/12/28 下午4:00開放登錄"
+      },
+      {
+        "id": "251979fd0ecb7b9ec8a258a3",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 832,
+        "end": 859,
+        "quote": "* 活動四於2026/12/28 下午4:00開放登錄"
+      },
+      {
+        "id": "cf745e907cc4ab5bf81f9573",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 975,
+        "end": 980,
+        "quote": "領取優惠券"
+      },
+      {
+        "id": "2bcd94717578261742af1fc2",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 2351,
+        "end": 2372,
+        "quote": "* 現折及優惠券份數皆限量，依使用順序為準"
+      },
+      {
+        "id": "5d3abc4d0915f15a8d52f5e1",
+        "field": "offer_condition",
+        "document_hash": "52c49972e86ba26047fb52173b73b19fe99203b04d30bb0ae69d6a1adb828102",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
+        "start": 3346,
+        "end": 3428,
+        "quote": "b.單筆結帳金額（不含運費且須以折扣後之金額計算）需全額以星展信用卡分期支付方可享本活動優惠，不得與其它付款方式合併計算（含匯款、購物金、禮券、折價券、蝦幣折現等）"
       }
     ],
     "issues": [
@@ -564,6 +627,48 @@
           "card"
         ],
         "evidence_id": "5489aedbef8c32ca3daf4bbc"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "67b0a58193e12a1f6b1b4a74"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "fedc362a5c5ea62428df38d9"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "6935ca787aeae2f45c989070"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "251979fd0ecb7b9ec8a258a3"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "cf745e907cc4ab5bf81f9573"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "2bcd94717578261742af1fc2"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "5d3abc4d0915f15a8d52f5e1"
       }
     ]
   },
@@ -590,7 +695,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "442586a1fb6bc0039794bb0f09d83439ca6ec3daad7c0228da42ef3c46b1578a",
-    "fetched_at": "2026-11-30T16:19:18.168378+00:00"
+    "fetched_at": "2026-12-01T09:08:29.126356+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

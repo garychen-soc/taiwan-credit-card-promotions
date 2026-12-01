@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-dc04eca6dfa2",
   "bank_id": "taishin",
   "title": "2027台新女子路跑，刷台新卡報名最高8折",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "c59a371b59dd58fffe79c76e21e17585d731ff4773fe7f780298a7b3fe8191b1",
-        "fetched_at": "2026-11-30T16:24:51.328943+00:00"
+        "content_hash": "ee377fcd4a136ea03c4c33508d9e5f95582d666f52c213d62eb1807456167488",
+        "fetched_at": "2026-12-01T09:14:29.007047+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-11-10",
@@ -90,6 +90,33 @@
         "start": 533,
         "end": 578,
         "quote": "本活動僅限線上報名使用台新卡(含簽帳金融卡)全卡友支付全額款始得享有，亦不得折抵現金、退款"
+      },
+      {
+        "id": "fe871898186e42da00f36cf4",
+        "field": "offer_condition",
+        "document_hash": "64085fc895405cfc014489671a8f0190dba986e68cc938dd47dd24d839a5b779",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
+        "start": 0,
+        "end": 28,
+        "quote": "2027台新女子路跑，刷台新卡報名最高8折 ： 台新銀行"
+      },
+      {
+        "id": "232ae8a588dbd4f57f2d5f70",
+        "field": "offer_condition",
+        "document_hash": "64085fc895405cfc014489671a8f0190dba986e68cc938dd47dd24d839a5b779",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
+        "start": 0,
+        "end": 21,
+        "quote": "2027台新女子路跑，刷台新卡報名最高8折"
+      },
+      {
+        "id": "a1310889144b5c72064a23c9",
+        "field": "offer_condition",
+        "document_hash": "64085fc895405cfc014489671a8f0190dba986e68cc938dd47dd24d839a5b779",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
+        "start": 416,
+        "end": 482,
+        "quote": "※報名期間2026/11/10 16:00~2027/2/25 17:00止，優惠數量有限，額滿後即恢復原價，詳情請查官方路跑活動頁"
       }
     ],
     "issues": [
@@ -104,6 +131,7 @@
       },
       {
         "fields": [
+          "card",
           "discount"
         ],
         "evidence_id": "8ec1cb64fe64767d85f94b78"
@@ -113,6 +141,24 @@
           "card"
         ],
         "evidence_id": "6d7c2aa82526afaf80a971a7"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "fe871898186e42da00f36cf4"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "232ae8a588dbd4f57f2d5f70"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "a1310889144b5c72064a23c9"
       }
     ]
   },
@@ -147,8 +193,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "c59a371b59dd58fffe79c76e21e17585d731ff4773fe7f780298a7b3fe8191b1",
-    "fetched_at": "2026-11-30T16:24:51.328943+00:00"
+    "content_hash": "ee377fcd4a136ea03c4c33508d9e5f95582d666f52c213d62eb1807456167488",
+    "fetched_at": "2026-12-01T09:14:29.007047+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

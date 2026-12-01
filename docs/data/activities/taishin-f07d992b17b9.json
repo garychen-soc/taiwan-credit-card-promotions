@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-f07d992b17b9",
   "bank_id": "taishin",
   "title": "台北君品酒店，刷台新指定信用卡，享美饌85折",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214190612666",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "080fe9c4a43c999a5919bdeae3cb5e484d9051d644b8c867bd31494e1c8f8b41",
-        "fetched_at": "2026-11-30T16:24:48.088191+00:00"
+        "content_hash": "3fcfffa853da4285d9619aa702782a82588666b80a92989424640c0a4771f008",
+        "fetched_at": "2026-12-01T09:14:20.485947+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -171,6 +171,15 @@
         "quote": "限直接使用實體信用卡之消費；行動支付等非直接使用實體台新信用卡之交易恕不適用本活動"
       },
       {
+        "id": "6f37b174333de960fc144435",
+        "field": "offer_condition",
+        "document_hash": "624d91f48922f840408a9d51aa75075ef4aeb10be86dd8932295dec7436b42f8",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214190612666",
+        "start": 700,
+        "end": 789,
+        "quote": "每卡每桌於同一用餐時段限使用乙次優惠，於頤宮每次優惠人數限6(含)位以內，於Ciao、茶苑每次優惠人數限12(含)位以內，須含持卡本人消費，正、附卡不得同時使用，且不得拆單或併桌"
+      },
+      {
         "id": "bbf572f59ec8f4bf66e50781",
         "field": "offer_condition",
         "document_hash": "624d91f48922f840408a9d51aa75075ef4aeb10be86dd8932295dec7436b42f8",
@@ -234,6 +243,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "6f37b174333de960fc144435"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "bbf572f59ec8f4bf66e50781"
       }
     ]
@@ -270,8 +285,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214190612666",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "080fe9c4a43c999a5919bdeae3cb5e484d9051d644b8c867bd31494e1c8f8b41",
-    "fetched_at": "2026-11-30T16:24:48.088191+00:00"
+    "content_hash": "3fcfffa853da4285d9619aa702782a82588666b80a92989424640c0a4771f008",
+    "fetched_at": "2026-12-01T09:14:20.485947+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

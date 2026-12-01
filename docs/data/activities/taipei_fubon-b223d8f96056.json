@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-b223d8f96056",
   "bank_id": "taipei_fubon",
   "title": "全球通派車",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "de401c240c41f52efdc7f507905a14f9960b1377332281b5af8b5e277689bbca",
-        "fetched_at": "2026-11-30T16:24:18.359098+00:00"
+        "fetched_at": "2026-12-01T09:13:26.211703+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -51,11 +51,43 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "e6a411c3f160ca957251da08",
+        "field": "offer_condition",
+        "document_hash": "08c86e72771d5d2d494075f825d3bcfb0ce23719efb3f00e470c6ccfbba437a4",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000282",
+        "start": 65,
+        "end": 73,
+        "quote": "全卡友85折優惠"
+      },
+      {
+        "id": "5c9f80acac39fa3bdca2b4da",
+        "field": "offer_condition",
+        "document_hash": "08c86e72771d5d2d494075f825d3bcfb0ce23719efb3f00e470c6ccfbba437a4",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000282",
+        "start": 96,
+        "end": 130,
+        "quote": "全卡友於專屬預約網頁，輸入卡號前6碼及相關資訊，享接送機專案優惠價!"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e6a411c3f160ca957251da08"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "5c9f80acac39fa3bdca2b4da"
+      }
+    ]
   },
   "source_links": [],
   "source_headings": [
@@ -75,7 +107,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "de401c240c41f52efdc7f507905a14f9960b1377332281b5af8b5e277689bbca",
-    "fetched_at": "2026-11-30T16:24:18.359098+00:00"
+    "fetched_at": "2026-12-01T09:13:26.211703+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

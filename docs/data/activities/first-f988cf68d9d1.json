@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-f988cf68d9d1",
   "bank_id": "first",
   "title": "<食在有感台灣Pay 築間餐飲集團>Pay你吃喝饗20%回饋",
@@ -28,7 +28,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-11-01",
@@ -138,6 +138,24 @@
         "quote": "※回饋總金額上限110萬元，額滿為止，並公告於第一銀行官網及築間餐飲集團官網，不另行通知"
       },
       {
+        "id": "2c42f59182e8157792b33cc8",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 234,
+        "end": 262,
+        "quote": "活動地點：築間餐飲集團受理「台灣 Pay」之指定實體門市"
+      },
+      {
+        "id": "43c592196a121d8d1586a780",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 263,
+        "end": 314,
+        "quote": "<指定門市附表>(參與本活動之門市，如有更新將以第一銀行官網、築間餐飲集團官網公告為準，恕不另行通知)"
+      },
+      {
         "id": "ba46e05e8a49e261718a51be",
         "field": "offer_condition",
         "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
@@ -147,6 +165,15 @@
         "quote": "本活動將依用戶交易時序核算回饋資格，回饋總金額上限110萬元，額滿為止，並公告於第一銀行官網及築間餐飲集團官網，不另行通知"
       },
       {
+        "id": "bd316ab5aa9c33dd5db76a0a",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 384,
+        "end": 467,
+        "quote": "本活動用戶整筆結帳金額，以活動地點門市計算金額為準，整筆交易金額不得拆付，若因付款失敗、交易取消、退貨、簽帳爭議及其他原因而退還消費款項時，該交易將不列入活動計算範圍"
+      },
+      {
         "id": "de9245807a717da50e219375",
         "field": "offer_condition",
         "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
@@ -154,6 +181,15 @@
         "start": 542,
         "end": 665,
         "quote": "回饋金撥入用戶之金融卡/帳戶/信用卡，倘持卡人有停卡（含信用卡強制停用、申請停用、掛失不補發）、無效卡、延滯繳款、到期不續卡、取消交易、帳戶已結清銷戶、警示戶、違反與參與金融機構間契約或其他因素致無法撥入等情事者，視同用戶放棄其回饋資格，不得異議"
+      },
+      {
+        "id": "47a0b3f7fa5ca55297d90407",
+        "field": "offer_condition",
+        "document_hash": "b4d267fe53caa4e93b2b263216f7d605216811218827237f755da1a4424da56c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714150841",
+        "start": 673,
+        "end": 772,
+        "quote": "各參與金融機構與財金資訊股份有限公司並未介入商品、服務之提供或交付、或商品服務買賣等實體法律關係，不負擔任何瑕疵擔保或賠償責任，相關商品退換貨或瑕疵擔保所衍生之爭議事宜，用戶請洽活動地點門市尋求解決"
       }
     ],
     "issues": [
@@ -168,6 +204,7 @@
       },
       {
         "fields": [
+          "threshold",
           "reward"
         ],
         "evidence_id": "d0234cf23ab20e1554fa58b5"
@@ -175,6 +212,8 @@
       {
         "fields": [
           "card",
+          "channel",
+          "threshold",
           "cap",
           "reward"
         ],
@@ -189,6 +228,18 @@
       },
       {
         "fields": [
+          "channel"
+        ],
+        "evidence_id": "2c42f59182e8157792b33cc8"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "43c592196a121d8d1586a780"
+      },
+      {
+        "fields": [
           "channel",
           "cap"
         ],
@@ -196,9 +247,21 @@
       },
       {
         "fields": [
+          "channel"
+        ],
+        "evidence_id": "bd316ab5aa9c33dd5db76a0a"
+      },
+      {
+        "fields": [
           "card"
         ],
         "evidence_id": "de9245807a717da50e219375"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "47a0b3f7fa5ca55297d90407"
       }
     ]
   },

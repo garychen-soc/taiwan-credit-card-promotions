@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "scsb-de06e5ada1c6",
   "bank_id": "scsb",
   "title": "生活小確幸!一般消費滿額 7-11、全家指定支付最高享5%",
@@ -33,17 +33,17 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "e4d6f6b87d3fe55eef25199aa4bafa5ad713d869502ba713f2860f67c9be7a8a",
-        "fetched_at": "2026-11-30T16:20:00.793304+00:00"
+        "fetched_at": "2026-12-01T09:09:31.575733+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
       "end": "2026-12-31",
       "verification": "supported",
-      "evidence_id": "911041affebd6dfb916cf949"
+      "evidence_id": "d5592c3d3f62aff0324753de"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -84,13 +84,13 @@
     ],
     "evidence": [
       {
-        "id": "911041affebd6dfb916cf949",
+        "id": "d5592c3d3f62aff0324753de",
         "field": "spend_period",
         "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
         "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
-        "start": 159,
-        "end": 183,
-        "quote": "活動期間：2026/7/1~2026/12/31"
+        "start": 51,
+        "end": 72,
+        "quote": "2026/07/01~2026/12/31"
       },
       {
         "id": "4c8fdcdd0cafaea40613aae3",
@@ -127,6 +127,15 @@
         "start": 597,
         "end": 638,
         "quote": "※本活動每月每歸戶回饋上限$200，超過消費皆不享紅利點數、現金回饋及各項消費回饋"
+      },
+      {
+        "id": "cd282e897ab075af401d9c47",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 644,
+        "end": 780,
+        "quote": "1. 本行信用卡正卡持卡人(下稱持卡人)須至本行網站完成登錄，須於登錄日之三個營業日前完成設定以「本行帳戶自動扣繳本行信用卡帳單」，未設定完成恕無法登錄；活動期間僅需登錄一次，惟須於當月月底前完成登錄，始可參加當月及後續月份回饋活動，完成登錄者視為同意本活動內容與注意事項"
       },
       {
         "id": "d9f89e54f0dbd5dd937235db",
@@ -181,6 +190,24 @@
         "start": 1637,
         "end": 1791,
         "quote": "本行有權檢視各交易行為，持卡人如有違反本行信用卡約定條款、違反或不符合本活動注意事項及相關規定、以惡意、虛偽交易或其他顯失公平或不正之方法參與本活動、持卡人如因任何原因致其正、附卡卡片遭限制或停卡(含信用卡強制停用、申請停用、掛失不補發)、延滯繳款、到期不續卡、或違反信用卡契約等情事者，本行有權取消回饋資格"
+      },
+      {
+        "id": "166d752e7021b2870827e511",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 358,
+        "end": 446,
+        "quote": "（說明：7月回饋金：於8月底回饋，須於2026/7/31之前完成登錄，以此類推；登錄本活動前須於三個營業日前設定以「本行帳戶自動扣繳本行信用卡帳單」，未設定完成恕無法參加登錄）"
+      },
+      {
+        "id": "5b881def6a545caba156c243",
+        "field": "offer_condition",
+        "document_hash": "53e5d8812853a034f092db25e86799d4134bf883c08fff1fdc0903d7086a7540",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+        "start": 1358,
+        "end": 1447,
+        "quote": "例：吳小姐於2026/7/31完成登錄活動，8月底將計算商店交易日為2026/7/1-7/31之交易；2026/9/30計算歸戶內商店交易日為2026/8/1-8/31，以此類推"
       }
     ],
     "issues": [
@@ -192,7 +219,8 @@
         "fields": [
           "threshold",
           "cap",
-          "reward"
+          "reward",
+          "registration_scope"
         ],
         "evidence_id": "95886ef1fb5bb4baa22b2625"
       },
@@ -207,6 +235,12 @@
           "cap"
         ],
         "evidence_id": "f73963e72f83b1dd15bc5e05"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "cd282e897ab075af401d9c47"
       },
       {
         "fields": [
@@ -243,6 +277,18 @@
           "card"
         ],
         "evidence_id": "f52b9456723868ce4c4ee351"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "166d752e7021b2870827e511"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "5b881def6a545caba156c243"
       }
     ]
   },
@@ -261,7 +307,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "e4d6f6b87d3fe55eef25199aa4bafa5ad713d869502ba713f2860f67c9be7a8a",
-    "fetched_at": "2026-11-30T16:20:00.793304+00:00"
+    "fetched_at": "2026-12-01T09:09:31.575733+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

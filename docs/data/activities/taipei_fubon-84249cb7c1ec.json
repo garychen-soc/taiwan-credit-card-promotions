@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-84249cb7c1ec",
   "bank_id": "taipei_fubon",
   "title": "momo悠遊卡加值回饋",
@@ -45,11 +45,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "97ac610de30558ef0227bbf191264b517e266f6e615403f1d81b4c20de2405ee",
-        "fetched_at": "2026-11-30T16:24:10.395445+00:00"
+        "fetched_at": "2026-12-01T09:13:11.190298+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -77,6 +77,13 @@
         "value": 20.0,
         "conditions": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
         "unit": "percent",
+        "evidence_id": "575c60bc279025c892d8875e"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
+        "unit": "TWD",
         "evidence_id": "575c60bc279025c892d8875e"
       },
       {
@@ -181,6 +188,15 @@
         "start": 858,
         "end": 949,
         "quote": "持卡人於計算回饋時需持有所回饋類別之有效卡，且上一期無逾期未繳款之紀錄；若持卡人終止信用卡或遭本行停止使用信用卡權利、延滯繳款或其他違反本行信用卡約定條款等情事時，將喪失活動回饋資格"
+      },
+      {
+        "id": "0c7bc1df380e936dd81d20b1",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 444,
+        "end": 526,
+        "quote": "活動符合資格：於活動期間（2026/7/1~2026/12/31）新申辦momo悠遊聯名卡，並於2027/1/31前核卡完成，並於Fubon+登錄活動享參與活動資格"
       }
     ],
     "issues": [
@@ -223,6 +239,12 @@
           "card"
         ],
         "evidence_id": "90289f00902dd033a6ec82fc"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "0c7bc1df380e936dd81d20b1"
       }
     ]
   },
@@ -249,7 +271,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "97ac610de30558ef0227bbf191264b517e266f6e615403f1d81b4c20de2405ee",
-    "fetched_at": "2026-11-30T16:24:10.395445+00:00"
+    "fetched_at": "2026-12-01T09:13:11.190298+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

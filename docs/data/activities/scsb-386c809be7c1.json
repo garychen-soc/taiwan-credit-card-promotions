@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "scsb-386c809be7c1",
   "bank_id": "scsb",
   "title": "暢遊日韓刷上海商銀JCB卡 享虎航來回機票最高9折優惠!",
@@ -31,25 +31,25 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "02bee71dbf8bdee03515a1952232984402405cfb6cbec19fbc2c336086bee9ab",
-        "fetched_at": "2026-11-30T16:20:01.357287+00:00"
+        "fetched_at": "2026-12-01T09:09:33.292767+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "a48e64746eeb02b080547d99"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -69,6 +69,15 @@
       }
     ],
     "evidence": [
+      {
+        "id": "a48e64746eeb02b080547d99",
+        "field": "spend_period",
+        "document_hash": "8629f96b69a37c05a419c84585fccd5c090392b4043d8f3bcf1b2f08aa84fb3c",
+        "url": "https://www.scsb.com.tw/content/card/hotPage/3956",
+        "start": 51,
+        "end": 72,
+        "quote": "2026/01/01~2026/12/31"
+      },
       {
         "id": "1392a1bcdf706f5aa3777194",
         "field": "eligibility",
@@ -159,7 +168,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "02bee71dbf8bdee03515a1952232984402405cfb6cbec19fbc2c336086bee9ab",
-    "fetched_at": "2026-11-30T16:20:01.357287+00:00"
+    "fetched_at": "2026-12-01T09:09:33.292767+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-65fe4a5ec158",
   "bank_id": "ubot",
   "title": "可樂旅遊高鐵假期",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "4602a977e537013952717f5308a09906718d9c2ea0da2b6626e23eec68af1a23",
-        "fetched_at": "2026-11-30T16:25:55.867170+00:00"
+        "fetched_at": "2026-12-01T09:16:05.456521+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -103,6 +103,15 @@
         "start": 108,
         "end": 133,
         "quote": "結帳頁面輸入優惠代碼「UBOT2026」立享 9折"
+      },
+      {
+        "id": "82a117f8487152aed08d10a6",
+        "field": "offer_condition",
+        "document_hash": "fd4c6bca0fee32237faae4a6591dbadb7b8cf888fa688ece0df24df6492a510a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026colatour_hsr/index.htm",
+        "start": 612,
+        "end": 757,
+        "quote": "不得與可樂旅遊官網信用卡活動、企業優惠(如:國泰憑證、各式禮券)、其他優惠折扣(如:早鳥優惠、LINE旅遊、旅展優惠、旅遊兌換券、旅遊抵用券、兌換憑證)等合併適用，並排除使用行動支付(如:Google Pay、Apple Pay)及第三方支付平台付款之交易(如:LINE Pay、街口支付)"
       }
     ],
     "issues": [
@@ -126,6 +135,12 @@
           "discount"
         ],
         "evidence_id": "6eb0baca0f0b5a6d5a0a4e91"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "82a117f8487152aed08d10a6"
       }
     ]
   },
@@ -149,7 +164,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "4602a977e537013952717f5308a09906718d9c2ea0da2b6626e23eec68af1a23",
-    "fetched_at": "2026-11-30T16:25:55.867170+00:00"
+    "fetched_at": "2026-12-01T09:16:05.456521+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

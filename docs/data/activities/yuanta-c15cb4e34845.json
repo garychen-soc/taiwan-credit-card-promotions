@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "yuanta-c15cb4e34845",
   "bank_id": "yuanta",
   "title": "【可樂旅遊】Club Med精緻全包式假期 刷元大卡享95折優惠",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "0a1d0866016408f165061df597c092f8c8fc3bce3a5141641f74409ef0531c9c",
-        "fetched_at": "2026-11-30T16:20:06.360755+00:00"
+        "fetched_at": "2026-12-01T09:09:42.783632+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "0a1d0866016408f165061df597c092f8c8fc3bce3a5141641f74409ef0531c9c",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -138,6 +138,15 @@
         "quote": "【可樂旅遊】Club Med精緻全包式假期 刷元大卡享95折優惠"
       },
       {
+        "id": "6ef12751e44b139572cc3a8e",
+        "field": "offer_condition",
+        "document_hash": "dbe4c50bfea343369fcf9bf58b1e92023ae6c2640b5a95a573bbd4d1edb2edb8",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=54d2a8877c000005157d",
+        "start": 75,
+        "end": 83,
+        "quote": "指定卡別：\n全卡"
+      },
+      {
         "id": "9e4d0554f3d2861b4c1d2619",
         "field": "offer_condition",
         "document_hash": "dbe4c50bfea343369fcf9bf58b1e92023ae6c2640b5a95a573bbd4d1edb2edb8",
@@ -163,6 +172,15 @@
         "start": 1235,
         "end": 1249,
         "quote": "持卡人不得因此拒付信用卡款項"
+      },
+      {
+        "id": "8af83cdd307d8f21bb286844",
+        "field": "offer_condition",
+        "document_hash": "dbe4c50bfea343369fcf9bf58b1e92023ae6c2640b5a95a573bbd4d1edb2edb8",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=54d2a8877c000005157d",
+        "start": 623,
+        "end": 766,
+        "quote": "(4)不得與可樂旅遊官網信用卡活動、企業優惠(如:各式禮券)、其他優惠折扣(如:早鳥優惠、LINE旅遊、旅展優惠、旅遊兌換券、旅遊抵用券、兌換憑證)等合併適用，並排除使用行動支付(如:Google Pay、Apple Pay)及第三方支付平台付款之交易(如:LINE Pay、街口支付)"
       }
     ],
     "issues": [
@@ -174,6 +192,12 @@
           "discount"
         ],
         "evidence_id": "d8082aa34880a3d94fc01b7e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "6ef12751e44b139572cc3a8e"
       },
       {
         "fields": [
@@ -194,6 +218,12 @@
           "card"
         ],
         "evidence_id": "69dd3227d44f5addda38f818"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "8af83cdd307d8f21bb286844"
       }
     ]
   },
@@ -272,7 +302,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "0a1d0866016408f165061df597c092f8c8fc3bce3a5141641f74409ef0531c9c",
-    "fetched_at": "2026-11-30T16:20:06.360755+00:00"
+    "fetched_at": "2026-12-01T09:09:42.783632+00:00"
   },
   "source_listing": {},
   "source_extraction": {

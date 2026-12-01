@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "cathay-745c0ecebc92",
   "bank_id": "cathay",
   "title": "蝦皮購物促刷檔期再加碼6%蝦幣",
@@ -56,7 +56,7 @@
         ],
         "document": {}
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "",
@@ -130,6 +130,24 @@
         "quote": "雙12檔期：2026/12/12 00:00至23:59止。於2026/12/14 16:00至23:59開放登錄。"
       },
       {
+        "id": "226ac058e8377653edbd1541",
+        "field": "offer_condition",
+        "document_hash": "c0af3ff3a0d583784d9297abdae6e064b9e665bda286dd9787dad34734836a1d",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202411/sp-campaign.html",
+        "start": 0,
+        "end": 15,
+        "quote": "蝦皮購物促刷檔期再加碼6%蝦幣"
+      },
+      {
+        "id": "7b99979697f299a5faed0da2",
+        "field": "offer_condition",
+        "document_hash": "c0af3ff3a0d583784d9297abdae6e064b9e665bda286dd9787dad34734836a1d",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202411/sp-campaign.html",
+        "start": 16,
+        "end": 68,
+        "quote": "蝦皮購物聯名卡於蝦皮購物全站消費天天享最高4%蝦幣回饋，促刷檔期登錄再加碼6%蝦幣回饋，最高可達10%！"
+      },
+      {
         "id": "ff8c84523ef019d58443ccd8",
         "field": "offer_condition",
         "document_hash": "c0af3ff3a0d583784d9297abdae6e064b9e665bda286dd9787dad34734836a1d",
@@ -144,6 +162,18 @@
       "spend_period_unknown"
     ],
     "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "226ac058e8377653edbd1541"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "7b99979697f299a5faed0da2"
+      },
       {
         "fields": [
           "cap"

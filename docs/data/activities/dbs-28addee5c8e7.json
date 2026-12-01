@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "dbs-28addee5c8e7",
   "bank_id": "dbs",
   "title": "Coupang 酷澎 信用卡優惠",
@@ -45,11 +45,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "2ca8f1a80246ee341dd4bb1d65eafc737c77a64fc4593287f08a67d1bccdc5d9",
-        "fetched_at": "2026-11-30T16:19:18.586630+00:00"
+        "fetched_at": "2026-12-01T09:08:29.735034+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -236,6 +236,15 @@
         "quote": "本活動限於指定商店刷星展信用卡分期達消費指定門檻，請於活動指定期間至「星展Card+ 信用卡數位服務」進行登錄，登錄名額有限，額滿即止"
       },
       {
+        "id": "68cd7a0efee8b21c15727556",
+        "field": "offer_condition",
+        "document_hash": "2664e708ff0c71f62c16c5b53e0b95c331a95f94688da59773eab9fbeb3aa016",
+        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_12.html",
+        "start": 839,
+        "end": 903,
+        "quote": "本活動回饋資格採正、附卡消費合併計算，每一正卡持卡人上述所有門檻須個別登錄且活動期間除累積加碼活動外限擇優回饋乙次，恕不重複回饋"
+      },
+      {
         "id": "6f6c89555bfded6c0e6b80e2",
         "field": "offer_condition",
         "document_hash": "2664e708ff0c71f62c16c5b53e0b95c331a95f94688da59773eab9fbeb3aa016",
@@ -331,6 +340,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "68cd7a0efee8b21c15727556"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "6f6c89555bfded6c0e6b80e2"
       },
       {
@@ -370,7 +385,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "2ca8f1a80246ee341dd4bb1d65eafc737c77a64fc4593287f08a67d1bccdc5d9",
-    "fetched_at": "2026-11-30T16:19:18.586630+00:00"
+    "fetched_at": "2026-12-01T09:08:29.735034+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

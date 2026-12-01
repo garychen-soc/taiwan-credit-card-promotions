@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taishin-2a58196523ff",
   "bank_id": "taishin",
   "title": "台南大員皇冠假日酒店，刷台新指定信用卡，享美饌二人同行5折起",
@@ -32,12 +32,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214193750797",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "24e7525a191f011bd691010d7233f1bbaa2889e29408510431b079e80e78433d",
-        "fetched_at": "2026-11-30T16:24:48.648123+00:00"
+        "content_hash": "1268102ea600519fe36634424816e9392eb1a8804240d1714942b992d6acdddf",
+        "fetched_at": "2026-12-01T09:14:21.432058+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -198,6 +198,15 @@
         "quote": "限直接使用實體信用卡之消費；行動支付等非直接使用實體台新信用卡之交易恕不適用本活動"
       },
       {
+        "id": "08bef6548041963b702ce16c",
+        "field": "offer_condition",
+        "document_hash": "8106608788d2a3f8e51cdb33b5c0f212027ff6913f6aa77cb68f52c34a392307",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214193750797",
+        "start": 948,
+        "end": 995,
+        "quote": "每卡每桌於同一用餐時段限使用乙次優惠，須含持卡本人消費，正、附卡不得同時使用，且不得拆單或併桌"
+      },
+      {
         "id": "2fe7b3f824f216dec9baa7a9",
         "field": "offer_condition",
         "document_hash": "8106608788d2a3f8e51cdb33b5c0f212027ff6913f6aa77cb68f52c34a392307",
@@ -280,6 +289,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "08bef6548041963b702ce16c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "2fe7b3f824f216dec9baa7a9"
       }
     ]
@@ -316,8 +331,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250214193750797",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "24e7525a191f011bd691010d7233f1bbaa2889e29408510431b079e80e78433d",
-    "fetched_at": "2026-11-30T16:24:48.648123+00:00"
+    "content_hash": "1268102ea600519fe36634424816e9392eb1a8804240d1714942b992d6acdddf",
+    "fetched_at": "2026-12-01T09:14:21.432058+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

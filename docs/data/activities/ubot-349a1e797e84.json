@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-349a1e797e84",
   "bank_id": "ubot",
   "title": "五福旅遊",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "0ef2fc0f9c0525e2e30febc3ec08061e10cb9f8928a0bfe2124af471e900a4c1",
-        "fetched_at": "2026-11-30T16:25:56.222350+00:00"
+        "fetched_at": "2026-12-01T09:16:06.531436+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -95,6 +95,15 @@
         "start": 152,
         "end": 216,
         "quote": "本活動需於訂購前主動告知五福旅遊業務人員欲使用「聯邦銀行信用卡優惠」，並由五福旅遊業務人員聯繫確認後進行優惠使用，恕無法事後追溯"
+      },
+      {
+        "id": "657dc0ed7068ccd1b925f834",
+        "field": "offer_condition",
+        "document_hash": "5d198ce185c80f30b8c353b065daff7e514bee1e9b6834b859f35230940987b6",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/lifetour/index.htm",
+        "start": 251,
+        "end": 314,
+        "quote": "包含任何折扣減價以及一口價 / 買一送一 /早鳥優惠 / 超值團 / 特惠團 / 促銷團 / 下殺團 / 優惠團 / 客製包團"
       }
     ],
     "issues": [
@@ -112,6 +121,12 @@
           "card"
         ],
         "evidence_id": "a176b1932e6f93f4e47224a6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "657dc0ed7068ccd1b925f834"
       }
     ]
   },
@@ -128,7 +143,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "0ef2fc0f9c0525e2e30febc3ec08061e10cb9f8928a0bfe2124af471e900a4c1",
-    "fetched_at": "2026-11-30T16:25:56.222350+00:00"
+    "fetched_at": "2026-12-01T09:16:06.531436+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

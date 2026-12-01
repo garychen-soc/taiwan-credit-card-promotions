@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-13e146c1bf37",
   "bank_id": "ubot",
   "title": "租車刷聯邦卡尊享優惠",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "1cdb9d441aa538a9fb9f53cf40ca4489ce3401530863486d3b4990196ad741bc",
-        "fetched_at": "2026-11-30T16:25:55.737616+00:00"
+        "fetched_at": "2026-12-01T09:16:04.295639+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -213,6 +213,15 @@
         "quote": "本活動僅限聯邦信用卡持卡人(包含正、附卡持卡人)適用"
       },
       {
+        "id": "8c578389e9834298008cc2b0",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 1727,
+        "end": 1752,
+        "quote": "租車活動適用全卡友、全車款，租車資格需年滿 20歲"
+      },
+      {
         "id": "d783e5c0730740dd60896c28",
         "field": "offer_condition",
         "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
@@ -220,6 +229,42 @@
         "start": 1754,
         "end": 1805,
         "quote": "除Avis Prestige 車款承租人須年滿 25 歲，且限用承租人本人白金卡 (含) 以上之信用卡"
+      },
+      {
+        "id": "f6b0bddebac56d6b032cf63d",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 47,
+        "end": 84,
+        "quote": "活動期間：115/1/1-12/31(農曆春節、三天(含)以上連假不適用)"
+      },
+      {
+        "id": "4f0737f3299610277a630c80",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 322,
+        "end": 390,
+        "quote": "(3)本方案採預約制，不得與其它優惠專案或第三方平台方案及其販售之優惠兌換券併用，不適用聯邦租車會員點數及租車體驗券、租金抵用券折抵租金"
+      },
+      {
+        "id": "bea4a306a7ee1f4720198635",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 970,
+        "end": 988,
+        "quote": "活動期間：114/1/1-12/31"
+      },
+      {
+        "id": "34446534c32a64a8a2a3cd2c",
+        "field": "offer_condition",
+        "document_hash": "2eeed1dbf95662b2c648a2204ef46aa4e5336e723d5f3e0e334c5f9c09fbb655",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+        "start": 47,
+        "end": 65,
+        "quote": "活動期間：115/1/1-12/31"
       }
     ],
     "issues": [
@@ -262,7 +307,37 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "8c578389e9834298008cc2b0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "d783e5c0730740dd60896c28"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "f6b0bddebac56d6b032cf63d"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "4f0737f3299610277a630c80"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "bea4a306a7ee1f4720198635"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "34446534c32a64a8a2a3cd2c"
       }
     ]
   },
@@ -291,7 +366,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "1cdb9d441aa538a9fb9f53cf40ca4489ce3401530863486d3b4990196ad741bc",
-    "fetched_at": "2026-11-30T16:25:55.737616+00:00"
+    "fetched_at": "2026-12-01T09:16:04.295639+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

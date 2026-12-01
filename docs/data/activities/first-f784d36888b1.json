@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-f784d36888b1",
   "bank_id": "first",
   "title": "PChome線上購物",
@@ -29,7 +29,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -302,6 +302,15 @@
         "quote": "※加碼1%每月帳單回饋上限500元"
       },
       {
+        "id": "525d5c863848968f2889fed3",
+        "field": "offer_condition",
+        "document_hash": "4f6c968b08bd43c2d4e372013a0f74611be63cccd6a397d1c0befcb81335a0fd",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701869556",
+        "start": 909,
+        "end": 936,
+        "quote": "本活動之交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "d87bcd0259dbe485145ba916",
         "field": "offer_condition",
         "document_hash": "4f6c968b08bd43c2d4e372013a0f74611be63cccd6a397d1c0befcb81335a0fd",
@@ -391,6 +400,7 @@
       },
       {
         "fields": [
+          "cap",
           "reward"
         ],
         "evidence_id": "aafca97de18838ffd58aae9e"
@@ -401,6 +411,12 @@
           "reward"
         ],
         "evidence_id": "a10879ebcdc06696a39323ca"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "525d5c863848968f2889fed3"
       },
       {
         "fields": [

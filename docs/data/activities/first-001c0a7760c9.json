@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-001c0a7760c9",
   "bank_id": "first",
   "title": "宏佳騰智慧電車刷卡分期購",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -154,6 +154,15 @@
         "quote": "活動需每季登錄，每季最高回饋刷卡金1,000元"
       },
       {
+        "id": "8cde49d066cd642777e2fb50",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 417,
+        "end": 440,
+        "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "cf2b25ea1b39d83e8043a6f5",
         "field": "offer_condition",
         "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
@@ -197,6 +206,24 @@
         "start": 745,
         "end": 879,
         "quote": "第一銀行於宏佳騰智慧電車門市分期付款交易中，並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽宏佳騰智慧電車門市尋求解決，如仍無法解決，持卡人得於國際信用卡組織規定之期限內 ，通知第一銀行就該筆交易以「帳款疑義之處理程序」辦理"
+      },
+      {
+        "id": "57bef34f64b0e6c395e35c4b",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 38,
+        "end": 51,
+        "quote": "分期零利率 滿額再贈刷卡金"
+      },
+      {
+        "id": "b37ed0de77ba109f963528d3",
+        "field": "offer_condition",
+        "document_hash": "53b85a5b98962880ef89b02dadacdb9eadfa15ad86acbb706398536e3722f5e7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
+        "start": 74,
+        "end": 79,
+        "quote": "分期0利率"
       }
     ],
     "issues": [
@@ -217,6 +244,12 @@
           "reward"
         ],
         "evidence_id": "73b83faa34fab7fcedc2f2a3"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8cde49d066cd642777e2fb50"
       },
       {
         "fields": [
@@ -249,6 +282,18 @@
           "channel"
         ],
         "evidence_id": "33a37567ebff4f610ffa14cf"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "57bef34f64b0e6c395e35c4b"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "b37ed0de77ba109f963528d3"
       }
     ]
   },

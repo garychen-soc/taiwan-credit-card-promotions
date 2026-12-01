@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-f0b07bcc755e",
   "bank_id": "taipei_fubon",
   "title": "精選海外旅遊最高回饋5%",
@@ -143,11 +143,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "c367435a66057b5a817a25fc6199794f2c23266d0e587f4697d72df8f16a89fd",
-        "fetched_at": "2026-11-30T16:24:16.263842+00:00"
+        "fetched_at": "2026-12-01T09:13:21.479931+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -474,6 +474,15 @@
         "quote": "萬事達卡暢遊東南亞~享Grab最優5折及住宿等優惠(~2027/3/31)"
       },
       {
+        "id": "c28152c7e2663751ae217cae",
+        "field": "offer_condition",
+        "document_hash": "2381fab7db7b06552799842b07016c13f0f449c9b9e073a0a25b40e666ed59ce",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000270",
+        "start": 776,
+        "end": 793,
+        "quote": "本活動之回饋，正、附卡消費合併計算"
+      },
+      {
         "id": "e23a574b370b676cc29c3e8e",
         "field": "offer_condition",
         "document_hash": "2381fab7db7b06552799842b07016c13f0f449c9b9e073a0a25b40e666ed59ce",
@@ -517,6 +526,15 @@
         "start": 2399,
         "end": 2459,
         "quote": "8.回饋時須持富邦Costco聯名卡有效卡，若有遭限制或停止使用、延遲繳款或其他違反信用卡約定條款之情事，本行得取消回饋"
+      },
+      {
+        "id": "deb2176193695ecdc8d19623",
+        "field": "offer_condition",
+        "document_hash": "2381fab7db7b06552799842b07016c13f0f449c9b9e073a0a25b40e666ed59ce",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000270",
+        "start": 485,
+        "end": 514,
+        "quote": "KKday全球指定行程最高88折(~2026/12/31)"
       }
     ],
     "issues": [
@@ -579,6 +597,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "c28152c7e2663751ae217cae"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "e23a574b370b676cc29c3e8e"
       },
       {
@@ -604,6 +628,12 @@
           "card"
         ],
         "evidence_id": "8c4ebee1d18884ad3ca0dbf9"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "deb2176193695ecdc8d19623"
       }
     ]
   },
@@ -630,7 +660,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "c367435a66057b5a817a25fc6199794f2c23266d0e587f4697d72df8f16a89fd",
-    "fetched_at": "2026-11-30T16:24:16.263842+00:00"
+    "fetched_at": "2026-12-01T09:13:21.479931+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

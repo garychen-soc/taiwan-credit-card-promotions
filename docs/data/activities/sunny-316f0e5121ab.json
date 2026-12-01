@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-316f0e5121ab",
   "bank_id": "sunny",
   "title": "開箱囉!網購刷陽信卡 天天都是購物節｜週六 東森購物",
@@ -106,7 +106,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "df7bd709b74dd340d4d8eef6bb45350cd9d40e4762b77027d868542f00d96832",
-        "fetched_at": "2026-11-30T16:21:13.646203+00:00",
+        "fetched_at": "2026-12-01T09:15:37.395820+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -117,11 +117,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -190,7 +190,7 @@
           "expected_reward_twd": 150
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -318,7 +318,7 @@
         "start": 19,
         "end": 41,
         "quote": "活動期間:115/7/1-115/12/31",
-        "source_document_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4"
+        "source_document_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb"
       },
       {
         "id": "9ed3af7aa614cf827c844031",
@@ -402,15 +402,6 @@
         "quote": "單筆消費滿3,000元以上,"
       },
       {
-        "id": "565e5bd38f35007345dbbd14",
-        "field": "offer_condition",
-        "document_hash": "8557da6e68fc9f405b35b1eb3453e88c4803b946e88e60097c87efef8bd9cd76",
-        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
-        "start": 82,
-        "end": 90,
-        "quote": "送150元刷卡金"
-      },
-      {
         "id": "fb7d21d8ec9ceadc7b3e7bcb",
         "field": "offer_condition",
         "document_hash": "8557da6e68fc9f405b35b1eb3453e88c4803b946e88e60097c87efef8bd9cd76",
@@ -418,6 +409,24 @@
         "start": 135,
         "end": 171,
         "quote": "※上述活動皆不限一次付清或分期,VISA金融卡及信用卡正卡持卡人皆可登錄"
+      },
+      {
+        "id": "9171cd5fb6ae56c1455d66f8",
+        "field": "offer_condition",
+        "document_hash": "8557da6e68fc9f405b35b1eb3453e88c4803b946e88e60097c87efef8bd9cd76",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 280,
+        "end": 329,
+        "quote": "1.參加本活動,須由陽信VISA金融卡及信用卡正卡持卡人於指定期間透過本行網站或本行行動APP進行"
+      },
+      {
+        "id": "f6b6de2e8dd3758b03d2f3ad",
+        "field": "offer_condition",
+        "document_hash": "8557da6e68fc9f405b35b1eb3453e88c4803b946e88e60097c87efef8bd9cd76",
+        "url": "https://www.sunnybank.com.tw/activityevent/11507_eshop/web.html",
+        "start": 651,
+        "end": 697,
+        "quote": "4.本活動之消費係以消費日為準,並限於指定平台之剧卡交易,消費金額以實際刷卡金額計算,消費方"
       },
       {
         "id": "8670f8da37ca43e109412466",
@@ -448,15 +457,21 @@
       },
       {
         "fields": [
-          "reward"
+          "card"
         ],
-        "evidence_id": "565e5bd38f35007345dbbd14"
+        "evidence_id": "fb7d21d8ec9ceadc7b3e7bcb"
       },
       {
         "fields": [
           "card"
         ],
-        "evidence_id": "fb7d21d8ec9ceadc7b3e7bcb"
+        "evidence_id": "9171cd5fb6ae56c1455d66f8"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "f6b6de2e8dd3758b03d2f3ad"
       },
       {
         "fields": [
@@ -480,7 +495,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "df7bd709b74dd340d4d8eef6bb45350cd9d40e4762b77027d868542f00d96832",
-    "fetched_at": "2026-11-30T16:21:13.646203+00:00",
+    "fetched_at": "2026-12-01T09:15:37.395820+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -491,11 +506,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

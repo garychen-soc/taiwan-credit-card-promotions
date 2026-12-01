@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-1c5c0f05676d",
   "bank_id": "esun",
   "title": "Klook｜【週三玉山日】全站滿4,000元現折333元，結帳後再加碼贈200元優惠碼",
@@ -36,8 +36,8 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-        "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+        "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+        "fetched_at": "2026-12-01T09:10:06.027273+00:00"
       },
       "listing": {},
       "extraction": {
@@ -47,8 +47,8 @@
           "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-          "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+          "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+          "fetched_at": "2026-12-01T09:10:06.027273+00:00"
         },
         "selector": "l-cardDiscountContent__section",
         "selected_indices": [
@@ -71,7 +71,7 @@
           "summary": "2026/1/1–12/31限每週三Klook全站單筆滿4,000元，輸入當週優惠碼現折333元，每週100組、每帳號每週一次；當週三領碼須當日使用。完成後另贈滿2,500元折200元的下一筆交易優惠碼，期限至下週二23:59。非銀行刷卡金，不把卡片最高4.5%加總成本方案回饋。"
         }
       },
-      "detail_fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "detail_fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -176,6 +176,15 @@
         "start": 452,
         "end": 507,
         "quote": "優惠碼限用於Klook台灣地區用戶使用Klook預訂，綁定玉山銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款"
+      },
+      {
+        "id": "8d8f9909338a08b4d033162d",
+        "field": "offer_condition",
+        "document_hash": "8642ead6803938c5d217d6e7d5f068efac50f8956a40cf815cbea968e8031414",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 0,
+        "end": 37,
+        "quote": "【週三玉山日】全站滿4,000元現折333元，結帳後再加碼贈200元優惠碼"
       }
     ],
     "issues": [],
@@ -189,7 +198,8 @@
       {
         "fields": [
           "threshold",
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "b96bb4a16ea3c807ea589782"
       },
@@ -204,6 +214,12 @@
           "card"
         ],
         "evidence_id": "58a023a1997952bcdf1dc1b3"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "8d8f9909338a08b4d033162d"
       }
     ]
   },
@@ -214,8 +230,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-    "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+    "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+    "fetched_at": "2026-12-01T09:10:06.027273+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -225,8 +241,8 @@
       "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-      "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+      "fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "selector": "l-cardDiscountContent__section",
     "selected_indices": [

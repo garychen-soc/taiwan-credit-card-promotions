@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "ubot-f40e07d858c3",
   "bank_id": "ubot",
   "title": "JCB綁定行動支付滿額贈",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b",
-        "fetched_at": "2026-11-30T16:25:53.157280+00:00"
+        "fetched_at": "2026-12-01T09:16:03.220729+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
@@ -151,6 +151,15 @@
         "quote": "活動期間限量15,000戶，每戶回饋上限50元，贈完為止，若活動回饋達總回饋上限，即提前結束活動，並公告於聯邦銀行信用卡網站，恕不另行通知"
       },
       {
+        "id": "c5d3fb48e15c6f19dfecb3b5",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 276,
+        "end": 328,
+        "quote": "正、附卡消費合併計算，當月1日至當月月底消費需於次月10日前入帳，將於次月15日回饋至正卡人之信用卡帳戶"
+      },
+      {
         "id": "39af4d41a72d8302a7c6c53b",
         "field": "offer_condition",
         "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
@@ -167,6 +176,15 @@
         "start": 536,
         "end": 590,
         "quote": "若活動回饋達總回饋上限，即提前結束活動，並公告於聯邦銀行信用卡網站，恕不另行通知，額滿時間依本行系統認定為準"
+      },
+      {
+        "id": "adbbd0cf36a33520f7a71c41",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 595,
+        "end": 705,
+        "quote": "若凡於活動期間前後信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、信用卡到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用之情形，聯邦銀行得撤銷其兌獎或回饋資格"
       }
     ],
     "issues": [
@@ -206,6 +224,13 @@
       },
       {
         "fields": [
+          "card"
+        ],
+        "evidence_id": "c5d3fb48e15c6f19dfecb3b5"
+      },
+      {
+        "fields": [
+          "card",
           "cap"
         ],
         "evidence_id": "39af4d41a72d8302a7c6c53b"
@@ -215,6 +240,12 @@
           "card"
         ],
         "evidence_id": "144d41622abdecde6d76f34c"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "adbbd0cf36a33520f7a71c41"
       }
     ]
   },
@@ -232,7 +263,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b",
-    "fetched_at": "2026-11-30T16:25:53.157280+00:00"
+    "fetched_at": "2026-12-01T09:16:03.220729+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

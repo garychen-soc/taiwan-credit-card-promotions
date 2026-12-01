@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "esun-bd2edd9f3efc",
   "bank_id": "esun",
   "title": "Klook｜Klook全站商品96折",
@@ -36,8 +36,8 @@
         "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-        "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+        "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+        "fetched_at": "2026-12-01T09:10:06.027273+00:00"
       },
       "listing": {},
       "extraction": {
@@ -47,8 +47,8 @@
           "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-          "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+          "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+          "fetched_at": "2026-12-01T09:10:06.027273+00:00"
         },
         "selector": "l-cardDiscountContent__section",
         "selected_indices": [
@@ -70,7 +70,7 @@
           "summary": "Klook全站商品96折 活動期間：2026/8/21~2026/12/31 透過指定連結於專屬網頁持玉山信用卡訂購全站商品，並輸入指定優惠碼，享不限金額96折優惠。 ※ 刷玉山Unicard再享卡片最高4.5% e point回饋 (1點＝1元)！ 消費期間 消費門檻 折扣 優惠碼 組數 2026/8/21~2026/9/30 不限金額 96折 (上限100元) ESUN2696Q3 共1,250組 2026/10/1~2026/12/31 ESUN2696Q4 共1,250組 ※ 優惠碼每個帳號每月限使用1次，最高折抵金額為100元。 ※ 優惠碼不適用「美食品嚐」類別。 ※ 上述優惠碼數量有限，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已達使用上限，實際折扣以最終結帳頁面為準。 ※ 持卡人必須在專屬網頁訂購並使用玉山信用卡，方才適用本優惠。其他第三方支付、手機支付、電子支付方式，如 Apple Pay、Google Pay、LINE Pay、Samsung Pay、街口支付…等恕不適用於本優惠。 ※ 此優惠碼不得與第三方平台回饋並用。 立即領"
         }
       },
-      "detail_fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "detail_fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "spend_period": {
       "start": "2026-08-21",
@@ -164,6 +164,15 @@
         "quote": "透過指定連結於專屬網頁持玉山信用卡訂購全站商品，並輸入指定優惠碼，享不限金額96折優惠"
       },
       {
+        "id": "0a45226341d1df7051f361f9",
+        "field": "offer_condition",
+        "document_hash": "8e4c3ff7ddcf3acf8f055483cd79874ae449aad2856f74a46abdee6aaf86d3cd",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
+        "start": 73,
+        "end": 77,
+        "quote": "不限金額"
+      },
+      {
         "id": "cc21545e0cc4fea7e871789d",
         "field": "offer_condition",
         "document_hash": "8e4c3ff7ddcf3acf8f055483cd79874ae449aad2856f74a46abdee6aaf86d3cd",
@@ -196,9 +205,16 @@
       {
         "fields": [
           "card",
+          "threshold",
           "discount"
         ],
         "evidence_id": "d01844ecd2ae9ab2c90627c5"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "0a45226341d1df7051f361f9"
       },
       {
         "fields": [
@@ -227,8 +243,8 @@
     "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-    "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+    "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+    "fetched_at": "2026-12-01T09:10:06.027273+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -238,8 +254,8 @@
       "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3001",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "2566c86fe86b22f58838a9d4b629144997882d05fed1e7ed0461b7d89c00a0a6",
-      "fetched_at": "2026-11-30T07:56:12.812639+00:00"
+      "content_hash": "faedebe847b5be2ab293649954004e0a6492975557a23f503b5c6dc47fb739c4",
+      "fetched_at": "2026-12-01T09:10:06.027273+00:00"
     },
     "selector": "l-cardDiscountContent__section",
     "selected_indices": [

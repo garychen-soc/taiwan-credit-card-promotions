@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "sunny-f08f73b1a094",
   "bank_id": "sunny",
   "title": "冬季旅遊優惠｜滿額刷卡金、抽獎與卡片權益分開計算",
@@ -37,7 +37,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "eee080730fef6306f6cd48111844b4cb87f414a5d580cd4b2595bc386cb58fb3",
-        "fetched_at": "2026-11-30T16:21:13.646521+00:00",
+        "fetched_at": "2026-12-01T09:15:36.651376+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -48,11 +48,11 @@
           "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "status_code": 200,
           "content_type": "text/html",
-          "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-          "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+          "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
         },
-        "grid_cards": 39,
-        "campaign_cards": 28
+        "grid_cards": 41,
+        "campaign_cards": 30
       },
       "extraction": {
         "method": "image_ocr",
@@ -136,7 +136,7 @@
           "display_title": "冬季旅遊優惠｜滿額刷卡金、抽獎與卡片權益分開計算"
         }
       },
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
     },
     "spend_period": {
       "start": null,
@@ -235,6 +235,33 @@
         "quote": "於指定通路累積消費"
       },
       {
+        "id": "0f0efbf1b8bf3acbe35dcab8",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 505,
+        "end": 522,
+        "quote": "刷好卡最高再享3.1%回饋無上限D"
+      },
+      {
+        "id": "0de40035c7ddfcddd576dea5",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 564,
+        "end": 572,
+        "quote": "享3%回饋無上限"
+      },
+      {
+        "id": "1cbab9a4e3350c491d37b829",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 586,
+        "end": 596,
+        "quote": "享3-1%回饋無上限"
+      },
+      {
         "id": "0a070659bbcc814d6cb8dc7b",
         "field": "offer_condition",
         "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
@@ -253,6 +280,15 @@
         "quote": "遊不便險等保障,各項細節請至陽信銀行官網查詢"
       },
       {
+        "id": "42433a7a325f694f89232939",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 1311,
+        "end": 1359,
+        "quote": "本活動限正卡人登錄,完成登錄始符合活動回饋資格,逾期未登錄者或已額滿不得再登綠者,恕無法補登參加"
+      },
+      {
         "id": "892cbb45f95f1eb5b0c4e328",
         "field": "offer_condition",
         "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
@@ -269,6 +305,105 @@
         "start": 1960,
         "end": 2005,
         "quote": "本活動之消費係以消費日為準,限於指定通路之刷卡交易,消費金額以實際刷卡金額計算,分期付款需"
+      },
+      {
+        "id": "92bbd3005efaf75aed1d9aca",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 22,
+        "end": 45,
+        "quote": "活動期間:115/10/1-115/12/31"
+      },
+      {
+        "id": "4cc305680060b848a325cf4a",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 272,
+        "end": 321,
+        "quote": "※活動期間總限量登錄600名,每月限量200名,於10/15、11/15、12/15上午10點分別"
+      },
+      {
+        "id": "8753da73a8cffcaf245f04b7",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 322,
+        "end": 356,
+        "quote": "開放登錄至當月底,活動期間僅需登錄乙次即享活動資格,無須每月重複登録"
+      },
+      {
+        "id": "6f2c71dc3041967917b19319",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 385,
+        "end": 408,
+        "quote": "每滿10,000元,即可獲得 (1次抽獎機會,"
+      },
+      {
+        "id": "c152f58d9ea6d640a4ba8781",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 523,
+        "end": 545,
+        "quote": "活動期間:115/1/1-115/12/31"
+      },
+      {
+        "id": "2c2779ef7c53f3698d6da988",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 906,
+        "end": 929,
+        "quote": "1 活動期間:115年10月1日至12月31日"
+      },
+      {
+        "id": "5620286189f60c31346d9ce6",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 931,
+        "end": 976,
+        "quote": "2 活動參加方式:活動期間於指定旅遊通路消費達指定門檻,登錄成功即可享刷卡金回饋及抽獎機會"
+      },
+      {
+        "id": "5d50ee5daddd984b37fa87b1",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 1415,
+        "end": 1442,
+        "quote": "(活動期間僅需登録乙次即享活動資格,無須每月重複登錄)"
+      },
+      {
+        "id": "eed0dd28a08e0675ab58efbe",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 1715,
+        "end": 1764,
+        "quote": "●本活動於指定通路累積消費滿10,000元,,即可獲得1次抽獎機會,滿20.000元,即可獲得2次"
+      },
+      {
+        "id": "ec881bd761630af2f507069b",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 1765,
+        "end": 1774,
+        "quote": "抽獎機會,以此頻推"
+      },
+      {
+        "id": "992e2fbc5e6863ad7dff3374",
+        "field": "offer_condition",
+        "document_hash": "0b1ee03273ada1d605a7ad70ec2770791d600ae729695924dd519d68e0d64fc6",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+        "start": 1824,
+        "end": 1869,
+        "quote": "行將統一於116年1月底前以電腦隨機抽出並公告於本行官網,活動贈品將於116年2月底前寄至"
       }
     ],
     "issues": [
@@ -310,6 +445,24 @@
       },
       {
         "fields": [
+          "cap"
+        ],
+        "evidence_id": "0f0efbf1b8bf3acbe35dcab8"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "0de40035c7ddfcddd576dea5"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "1cbab9a4e3350c491d37b829"
+      },
+      {
+        "fields": [
           "card"
         ],
         "evidence_id": "0a070659bbcc814d6cb8dc7b"
@@ -324,6 +477,12 @@
         "fields": [
           "card"
         ],
+        "evidence_id": "42433a7a325f694f89232939"
+      },
+      {
+        "fields": [
+          "card"
+        ],
         "evidence_id": "892cbb45f95f1eb5b0c4e328"
       },
       {
@@ -331,6 +490,73 @@
           "channel"
         ],
         "evidence_id": "c99e901ac48de321c2b54909"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "92bbd3005efaf75aed1d9aca"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "4cc305680060b848a325cf4a"
+      },
+      {
+        "fields": [
+          "period_scope",
+          "registration_scope"
+        ],
+        "evidence_id": "8753da73a8cffcaf245f04b7"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "6f2c71dc3041967917b19319"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "c152f58d9ea6d640a4ba8781"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "2c2779ef7c53f3698d6da988"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "5620286189f60c31346d9ce6"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "5d50ee5daddd984b37fa87b1"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "eed0dd28a08e0675ab58efbe"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "ec881bd761630af2f507069b"
+      },
+      {
+        "fields": [
+          "lottery"
+        ],
+        "evidence_id": "992e2fbc5e6863ad7dff3374"
       }
     ]
   },
@@ -342,7 +568,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "eee080730fef6306f6cd48111844b4cb87f414a5d580cd4b2595bc386cb58fb3",
-    "fetched_at": "2026-11-30T16:21:13.646521+00:00",
+    "fetched_at": "2026-12-01T09:15:36.651376+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -353,11 +579,11 @@
       "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
       "status_code": 200,
       "content_type": "text/html",
-      "content_hash": "910eb4bfd5ffce19f03297f1e107d4f7a1950d445856ae90ac01ec074df273c4",
-      "fetched_at": "2026-11-30T16:21:13.439642+00:00"
+      "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
     },
-    "grid_cards": 39,
-    "campaign_cards": 28
+    "grid_cards": 41,
+    "campaign_cards": 30
   },
   "source_extraction": {
     "method": "image_ocr",

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-fd3e257836e5",
   "bank_id": "first",
   "title": "全聯卡友日｜2026/10/30~12/3 信用卡滿額禮（限每週六、日）",
@@ -244,6 +244,15 @@
         "quote": "贈全聯福利點數780點(=78元)"
       },
       {
+        "id": "55ef93c56ca1bd77c2d66bad",
+        "field": "offer_condition",
+        "document_hash": "c9b359f2b7cafa9c2c13260cfd3cfa75fce2279b008ddf0ec064e221ac3096c7",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710417208",
+        "start": 0,
+        "end": 11,
+        "quote": "全聯週年慶、卡友日加碼"
+      },
+      {
         "id": "b46aa10b6707082c55f5a31c",
         "field": "offer_condition",
         "document_hash": "c9b359f2b7cafa9c2c13260cfd3cfa75fce2279b008ddf0ec064e221ac3096c7",
@@ -282,6 +291,12 @@
     ],
     "issues": [],
     "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "55ef93c56ca1bd77c2d66bad"
+      },
       {
         "fields": [
           "threshold"

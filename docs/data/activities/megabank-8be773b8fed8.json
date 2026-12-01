@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "megabank-8be773b8fed8",
   "bank_id": "megabank",
-  "title": "指定萬事達卡新戶好禮1+1",
+  "title": "指定萬事達卡新戶加碼禮115",
   "source_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
   "registration_text": "",
   "registration_windows": [],
@@ -21,7 +21,7 @@
     "id": "megabank-8be773b8fed8",
     "campaign_id": "megabank-8be773b8fed8",
     "bank_id": "megabank",
-    "title": "指定萬事達卡新戶好禮1+1",
+    "title": "指定萬事達卡新戶加碼禮115",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
@@ -32,12 +32,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "37986641d2773f577c093b9eb13e38cad4e4a6b46767ffb6cf5db552e7ae037e",
-        "fetched_at": "2026-11-30T16:26:18.608161+00:00"
+        "content_hash": "f9b9cd96d1c6ec379bc2dbe5cc05b9431c85745e9e53bf0be4ee76bbcffba937",
+        "fetched_at": "2026-12-01T09:16:24.213978+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-02-01",
@@ -101,6 +101,15 @@
         "quote": "「新戶」定義為112/1/1以後同一身分證字號（ID）下從未持有兆豐銀行任一信用卡正卡之客戶，且核卡日需於115/2/1~12/31 (含)成功核發指定卡別正卡，核卡日以本行系統所載為準"
       },
       {
+        "id": "4a2d5e8691cb81779f9ac7c9",
+        "field": "offer_condition",
+        "document_hash": "98d64c4e79d89d3326c65fd63987e7bc1caa58f87a83723f5af1820a61946d36",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
+        "start": 465,
+        "end": 538,
+        "quote": "新戶好禮1+1刷卡消費認定皆需以該新卡刷卡新增一般消費為準，累積消費正、附卡合併計算，正、附卡合併每戶(以正卡人身分證字號歸戶計算)限兌領贈品乙份"
+      },
+      {
         "id": "bafa4d732674e9edc322a447",
         "field": "offer_condition",
         "document_hash": "98d64c4e79d89d3326c65fd63987e7bc1caa58f87a83723f5af1820a61946d36",
@@ -133,9 +142,9 @@
       "registration_time_unknown"
     ],
     "title_source": {
-      "quote": "指定萬事達卡新戶好禮1+1",
+      "quote": "指定萬事達卡新戶加碼禮115",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
-      "content_hash": "37986641d2773f577c093b9eb13e38cad4e4a6b46767ffb6cf5db552e7ae037e"
+      "content_hash": "f9b9cd96d1c6ec379bc2dbe5cc05b9431c85745e9e53bf0be4ee76bbcffba937"
     },
     "condition_clauses": [
       {
@@ -161,6 +170,12 @@
           "card"
         ],
         "evidence_id": "0e9b115dd795a2109822712b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "4a2d5e8691cb81779f9ac7c9"
       },
       {
         "fields": [
@@ -200,8 +215,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "37986641d2773f577c093b9eb13e38cad4e4a6b46767ffb6cf5db552e7ae037e",
-    "fetched_at": "2026-11-30T16:26:18.608161+00:00"
+    "content_hash": "f9b9cd96d1c6ec379bc2dbe5cc05b9431c85745e9e53bf0be4ee76bbcffba937",
+    "fetched_at": "2026-12-01T09:16:24.213978+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

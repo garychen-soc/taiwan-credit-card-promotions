@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "cathay-4e714bed595c",
   "bank_id": "cathay",
   "title": "PChome 24h購物 累積滿額加碼 (12/1-12/31)",
@@ -36,7 +36,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": null,
@@ -122,6 +122,13 @@
         "conditions": "※正附卡消費合併計算，每一正卡戶滿額加碼限回饋乙次，最高回饋1,500點小樹點(信用卡)",
         "unit": "points",
         "evidence_id": "194d1ed7df491ab90ec7079b"
+      },
+      {
+        "kind": "percent",
+        "value": 1.0,
+        "conditions": "PChome會員專屬加碼：會員刷卡累積滿額再享最高 1%P幣回饋",
+        "unit": "percent",
+        "evidence_id": "a636b881c753cdd72ed08a2e"
       },
       {
         "kind": "percent",
@@ -426,6 +433,15 @@
         "quote": "※正附卡消費合併計算，每一正卡戶滿額加碼限回饋乙次，最高回饋1,500點小樹點(信用卡)"
       },
       {
+        "id": "a636b881c753cdd72ed08a2e",
+        "field": "offer_condition",
+        "document_hash": "b94af1ed888dd6b753dc3cee74eccbca98e2ba6b5483706d96510474a0e5f4c5",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4.html",
+        "start": 3051,
+        "end": 3083,
+        "quote": "PChome會員專屬加碼：會員刷卡累積滿額再享最高 1%P幣回饋"
+      },
+      {
         "id": "bae46bc24c5bff1d39b310f6",
         "field": "offer_condition",
         "document_hash": "b94af1ed888dd6b753dc3cee74eccbca98e2ba6b5483706d96510474a0e5f4c5",
@@ -469,6 +485,15 @@
         "start": 3832,
         "end": 3883,
         "quote": "※分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋"
+      },
+      {
+        "id": "91e054ada122b6665b3883d2",
+        "field": "offer_condition",
+        "document_hash": "b94af1ed888dd6b753dc3cee74eccbca98e2ba6b5483706d96510474a0e5f4c5",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4.html",
+        "start": 66,
+        "end": 148,
+        "quote": "1.參加本活動須於2026/12/31 16:00至2026/12/31 23:59完成活動登錄始符合資格，活動登錄限量名額500名，登錄名額額滿將提前關閉登錄系統"
       }
     ],
     "issues": [
@@ -505,7 +530,8 @@
       },
       {
         "fields": [
-          "channel"
+          "channel",
+          "registration_scope"
         ],
         "evidence_id": "0979dc61fec69050396a3af5"
       },
@@ -597,6 +623,12 @@
       },
       {
         "fields": [
+          "reward"
+        ],
+        "evidence_id": "a636b881c753cdd72ed08a2e"
+      },
+      {
+        "fields": [
           "card",
           "reward"
         ],
@@ -627,6 +659,12 @@
           "reward"
         ],
         "evidence_id": "bdc313985230c3d5c7a17501"
+      },
+      {
+        "fields": [
+          "registration_scope"
+        ],
+        "evidence_id": "91e054ada122b6665b3883d2"
       }
     ]
   },

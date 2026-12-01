@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "taipei_fubon-f339a70bb6ce",
   "bank_id": "taipei_fubon",
   "title": "可樂旅遊 Club Med",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "b77864310dff05df0d0b1c2ed2eef00f0a77d779a443a5b725faba20fa8b35e5",
-        "fetched_at": "2026-11-30T16:24:19.208349+00:00"
+        "fetched_at": "2026-12-01T09:13:27.355115+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:19:14+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -94,6 +94,15 @@
         "start": 367,
         "end": 429,
         "quote": "本優惠行程限台北富邦信用卡/簽帳金融卡持卡人(包含正、附卡持卡人)適用，須以指定信用卡刷付本人及同行者之訂單全額費用方可享有"
+      },
+      {
+        "id": "d7fec994bd1897cc07d0fc99",
+        "field": "offer_condition",
+        "document_hash": "e2eee31c052ef87aa040cde63699d0b55ed74785f894d0d7e4e0cd6f85b41652",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000163",
+        "start": 644,
+        "end": 793,
+        "quote": "(4) 不得與可樂旅遊官網信用卡活動、企業優惠(如:國泰憑證、各式禮券)、其他優惠折扣(如:早鳥優惠、LINE旅遊、旅展優惠、旅遊兌換券、旅遊抵用券、兌換憑證)等合併適用，並排除使用行動支付(如:Google Pay、Apple Pay)及第三方支付平台付款之交易(如:LINE Pay/街口支付)"
       }
     ],
     "issues": [
@@ -112,6 +121,12 @@
           "card"
         ],
         "evidence_id": "7d5b64309040fe671a09452a"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "d7fec994bd1897cc07d0fc99"
       }
     ]
   },
@@ -133,7 +148,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "b77864310dff05df0d0b1c2ed2eef00f0a77d779a443a5b725faba20fa8b35e5",
-    "fetched_at": "2026-11-30T16:24:19.208349+00:00"
+    "fetched_at": "2026-12-01T09:13:27.355115+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

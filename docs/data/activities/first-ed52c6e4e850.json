@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-01T12:13:11+08:00",
+  "generated_at": "2026-12-01T23:57:13+08:00",
   "activity_id": "first-ed52c6e4e850",
   "bank_id": "first",
   "title": "電信通路分期滿額贈──a#shop",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T00:20:52+08:00"
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -138,6 +138,15 @@
         "quote": "單筆分期滿80,000元"
       },
       {
+        "id": "01b64f4ae7e74f83edd2ad64",
+        "field": "offer_condition",
+        "document_hash": "c6d9464c491b6a6abda3d5a70385271d292dd516c6fd7b7a384bc402b4c7b639",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703233407",
+        "start": 284,
+        "end": 318,
+        "quote": "活動以「交易日」為主，交易金額係正附卡合併計算，限正卡持卡人登錄參加"
+      },
+      {
         "id": "443dd7ba02adbad7d91255a4",
         "field": "offer_condition",
         "document_hash": "c6d9464c491b6a6abda3d5a70385271d292dd516c6fd7b7a384bc402b4c7b639",
@@ -199,6 +208,12 @@
           "threshold"
         ],
         "evidence_id": "ee271f56ea2b2cb37bbc08b0"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "01b64f4ae7e74f83edd2ad64"
       },
       {
         "fields": [
