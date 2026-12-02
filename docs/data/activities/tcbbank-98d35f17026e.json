@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-02T13:27:27+08:00",
   "activity_id": "tcbbank-98d35f17026e",
   "bank_id": "tcbbank",
-  "title": "0利分期",
+  "title": "特店分期0利率【台中銀行】",
   "source_url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
   "registration_text": "",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "tcbbank-98d35f17026e",
     "campaign_id": "tcbbank-98d35f17026e",
     "bank_id": "tcbbank",
-    "title": "0利分期",
+    "title": "特店分期0利率【台中銀行】",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
@@ -52,12 +52,34 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "aa49a7e2945a96923d44c6ba",
+        "field": "offer_condition",
+        "document_hash": "45722d60d54014ff273898fd4193c1e71406de981b61838d0bd0747487eb7d1f",
+        "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
+        "start": 2,
+        "end": 9,
+        "quote": "特店分期0利率"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "aa49a7e2945a96923d44c6ba"
+      }
+    ],
+    "title_source": {
+      "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
+      "content_hash": "aaa1a2aa0c3ae31655bbc5ab5c6138099fa70fdaa1a910201ee53f01ce3bc0cc",
+      "quote": "特店分期0利率【台中銀行】"
+    },
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -90,7 +112,14 @@
           "format": "archive"
         }
       ],
-      "observations": {}
+      "observations": {
+        "title": [
+          {
+            "source": 2,
+            "quote": "特店分期0利率【台中銀行】"
+          }
+        ]
+      }
     }
   },
   "source_links": [],
