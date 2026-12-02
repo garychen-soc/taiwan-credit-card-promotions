@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-0f999f15ca15",
   "bank_id": "first",
   "title": "寵物通路滿額享回饋",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -200,6 +200,33 @@
         "start": 842,
         "end": 940,
         "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
+      },
+      {
+        "id": "343d390523ba77663607f838",
+        "field": "offer_condition",
+        "document_hash": "b8f0eeb1338f7ce681844b9d801381d1b46412d4770b58b333fc2a5dd5633b0b",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710429696",
+        "start": 180,
+        "end": 208,
+        "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)"
+      },
+      {
+        "id": "0682e1925a2149529d923294",
+        "field": "offer_condition",
+        "document_hash": "b8f0eeb1338f7ce681844b9d801381d1b46412d4770b58b333fc2a5dd5633b0b",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710429696",
+        "start": 53,
+        "end": 152,
+        "quote": "指定通路：寵物公園、東森寵物雲、魚中魚寵物水族館、萬達寵物、熊寶貝寵物用品、好狗運、愛貓園、金吉利寵物精品、中圓寵物家族、藍世界水族寵物、毛孩市集、好物快寵、台灣寵物世界、貓侍、寵物好事、汪喵星球。"
+      },
+      {
+        "id": "91e72bd44fea3827df894fe8",
+        "field": "offer_condition",
+        "document_hash": "b8f0eeb1338f7ce681844b9d801381d1b46412d4770b58b333fc2a5dd5633b0b",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710429696",
+        "start": 661,
+        "end": 758,
+        "quote": "每戶每月回饋一次，每月最高回饋100元，須完成登錄，如額滿一銀得關閉登錄功能。採每季登錄一次自登錄當月起享活動參與資格，舉例說明：客戶於二月登錄本活動，回饋僅能從二月起算，恕無法回朔至一月消費。"
       }
     ],
     "issues": [
@@ -260,6 +287,24 @@
           "card"
         ],
         "evidence_id": "4c67a440beda0e023f44bf04"
+      },
+      {
+        "fields": [
+          "registration_rule"
+        ],
+        "evidence_id": "343d390523ba77663607f838"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "0682e1925a2149529d923294"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "91e72bd44fea3827df894fe8"
       }
     ],
     "issuer_review": {
@@ -272,15 +317,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710429696",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:04.840403+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:48.168206+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -291,6 +338,14 @@
           "page": 1,
           "status": 200,
           "sha256": "879fda3c23fefd28bda26ac08e6f15e8a8f48b931c9e57906bcc8f89a52b13da"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "寵物通路滿額享回饋",
+          "page": "1",
+          "status": 200,
+          "sha256": "3d737bd20a5f9f76002b3401607bbb4ca8c197466956356848caf972fd1dc471"
         }
       ],
       "observations": {
@@ -304,7 +359,39 @@
             "quote": "活動以消費日為準，交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【寵物通路滿額享回饋】活動特店交易(即本活動特店：寵物公園、東森寵物雲、魚中魚寵物水族館、萬達寵物、熊寶貝寵物用品、好狗運、愛貓園、金吉利寵物精品、中圓寵物家族、藍世界水族寵物、毛孩市集、好物快寵、台灣寵物世界、貓侍、寵物好事、汪喵星球)，每月交易金額一併計算。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)",
+          "source": 3,
+          "source_sha256": "3d737bd20a5f9f76002b3401607bbb4ca8c197466956356848caf972fd1dc471"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿1,200元贈100元刷卡金",
+          "source": 3,
+          "source_sha256": "3d737bd20a5f9f76002b3401607bbb4ca8c197466956356848caf972fd1dc471"
+        },
+        {
+          "field": "channel",
+          "quote": "指定通路：寵物公園、東森寵物雲、魚中魚寵物水族館、萬達寵物、熊寶貝寵物用品、好狗運、愛貓園、金吉利寵物精品、中圓寵物家族、藍世界水族寵物、毛孩市集、好物快寵、台灣寵物世界、貓侍、寵物好事、汪喵星球。",
+          "source": 3,
+          "source_sha256": "3d737bd20a5f9f76002b3401607bbb4ca8c197466956356848caf972fd1dc471"
+        },
+        {
+          "field": "threshold",
+          "quote": "於指定寵物通路刷卡單筆滿1,200元贈100元刷卡金",
+          "source": 3,
+          "source_sha256": "3d737bd20a5f9f76002b3401607bbb4ca8c197466956356848caf972fd1dc471"
+        },
+        {
+          "field": "cap",
+          "quote": "每戶每月回饋一次，每月最高回饋100元，須完成登錄，如額滿一銀得關閉登錄功能。採每季登錄一次自登錄當月起享活動參與資格，舉例說明：客戶於二月登錄本活動，回饋僅能從二月起算，恕無法回朔至一月消費。",
+          "source": 3,
+          "source_sha256": "3d737bd20a5f9f76002b3401607bbb4ca8c197466956356848caf972fd1dc471"
+        }
+      ]
     }
   },
   "source_links": [

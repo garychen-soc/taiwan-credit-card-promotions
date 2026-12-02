@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "cathay-ed8baac7cb9a",
   "bank_id": "cathay",
   "title": "屈臣氏官方網路商店/APP，單筆滿額現折NT$110",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -414,24 +414,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "376d679982ba0275892957d291047e78c19ee5432d61c545496af50f2a6261b9",
-          "checked_at": "2026-12-01T21:22:04.490713+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:47.776861+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/2026-watsons-ec-12",
           "role": "source_document",
           "status": 200,
           "sha256": "376d679982ba0275892957d291047e78c19ee5432d61c545496af50f2a6261b9",
-          "checked_at": "2026-12-01T21:22:25.702984+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:11.767127+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
-          "checked_at": "2026-12-01T21:22:20.244988+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:03.831785+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "status": 200,
@@ -440,9 +443,19 @@
           "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202612/2026-watsons-ec-12.model.json",
           "role": "issuer_api",
           "label": "國泰活動明細"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202612/2026-watsons-ec-12.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細",
+          "status": 200,
+          "sha256": "d2e5f0cbc3399fdbf2d21ace27e6a25642f35dd5cbfc4dd2b976db8299d8bdd2",
+          "checked_at": "2026-12-02T10:16:59.809515+00:00",
+          "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],

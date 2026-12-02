@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "yuanta-6cbf81bb8f23",
   "bank_id": "yuanta",
   "title": "王品瘋美食!美味享不停~最高享10%",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "55b40221031bc5e0a917621537e671bef56a61711a2ab1e290d32d71fd0fb754",
-        "fetched_at": "2026-12-01T09:09:41.022003+00:00"
+        "fetched_at": "2026-12-02T10:16:28.389180+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "55b40221031bc5e0a917621537e671bef56a61711a2ab1e290d32d71fd0fb754",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -241,6 +241,15 @@
         "start": 1282,
         "end": 1405,
         "quote": "(4)瘋點數回饋至王品瘋美食會員帳戶前，持卡人若於瘋Pay有取消綁卡紀錄或所綁定之卡片有失效、停卡(含信用卡強制停用、申請停用、掛失不補發、到期不續卡)、延滯繳款或未繳納、取消交易或違反信用卡約定條款等情事者，即視為不符合本活動之資格，則不予回饋"
+      },
+      {
+        "id": "f23b391f6af906ebd756f416",
+        "field": "offer_condition",
+        "document_hash": "940687f02f0263c385a1968c4cca377e67cfe76a7bd7c6d3ec028e96d6f87ea1",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=66de9a00a8000002db55",
+        "start": 1261,
+        "end": 1281,
+        "quote": "(3)不適用卡別為：VISA簽帳金融卡。"
       }
     ],
     "issues": [
@@ -294,6 +303,12 @@
           "card"
         ],
         "evidence_id": "c324c4dbc7456c7c89f4d1f1"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f23b391f6af906ebd756f416"
       }
     ],
     "issuer_review": {
@@ -307,16 +322,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "55b40221031bc5e0a917621537e671bef56a61711a2ab1e290d32d71fd0fb754",
-          "checked_at": "2026-12-01T21:22:08.538081+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:52.214778+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
-          "checked_at": "2026-12-01T21:22:06.976328+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:50.601442+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bankwebIMG/dwn/DWN_6479ddabe6000000924ee83afef133a6.pdf",
+          "role": "attachment",
+          "label": "匯率避險專屬優惠方案",
+          "status": 200,
+          "sha256": "b403836ca9522b86147f7edb4a6b8c17f14a9b0ff1261060df7ced7cfbe60b38",
+          "checked_at": "2026-12-02T10:17:03.585893+00:00",
+          "format": "pdf"
         }
       ],
       "observations": {
@@ -330,7 +356,15 @@
             "quote": "於王品集團指定餐廳及指定日期，使用王品瘋美食「瘋Pay」電子錢包綁定元大信用卡付款，享回饋。 (瘋點數依四捨五入計算)"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "(3)不適用卡別為：VISA簽帳金融卡。",
+          "source": 0,
+          "source_sha256": "55b40221031bc5e0a917621537e671bef56a61711a2ab1e290d32d71fd0fb754"
+        }
+      ]
     }
   },
   "source_links": [
@@ -408,7 +442,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "55b40221031bc5e0a917621537e671bef56a61711a2ab1e290d32d71fd0fb754",
-    "fetched_at": "2026-12-01T09:09:41.022003+00:00"
+    "fetched_at": "2026-12-02T10:16:28.389180+00:00"
   },
   "source_listing": {},
   "source_extraction": {

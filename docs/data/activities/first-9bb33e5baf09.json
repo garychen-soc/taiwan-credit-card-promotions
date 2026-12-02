@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-9bb33e5baf09",
   "bank_id": "first",
   "title": "居家好生活-KIKY睡眠概念館",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -221,6 +221,15 @@
         "start": 43,
         "end": 61,
         "quote": "分期零利率 最高再享4,500元回饋"
+      },
+      {
+        "id": "6db377d097df4764560364a8",
+        "field": "offer_condition",
+        "document_hash": "213ab7e5a31df8009ec3af1d89702541bba241df48b4cdbe65478332c5da2478",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698734470",
+        "start": 186,
+        "end": 218,
+        "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。"
       }
     ],
     "issues": [
@@ -300,6 +309,13 @@
           "installment"
         ],
         "evidence_id": "5106cb6af9f93e2bd8b31b5e"
+      },
+      {
+        "fields": [
+          "registration_rule",
+          "cap"
+        ],
+        "evidence_id": "6db377d097df4764560364a8"
       }
     ],
     "issuer_review": {
@@ -312,15 +328,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698734470",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:06.309437+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:49.726560+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -331,6 +349,14 @@
           "page": 3,
           "status": 200,
           "sha256": "c76d9a1b2b5a3bff2416a10bbe3e5578080904af8304e92ecc4d27cdeae5f2b4"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "居家好生活-KIKY睡眠概念館",
+          "page": "3",
+          "status": 200,
+          "sha256": "a607a0f60d58657bcfd3970e4d7ce307a4d71ab1332ed01d28d70aaac5394050"
         }
       ],
       "observations": {
@@ -344,7 +370,45 @@
             "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加，且計入【居家好生活】活動特店交易(即本活動特店：特力屋、HOLA、hoi! 好好生活、詩肯柚木、歐德、優渥、宜得利、床的世界、大成鋼隆美家居、有情門、億進寢具、席伊麗、丹普、瑪荷尼、上品寢具、睡眠王國、KIKY睡眠概念館、居家先生，每季交易金額一併計算)，每戶每季十八特店擇優回饋一次，十八特店每季最高回饋4,500元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "source": 3,
+          "source_sha256": "a607a0f60d58657bcfd3970e4d7ce307a4d71ab1332ed01d28d70aaac5394050"
+        },
+        {
+          "field": "channel",
+          "quote": "指定通路：KIKY睡眠概念館",
+          "source": 3,
+          "source_sha256": "a607a0f60d58657bcfd3970e4d7ce307a4d71ab1332ed01d28d70aaac5394050"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿20,000元",
+          "source": 3,
+          "source_sha256": "a607a0f60d58657bcfd3970e4d7ce307a4d71ab1332ed01d28d70aaac5394050"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿50,000元",
+          "source": 3,
+          "source_sha256": "a607a0f60d58657bcfd3970e4d7ce307a4d71ab1332ed01d28d70aaac5394050"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿80,000元",
+          "source": 3,
+          "source_sha256": "a607a0f60d58657bcfd3970e4d7ce307a4d71ab1332ed01d28d70aaac5394050"
+        },
+        {
+          "field": "cap",
+          "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "source": 3,
+          "source_sha256": "a607a0f60d58657bcfd3970e4d7ce307a4d71ab1332ed01d28d70aaac5394050"
+        }
+      ]
     }
   },
   "source_links": [

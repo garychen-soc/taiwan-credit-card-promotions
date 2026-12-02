@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-ec28ed697877",
   "bank_id": "first",
   "title": "【FUN購物】",
@@ -36,7 +36,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -159,6 +159,15 @@
         "start": 33,
         "end": 54,
         "quote": "免稅店分期零利率 最高享回饋1,500元！"
+      },
+      {
+        "id": "a05587f82940195fb17d4b98",
+        "field": "offer_condition",
+        "document_hash": "56fe9d0adea844dfe579c4095d829da88d06899bb504b991a28de279bfe1835b",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709774805",
+        "start": 55,
+        "end": 110,
+        "quote": "活動期間於昇恆昌及采盟分期消費達門檻享滿額回饋，各門檻擇優回饋一次，每戶每月最高回饋1,500元，需完成登錄。"
       }
     ],
     "issues": [
@@ -196,6 +205,12 @@
           "installment"
         ],
         "evidence_id": "c1e31aff1db009b5973261c5"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a05587f82940195fb17d4b98"
       }
     ],
     "issuer_review": {
@@ -208,22 +223,24 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709774805",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:08.907196+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:52.732230+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
           "role": "linked_page",
           "label": "登錄",
           "status": 504,
-          "checked_at": "2026-12-02T02:34:15.751158+00:00",
+          "checked_at": "2026-12-02T10:17:00.043668+00:00",
           "error": "HTTP Error 504: Gateway Timeout"
         },
         {
@@ -232,7 +249,7 @@
           "label": "登錄",
           "status": 200,
           "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
-          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "checked_at": "2026-12-02T10:16:57.476403+00:00",
           "format": "html"
         },
         {
@@ -244,6 +261,14 @@
           "page": 1,
           "status": 200,
           "sha256": "f46feddb71ed4a9da071ea4be9221f2e711169e40391ea91f404692527b6de89"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "【FUN購物】",
+          "page": "1",
+          "status": 200,
+          "sha256": "eeeb6f6f8247765650fbdc78b8d134657e90dd71c71a02dad825c4b69bee6956"
         }
       ],
       "observations": {
@@ -253,7 +278,15 @@
             "quote": "活動期間於昇恆昌及采盟分期消費達門檻享滿額回饋，各門檻擇優回饋一次，每戶每月最高回饋1,500元，需完成登錄。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "活動期間於昇恆昌及采盟分期消費達門檻享滿額回饋，各門檻擇優回饋一次，每戶每月最高回饋1,500元，需完成登錄。",
+          "source": 5,
+          "source_sha256": "eeeb6f6f8247765650fbdc78b8d134657e90dd71c71a02dad825c4b69bee6956"
+        }
+      ]
     }
   },
   "source_links": [

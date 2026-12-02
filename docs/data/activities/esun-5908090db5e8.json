@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-5908090db5e8",
   "bank_id": "esun",
-  "title": "百貨購 旅遊GO",
+  "title": "2026/10/1~2026/12/31玉山公務人員國民旅遊卡：百貨旅遊指定通路加碼3%回饋",
   "source_url": "https://event.esunbank.com.tw/credit/travel-card-fun/index.html",
   "registration_text": "指定百貨 / 旅遊通路刷「玉山公務人員國民旅遊卡」單筆金額滿8,000元(含)以上，該筆交易享加碼3%玉山e point回饋！(活動需登錄) 活動期間共限量10,000名，於2026/10/1 10:30起登錄，額滿為止。 本活動採登錄參加，於2026/10/1 10:30起開放登錄，最後登錄時間為2026/12/31 23:59，額滿恕無法補登，登錄時間以本行系統時間為準，登錄人需為正卡人，始符合回饋資格，活動限量登錄1萬名。 本活動須於活動結束前，由正卡人完成活動登錄始符合回饋資格。 活動登錄",
   "registration_windows": [
@@ -45,7 +45,7 @@
     "id": "esun-5908090db5e8",
     "campaign_id": "esun-5908090db5e8",
     "bank_id": "esun",
-    "title": "百貨購 旅遊GO",
+    "title": "2026/10/1~2026/12/31玉山公務人員國民旅遊卡：百貨旅遊指定通路加碼3%回饋",
     "product_kind": "credit_card",
     "source": {
       "url": "https://event.esunbank.com.tw/credit/travel-card-fun/index.html",
@@ -57,11 +57,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "55bc3736d04d65bdc1fbc86eb3d65a349fb6af1ea0030d7849b68d4d341ee4bb",
-        "fetched_at": "2026-12-01T09:10:01.899182+00:00"
+        "fetched_at": "2026-12-02T10:16:37.738109+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -190,6 +190,15 @@
         "start": 1650,
         "end": 1766,
         "quote": "回饋時須持有有效之玉山公務人員國民旅遊卡，如持卡人信用卡(不分正附卡)遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款(消費款、年費及各類利息費用等)或違反信用卡相關條約者，玉山銀行得取消其活動資格或保留追回贈品之權利"
+      },
+      {
+        "id": "dca36ac769577d01a80e79ca",
+        "field": "offer_condition",
+        "document_hash": "7d1ad6e84c8b0c1fff9f97c37b9b06cda46bdab51ccf05a6880aab1a841676dc",
+        "url": "https://event.esunbank.com.tw/credit/travel-card-fun/index.html",
+        "start": 465,
+        "end": 495,
+        "quote": "活動期間每歸戶最高回饋上限玉山e point 2,000點。"
       }
     ],
     "issues": [
@@ -232,8 +241,19 @@
           "card"
         ],
         "evidence_id": "886e51adefa9ced12ae84085"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "dca36ac769577d01a80e79ca"
       }
     ],
+    "title_source": {
+      "url": "https://event.esunbank.com.tw/credit/travel-card-fun/index.html",
+      "content_hash": "55bc3736d04d65bdc1fbc86eb3d65a349fb6af1ea0030d7849b68d4d341ee4bb",
+      "quote": "2026/10/1~2026/12/31玉山公務人員國民旅遊卡：百貨旅遊指定通路加碼3%回饋"
+    },
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -245,19 +265,51 @@
           "role": "activity",
           "status": 200,
           "sha256": "55bc3736d04d65bdc1fbc86eb3d65a349fb6af1ea0030d7849b68d4d341ee4bb",
-          "checked_at": "2026-12-01T21:22:23.693508+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:09.630607+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://esun.co/4TmNG",
+          "role": "linked_page",
+          "label": "活動登錄",
+          "status": 200,
+          "sha256": "41ba3b793e1c002afb2a29606946b7ca187e75ad5919feea81a7e8f4b0794604",
+          "checked_at": "2026-12-02T10:16:56.235394+00:00",
           "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "2026/10/1~2026/12/31玉山公務人員國民旅遊卡：百貨旅遊指定通路加碼3%回饋"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "指定百貨 / 旅遊通路刷「玉山公務人員國民旅遊卡」單筆金額滿8,000元(含)以上，該筆交易享加碼3%玉山e point回饋！(活動需登錄)",
+          "source": 0,
+          "source_sha256": "55bc3736d04d65bdc1fbc86eb3d65a349fb6af1ea0030d7849b68d4d341ee4bb"
+        },
+        {
+          "field": "cap",
+          "quote": "活動期間每歸戶最高回饋上限玉山e point 2,000點。",
+          "source": 0,
+          "source_sha256": "55bc3736d04d65bdc1fbc86eb3d65a349fb6af1ea0030d7849b68d4d341ee4bb"
+        }
+      ]
     }
   },
   "source_links": [
@@ -280,7 +332,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "55bc3736d04d65bdc1fbc86eb3d65a349fb6af1ea0030d7849b68d4d341ee4bb",
-    "fetched_at": "2026-12-01T09:10:01.899182+00:00"
+    "fetched_at": "2026-12-02T10:16:37.738109+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "scsb-def021a319d9",
   "bank_id": "scsb",
   "title": "刷上海卡搭高鐵，世界卡尊享免費升等最高2張，全卡友享優惠價加購升等",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "bced7392229479a07f218ca7e48909d0a332ac974ac0fa57411a6269204d2a12",
-        "fetched_at": "2026-12-01T09:09:34.297545+00:00"
+        "fetched_at": "2026-12-02T10:16:25.635676+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -203,6 +203,15 @@
         "start": 2548,
         "end": 2662,
         "quote": "持卡人購票欲使用升等商務車廂優惠，經本行系統檢核，惟紅利點數不足或不符升等資格時，高鐵購票系統將會提示是否同意「由發卡行另行收取自費升等費用」；若經持卡人同意後，本行將於信用卡帳單中向持卡人收取「高鐵升等使用費」NT$450/張"
+      },
+      {
+        "id": "cd6ab6506fdd5eb278706b28",
+        "field": "offer_condition",
+        "document_hash": "2af3d4f3f8a0a69d0f4590a8c1af4bf46569400af23f2f359f23421974b6b463",
+        "url": "https://www.scsb.com.tw/content/card/news_081126sh3.html",
+        "start": 563,
+        "end": 593,
+        "quote": "持傳富理財世界商務卡訂票，每月不限消費門檻，可享免費升等2張"
       }
     ],
     "issues": [
@@ -275,6 +284,12 @@
           "card"
         ],
         "evidence_id": "ee678ae67a90cd44980f8f63"
+      },
+      {
+        "fields": [
+          "upgrade"
+        ],
+        "evidence_id": "cd6ab6506fdd5eb278706b28"
       }
     ],
     "issuer_review": {
@@ -289,16 +304,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "bced7392229479a07f218ca7e48909d0a332ac974ac0fa57411a6269204d2a12",
-          "checked_at": "2026-12-01T21:22:27.161827+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:13.386699+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.scsb.com.tw/content/card/hotList",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
-          "checked_at": "2026-12-01T21:22:26.217090+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:12.406105+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.scsb.com.tw/content/card/files/card_reward/news_081126sh1_file.pdf",
@@ -306,7 +323,7 @@
           "label": "網路訂票流程",
           "status": 200,
           "sha256": "b74efbd0914eb50b72b363d122c5a23d55fa804cb35d9df9917f47ab396c9739",
-          "checked_at": "2026-12-01T21:24:09.242303+00:00",
+          "checked_at": "2026-12-02T10:17:06.549331+00:00",
           "format": "pdf",
           "pages": 2,
           "ocr_pages": 2
@@ -317,7 +334,7 @@
           "label": "手機T-EX訂票流程",
           "status": 200,
           "sha256": "5dcaee21fb73b562f46b7dc924a5abd197db87a51e87c62876086f6423051d2b",
-          "checked_at": "2026-12-01T21:24:15.845803+00:00",
+          "checked_at": "2026-12-02T10:17:13.386484+00:00",
           "format": "pdf",
           "pages": 3,
           "ocr_pages": 3
@@ -334,7 +351,16 @@
             "quote": "商務車廂免費升等"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "持傳富理財世界商務卡訂票，每月不限消費門檻，可享免費升等2張",
+          "source": 0,
+          "source_sha256": "bced7392229479a07f218ca7e48909d0a332ac974ac0fa57411a6269204d2a12",
+          "value": "upgrade"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -347,7 +373,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "bced7392229479a07f218ca7e48909d0a332ac974ac0fa57411a6269204d2a12",
-    "fetched_at": "2026-12-01T09:09:34.297545+00:00"
+    "fetched_at": "2026-12-02T10:16:25.635676+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

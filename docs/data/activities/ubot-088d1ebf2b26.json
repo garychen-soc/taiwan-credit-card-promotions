@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-088d1ebf2b26",
   "bank_id": "ubot",
   "title": "12.12狂歡生日慶",
@@ -34,11 +34,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc",
-        "fetched_at": "2026-12-01T09:15:57.553567+00:00"
+        "fetched_at": "2026-12-02T10:19:21.001950+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -325,6 +325,15 @@
         "start": 622,
         "end": 705,
         "quote": "【12.12現折優惠券】11/26開放領取，12/12開放使用，限量300名/50名(以實際折抵數量計算)，將依12/12當日00:00起按結帳時間依序折抵至額滿為止"
+      },
+      {
+        "id": "7aea4e86bf5b3e8330b41b6b",
+        "field": "offer_condition",
+        "document_hash": "03a443ea87384afbc567d275530e9550fb200fbd85bab5ea79835cc39b13deb5",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20261201shopee/index.htm",
+        "start": 1158,
+        "end": 1274,
+        "quote": "於蝦皮指定區域消費並使用指定折扣碼，於結帳時使用聯邦信用卡單筆滿2,000元即可享有88折優惠，最高現折1,500元，限量300名(以實際折抵數量計算)/單筆分期滿80,000元享現折7,000元，限量50名(以實際折抵數量計算)。"
       }
     ],
     "issues": [
@@ -457,6 +466,12 @@
           "voucher"
         ],
         "evidence_id": "515a65bdfd95636de82a7410"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "7aea4e86bf5b3e8330b41b6b"
       }
     ],
     "issuer_review": {
@@ -470,16 +485,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc",
-          "checked_at": "2026-12-01T21:22:04.484534+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:47.776703+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
@@ -488,6 +505,15 @@
           "status": 200,
           "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
           "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "bbd32e3d8fb80b225b9f71d9df83ef3676ad76d22a597974865323e5849f4e1c",
+          "checked_at": "2026-12-02T10:16:57.696889+00:00",
           "format": "no_readable_text"
         }
       ],
@@ -502,7 +528,51 @@
             "quote": "登錄開放期間"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "活動對象：聯邦銀行信用卡持卡人且於指定期間完成登錄者",
+          "source": 0,
+          "source_sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿2,000元",
+          "source": 0,
+          "source_sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿80,000元",
+          "source": 0,
+          "source_sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿1,200元",
+          "source": 0,
+          "source_sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿4,800元 現折400元",
+          "source": 0,
+          "source_sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿3,000元 現折220元",
+          "source": 0,
+          "source_sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc"
+        },
+        {
+          "field": "threshold",
+          "quote": "於蝦皮指定區域消費並使用指定折扣碼，於結帳時使用聯邦信用卡單筆滿2,000元即可享有88折優惠，最高現折1,500元，限量300名(以實際折抵數量計算)/單筆分期滿80,000元享現折7,000元，限量50名(以實際折抵數量計算)。",
+          "source": 0,
+          "source_sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -527,7 +597,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc",
-    "fetched_at": "2026-12-01T09:15:57.553567+00:00"
+    "fetched_at": "2026-12-02T10:19:21.001950+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

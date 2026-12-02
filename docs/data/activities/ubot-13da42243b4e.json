@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-13da42243b4e",
   "bank_id": "ubot",
   "title": "Trip.com",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "559c88144bf1e8362370d5cab381af77b0747b97d713b0353cd8eaae5c0af304",
-        "fetched_at": "2026-12-01T09:16:10.445636+00:00"
+        "fetched_at": "2026-12-02T10:19:23.069748+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -276,16 +276,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "559c88144bf1e8362370d5cab381af77b0747b97d713b0353cd8eaae5c0af304",
-          "checked_at": "2026-12-01T21:22:03.790681+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:47.396700+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
@@ -294,6 +296,15 @@
           "status": 200,
           "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
           "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "bbd32e3d8fb80b225b9f71d9df83ef3676ad76d22a597974865323e5849f4e1c",
+          "checked_at": "2026-12-02T10:16:57.696889+00:00",
           "format": "no_readable_text"
         }
       ],
@@ -308,7 +319,21 @@
             "quote": "本活動優惠由Trip.com提供，活動期間、限制條件與規範依Trip.com活動網頁公告為主。聯邦銀行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商家提供之商品或服務內容有任何爭議，請逕與Trip.com尋求協助。\n註3："
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "單筆滿新台幣10,000元享 6% 折扣",
+          "source": 0,
+          "source_sha256": "559c88144bf1e8362370d5cab381af77b0747b97d713b0353cd8eaae5c0af304"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿新台幣15,000元享 7% 折扣",
+          "source": 0,
+          "source_sha256": "559c88144bf1e8362370d5cab381af77b0747b97d713b0353cd8eaae5c0af304"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -330,7 +355,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "559c88144bf1e8362370d5cab381af77b0747b97d713b0353cd8eaae5c0af304",
-    "fetched_at": "2026-12-01T09:16:10.445636+00:00"
+    "fetched_at": "2026-12-02T10:19:23.069748+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

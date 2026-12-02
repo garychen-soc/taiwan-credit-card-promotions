@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-a5ae3de0f0af",
   "bank_id": "first",
   "title": "屈臣氏天天滿額贈",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -185,6 +185,33 @@
         "start": 705,
         "end": 803,
         "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
+      },
+      {
+        "id": "5e0785dc800914871ae10b3d",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 58,
+        "end": 165,
+        "quote": "活動期間至屈臣氏全台實體門市(百貨商場門市不參加)、官方網路商店及屈臣氏APP刷第一銀行信用卡，單筆結帳金額滿888元(含)以上且登錄，享100元刷卡金回饋。(每戶每月限贈一筆，每季登錄一次，每季限量2,000份)"
+      },
+      {
+        "id": "081b239950b7aa6fe05ba27b",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 229,
+        "end": 255,
+        "quote": "活動對象：一銀信用卡及簽帳金融卡卡友（不含公司卡）。"
+      },
+      {
+        "id": "1f9899fe144ddfa1e3d36b9c",
+        "field": "offer_condition",
+        "document_hash": "c03f450ea8972c617aec5e3c3ed48f0ce8c10813ee301c211e720645c1f71281",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
+        "start": 416,
+        "end": 563,
+        "quote": "當日若多筆交易且同時符合滿額門檻時，當日每戶僅限「回饋刷卡金乙次」。正、附卡合併計算，限正卡持卡人登錄參加，每月每戶回饋上限100元，回饋刷卡金於每月活動結束後次月底前統一撥入正卡持卡人之信用卡帳戶中，持卡人不得要求將刷卡金折換現金或轉讓予他人，逾期6個月未折抵刷卡消費則本行有權將刷卡金收回。"
       }
     ],
     "issues": [
@@ -245,6 +272,24 @@
           "card"
         ],
         "evidence_id": "593750e8fb2d4c316654efa1"
+      },
+      {
+        "fields": [
+          "registration_rule"
+        ],
+        "evidence_id": "5e0785dc800914871ae10b3d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "081b239950b7aa6fe05ba27b"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "1f9899fe144ddfa1e3d36b9c"
       }
     ],
     "issuer_review": {
@@ -257,15 +302,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696345995",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:10.957933+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:54.018828+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -276,6 +323,14 @@
           "page": 1,
           "status": 200,
           "sha256": "e343cffa6ee7b3d4c40b6fc507bd7b2522131ac76d713208913ae55e5580968f"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "屈臣氏天天滿額贈",
+          "page": "1",
+          "status": 200,
+          "sha256": "9c68d31196c363802c3e9c73f07f0ec03eded4aa21da9343e21b6d13a40b877d"
         }
       ],
       "observations": {
@@ -289,7 +344,33 @@
             "quote": "活動需登錄，自登錄當月起享活動參與資格，取得回饋資格，限量名額依達成順序計算，額滿即關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "活動期間至屈臣氏全台實體門市(百貨商場門市不參加)、官方網路商店及屈臣氏APP刷第一銀行信用卡，單筆結帳金額滿888元(含)以上且登錄，享100元刷卡金回饋。(每戶每月限贈一筆，每季登錄一次，每季限量2,000份)",
+          "source": 3,
+          "source_sha256": "9c68d31196c363802c3e9c73f07f0ec03eded4aa21da9343e21b6d13a40b877d"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿888元且登錄，享100元刷卡金回饋",
+          "source": 3,
+          "source_sha256": "9c68d31196c363802c3e9c73f07f0ec03eded4aa21da9343e21b6d13a40b877d"
+        },
+        {
+          "field": "card",
+          "quote": "活動對象：一銀信用卡及簽帳金融卡卡友（不含公司卡）。",
+          "source": 3,
+          "source_sha256": "9c68d31196c363802c3e9c73f07f0ec03eded4aa21da9343e21b6d13a40b877d"
+        },
+        {
+          "field": "cap",
+          "quote": "當日若多筆交易且同時符合滿額門檻時，當日每戶僅限「回饋刷卡金乙次」。正、附卡合併計算，限正卡持卡人登錄參加，每月每戶回饋上限100元，回饋刷卡金於每月活動結束後次月底前統一撥入正卡持卡人之信用卡帳戶中，持卡人不得要求將刷卡金折換現金或轉讓予他人，逾期6個月未折抵刷卡消費則本行有權將刷卡金收回。",
+          "source": 3,
+          "source_sha256": "9c68d31196c363802c3e9c73f07f0ec03eded4aa21da9343e21b6d13a40b877d"
+        }
+      ]
     }
   },
   "source_links": [

@@ -50,6 +50,18 @@ from card_promotions_monitor.models import Promotion, RegistrationWindow
 
 
 class RegistrationWindowTests(unittest.TestCase):
+    def test_registration_deadline_and_shared_openings_keep_their_action_types(self):
+        for text, expected in [
+            ("並於2026年12月31日 23:59前至登錄網址完成登錄", [("2026-12-31", "登錄截止")]),
+            ("登錄時間：即日起至2027/3/15 23:59止登錄", [("2027-03-15", "登錄截止")]),
+            ("2026/10/15、2026/11/15、2026/12/15 17:00 起，開放正卡人登錄",
+             [(day, "指定日期登錄開放") for day in ("2026-10-15", "2026-11-15", "2026-12-15")]),
+        ]:
+            with self.subTest(text=text):
+                windows = _registration_windows(text, 2026)
+                self.assertEqual([(w.start[:10], w.label) for w in windows], expected)
+                self.assertTrue(all(w.end is None for w in windows))
+
     def test_cache_hit_reparses_official_terms_with_current_parser(self) -> None:
         fingerprint = source_fingerprint("bank", {"listing": "same"})
         promotion = Promotion(

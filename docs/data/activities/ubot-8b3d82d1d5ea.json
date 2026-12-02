@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-8b3d82d1d5ea",
   "bank_id": "ubot",
   "title": "yesgogogo即食購",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "156dd04a17748943fc35af2ccc6386029d8c15edc9be09eb22557305df915b54",
-        "fetched_at": "2026-12-01T09:16:07.495967+00:00"
+        "fetched_at": "2026-12-02T10:19:22.796465+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -339,6 +339,15 @@
         "start": 3164,
         "end": 3262,
         "quote": "任何經由正確帳號與密碼登入網站使用回饋購物金點數之行為，軍事為該會員之行為，因不可歸責於yesgogogo購物網或因不可抗力之因素導致購物金資料流失時， yesgogogo購物網不負賠償或補償之責"
+      },
+      {
+        "id": "072eb3c4b42517f02c8b9108",
+        "field": "offer_condition",
+        "document_hash": "f9050106aab9b5d32b042e7709591197880b9a9e25cbdf7e3b47bd719e4f16c9",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+        "start": 890,
+        "end": 1042,
+        "quote": "【月月抽萬元購物金】：卡友加入yesgogogo LINE好友→ 點選LINE下方選單「聯邦卡友抽萬元金」 → 點選「登記GO」連結並「登入會員」即完成報名。每月抽200名聯邦卡友會員贈送50元購物金(每月上限10,000元)。將於次月30日前抽出得獎者，並發送購物金回饋至yesgogogo會員帳戶內。"
       }
     ],
     "issues": [
@@ -490,6 +499,12 @@
           "voucher"
         ],
         "evidence_id": "5d248bdfe21ac746df914341"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "072eb3c4b42517f02c8b9108"
       }
     ],
     "issuer_review": {
@@ -503,16 +518,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "156dd04a17748943fc35af2ccc6386029d8c15edc9be09eb22557305df915b54",
-          "checked_at": "2026-12-01T21:24:09.821169+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:07.959661+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://www.yesgogogo.com/activity/cardMemberGift_2026SecondHalf",
@@ -520,7 +537,7 @@
           "label": "yesgogogo即食購",
           "status": 200,
           "sha256": "b58cc4000b3e441d439a96506558a4dacad80d28e5f034fcb7d33324da25f234",
-          "checked_at": "2026-12-01T21:24:08.568196+00:00",
+          "checked_at": "2026-12-02T10:17:05.113116+00:00",
           "format": "no_readable_text"
         },
         {
@@ -529,7 +546,7 @@
           "label": "聯邦卡友專屬註冊頁",
           "status": 200,
           "sha256": "a107df41222a971b1b8d9fc707bc553b3acf39b220c7d43b67173bdd750749ff",
-          "checked_at": "2026-12-01T21:23:59.188319+00:00",
+          "checked_at": "2026-12-02T10:16:48.051837+00:00",
           "format": "no_readable_text"
         },
         {
@@ -539,6 +556,15 @@
           "status": 200,
           "sha256": "67c9b006d4d1723e48db11ed764488f07a9fd65687c621e063c296d924c1e543",
           "checked_at": "2026-12-01T21:24:07.388044+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/dspActivateCard.aspx",
+          "role": "linked_page",
+          "label": "我要開卡",
+          "status": 200,
+          "sha256": "43dcb83dc89f07c7c0847a795ee054e3ef62992f66a245cef23b35d9c65c7f1f",
+          "checked_at": "2026-12-02T10:17:04.361734+00:00",
           "format": "html"
         }
       ],
@@ -553,7 +579,21 @@
             "quote": "活動期間：115.7.1-115.12.31。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "活動對象：聯邦信用卡正、附卡持卡人",
+          "source": 0,
+          "source_sha256": "156dd04a17748943fc35af2ccc6386029d8c15edc9be09eb22557305df915b54"
+        },
+        {
+          "field": "cap",
+          "quote": "【月月抽萬元購物金】：卡友加入yesgogogo LINE好友→ 點選LINE下方選單「聯邦卡友抽萬元金」 → 點選「登記GO」連結並「登入會員」即完成報名。每月抽200名聯邦卡友會員贈送50元購物金(每月上限10,000元)。將於次月30日前抽出得獎者，並發送購物金回饋至yesgogogo會員帳戶內。",
+          "source": 0,
+          "source_sha256": "156dd04a17748943fc35af2ccc6386029d8c15edc9be09eb22557305df915b54"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -576,7 +616,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "156dd04a17748943fc35af2ccc6386029d8c15edc9be09eb22557305df915b54",
-    "fetched_at": "2026-12-01T09:16:07.495967+00:00"
+    "fetched_at": "2026-12-02T10:19:22.796465+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

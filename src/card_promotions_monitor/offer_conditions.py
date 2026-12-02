@@ -126,9 +126,11 @@ def reviewed_revision(row, status):
         return None
     receipt = row.get("source_document", {})
     if spec.get("document_hash"):
-        if receipt.get("content_hash") != spec["document_hash"]:
+        if not receipt.get("content_hash"):
             return None
         original = parse_page(read_captured(receipt), spec["url"]).text
+        if receipt["content_hash"] != spec["document_hash"] and digest(original) != spec.get("page_text_sha256"):
+            return None
     else:
         original = row["terms_raw"]
         if digest(original) != spec["raw_hash"]:

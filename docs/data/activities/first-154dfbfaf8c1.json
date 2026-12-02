@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-154dfbfaf8c1",
   "bank_id": "first",
   "title": "義享天地聯名卡迎賓好禮",
@@ -42,7 +42,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -267,15 +267,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:20.432146+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:04.293666+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://ccard.firstbank.com.tw/cmsweb/Act/esky9",
@@ -295,6 +297,23 @@
           "page": 1,
           "status": 200,
           "sha256": "68304a3d582b85a509de5caead1ed5f3083bc218588477c52348bdb22e5f4bd5"
+        },
+        {
+          "url": "https://ccard.firstbank.com.tw/cmsweb/Act/esky9",
+          "role": "linked_page",
+          "label": "新戶好禮2選1登錄網址",
+          "status": 200,
+          "sha256": "0ed08f9e125cfea696f5f3edf505936db2376fc6b363bec8b87d4c242699b913",
+          "checked_at": "2026-12-02T10:17:15.515172+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "義享天地聯名卡迎賓好禮",
+          "page": "1",
+          "status": 200,
+          "sha256": "096bb70df854ce384ce14781cc05617e6887f7b0c4c3117f99e7052f98763084"
         }
       ],
       "observations": {
@@ -308,7 +327,8 @@
             "quote": "申請電子帳單且完成活動消費門檻，始符合回饋資格，取消電子帳單或紙本/電子帳單併行寄送者，恕無法享有回饋。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-0a0a69345d6e",
   "bank_id": "first",
   "title": "居家好生活-特力屋",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -221,6 +221,15 @@
         "start": 37,
         "end": 55,
         "quote": "分期零利率 最高再享4,500元回饋"
+      },
+      {
+        "id": "9e759fbe8566c7a6f37056d6",
+        "field": "offer_condition",
+        "document_hash": "c1e38f7a66af5de596686f2b5e5e15cb784f7e93801632d251ac4ce2a626eef3",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696437127",
+        "start": 174,
+        "end": 206,
+        "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。"
       }
     ],
     "issues": [
@@ -300,6 +309,13 @@
           "installment"
         ],
         "evidence_id": "040a528b874838e2f03f9d04"
+      },
+      {
+        "fields": [
+          "registration_rule",
+          "cap"
+        ],
+        "evidence_id": "9e759fbe8566c7a6f37056d6"
       }
     ],
     "issuer_review": {
@@ -312,15 +328,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696437127",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:05.794671+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:49.216706+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -331,6 +349,14 @@
           "page": 3,
           "status": 200,
           "sha256": "4e16fbdfd46c69c9a9058cd042d54fcd856a5ec842d6e7a985c985aa88c91530"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "居家好生活-特力屋",
+          "page": "3",
+          "status": 200,
+          "sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
         }
       ],
       "observations": {
@@ -344,7 +370,39 @@
             "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加，且計入【居家好生活】活動特店交易(即本活動特店：特力屋、HOLA、hoi! 好好生活、詩肯柚木、歐德、優渥、宜得利、床的世界、大成鋼隆美家居、有情門、億進寢具、席伊麗、丹普、瑪荷尼、上品寢具、睡眠王國、KIKY睡眠概念館、居家先生，每季交易金額一併計算)，每戶每季十八特店擇優回饋一次，十八特店每季最高回饋4,500元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿20,000元",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿50,000元",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿80,000元",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "cap",
+          "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        }
+      ]
     }
   },
   "source_links": [

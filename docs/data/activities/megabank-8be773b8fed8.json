@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-8be773b8fed8",
   "bank_id": "megabank",
   "title": "指定萬事達卡新戶加碼禮115",
@@ -32,12 +32,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "f9b9cd96d1c6ec379bc2dbe5cc05b9431c85745e9e53bf0be4ee76bbcffba937",
-        "fetched_at": "2026-12-01T09:16:24.213978+00:00"
+        "content_hash": "f5144a95e777cd651ff3e76ca906e187b2483031c1b174518cf06a9b14fd891c",
+        "fetched_at": "2026-12-02T10:19:27.620773+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-02-01",
@@ -144,7 +144,7 @@
     "title_source": {
       "quote": "指定萬事達卡新戶加碼禮115",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
-      "content_hash": "f9b9cd96d1c6ec379bc2dbe5cc05b9431c85745e9e53bf0be4ee76bbcffba937"
+      "content_hash": "f5144a95e777cd651ff3e76ca906e187b2483031c1b174518cf06a9b14fd891c"
     },
     "condition_clauses": [
       {
@@ -217,6 +217,24 @@
           "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
           "checked_at": "2026-12-01T21:22:08.145636+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "3a343955cad3a40704db5a5851da4c3bc28a9da80fc1f9bd0b797c1c64248ff7",
+          "checked_at": "2026-12-02T10:17:01.348716+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -230,7 +248,8 @@
             "quote": "新戶禮「刷卡金500元」領取方式：本行將於持卡人核卡滿30日之次月確認符合回饋資格後，8週內將刷卡金匯入正卡持卡人信用卡帳戶，不得指定回饋月份、轉讓、折現或兌換其他商品。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -251,8 +270,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/mcgift115h1",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "f9b9cd96d1c6ec379bc2dbe5cc05b9431c85745e9e53bf0be4ee76bbcffba937",
-    "fetched_at": "2026-12-01T09:16:24.213978+00:00"
+    "content_hash": "f5144a95e777cd651ff3e76ca906e187b2483031c1b174518cf06a9b14fd891c",
+    "fetched_at": "2026-12-02T10:19:27.620773+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

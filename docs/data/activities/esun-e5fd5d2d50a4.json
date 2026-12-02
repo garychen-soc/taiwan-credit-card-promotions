@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-e5fd5d2d50a4",
   "bank_id": "esun",
   "title": "Yahoo購物中心12月網購活動｜活動四 玉山U Bear信用卡｜Yahoo 10%回饋",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "11af6ae4b51c0f9fb3c4244180ce1366faa24dc6c3e9bf3eb73bcf971741c9f8",
-        "fetched_at": "2026-12-01T09:10:07.117575+00:00"
+        "fetched_at": "2026-12-02T10:16:39.740365+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -109,6 +109,15 @@
         "start": 54,
         "end": 140,
         "quote": "活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)"
+      },
+      {
+        "id": "71770648a8a4a8eaac02a29b",
+        "field": "offer_condition",
+        "document_hash": "728e83c46bfaa96a6df078468cd220a43473921ab4fb40b44893c84e787baf5f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_12",
+        "start": 54,
+        "end": 141,
+        "quote": "活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)。"
       }
     ],
     "issues": [
@@ -129,6 +138,12 @@
           "reward"
         ],
         "evidence_id": "d135f1e3359bf37d32ab2b05"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "71770648a8a4a8eaac02a29b"
       }
     ],
     "issuer_review": {
@@ -142,16 +157,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "11af6ae4b51c0f9fb3c4244180ce1366faa24dc6c3e9bf3eb73bcf971741c9f8",
-          "checked_at": "2026-12-01T21:22:07.019882+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:50.708462+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         }
       ],
       "observations": {
@@ -161,7 +178,15 @@
             "quote": "【活動四】玉山U Bear信用卡｜Yahoo 10%回饋"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)。",
+          "source": 0,
+          "source_sha256": "11af6ae4b51c0f9fb3c4244180ce1366faa24dc6c3e9bf3eb73bcf971741c9f8"
+        }
+      ]
     }
   },
   "source_links": [
@@ -202,7 +227,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "11af6ae4b51c0f9fb3c4244180ce1366faa24dc6c3e9bf3eb73bcf971741c9f8",
-    "fetched_at": "2026-12-01T09:10:07.117575+00:00"
+    "fetched_at": "2026-12-02T10:16:39.740365+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

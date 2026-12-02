@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-5299b5853556",
   "bank_id": "first",
   "title": "生活百貨通路滿額享回饋-小北百貨",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -185,6 +185,24 @@
         "start": 575,
         "end": 673,
         "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
+      },
+      {
+        "id": "28d447ac07c9f046593cc4d3",
+        "field": "offer_condition",
+        "document_hash": "4deef4b2a186bbc05dbe0645156dccca946ce7258aaa007d40b7ffa069c4f810",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705739288",
+        "start": 89,
+        "end": 125,
+        "quote": "(活動須每季登錄，每季限量1000份，每戶每月限贈二次合計上限30元)。"
+      },
+      {
+        "id": "a6b3b9eaebf6ee805790f4a4",
+        "field": "offer_condition",
+        "document_hash": "4deef4b2a186bbc05dbe0645156dccca946ce7258aaa007d40b7ffa069c4f810",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705739288",
+        "start": 297,
+        "end": 432,
+        "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【生活百貨通路滿額享回饋】活動特店交易(即本活動特店：小北百貨、美廉社，每月交易金額一併計算)，每戶每月限贈二次，每筆最高回饋15元，每月回饋上限30元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
       }
     ],
     "issues": [
@@ -244,6 +262,19 @@
           "card"
         ],
         "evidence_id": "e3692bfea72d574a59a807a5"
+      },
+      {
+        "fields": [
+          "registration_rule",
+          "cap"
+        ],
+        "evidence_id": "28d447ac07c9f046593cc4d3"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a6b3b9eaebf6ee805790f4a4"
       }
     ],
     "issuer_review": {
@@ -256,15 +287,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705739288",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:04.696142+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:47.990820+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -275,6 +308,14 @@
           "page": 1,
           "status": 200,
           "sha256": "e5d7e46a340a258104f1cd81326ae57d39ef3a8d5ce02c4c398a334859a800d4"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "生活百貨通路滿額享回饋-小北百貨",
+          "page": "1",
+          "status": 200,
+          "sha256": "12f241c4f1e48f4febb99a7d037979b78118033d06f807f5cc178dd529fac228"
         }
       ],
       "observations": {
@@ -288,7 +329,39 @@
             "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【生活百貨通路滿額享回饋】活動特店交易(即本活動特店：小北百貨、美廉社，每月交易金額一併計算)，每戶每月限贈二次，每筆最高回饋15元，每月回饋上限30元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "(活動須每季登錄，每季限量1000份，每戶每月限贈二次合計上限30元)。",
+          "source": 3,
+          "source_sha256": "12f241c4f1e48f4febb99a7d037979b78118033d06f807f5cc178dd529fac228"
+        },
+        {
+          "field": "threshold",
+          "quote": "實體門市單筆滿299元贈5%刷卡金",
+          "source": 3,
+          "source_sha256": "12f241c4f1e48f4febb99a7d037979b78118033d06f807f5cc178dd529fac228"
+        },
+        {
+          "field": "threshold",
+          "quote": "於小北百貨全台實體門市刷卡單筆滿299元贈5%刷卡金",
+          "source": 3,
+          "source_sha256": "12f241c4f1e48f4febb99a7d037979b78118033d06f807f5cc178dd529fac228"
+        },
+        {
+          "field": "cap",
+          "quote": "(活動須每季登錄，每季限量1000份，每戶每月限贈二次合計上限30元)。",
+          "source": 3,
+          "source_sha256": "12f241c4f1e48f4febb99a7d037979b78118033d06f807f5cc178dd529fac228"
+        },
+        {
+          "field": "cap",
+          "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【生活百貨通路滿額享回饋】活動特店交易(即本活動特店：小北百貨、美廉社，每月交易金額一併計算)，每戶每月限贈二次，每筆最高回饋15元，每月回饋上限30元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。",
+          "source": 3,
+          "source_sha256": "12f241c4f1e48f4febb99a7d037979b78118033d06f807f5cc178dd529fac228"
+        }
+      ]
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "yuanta-d2569fcf0edb",
   "bank_id": "yuanta",
   "title": "台南晶英酒店 住宿優惠",
@@ -33,7 +33,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "41edd4435daa3790ea7a92a67d449b7934521225dbe81cfada64293c07e5085c",
-        "fetched_at": "2026-12-01T09:09:41.899915+00:00"
+        "fetched_at": "2026-12-02T10:16:28.712718+00:00"
       },
       "listing": {},
       "extraction": {
@@ -45,7 +45,7 @@
         "document_hash": "41edd4435daa3790ea7a92a67d449b7934521225dbe81cfada64293c07e5085c",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -201,16 +201,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "41edd4435daa3790ea7a92a67d449b7934521225dbe81cfada64293c07e5085c",
-          "checked_at": "2026-12-01T21:22:10.636465+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.731004+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
-          "checked_at": "2026-12-01T21:22:06.976328+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:50.601442+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bankwebIMG/dwn/DWN_6479ddabe6000000924ee83afef133a6.pdf",
+          "role": "attachment",
+          "label": "匯率避險專屬優惠方案",
+          "status": 200,
+          "sha256": "b403836ca9522b86147f7edb4a6b8c17f14a9b0ff1261060df7ced7cfbe60b38",
+          "checked_at": "2026-12-02T10:17:03.585893+00:00",
+          "format": "pdf"
         }
       ],
       "observations": {
@@ -230,7 +241,21 @@
             "quote": "一、活動期間：2026/03/01~2026/12/31"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "1.適用卡別：富貴無限卡、鑽金智富無限卡、證券聯名卡",
+          "source": 0,
+          "source_sha256": "41edd4435daa3790ea7a92a67d449b7934521225dbe81cfada64293c07e5085c"
+        },
+        {
+          "field": "card",
+          "quote": "1.適用卡別：鑽金智富卡、鑽金智富iPASS聯名卡、鑽金智富icash聯名卡、鑽金智富悠遊聯名卡",
+          "source": 0,
+          "source_sha256": "41edd4435daa3790ea7a92a67d449b7934521225dbe81cfada64293c07e5085c"
+        }
+      ]
     }
   },
   "source_links": [
@@ -308,7 +333,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "41edd4435daa3790ea7a92a67d449b7934521225dbe81cfada64293c07e5085c",
-    "fetched_at": "2026-12-01T09:09:41.899915+00:00"
+    "fetched_at": "2026-12-02T10:16:28.712718+00:00"
   },
   "source_listing": {},
   "source_extraction": {

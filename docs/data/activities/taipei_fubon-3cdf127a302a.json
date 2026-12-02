@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-3cdf127a302a",
   "bank_id": "taipei_fubon",
   "title": "Agoda訂房最高享12%",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e",
-        "fetched_at": "2026-12-01T09:13:18.945802+00:00"
+        "fetched_at": "2026-12-02T10:18:29.516487+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -143,6 +143,24 @@
         "start": 713,
         "end": 737,
         "quote": "富邦其他信用卡友預訂Agoda全年飯店享6%折扣"
+      },
+      {
+        "id": "68f554b238c14fc387cfe587",
+        "field": "offer_condition",
+        "document_hash": "91e6a42971a2d262847c094579dba01636c55b8bd469ad71f84090629b0e7459",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000296",
+        "start": 180,
+        "end": 205,
+        "quote": "入住期間：2026/4/1 – 2026/6/29"
+      },
+      {
+        "id": "dfcc1e52219a22165860d202",
+        "field": "offer_condition",
+        "document_hash": "91e6a42971a2d262847c094579dba01636c55b8bd469ad71f84090629b0e7459",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000296",
+        "start": 768,
+        "end": 796,
+        "quote": "◎入住期間: 2026/1/15 – 2028/3/31"
       }
     ],
     "issues": [
@@ -192,6 +210,18 @@
           "discount"
         ],
         "evidence_id": "f5a7e8c8931f0921b2a23fb5"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "68f554b238c14fc387cfe587"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "dfcc1e52219a22165860d202"
       }
     ],
     "issuer_review": {
@@ -206,8 +236,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e",
-          "checked_at": "2026-12-01T21:22:22.314377+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:07.530776+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -216,6 +247,42 @@
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://agoda.com/jcbtwfubon",
+          "role": "linked_page",
+          "label": "https://agoda.com/jcbtwfubon",
+          "status": 200,
+          "sha256": "6fca07a6da43d170e22ac8357a16e721b8b382b0d56fd8b293b99cfa803f9729",
+          "checked_at": "2026-12-02T10:16:48.034088+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://www.agoda.com/zh-tw/MCFUBON?ds=BfWv%2BNr4XuMtQHsn%C2%A0%C2%A0",
+          "role": "linked_page",
+          "label": "https://www.agoda.com/zh-tw/MCFUBON?ds=BfWv%2BNr4XuMtQHsn",
+          "status": 200,
+          "sha256": "51681271a51e10090dea2d5edb011351013a90fb8c27efcbdd573eb530ebde15",
+          "checked_at": "2026-12-02T10:17:02.719876+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://www.agoda.com/zh-tw/fubon",
+          "role": "linked_page",
+          "label": "https://www.agoda.com/zh-tw/fubon",
+          "status": 200,
+          "sha256": "918c1aeea38ea452eeeccce998b3efecb8c52d24ce1020cc0fcd282acbdd425b",
+          "checked_at": "2026-12-02T10:17:01.842395+00:00",
+          "format": "no_readable_text"
         }
       ],
       "observations": {
@@ -229,7 +296,21 @@
             "quote": "Agoda訂房最高享12%"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "period_scope",
+          "quote": "入住期間：2026/4/1 – 2026/6/29",
+          "source": 0,
+          "source_sha256": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e"
+        },
+        {
+          "field": "period_scope",
+          "quote": "◎入住期間: 2026/1/15 – 2028/3/31",
+          "source": 0,
+          "source_sha256": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -250,7 +331,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e",
-    "fetched_at": "2026-12-01T09:13:18.945802+00:00"
+    "fetched_at": "2026-12-02T10:18:29.516487+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

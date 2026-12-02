@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-7f0538102e78",
   "bank_id": "megabank",
   "title": "BT21信用卡新戶首刷好禮",
@@ -57,12 +57,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/bt21welcomegift2026h1",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "4044d033e6680c34e14e9fedccbee23817797904646815f8a40d56fff2a35b3f",
-        "fetched_at": "2026-12-01T09:16:25.674280+00:00"
+        "content_hash": "cb8bc6e8d0e58353e64b4eab19a0b015a57350f8e2d6c2ba4b908cd0ae41b41f",
+        "fetched_at": "2026-12-02T10:19:27.521245+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -209,7 +209,7 @@
     "title_source": {
       "quote": "BT21信用卡新戶首刷好禮",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/bt21welcomegift2026h1",
-      "content_hash": "4044d033e6680c34e14e9fedccbee23817797904646815f8a40d56fff2a35b3f"
+      "content_hash": "cb8bc6e8d0e58353e64b4eab19a0b015a57350f8e2d6c2ba4b908cd0ae41b41f"
     },
     "condition_clauses": [
       {
@@ -296,6 +296,24 @@
           "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
           "checked_at": "2026-12-01T21:22:08.145636+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/bt21welcomegift2026h1",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "d5492a5a964488d25c56e0a882bd5bbb9db583e059016356b2f12ab059746f12",
+          "checked_at": "2026-12-02T10:17:02.160967+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -305,7 +323,8 @@
             "quote": "新戶於活動期間申辦宇宙明星BT21信用卡正卡且核卡成功，並於核卡後30日內完成所有【新戶首刷禮指定任務】且登錄成功，享BT21摺疊購物車乙個。(限量2,400個)"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -326,8 +345,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/bt21welcomegift2026h1",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "4044d033e6680c34e14e9fedccbee23817797904646815f8a40d56fff2a35b3f",
-    "fetched_at": "2026-12-01T09:16:25.674280+00:00"
+    "content_hash": "cb8bc6e8d0e58353e64b4eab19a0b015a57350f8e2d6c2ba4b908cd0ae41b41f",
+    "fetched_at": "2026-12-02T10:19:27.521245+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

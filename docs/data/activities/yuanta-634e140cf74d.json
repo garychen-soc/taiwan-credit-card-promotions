@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "yuanta-634e140cf74d",
   "bank_id": "yuanta",
   "title": "【秋Chill好時光】百貨周年慶 最高享價值2,000元滿額禮",
@@ -33,7 +33,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "f50092fba38e46c16167955f80544730adc52f08270be45c04e8ec7cab175493",
-        "fetched_at": "2026-12-01T09:09:39.762948+00:00"
+        "fetched_at": "2026-12-02T10:16:28.108018+00:00"
       },
       "listing": {},
       "extraction": {
@@ -45,7 +45,7 @@
         "document_hash": "f50092fba38e46c16167955f80544730adc52f08270be45c04e8ec7cab175493",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -615,6 +615,15 @@
         "start": 3419,
         "end": 3489,
         "quote": "活動登錄於2026/9/22 00時00分開放至2026/10/31 23時59分止，登錄完成時間及名額之計算依本行系統接收完成登錄紀錄為準"
+      },
+      {
+        "id": "05965ba1b3fc76ef46c38985",
+        "field": "offer_condition",
+        "document_hash": "95bb338a03e8f5d816ae6fcfb9f160f48ec2553c6477b414656f4f6e4ad549ce",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5ba381b74500000493cd",
+        "start": 3157,
+        "end": 3209,
+        "quote": "活動地點：昇恆昌全區實體營業據點、金坊免稅店、澎坊免稅店（昇恆昌宅配網及昇恆昌免稅購物網不適用本活動）。"
       }
     ],
     "issues": [
@@ -954,6 +963,12 @@
           "registration_scope"
         ],
         "evidence_id": "c9dff6b4c0b4589bb6d0b914"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "05965ba1b3fc76ef46c38985"
       }
     ],
     "issuer_review": {
@@ -967,16 +982,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "f50092fba38e46c16167955f80544730adc52f08270be45c04e8ec7cab175493",
-          "checked_at": "2026-12-01T21:22:12.391170+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:55.197729+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
-          "checked_at": "2026-12-01T21:22:06.976328+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:50.601442+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bankwebIMG/dwn/DWN_6479ddabe6000000924ee83afef133a6.pdf",
+          "role": "attachment",
+          "label": "匯率避險專屬優惠方案",
+          "status": 200,
+          "sha256": "b403836ca9522b86147f7edb4a6b8c17f14a9b0ff1261060df7ced7cfbe60b38",
+          "checked_at": "2026-12-02T10:17:03.585893+00:00",
+          "format": "pdf"
         }
       ],
       "observations": {
@@ -990,7 +1016,15 @@
             "quote": "•活動期間：2026/09/3-2026/10/11"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "channel",
+          "quote": "活動地點：昇恆昌全區實體營業據點、金坊免稅店、澎坊免稅店（昇恆昌宅配網及昇恆昌免稅購物網不適用本活動）。",
+          "source": 0,
+          "source_sha256": "f50092fba38e46c16167955f80544730adc52f08270be45c04e8ec7cab175493"
+        }
+      ]
     }
   },
   "source_links": [
@@ -1072,7 +1106,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "f50092fba38e46c16167955f80544730adc52f08270be45c04e8ec7cab175493",
-    "fetched_at": "2026-12-01T09:09:39.762948+00:00"
+    "fetched_at": "2026-12-02T10:16:28.108018+00:00"
   },
   "source_listing": {},
   "source_extraction": {

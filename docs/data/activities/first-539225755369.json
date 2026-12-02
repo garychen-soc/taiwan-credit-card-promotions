@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-539225755369",
   "bank_id": "first",
   "title": "尊榮禮遇高鐵旅程",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -221,15 +221,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565707801631",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:22.726671+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:07.999374+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -240,6 +242,14 @@
           "page": 2,
           "status": 200,
           "sha256": "bce06a6ba60e2597bde67b0673bb8b14c344ec0fe71e77ceedda16a7db38e5f2"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "尊榮禮遇高鐵旅程",
+          "page": "2",
+          "status": 200,
+          "sha256": "eb3836f64f6bf1e8adc4068ee0eaa7b858f815d54dd179191a614aaf3f599191"
         }
       ],
       "observations": {
@@ -253,7 +263,8 @@
             "quote": "GLORY+世界卡、義享天地聯名世界卡、御璽商旅卡、鈦金商旅卡及雙幣卡：上月帳單活動卡別新增一般消費滿新台幣8萬元，當月享2張免費升等。(限接獲本行簡訊者適用)(同卡別正附卡合併計算，每戶每月最多2張，如有退貨交易將予以扣除，分期交易僅特約商店分期交易有列入統計並以期金計算，請詳閱注意事項)"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [],

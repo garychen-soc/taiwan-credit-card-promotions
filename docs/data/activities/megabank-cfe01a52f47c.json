@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-cfe01a52f47c",
   "bank_id": "megabank",
   "title": "Visa Account Updater服務說明",
@@ -29,12 +29,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vau",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "e0a02c665ae54baf2857fd10c492ca6e103931ca6a7286a6699f628a8ca74541",
-        "fetched_at": "2026-12-01T09:16:26.950494+00:00"
+        "content_hash": "93df9342b0c9db7770984d3b41534bc739c56af367be30148b566977c71f181a",
+        "fetched_at": "2026-12-02T10:19:27.714781+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -68,7 +68,7 @@
     "title_source": {
       "quote": "Visa Account Updater服務說明",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vau",
-      "content_hash": "e0a02c665ae54baf2857fd10c492ca6e103931ca6a7286a6699f628a8ca74541"
+      "content_hash": "93df9342b0c9db7770984d3b41534bc739c56af367be30148b566977c71f181a"
     },
     "condition_clauses": [
       {
@@ -107,12 +107,31 @@
           "label": "現行特約商店名單",
           "status": 200,
           "sha256": "b13427649e31d19f34bb62b37361d1aafd7adf75675a688ed1f05df371770ac7",
-          "checked_at": "2026-12-01T21:24:04.929234+00:00",
+          "checked_at": "2026-12-02T10:17:00.606412+00:00",
           "format": "pdf",
           "pages": 394
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vau",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "1a100dad899a02c369932fbfac3b047dc431c8f0049c5943d1b7d9fa169616e5",
+          "checked_at": "2026-12-02T10:17:10.270262+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -133,8 +152,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vau",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "e0a02c665ae54baf2857fd10c492ca6e103931ca6a7286a6699f628a8ca74541",
-    "fetched_at": "2026-12-01T09:16:26.950494+00:00"
+    "content_hash": "93df9342b0c9db7770984d3b41534bc739c56af367be30148b566977c71f181a",
+    "fetched_at": "2026-12-02T10:19:27.714781+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

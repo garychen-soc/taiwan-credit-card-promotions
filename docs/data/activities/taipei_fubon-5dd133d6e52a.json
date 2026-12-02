@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-5dd133d6e52a",
   "bank_id": "taipei_fubon",
   "title": "高鐵刷富邦卡享升等商務車廂",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "2eb6c79dc6a8da0714ce006b71c6a29caa660bdf68dc5fdd44961e8eebb2a980",
-        "fetched_at": "2026-12-01T09:13:21.397356+00:00"
+        "fetched_at": "2026-12-02T10:18:29.924061+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -69,7 +69,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "upgrade"
         ],
         "evidence_id": "f85925f74b7accbaa32b98b3"
       }
@@ -86,8 +87,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "2eb6c79dc6a8da0714ce006b71c6a29caa660bdf68dc5fdd44961e8eebb2a980",
-          "checked_at": "2026-12-01T21:22:26.160835+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:12.396402+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -95,6 +97,15 @@
           "status": 200,
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
           "format": "html"
         }
       ],
@@ -105,7 +116,16 @@
             "quote": "活動期間內，於高鐵各車站售票窗口或網路訂票系統及手機「T-EX行動購票」App之「信用卡優惠專區」刷卡購買標準車廂對號座車票，刷指定富邦信用卡，即可以加價升等費用或以紅利點數/哩程數兌換限量空位升等商務車廂，每次交易限購4張。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "活動期間內，於高鐵各車站售票窗口或網路訂票系統及手機「T-EX行動購票」App之「信用卡優惠專區」刷卡購買標準車廂對號座車票，刷指定富邦信用卡，即可以加價升等費用或以紅利點數/哩程數兌換限量空位升等商務車廂，每次交易限購4張",
+          "source": 0,
+          "source_sha256": "2eb6c79dc6a8da0714ce006b71c6a29caa660bdf68dc5fdd44961e8eebb2a980",
+          "value": "upgrade"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -126,7 +146,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "2eb6c79dc6a8da0714ce006b71c6a29caa660bdf68dc5fdd44961e8eebb2a980",
-    "fetched_at": "2026-12-01T09:13:21.397356+00:00"
+    "fetched_at": "2026-12-02T10:18:29.924061+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

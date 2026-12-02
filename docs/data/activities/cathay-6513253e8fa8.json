@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "cathay-6513253e8fa8",
   "bank_id": "cathay",
   "title": "CUBE JCB信用卡 驚喜推出 JCB冬日遊 陪您精彩每一刻",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -130,24 +130,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "60abbe15a7e6eb284b956875721f2b7b439ecf08f7dccde59f12a36f60cadbce",
-          "checked_at": "2026-12-01T21:22:09.582558+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.070995+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202611/jcbjprewards",
           "role": "source_document",
           "status": 200,
           "sha256": "60abbe15a7e6eb284b956875721f2b7b439ecf08f7dccde59f12a36f60cadbce",
-          "checked_at": "2026-12-01T21:22:19.409641+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:02.720832+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
-          "checked_at": "2026-12-01T21:22:20.244988+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:03.831785+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "status": 200,
@@ -156,9 +159,19 @@
           "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/travel/202611/jcbjprewards.model.json",
           "role": "issuer_api",
           "label": "國泰活動明細"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/travel/202611/jcbjprewards.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細",
+          "status": 200,
+          "sha256": "003c13ae867423e2139689b9a8c393061b74503954133530db540caf57ab92c1",
+          "checked_at": "2026-12-02T10:17:06.336355+00:00",
+          "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],

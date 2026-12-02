@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-7b26f655ac20",
   "bank_id": "first",
   "title": "美妝通路滿額享回饋-萊雅集團指定品牌官網",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -167,6 +167,15 @@
         "start": 1217,
         "end": 1315,
         "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
+      },
+      {
+        "id": "9aa54776ea3ffbdf302123f3",
+        "field": "offer_condition",
+        "document_hash": "aa2a594b54543f65c1d5270b204977bdfe43b4c4dee1fbbe063741430316a190",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700891843",
+        "start": 109,
+        "end": 138,
+        "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
       }
     ],
     "issues": [
@@ -213,6 +222,12 @@
           "card"
         ],
         "evidence_id": "73049fa5c02a42df60933671"
+      },
+      {
+        "fields": [
+          "registration_rule"
+        ],
+        "evidence_id": "9aa54776ea3ffbdf302123f3"
       }
     ],
     "issuer_review": {
@@ -225,15 +240,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700891843",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:21.560723+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:05.996063+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -244,6 +261,14 @@
           "page": 2,
           "status": 200,
           "sha256": "d82e47cb4de98c18131aa449520181e08e26e6b00afdc9b328bac20545df68af"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "美妝通路滿額享回饋-萊雅集團指定品牌官網",
+          "page": "2",
+          "status": 200,
+          "sha256": "fbd170686855757661f417d8d5f662e192901177e0a62f275490da0cdc26c5a9"
         }
       ],
       "observations": {
@@ -257,7 +282,27 @@
             "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【美妝通路滿額享回饋】活動特店交易(即本活動特店：大樹藥局、杏一、日藥本舖、佳瑪百貨、躍獅藥局、小三美日、三友藥妝全台實體門市及雅集團指定品牌之官方購物網站(蘭蔻LANCOME/契爾氏Kiehl´s/植村秀/HR赫蓮娜/亞曼尼ARMANI BEAUTY/YSL Beauty/VALENTINO BEAUTY/TAKAMI)，每月交易金額一併計算)，每戶每月八特店擇優回饋一次，八特店每月最高回饋88元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。",
+          "source": 3,
+          "source_sha256": "fbd170686855757661f417d8d5f662e192901177e0a62f275490da0cdc26c5a9"
+        },
+        {
+          "field": "threshold",
+          "quote": "指定品牌官網單筆滿1,000元贈88元刷卡金",
+          "source": 3,
+          "source_sha256": "fbd170686855757661f417d8d5f662e192901177e0a62f275490da0cdc26c5a9"
+        },
+        {
+          "field": "threshold",
+          "quote": "1. 於萊雅集團指定品牌之官方購物網站刷卡單筆滿1,000元贈88元刷卡金",
+          "source": 3,
+          "source_sha256": "fbd170686855757661f417d8d5f662e192901177e0a62f275490da0cdc26c5a9"
+        }
+      ]
     }
   },
   "source_links": [

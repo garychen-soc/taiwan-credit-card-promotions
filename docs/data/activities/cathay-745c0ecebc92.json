@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T13:24:51+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "cathay-745c0ecebc92",
   "bank_id": "cathay",
   "title": "蝦皮購物促刷檔期再加碼6%蝦幣",
@@ -56,7 +56,7 @@
         ],
         "document": {}
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "",
@@ -192,16 +192,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "a5d3e2696b5ced947f066d5fb5a2cc943335ed48daaf6570944763159fa3f662",
-          "checked_at": "2026-12-01T21:22:13.361636+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:16:55.908390+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
-          "checked_at": "2026-12-01T21:22:20.244988+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:03.831785+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "status": 200,
@@ -218,9 +220,28 @@
           "url": "https://shopee.tw/m/ShopeeCUBcobrandcard",
           "label": "登錄超級品牌日活動",
           "role": "linked_page"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202411/sp-campaign.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細",
+          "status": 200,
+          "sha256": "88a8af287bfa5a13fce94e2b4c5c3bd49d032c3be5cefec96857aa2db4a1e5a3",
+          "checked_at": "2026-12-02T10:17:15.769515+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://shopee.tw/m/ShopeeCUBcobrandcard",
+          "role": "linked_page",
+          "label": "登錄超級品牌日活動",
+          "status": 200,
+          "sha256": "4e468981efe5ec03dfbcf282e31d1afe771d5ec3426a9aed52b8132f38c2870c",
+          "checked_at": "2026-12-02T10:16:51.282822+00:00",
+          "format": "no_readable_text"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-7e6eef551fd6",
   "bank_id": "taipei_fubon",
   "title": "新戶辦OP卡最高送1500",
@@ -45,11 +45,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "bc14e2547d27ada6663ad3722a240334d9fcd04ac100bdedc339ce23de116cec",
-        "fetched_at": "2026-12-01T09:13:13.221794+00:00"
+        "fetched_at": "2026-12-02T10:18:28.810686+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -221,6 +221,33 @@
         "start": 2080,
         "end": 2153,
         "quote": "9.被回饋客戶所持Open Possible聯名卡於回饋當時須為有效卡，若有遭限制或停用、延遲繳款或其他違反信用卡約定條款之情事，將喪失本活動資格"
+      },
+      {
+        "id": "8bdfdd4089619a37686797a8",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 243,
+        "end": 314,
+        "quote": "核卡後30天內，一般消費累積刷滿NT$10,000，加贈600元統一超商虛擬商品卡(需登錄，每戶限回饋1次，上限600元統一超商虛擬商品卡)。"
+      },
+      {
+        "id": "1b680c77cad6298cd84afa8a",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 342,
+        "end": 420,
+        "quote": "核卡後6個月內，於以下指定通路刷卡消費，享加碼8%回饋(需登錄，每戶加碼上限500元刷卡金，myfone網路門市及指定AI含原權益2%，共回饋最高10%)。"
+      },
+      {
+        "id": "e5c15f0fcecb2a4167455d64",
+        "field": "offer_condition",
+        "document_hash": "22f07c1e1fb6fb3a11d91b8a038c3a432cb355b107e7a26d501f2e7d429ec64f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000267",
+        "start": 788,
+        "end": 923,
+        "quote": "4.【好禮2】新戶核卡後30天內(最後消費日：2027/2/28)符合一般消費累積滿10,000元之回饋資格且成功登錄者，本行將於以下時間陸續將統一超商虛擬商品卡之兌換序號以簡訊寄至正卡持卡人所留存於台北富邦銀行之手機門號，每戶回饋1次，上限600元統一超商虛擬商品卡："
       }
     ],
     "issues": [
@@ -285,6 +312,24 @@
           "card"
         ],
         "evidence_id": "b9cdd146b7b95e59a4e8c372"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "8bdfdd4089619a37686797a8"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "1b680c77cad6298cd84afa8a"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e5c15f0fcecb2a4167455d64"
       }
     ],
     "issuer_review": {
@@ -298,8 +343,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "bc14e2547d27ada6663ad3722a240334d9fcd04ac100bdedc339ce23de116cec",
-          "checked_at": "2026-12-01T21:22:09.408848+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.007374+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -307,6 +353,33 @@
           "status": 200,
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://ebankcld.taipeifubon.com.tw/start/FubonPlus",
+          "role": "linked_page",
+          "label": "Fubon+ 台北富邦行動銀行",
+          "status": 200,
+          "sha256": "acc22d89b190c8bbe8773f49cc449a0f1c5da40d2f7294d6f7ff91dcbd9ef5be",
+          "checked_at": "2026-12-02T10:17:10.507258+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+          "role": "linked_page",
+          "label": "立即登錄",
+          "status": 200,
+          "sha256": "56e5509e35249e53e67016b52780ce117ad1af40b19fd10494005d4f01b30063",
+          "checked_at": "2026-12-02T10:16:56.368788+00:00",
           "format": "html"
         }
       ],
@@ -321,7 +394,27 @@
             "quote": "6.【好禮3】新戶核卡後6個月內(最後消費日：2027/7/31)於myfone網路門市、指定AI(Perplexity、ChatGPT、Gemini、Copilot、Grok)、指定外送(限國內Uber Eats及Foodpanda)刷卡消費且成功登錄者，享加碼8%回饋，活動期間指定通路消費加碼上限500元刷卡金/戶；符合資格者，本行將於以下時間陸續將刷卡金回饋至正卡持卡人信用卡帳上："
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "核卡後30天內，一般消費累積刷滿NT$10,000，加贈600元統一超商虛擬商品卡(需登錄，每戶限回饋1次，上限600元統一超商虛擬商品卡)。",
+          "source": 0,
+          "source_sha256": "bc14e2547d27ada6663ad3722a240334d9fcd04ac100bdedc339ce23de116cec"
+        },
+        {
+          "field": "cap",
+          "quote": "核卡後6個月內，於以下指定通路刷卡消費，享加碼8%回饋(需登錄，每戶加碼上限500元刷卡金，myfone網路門市及指定AI含原權益2%，共回饋最高10%)。",
+          "source": 0,
+          "source_sha256": "bc14e2547d27ada6663ad3722a240334d9fcd04ac100bdedc339ce23de116cec"
+        },
+        {
+          "field": "cap",
+          "quote": "4.【好禮2】新戶核卡後30天內(最後消費日：2027/2/28)符合一般消費累積滿10,000元之回饋資格且成功登錄者，本行將於以下時間陸續將統一超商虛擬商品卡之兌換序號以簡訊寄至正卡持卡人所留存於台北富邦銀行之手機門號，每戶回饋1次，上限600元統一超商虛擬商品卡：",
+          "source": 0,
+          "source_sha256": "bc14e2547d27ada6663ad3722a240334d9fcd04ac100bdedc339ce23de116cec"
+        }
+      ]
     }
   },
   "source_links": [
@@ -347,7 +440,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "bc14e2547d27ada6663ad3722a240334d9fcd04ac100bdedc339ce23de116cec",
-    "fetched_at": "2026-12-01T09:13:13.221794+00:00"
+    "fetched_at": "2026-12-02T10:18:28.810686+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

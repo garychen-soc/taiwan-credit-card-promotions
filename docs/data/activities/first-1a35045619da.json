@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-1a35045619da",
   "bank_id": "first",
   "title": "Apple Store滿額享回饋",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -154,6 +154,24 @@
         "start": 448,
         "end": 514,
         "quote": "惟被回饋客戶所持之第一銀行信用卡於刷卡金回饋當時需為有效卡，若遭限制或停止使用、延遲繳款或其他違反信用卡契約之情事，將喪失本活動資格"
+      },
+      {
+        "id": "3a9cb7ba1dabf04654e7e155",
+        "field": "offer_condition",
+        "document_hash": "a1ee8707460e1b3f49adbf49213231ebfcaf2758eb54360235c3785e14bf4931",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696862208",
+        "start": 104,
+        "end": 133,
+        "quote": "(活動需每季登錄，採每季回饋，每戶每季回饋上限800元)。"
+      },
+      {
+        "id": "716e353468998c08dff9f55b",
+        "field": "offer_condition",
+        "document_hash": "a1ee8707460e1b3f49adbf49213231ebfcaf2758eb54360235c3785e14bf4931",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696862208",
+        "start": 272,
+        "end": 308,
+        "quote": "本活動限正卡持卡人登錄參加，正、附卡合併計算，每戶每季回饋上限800元。"
       }
     ],
     "issues": [
@@ -202,6 +220,19 @@
           "card"
         ],
         "evidence_id": "94bd13a2e74c36b4236bca5d"
+      },
+      {
+        "fields": [
+          "registration_rule",
+          "cap"
+        ],
+        "evidence_id": "3a9cb7ba1dabf04654e7e155"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "716e353468998c08dff9f55b"
       }
     ],
     "issuer_review": {
@@ -214,15 +245,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696862208",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:19.249300+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:02.465291+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -233,6 +266,14 @@
           "page": 2,
           "status": 200,
           "sha256": "5489b6476ea46fe79fc2c8717cf370cc29484a9030c3a7594591e3d9986b72c0"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "Apple Store滿額享回饋",
+          "page": "2",
+          "status": 200,
+          "sha256": "e7ca5c80166d999b56dcd3ffd1ddd4e2a31b86867afed431690efbb3ff6a4614"
         }
       ],
       "observations": {
@@ -246,7 +287,39 @@
             "quote": "名額限量回饋，每季限量40名，如額滿第一銀行得關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "(活動需每季登錄，採每季回饋，每戶每季回饋上限800元)。",
+          "source": 3,
+          "source_sha256": "e7ca5c80166d999b56dcd3ffd1ddd4e2a31b86867afed431690efbb3ff6a4614"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆滿30,000元贈800元刷卡金",
+          "source": 3,
+          "source_sha256": "e7ca5c80166d999b56dcd3ffd1ddd4e2a31b86867afed431690efbb3ff6a4614"
+        },
+        {
+          "field": "threshold",
+          "quote": "活動期間於Apple Store刷一銀信用卡單筆滿30,000元贈800元刷卡金",
+          "source": 3,
+          "source_sha256": "e7ca5c80166d999b56dcd3ffd1ddd4e2a31b86867afed431690efbb3ff6a4614"
+        },
+        {
+          "field": "cap",
+          "quote": "(活動需每季登錄，採每季回饋，每戶每季回饋上限800元)。",
+          "source": 3,
+          "source_sha256": "e7ca5c80166d999b56dcd3ffd1ddd4e2a31b86867afed431690efbb3ff6a4614"
+        },
+        {
+          "field": "cap",
+          "quote": "本活動限正卡持卡人登錄參加，正、附卡合併計算，每戶每季回饋上限800元。",
+          "source": 3,
+          "source_sha256": "e7ca5c80166d999b56dcd3ffd1ddd4e2a31b86867afed431690efbb3ff6a4614"
+        }
+      ]
     }
   },
   "source_links": [

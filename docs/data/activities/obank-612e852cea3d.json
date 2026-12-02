@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "obank-612e852cea3d",
   "bank_id": "obank",
   "title": "王道x薰衣草森林",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -132,9 +132,37 @@
           "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
           "checked_at": "2026-12-01T21:22:05.730735+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "f1dcf206b132604721b3e8edef33771f6143364543ea2eb4ee06dd7a084a1730",
+          "checked_at": "2026-12-02T10:17:10.331790+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+          "role": "source_document",
+          "label": "",
+          "status": 200,
+          "sha256": "da7d695cede1e588a17b254e7ce8238b4d9153be58bd7581349850681849e67d",
+          "checked_at": "2026-12-02T10:16:54.864324+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "ddef29971db74483a34d227efbe5b0191bea3db9ced4ffd49597defded21036f",
+          "checked_at": "2026-12-02T10:16:49.038227+00:00",
+          "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],

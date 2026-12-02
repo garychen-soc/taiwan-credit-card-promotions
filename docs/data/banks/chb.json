@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T13:27:27+08:00",
+  "generated_at": "2026-12-03T01:25:29+08:00",
   "bank_id": "chb",
   "bank_name": "彰化銀行",
-  "activity_count": 23,
+  "activity_count": 24,
   "activities": [
     {
       "id": "chb-cd808c87e379",
@@ -62,7 +62,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -70,7 +70,7 @@
         ],
         "review_notes": {
           "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -133,7 +133,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -200,7 +200,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -269,7 +269,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -277,11 +277,152 @@
         ],
         "review_notes": {
           "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/chb-94bfd6107e11.json"
+    },
+    {
+      "id": "chb-5a2968cb6683",
+      "bank_id": "chb",
+      "bank_name": "彰化銀行",
+      "title": "【百貨購物】十二月寵愛卡友 指定百貨通路刷彰銀 最高享10%回饋",
+      "merchant": "【百貨購物】十二月寵愛卡友 指定百貨通路刷彰銀 最高享10%回饋",
+      "categories": [
+        "百貨購物"
+      ],
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：1. 於指定百貨刷彰銀實體信用卡單筆滿1,000元(含)以上，消費滿額並於活動期間內完成登錄(限正卡)，享回饋100元刷卡金，各指定百貨通路，各限量1,000名",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3803",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://www.bankchb.com/frontend/CampaignLog.html(另開視窗",
+      "registration_url_kind": "activity_specific",
+      "registration_windows": [
+        {
+          "start": "2026-12-04T10:00:00+08:00",
+          "end": "2026-12-31T23:59:00+08:00",
+          "label": "活動登錄期間",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 10.0,
+      "max_reward_amount_twd": 100,
+      "reward_label": "【百貨購物】十二月寵愛卡友 指定百貨通路刷彰銀 最高享10%回饋",
+      "featured": false,
+      "tags": [
+        "【百貨購物】十二月寵愛卡友 指定百貨通路刷彰銀 最高享10%回饋",
+        "彰化銀行",
+        "百貨購物"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/chb-5a2968cb6683.json"
+    },
+    {
+      "id": "chb-a781efc68e14",
+      "bank_id": "chb",
+      "bank_name": "彰化銀行",
+      "title": "【百貨購物】誠品線上 滿額登錄送刷卡金",
+      "merchant": "【百貨購物】誠品線上 滿額登錄送刷卡金",
+      "categories": [
+        "百貨購物"
+      ],
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：單筆消費滿2,500元(含)以上，回饋150元刷卡金(限量60份)",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3799",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://www.bankchb.com/frontend/CampaignLog.html",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 350,
+      "reward_label": "單筆消費滿2,500元(含)以上，回饋150元刷卡金(限量60份)",
+      "featured": false,
+      "tags": [
+        "【百貨購物】誠品線上 滿額登錄送刷卡金",
+        "彰化銀行",
+        "百貨購物"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/chb-a781efc68e14.json"
     },
     {
       "id": "chb-b5ecb750ab8d",
@@ -338,7 +479,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -405,7 +546,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -472,7 +613,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -548,7 +689,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -558,6 +699,262 @@
         }
       },
       "detail_ref": "activities/chb-ef66ac41a562.json"
+    },
+    {
+      "id": "chb-461fd2051a2a",
+      "bank_id": "chb",
+      "bank_name": "彰化銀行",
+      "title": "【線上購物】MOMO全通路12月促刷活動",
+      "merchant": "【線上購物】MOMO全通路12月促刷活動",
+      "categories": [
+        "網購"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "官方條款摘錄：(1) 單筆消費且須分期付款滿20,000元(含)以上，回饋500元刷卡金 (限量50名)",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3783",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "https://www.bankchb.com/frontend/CampaignLog.html?v=1",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 2500,
+      "reward_label": "(1) 單筆消費且須分期付款滿20,000元(含)以上，回饋500元刷卡金 (限量50名)",
+      "featured": false,
+      "tags": [
+        "【線上購物】MOMO全通路12月促刷活動",
+        "彰化銀行",
+        "網購"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/chb-461fd2051a2a.json"
+    },
+    {
+      "id": "chb-b03f99998d81",
+      "bank_id": "chb",
+      "bank_name": "彰化銀行",
+      "title": "【線上購物】PChome線上購物12月促刷活動",
+      "merchant": "【線上購物】PChome線上購物12月促刷活動",
+      "categories": [
+        "網購"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "官方條款摘錄：(1)單筆消費且須分期付款滿15,000元(含)以上，回饋550元刷卡金 (限量120名)",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3784",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "https://www.bankchb.com/frontend/CampaignLog.html?v=1",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 2000,
+      "reward_label": "(1)單筆消費且須分期付款滿15,000元(含)以上，回饋550元刷卡金 (限量120名)",
+      "featured": false,
+      "tags": [
+        "【線上購物】PChome線上購物12月促刷活動",
+        "彰化銀行",
+        "網購"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/chb-b03f99998d81.json"
+    },
+    {
+      "id": "chb-80e91da11a3a",
+      "bank_id": "chb",
+      "bank_name": "彰化銀行",
+      "title": "【線上購物】Yahoo購物12月促刷活動",
+      "merchant": "【線上購物】Yahoo購物12月促刷活動",
+      "categories": [
+        "其他優惠"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "官方條款摘錄：※單筆消費且須分期付款滿6,000元(含)以上，回饋200元刷卡金 (限量120名)",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3787",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "https://www.bankchb.com/frontend/CampaignLog.html?v=1",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 1000,
+      "reward_label": "※單筆消費且須分期付款滿6,000元(含)以上，回饋200元刷卡金 (限量120名)",
+      "featured": false,
+      "tags": [
+        "【線上購物】Yahoo購物12月促刷活動",
+        "彰化銀行",
+        "其他優惠"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/chb-80e91da11a3a.json"
+    },
+    {
+      "id": "chb-12a740fd2e3f",
+      "bank_id": "chb",
+      "bank_name": "彰化銀行",
+      "title": "【線上購物】淘寶網12月促刷活動",
+      "merchant": "【線上購物】淘寶網12月促刷活動",
+      "categories": [
+        "其他優惠"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "官方條款摘錄：(1)單筆消費滿20,000元(含)以上，回饋600元刷卡金 (限量120名)",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3786",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "https://www.bankchb.com/frontend/CampaignLog.html?v=1",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 1000,
+      "reward_label": "(1)單筆消費滿20,000元(含)以上，回饋600元刷卡金 (限量120名)",
+      "featured": false,
+      "tags": [
+        "【線上購物】淘寶網12月促刷活動",
+        "彰化銀行",
+        "其他優惠"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/chb-12a740fd2e3f.json"
     },
     {
       "id": "chb-341f4649d406",
@@ -615,13 +1012,15 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "upgrade"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -683,7 +1082,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -693,6 +1092,73 @@
         }
       },
       "detail_ref": "activities/chb-9983fb106dfa.json"
+    },
+    {
+      "id": "chb-293c9e1b07ac",
+      "bank_id": "chb",
+      "bank_name": "彰化銀行",
+      "title": "【百貨購物】彰化銀行與夢時代購物中心~卡友集合享好康",
+      "merchant": "【百貨購物】彰化銀行與夢時代購物中心~卡友集合享好康",
+      "categories": [
+        "百貨購物"
+      ],
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3805",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "【百貨購物】彰化銀行與夢時代購物中心~卡友集合享好康",
+        "彰化銀行",
+        "百貨購物"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "voucher"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+        }
+      },
+      "detail_ref": "activities/chb-293c9e1b07ac.json"
     },
     {
       "id": "chb-38635046a9e6",
@@ -748,7 +1214,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -814,7 +1280,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -827,141 +1293,7 @@
       "detail_ref": "activities/chb-55b713505fcd.json"
     },
     {
-      "id": "chb-f9c42e571a3d",
-      "bank_id": "chb",
-      "bank_name": "彰化銀行",
-      "title": "【百貨購物】十一月寵愛卡友 指定百貨通路刷彰銀 最高享20%回饋",
-      "merchant": "【百貨購物】十一月寵愛卡友 指定百貨通路刷彰銀 最高享20%回饋",
-      "categories": [
-        "百貨購物"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3768",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "【百貨購物】十一月寵愛卡友 指定百貨通路刷彰銀 最高享20%回饋",
-        "彰化銀行",
-        "百貨購物"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "unknown",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/chb-f9c42e571a3d.json"
-    },
-    {
-      "id": "chb-c6470bc68981",
-      "bank_id": "chb",
-      "bank_name": "彰化銀行",
-      "title": "【百貨購物】彰化銀行與夢時代購物中心~卡友集合享好康",
-      "merchant": "【百貨購物】彰化銀行與夢時代購物中心~卡友集合享好康",
-      "categories": [
-        "百貨購物"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3770",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "【百貨購物】彰化銀行與夢時代購物中心~卡友集合享好康",
-        "彰化銀行",
-        "百貨購物"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "unknown",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/chb-c6470bc68981.json"
-    },
-    {
-      "id": "chb-357ef1ef9bcb",
+      "id": "chb-b9609341181d",
       "bank_id": "chb",
       "bank_name": "彰化銀行",
       "title": "【百貨購物】彰銀信用卡專屬禮遇 於麗晶精品最高享9,000元回饋",
@@ -972,7 +1304,7 @@
       "start_date": "",
       "end_date": null,
       "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3771",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3807",
       "registration_required": false,
       "parent_activity_id": "",
       "activity_periods": [],
@@ -993,10 +1325,10 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
-        "scope": "unknown",
+        "scope": "supported",
         "registration_requirement": "unknown",
         "spend_period": "unknown",
         "period_kind": "spending",
@@ -1006,26 +1338,23 @@
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
+        "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
+          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "reward": "目前取得的本方案條款未能確認此欄。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
-      "detail_ref": "activities/chb-357ef1ef9bcb.json"
+      "detail_ref": "activities/chb-b9609341181d.json"
     },
     {
       "id": "chb-ed373404e973",
@@ -1076,7 +1405,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -1087,25 +1416,25 @@
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/chb-ed373404e973.json"
     },
     {
-      "id": "chb-7bd6b1275633",
+      "id": "chb-66f074fbb66d",
       "bank_id": "chb",
       "bank_name": "彰化銀行",
-      "title": "【百貨購物】誠品線上 滿額登錄送刷卡金",
-      "merchant": "【百貨購物】誠品線上 滿額登錄送刷卡金",
+      "title": "【百貨購物】百貨聖誕歡樂購，刷彰銀卡享限定優惠，當日最高享7,200元回饋!",
+      "merchant": "【百貨購物】百貨聖誕歡樂購，刷彰銀卡享限定優惠，當日最高享7,200元回饋!",
       "categories": [
         "百貨購物"
       ],
       "start_date": "",
       "end_date": null,
       "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3769",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3764",
       "registration_required": false,
       "parent_activity_id": "",
       "activity_periods": [],
@@ -1119,17 +1448,17 @@
       "reward_label": "",
       "featured": false,
       "tags": [
-        "【百貨購物】誠品線上 滿額登錄送刷卡金",
+        "【百貨購物】百貨聖誕歡樂購，刷彰銀卡享限定優惠，當日最高享7,200元回饋!",
         "彰化銀行",
         "百貨購物"
       ],
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
-        "scope": "unknown",
+        "scope": "supported",
         "registration_requirement": "unknown",
         "spend_period": "unknown",
         "period_kind": "spending",
@@ -1139,26 +1468,25 @@
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
+        "title": "supported",
+        "benefit_types": [
+          "voucher"
+        ],
         "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
+          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
-      "detail_ref": "activities/chb-7bd6b1275633.json"
+      "detail_ref": "activities/chb-66f074fbb66d.json"
     },
     {
       "id": "chb-7afccebbba07",
@@ -1209,7 +1537,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -1220,25 +1548,25 @@
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/chb-7afccebbba07.json"
     },
     {
-      "id": "chb-86d410cd7504",
+      "id": "chb-6006afefdffb",
       "bank_id": "chb",
       "bank_name": "彰化銀行",
-      "title": "【線上購物】MOMO全通路11月促刷活動",
-      "merchant": "【線上購物】MOMO全通路11月促刷活動",
+      "title": "【線上購物】網購平台12月優惠活動",
+      "merchant": "【線上購物】網購平台12月優惠活動",
       "categories": [
         "網購"
       ],
       "start_date": "",
       "end_date": null,
       "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3751",
+      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3450",
       "registration_required": false,
       "parent_activity_id": "",
       "activity_periods": [],
@@ -1252,17 +1580,17 @@
       "reward_label": "",
       "featured": false,
       "tags": [
-        "【線上購物】MOMO全通路11月促刷活動",
+        "【線上購物】網購平台12月優惠活動",
         "彰化銀行",
         "網購"
       ],
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
-        "scope": "unknown",
+        "scope": "supported",
         "registration_requirement": "unknown",
         "spend_period": "unknown",
         "period_kind": "spending",
@@ -1272,294 +1600,23 @@
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
+        "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
+          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "reward": "目前取得的本方案條款未能確認此欄。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
-      "detail_ref": "activities/chb-86d410cd7504.json"
-    },
-    {
-      "id": "chb-9a93a39373c2",
-      "bank_id": "chb",
-      "bank_name": "彰化銀行",
-      "title": "【線上購物】PChome線上購物11月促刷活動",
-      "merchant": "【線上購物】PChome線上購物11月促刷活動",
-      "categories": [
-        "網購"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3752",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "【線上購物】PChome線上購物11月促刷活動",
-        "彰化銀行",
-        "網購"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "unknown",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/chb-9a93a39373c2.json"
-    },
-    {
-      "id": "chb-59ca90d6bebc",
-      "bank_id": "chb",
-      "bank_name": "彰化銀行",
-      "title": "【線上購物】Yahoo購物11月促刷活動",
-      "merchant": "【線上購物】Yahoo購物11月促刷活動",
-      "categories": [
-        "其他優惠"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3755",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "【線上購物】Yahoo購物11月促刷活動",
-        "彰化銀行",
-        "其他優惠"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "unknown",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/chb-59ca90d6bebc.json"
-    },
-    {
-      "id": "chb-bcf891c76370",
-      "bank_id": "chb",
-      "bank_name": "彰化銀行",
-      "title": "【線上購物】淘寶網11月促刷活動",
-      "merchant": "【線上購物】淘寶網11月促刷活動",
-      "categories": [
-        "其他優惠"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3754",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "【線上購物】淘寶網11月促刷活動",
-        "彰化銀行",
-        "其他優惠"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "unknown",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/chb-bcf891c76370.json"
-    },
-    {
-      "id": "chb-a38f720892cd",
-      "bank_id": "chb",
-      "bank_name": "彰化銀行",
-      "title": "【線上購物】網購平台11月優惠活動",
-      "merchant": "【線上購物】網購平台11月優惠活動",
-      "categories": [
-        "網購"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3496",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "【線上購物】網購平台11月優惠活動",
-        "彰化銀行",
-        "網購"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "活動截止日尚未確認。 尚未取得可核對的官方條款。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "unknown",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "listing_only",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/chb-a38f720892cd.json"
+      "detail_ref": "activities/chb-6006afefdffb.json"
     }
   ]
 }

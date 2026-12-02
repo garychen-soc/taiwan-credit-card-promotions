@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "yuanta-a13cb4c79850",
   "bank_id": "yuanta",
   "title": "中租租車 短租刷卡優惠",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "1ee9d12757e8bac52131ceca2212a76d7d77c9880a5f335b9d738ce74e80dd2e",
-        "fetched_at": "2026-12-01T09:09:42.829605+00:00"
+        "fetched_at": "2026-12-02T10:16:29.209548+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "1ee9d12757e8bac52131ceca2212a76d7d77c9880a5f335b9d738ce74e80dd2e",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-13",
@@ -118,19 +118,31 @@
           "role": "activity",
           "status": 200,
           "sha256": "1ee9d12757e8bac52131ceca2212a76d7d77c9880a5f335b9d738ce74e80dd2e",
-          "checked_at": "2026-12-01T21:22:11.194381+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:54.068977+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
-          "checked_at": "2026-12-01T21:22:06.976328+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:50.601442+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bankwebIMG/dwn/DWN_6479ddabe6000000924ee83afef133a6.pdf",
+          "role": "attachment",
+          "label": "匯率避險專屬優惠方案",
+          "status": 200,
+          "sha256": "b403836ca9522b86147f7edb4a6b8c17f14a9b0ff1261060df7ced7cfbe60b38",
+          "checked_at": "2026-12-02T10:17:03.585893+00:00",
+          "format": "pdf"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -208,7 +220,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "1ee9d12757e8bac52131ceca2212a76d7d77c9880a5f335b9d738ce74e80dd2e",
-    "fetched_at": "2026-12-01T09:09:42.829605+00:00"
+    "fetched_at": "2026-12-02T10:16:29.209548+00:00"
   },
   "source_listing": {},
   "source_extraction": {

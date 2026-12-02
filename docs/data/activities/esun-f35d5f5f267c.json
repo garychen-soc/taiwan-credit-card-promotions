@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:25:29+08:00",
   "activity_id": "esun-f35d5f5f267c",
   "bank_id": "esun",
   "title": "易遊網 團旅、高鐵假期，最高折1,200元",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "88a26b3b7ccc9045f7d8d8d6136c67cb948c6d63e9c28e9ce6ca6a7e7a497f2d",
-        "fetched_at": "2026-12-01T09:09:58.801640+00:00"
+        "fetched_at": "2026-12-02T10:16:36.739214+00:00"
       },
       "listing": {},
       "extraction": {
@@ -57,10 +57,10 @@
           "status_code": 200,
           "content_type": "text/html",
           "content_hash": "88a26b3b7ccc9045f7d8d8d6136c67cb948c6d63e9c28e9ce6ca6a7e7a497f2d",
-          "fetched_at": "2026-12-01T09:09:58.801640+00:00"
+          "fetched_at": "2026-12-02T10:16:36.739214+00:00"
         }
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -727,32 +727,31 @@
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3278",
           "role": "activity",
+          "label": "",
           "status": 200,
           "sha256": "88a26b3b7ccc9045f7d8d8d6136c67cb948c6d63e9c28e9ce6ca6a7e7a497f2d",
-          "checked_at": "2026-12-01T21:22:17.089322+00:00",
+          "checked_at": "2026-12-02T10:16:59.858648+00:00",
           "format": "html"
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
+          "label": "",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
           "format": "html"
         }
       ],
-      "observations": {
-        "spend_period": [
-          {
-            "source": 0,
-            "quote": "活動期間：2026/10/14~2026/12/31"
-          },
-          {
-            "source": 0,
-            "quote": "活動期間：2026/8/1~2026/12/31"
-          }
-        ]
-      }
+      "observations": {},
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "適用卡別：玉山全卡友",
+          "source": 0,
+          "source_sha256": "88a26b3b7ccc9045f7d8d8d6136c67cb948c6d63e9c28e9ce6ca6a7e7a497f2d"
+        }
+      ]
     }
   },
   "source_links": [
@@ -781,7 +780,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "88a26b3b7ccc9045f7d8d8d6136c67cb948c6d63e9c28e9ce6ca6a7e7a497f2d",
-    "fetched_at": "2026-12-01T09:09:58.801640+00:00"
+    "fetched_at": "2026-12-02T10:16:36.739214+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -806,7 +805,7 @@
       "status_code": 200,
       "content_type": "text/html",
       "content_hash": "88a26b3b7ccc9045f7d8d8d6136c67cb948c6d63e9c28e9ce6ca6a7e7a497f2d",
-      "fetched_at": "2026-12-01T09:09:58.801640+00:00"
+      "fetched_at": "2026-12-02T10:16:36.739214+00:00"
     }
   },
   "source_aliases": [],

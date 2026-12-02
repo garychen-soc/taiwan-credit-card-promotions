@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-83645b935c3d",
   "bank_id": "esun",
   "title": "【e point移轉活動】",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "26fa417021f3c0e163332b2f23711a411c1676684bc5f6fa47510f1b27640f2b",
-        "fetched_at": "2026-12-01T09:10:15.558845+00:00"
+        "fetched_at": "2026-12-02T10:16:42.852473+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
@@ -112,6 +112,15 @@
         "start": 1820,
         "end": 1879,
         "quote": "每筆轉 (收) 點最低100 (含) 點，每月 (日曆月) 轉 (收) 點上限3,000點，轉 (收) 點個別計算上限"
+      },
+      {
+        "id": "3d62caad44f291fa71df0882",
+        "field": "offer_condition",
+        "document_hash": "7a0971d63ffdaa5684efb25fcf02f0a25a9b14675c613ea22285249db1e3ed42",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8048",
+        "start": 1820,
+        "end": 1880,
+        "quote": "每筆轉 (收) 點最低100 (含) 點，每月 (日曆月) 轉 (收) 點上限3,000點，轉 (收) 點個別計算上限。"
       }
     ],
     "issues": [
@@ -141,6 +150,12 @@
           "cap"
         ],
         "evidence_id": "6679958b7f852be32c12f9c2"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "3d62caad44f291fa71df0882"
       }
     ],
     "issuer_review": {
@@ -154,16 +169,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "26fa417021f3c0e163332b2f23711a411c1676684bc5f6fa47510f1b27640f2b",
-          "checked_at": "2026-12-01T21:22:07.899684+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:51.502150+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         }
       ],
       "observations": {
@@ -173,7 +190,15 @@
             "quote": "e point不得要求本行折換現金或其他非回饋項目之給付。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "每筆轉 (收) 點最低100 (含) 點，每月 (日曆月) 轉 (收) 點上限3,000點，轉 (收) 點個別計算上限。",
+          "source": 0,
+          "source_sha256": "26fa417021f3c0e163332b2f23711a411c1676684bc5f6fa47510f1b27640f2b"
+        }
+      ]
     }
   },
   "source_links": [
@@ -201,7 +226,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "26fa417021f3c0e163332b2f23711a411c1676684bc5f6fa47510f1b27640f2b",
-    "fetched_at": "2026-12-01T09:10:15.558845+00:00"
+    "fetched_at": "2026-12-02T10:16:42.852473+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

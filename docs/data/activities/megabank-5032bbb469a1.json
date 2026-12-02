@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-5032bbb469a1",
   "bank_id": "megabank",
   "title": "Gogoro 購車分期滿額禮",
@@ -31,12 +31,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "bc40671c524369b79296b3743fdff7d0296e7c3b9d84ef5534df63ff9db1d87d",
-        "fetched_at": "2026-12-01T09:16:23.436961+00:00"
+        "content_hash": "c318eb43495161b34f05f58f008eab9e95b4977b31abde6bbed57090e8b2751c",
+        "fetched_at": "2026-12-02T10:19:26.793981+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -256,7 +256,7 @@
     "title_source": {
       "quote": "Gogoro 購車分期滿額禮",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
-      "content_hash": "bc40671c524369b79296b3743fdff7d0296e7c3b9d84ef5534df63ff9db1d87d"
+      "content_hash": "c318eb43495161b34f05f58f008eab9e95b4977b31abde6bbed57090e8b2751c"
     },
     "condition_clauses": [
       {
@@ -378,6 +378,24 @@
           "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
           "checked_at": "2026-12-01T21:22:08.145636+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "6e4c945e9ac81630acb71b16009eea21f8b2fc562bcd9f726317b477945b4805",
+          "checked_at": "2026-12-02T10:16:50.074060+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -391,7 +409,8 @@
             "quote": "※活動登錄開放期間：115/7/1~9/30開放1,000名、115/10/1~12/31開放1,000名。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -412,8 +431,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "bc40671c524369b79296b3743fdff7d0296e7c3b9d84ef5534df63ff9db1d87d",
-    "fetched_at": "2026-12-01T09:16:23.436961+00:00"
+    "content_hash": "c318eb43495161b34f05f58f008eab9e95b4977b31abde6bbed57090e8b2751c",
+    "fetched_at": "2026-12-02T10:19:26.793981+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

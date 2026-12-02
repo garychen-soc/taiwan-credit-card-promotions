@@ -1,0 +1,188 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-03T01:20:27+08:00",
+  "activity_id": "obank-a4c6178d6197",
+  "bank_id": "obank",
+  "title": "iPASS MONEY綁王道卡消費，樂享5%回饋",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告。(11月份活動已於11/09額滿) 活動詳情>>",
+  "terms_sections": {
+    "period": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告。(11月份活動已於11/09額滿) 活動詳情>>"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-a4c6178d6197",
+    "campaign_id": "obank-a4c6178d6197",
+    "bank_id": "obank",
+    "title": "iPASS MONEY綁王道卡消費，樂享5%回饋",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+      "text_hash": "5d2f057f74280278a56a420b3b1cda4d4f4e999c74c49b68d8257559e7ec9827",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_3",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "2020c564521c521593cef3a3a47bde920550a8d9ca6d8b2188b18b18193d3739",
+        "fetched_at": "2026-12-01T15:49:32.861792+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-08-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "db056529b9c6bd5e01b57239"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告",
+        "unit": "percent",
+        "evidence_id": "5d5d424cd8de0cd02012d8cd"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告",
+        "unit": "points",
+        "evidence_id": "5d5d424cd8de0cd02012d8cd"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-08-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告。(11月份活動已於11/09額滿) 活動詳情>>",
+        "evidence_id": "a46c8e91f56788545b9ea121"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "db056529b9c6bd5e01b57239",
+        "field": "spend_period",
+        "document_hash": "5d2f057f74280278a56a420b3b1cda4d4f4e999c74c49b68d8257559e7ec9827",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+        "start": 0,
+        "end": 28,
+        "quote": "活動期間 : 2026/08/01~2026/12/31"
+      },
+      {
+        "id": "a46c8e91f56788545b9ea121",
+        "field": "eligibility",
+        "document_hash": "5d2f057f74280278a56a420b3b1cda4d4f4e999c74c49b68d8257559e7ec9827",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+        "start": 0,
+        "end": 180,
+        "quote": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告。(11月份活動已於11/09額滿) 活動詳情>>"
+      },
+      {
+        "id": "d503776e36bfcc5dcf3d80ae",
+        "field": "reward_condition",
+        "document_hash": "5d2f057f74280278a56a420b3b1cda4d4f4e999c74c49b68d8257559e7ec9827",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+        "start": 0,
+        "end": 155,
+        "quote": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告"
+      },
+      {
+        "id": "5d5d424cd8de0cd02012d8cd",
+        "field": "offer_condition",
+        "document_hash": "5d2f057f74280278a56a420b3b1cda4d4f4e999c74c49b68d8257559e7ec9827",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+        "start": 0,
+        "end": 155,
+        "quote": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "5d5d424cd8de0cd02012d8cd"
+      }
+    ],
+    "title_source": {
+      "quote": "iPASS MONEY綁王道卡消費，樂享5%回饋",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_3",
+      "content_hash": "2020c564521c521593cef3a3a47bde920550a8d9ca6d8b2188b18b18193d3739"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ddc9859669f5d227d9113f9944d0e3b3d52ab6b26f29ae665977ea70f420d928",
+          "checked_at": "2026-12-01T21:22:27.183685+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_3",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "b9941405dc7bdfa749b8194605570d924d45b468a2f992927e32c2bbc71b6c1d",
+          "checked_at": "2026-12-01T21:22:08.787835+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {},
+      "field_clauses": []
+    }
+  },
+  "source_links": [],
+  "source_headings": [
+    "iPASS MONEY綁王道卡消費，樂享5%回饋",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_3",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "2020c564521c521593cef3a3a47bde920550a8d9ca6d8b2188b18b18193d3739",
+    "fetched_at": "2026-12-01T15:49:32.861792+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

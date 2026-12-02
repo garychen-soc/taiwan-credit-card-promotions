@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-6906e74eec2e",
   "bank_id": "megabank",
   "title": "網路投保好划算 滿額最高10%回饋！",
@@ -32,12 +32,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "a2d46dc959e58dee22b72baeb51fbd85b26665ec109d48760fb57ceb43b03074",
-        "fetched_at": "2026-12-01T09:16:24.416694+00:00"
+        "content_hash": "d2e865ab2ab42ff8d1415fbc58afb226574720703fae452258cc54b7c4008c40",
+        "fetched_at": "2026-12-02T10:19:26.806382+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-02-20",
@@ -366,6 +366,69 @@
           "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
           "checked_at": "2026-12-01T21:22:08.145636+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "a3d439d487bb8e9ab86cc147a3733773d963836b3f30d837dcc53d128895e5e9",
+          "checked_at": "2026-12-02T10:16:51.646108+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://ec.cki.com.tw/auto-insurance?utm_source=web_megabank115&utm_medium=banner&utm_campaign=megabank115&utm_content=topic_megabank115",
+          "role": "linked_page",
+          "label": "點選此投保連結享優惠",
+          "status": 200,
+          "sha256": "f6a3d2c5cb3fb9b9a8346df117bf9c354102d2f982c8910cf4b7346a32d34cc0",
+          "checked_at": "2026-12-02T10:16:56.774301+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://ec.cki.com.tw/motor-insurance?utm_source=web_megabank115&utm_medium=banner&utm_campaign=megabank115&utm_content=topic_megabank115",
+          "role": "linked_page",
+          "label": "點選此投保連結享優惠",
+          "status": 200,
+          "sha256": "473fc7044d2e0f6ac151b263031369e1082a0f3679d5fc9aa75ee82204cbb2cc",
+          "checked_at": "2026-12-02T10:16:56.023483+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://eservice.cki.com.tw/softleader-iris-cki/insure/fire/quoted/step1?utm_source=web_megabank115&utm_medium=banner&utm_campaign=megabank115&utm_content=topic_megabank115",
+          "role": "linked_page",
+          "label": "點選此投保連結享優惠",
+          "status": 200,
+          "sha256": "977aeef42704258d9628e26698461210d56b62450729187a65b911053530dbb8",
+          "checked_at": "2026-12-02T10:16:58.061744+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://ec.cki.com.tw/ta-travel?utm_source=web_megabank115&utm_medium=banner&utm_campaign=megabank115&utm_content=topic_megabank115",
+          "role": "linked_page",
+          "label": "點選此投保連結享優惠",
+          "status": 200,
+          "sha256": "9132031dfaf988f107867890a44982e00f6ef70a1f0043d61f0428b442c71099",
+          "checked_at": "2026-12-02T10:17:15.860609+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://ec.cki.com.tw/ta-cruise?utm_source=web_megabank115&utm_medium=banner&utm_campaign=megabank115&utm_content=topic_megabank115",
+          "role": "linked_page",
+          "label": "點選此投保連結享優惠",
+          "status": 200,
+          "sha256": "84f666f61e056d45a12ce6f62100302a87f8f197f459a3172485a6206a39bc88",
+          "checked_at": "2026-12-02T10:17:14.289874+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -379,7 +442,15 @@
             "quote": "(需登錄，每月限量200名，每月每戶回饋上限1,000元)"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "(需登錄，每月限量200名，每月每戶回饋上限1,000元)",
+          "source": 2,
+          "source_sha256": "a3d439d487bb8e9ab86cc147a3733773d963836b3f30d837dcc53d128895e5e9"
+        }
+      ]
     }
   },
   "source_links": [
@@ -400,8 +471,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "a2d46dc959e58dee22b72baeb51fbd85b26665ec109d48760fb57ceb43b03074",
-    "fetched_at": "2026-12-01T09:16:24.416694+00:00"
+    "content_hash": "d2e865ab2ab42ff8d1415fbc58afb226574720703fae452258cc54b7c4008c40",
+    "fetched_at": "2026-12-02T10:19:26.806382+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

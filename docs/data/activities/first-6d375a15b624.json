@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-6d375a15b624",
   "bank_id": "first",
   "title": "全國電子12月加碼禮",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -134,6 +134,15 @@
         "start": 253,
         "end": 299,
         "quote": "本活動之活動對象以「全國電子」會員為限，詳細申請方式及規定均依「全國電子」官網及門市公告為準"
+      },
+      {
+        "id": "ae8311a7dc023ae1588c13ba",
+        "field": "offer_condition",
+        "document_hash": "223606b5d9d5dd605d28645eeb4e3818b7d67987df6b52a59064cbba7e1f2bd5",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
+        "start": 83,
+        "end": 116,
+        "quote": "單筆分期滿66,000元，贈1,200元全國電子點數，限量50份。"
       }
     ],
     "issues": [
@@ -165,6 +174,12 @@
           "channel"
         ],
         "evidence_id": "c8be3f23079049cd848633f1"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ae8311a7dc023ae1588c13ba"
       }
     ],
     "issuer_review": {
@@ -177,22 +192,24 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:28.598646+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:14.751912+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696258085",
           "role": "linked_page",
           "label": "活動詳情",
           "status": 403,
-          "checked_at": "2026-12-02T02:34:15.751759+00:00",
+          "checked_at": "2026-12-02T10:17:11.077426+00:00",
           "error": "HTTP Error 403: Forbidden"
         },
         {
@@ -204,6 +221,14 @@
           "page": 1,
           "status": 200,
           "sha256": "0c312f3081a1694a03b2a08ebcba0c3fc99355f46474c284f9370b28c2db117d"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "全國電子12月加碼禮",
+          "page": "1",
+          "status": 200,
+          "sha256": "276c6fc938dbd14bf6614924c4a36cc2c79a19c98e80a0edda7f2f11eb290ba6"
         }
       ],
       "observations": {
@@ -213,7 +238,21 @@
             "quote": "活動期間於全國電子實體門市刷卡消費：\n單筆分期滿33,000元，贈500元全國電子點數，限量150份；"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿33,000元，贈500元全國電子點數，限量150份；",
+          "source": 4,
+          "source_sha256": "276c6fc938dbd14bf6614924c4a36cc2c79a19c98e80a0edda7f2f11eb290ba6"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿66,000元，贈1,200元全國電子點數，限量50份。",
+          "source": 4,
+          "source_sha256": "276c6fc938dbd14bf6614924c4a36cc2c79a19c98e80a0edda7f2f11eb290ba6"
+        }
+      ]
     }
   },
   "source_links": [],

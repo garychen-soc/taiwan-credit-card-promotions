@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-1e987cdb13a4",
   "bank_id": "first",
   "title": "JCB晶緻卡獨享禮遇",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -69,15 +69,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710103101",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:09.848814+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:53.200895+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://www.taodining.com.tw/home/event.php",
@@ -85,7 +87,7 @@
           "label": "JCB晶緻卡專屬禮遇優惠網站",
           "status": 200,
           "sha256": "cf386f4885f7ad6c21365c7c4d012154f3bf55921c45899fca7563af2e47660e",
-          "checked_at": "2026-12-02T02:34:15.751599+00:00",
+          "checked_at": "2026-12-02T10:17:06.972365+00:00",
           "format": "html"
         },
         {
@@ -94,7 +96,7 @@
           "label": "星巴克優惠",
           "status": 200,
           "sha256": "ac1fed623a33cc83f7a6bb01e7080d5f05a6f244ea006a007442e663a9855293",
-          "checked_at": "2026-12-02T02:34:15.751351+00:00",
+          "checked_at": "2026-12-02T10:17:03.027509+00:00",
           "format": "html"
         },
         {
@@ -103,7 +105,7 @@
           "label": "台灣虎航優惠",
           "status": 200,
           "sha256": "e231c66d1caf3418d9e38923595cdcff75c7fb285eb94e8fe6bc48d25d9b88be",
-          "checked_at": "2026-12-02T02:34:15.751414+00:00",
+          "checked_at": "2026-12-02T10:17:03.034778+00:00",
           "format": "html"
         },
         {
@@ -115,6 +117,14 @@
           "page": 2,
           "status": 200,
           "sha256": "f22f391775bd7592474e5235051c1bf104ed04b27d0ab78be54ff50efeb480ed"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "JCB晶緻卡獨享禮遇",
+          "page": "2",
+          "status": 200,
+          "sha256": "29687aca6bb03d256644bbd4a8ad15efc73b9e864b23f9cbf5a3d7e81e4170a8"
         }
       ],
       "observations": {
@@ -124,7 +134,8 @@
             "quote": "免費機場接送"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [],

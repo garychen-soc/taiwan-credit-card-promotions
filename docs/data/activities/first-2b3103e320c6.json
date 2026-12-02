@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-2b3103e320c6",
   "bank_id": "first",
   "title": "美妝通路滿額享回饋-佳瑪",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -176,6 +176,15 @@
         "start": 695,
         "end": 793,
         "quote": "倘持卡人發生因簽帳爭議而暫停付款或因其他原因致須退還消費款項或所持信用卡有停卡、掛失不補發、不續卡、遲繳、欠款或違反第一銀行信用卡約定條款及其他信用貶落之情事者，即喪失參加本活動資格，無法享有回饋"
+      },
+      {
+        "id": "0a47fc675ae43d01084573b8",
+        "field": "offer_condition",
+        "document_hash": "f333c045e12b62dba7ef5d2b9d9c89c639099e17587446fa328b674880a644ed",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703229411",
+        "start": 91,
+        "end": 120,
+        "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
       }
     ],
     "issues": [
@@ -229,6 +238,12 @@
           "card"
         ],
         "evidence_id": "05cf52e43b7cfd7e67ea3050"
+      },
+      {
+        "fields": [
+          "registration_rule"
+        ],
+        "evidence_id": "0a47fc675ae43d01084573b8"
       }
     ],
     "issuer_review": {
@@ -241,15 +256,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703229411",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:18.179088+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:00.780900+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -260,6 +277,14 @@
           "page": 2,
           "status": 200,
           "sha256": "27f8ca49430b527514f34ccfe1f6607afedb19e3799e5b9756df80a4e292e45a"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "美妝通路滿額享回饋-佳瑪",
+          "page": "2",
+          "status": 200,
+          "sha256": "cca363bb85d60d1bb0708fc089a3b8edb2b2b1dbe9729633660bf870947617c1"
         }
       ],
       "observations": {
@@ -273,7 +298,27 @@
             "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【美妝通路滿額享回饋】活動特店交易(即本活動特店：大樹藥局、杏一、日藥本舖、佳瑪百貨、躍獅藥局、小三美日、三友藥妝全台實體門市及雅集團指定品牌之官方購物網站(蘭蔻LANCOME/契爾氏Kiehl´s/植村秀/HR赫蓮娜/亞曼尼ARMANI BEAUTY/YSL Beauty/VALENTINO BEAUTY/TAKAMI)，每月交易金額一併計算)，每戶每月八特店擇優回饋一次，八特店每月最高回饋88元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。",
+          "source": 3,
+          "source_sha256": "cca363bb85d60d1bb0708fc089a3b8edb2b2b1dbe9729633660bf870947617c1"
+        },
+        {
+          "field": "threshold",
+          "quote": "實體門市單筆滿1,000元贈88元刷卡金",
+          "source": 3,
+          "source_sha256": "cca363bb85d60d1bb0708fc089a3b8edb2b2b1dbe9729633660bf870947617c1"
+        },
+        {
+          "field": "threshold",
+          "quote": "於佳瑪百貨全台實體門市刷卡單筆滿1,000元贈88元刷卡金",
+          "source": 3,
+          "source_sha256": "cca363bb85d60d1bb0708fc089a3b8edb2b2b1dbe9729633660bf870947617c1"
+        }
+      ]
     }
   },
   "source_links": [

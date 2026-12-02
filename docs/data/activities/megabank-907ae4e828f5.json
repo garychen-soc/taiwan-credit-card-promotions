@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-907ae4e828f5",
   "bank_id": "megabank",
   "title": "精選旅遊通路滿額回饋NT$2,000",
@@ -31,12 +31,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "b5e8535c8472988dc6540569f1038e11bc82c919bf0ea198b4d5373c105b1d38",
-        "fetched_at": "2026-12-01T09:16:21.860812+00:00"
+        "content_hash": "8d552e5ca78785f5d914799954ec757819b39c37c7a86e9439a6b3c5ee4a64cf",
+        "fetched_at": "2026-12-02T10:19:26.989897+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -185,6 +185,15 @@
         "start": 1718,
         "end": 1790,
         "quote": "持卡人於本活動期間內至刷卡金贈送時須為正常繳款之有效卡，如獲回饋資格之正、附卡有停卡、延滯繳款或違反本行信用卡契約等情事者，將喪失本活動回饋資格"
+      },
+      {
+        "id": "4d9357ca9dc653ab046133df",
+        "field": "offer_condition",
+        "document_hash": "6422251b7a5526280c14e9b2248cbe1b2e6baf67ecc8280ee76b2127579f9188",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+        "start": 274,
+        "end": 310,
+        "quote": "※每月23日14:00 起開放當月活動登錄，活動期間每戶限擇優回饋乙次。"
       }
     ],
     "issues": [
@@ -193,7 +202,7 @@
     "title_source": {
       "quote": "精選旅遊通路滿額回饋NT$2,000",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
-      "content_hash": "b5e8535c8472988dc6540569f1038e11bc82c919bf0ea198b4d5373c105b1d38"
+      "content_hash": "8d552e5ca78785f5d914799954ec757819b39c37c7a86e9439a6b3c5ee4a64cf"
     },
     "condition_clauses": [
       {
@@ -249,6 +258,12 @@
           "card"
         ],
         "evidence_id": "be20d7a909352bb446aec085"
+      },
+      {
+        "fields": [
+          "registration_rule"
+        ],
+        "evidence_id": "4d9357ca9dc653ab046133df"
       }
     ],
     "issuer_review": {
@@ -272,6 +287,24 @@
           "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
           "checked_at": "2026-12-01T21:22:08.145636+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "54118225734845fb9ecdb57e95d080540f9937fbacf87a9ac84f1a4c88284d63",
+          "checked_at": "2026-12-02T10:17:03.051463+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -285,7 +318,15 @@
             "quote": "※每月23日14:00 起開放當月活動登錄，活動期間每戶限擇優回饋乙次。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "※每月23日14:00 起開放當月活動登錄，活動期間每戶限擇優回饋乙次。",
+          "source": 2,
+          "source_sha256": "54118225734845fb9ecdb57e95d080540f9937fbacf87a9ac84f1a4c88284d63"
+        }
+      ]
     }
   },
   "source_links": [
@@ -306,8 +347,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "b5e8535c8472988dc6540569f1038e11bc82c919bf0ea198b4d5373c105b1d38",
-    "fetched_at": "2026-12-01T09:16:21.860812+00:00"
+    "content_hash": "8d552e5ca78785f5d914799954ec757819b39c37c7a86e9439a6b3c5ee4a64cf",
+    "fetched_at": "2026-12-02T10:19:26.989897+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

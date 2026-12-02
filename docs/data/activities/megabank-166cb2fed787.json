@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-166cb2fed787",
   "bank_id": "megabank",
   "title": "刷兆豐換手機真輕鬆，分期滿額享1500元",
@@ -30,12 +30,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "7d659573e3a99f3be2f80d848239a937fadd4d7d2d8d6c5c602bbadcb0d3dc87",
-        "fetched_at": "2026-12-01T09:16:19.661216+00:00"
+        "content_hash": "ad70cfc4c88edbad07796c5dc367356290029ce223ef0b4658249d4a36df784f",
+        "fetched_at": "2026-12-02T10:19:26.525062+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-09-10",
@@ -214,7 +214,7 @@
     "title_source": {
       "quote": "刷兆豐換手機真輕鬆，分期滿額享1500元",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
-      "content_hash": "7d659573e3a99f3be2f80d848239a937fadd4d7d2d8d6c5c602bbadcb0d3dc87"
+      "content_hash": "ad70cfc4c88edbad07796c5dc367356290029ce223ef0b4658249d4a36df784f"
     },
     "condition_clauses": [
       {
@@ -283,6 +283,24 @@
           "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
           "checked_at": "2026-12-01T21:22:08.145636+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "7b87b73d06a00d82b88d0a8f59b9f0320654cbc090eea363036ae163231e0e08",
+          "checked_at": "2026-12-02T10:16:56.161251+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -296,7 +314,8 @@
             "quote": "本活動正附卡消費合併計算，正、附卡合併每戶(依正卡人身分證字號歸戶計算)限擇優回饋乙次，回饋上限為1,500元刷卡金；本活動持卡人最晚須於115/12/31前至本行網站完成登錄(恕不受理人工登錄申請)，以符合活動門檻且同時成功登錄時間先後依序回饋；活動登錄後即視同同意本注意事項；本活動獲贈之刷卡金將於116/2/28前匯入正卡持卡人信用卡帳戶，實際回饋時間皆依本行作業時間為準，自刷卡金入帳後連續抵用三期帳單之新增消費款及消費 帳款分期之每期應付分期本 金(不含帳單分期帳款)，未抵扣完則歸零，恕不得要求折現或以溢繳款方式領回。得抵扣刷卡金之「新增消費款及消費帳款分期本金」， 其消費項目限於「一般消費」，排除項目以本行「一般消費定義」網站公告為準。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -317,8 +336,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "7d659573e3a99f3be2f80d848239a937fadd4d7d2d8d6c5c602bbadcb0d3dc87",
-    "fetched_at": "2026-12-01T09:16:19.661216+00:00"
+    "content_hash": "ad70cfc4c88edbad07796c5dc367356290029ce223ef0b4658249d4a36df784f",
+    "fetched_at": "2026-12-02T10:19:26.525062+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

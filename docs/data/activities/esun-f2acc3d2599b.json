@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:25:29+08:00",
   "activity_id": "esun-f2acc3d2599b",
   "bank_id": "esun",
   "title": "AsiaYo亞洲遊 週三全站享8%折扣",
@@ -34,7 +34,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a",
-        "fetched_at": "2026-12-01T09:10:12.942126+00:00"
+        "fetched_at": "2026-12-02T10:16:42.198115+00:00"
       },
       "listing": {},
       "extraction": {
@@ -59,10 +59,10 @@
           "status_code": 200,
           "content_type": "text/html",
           "content_hash": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a",
-          "fetched_at": "2026-12-01T09:10:12.942126+00:00"
+          "fetched_at": "2026-12-02T10:16:42.198115+00:00"
         }
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -399,6 +399,24 @@
         "start": 1650,
         "end": 1675,
         "quote": "活動期間：2026/12/1~2026/12/31"
+      },
+      {
+        "id": "dcccf48d286c5ef0944415c3",
+        "field": "offer_condition",
+        "document_hash": "9a3148baec16fb51670bbeeff27d00d1a2040fcd890794ef603ba4c3a7837d52",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3111",
+        "start": 248,
+        "end": 333,
+        "quote": "限預訂AsiaYo站上之三井海洋富士號、三井海洋櫻花號日本出發航程，使用期間為2026/11/1~2027/3/31，行程出發時間不限，以AsiaYo亞洲遊官網公告為準。"
+      },
+      {
+        "id": "ac2aa4a089ef568a9f1a1a61",
+        "field": "offer_condition",
+        "document_hash": "9a3148baec16fb51670bbeeff27d00d1a2040fcd890794ef603ba4c3a7837d52",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3111",
+        "start": 1090,
+        "end": 1126,
+        "quote": "於AsiaYo APP訂購星野集團住宿單筆滿18,000元現折600元。"
       }
     ],
     "issues": [
@@ -577,6 +595,18 @@
           "period_scope"
         ],
         "evidence_id": "f92d3540e62d1ba01bf51ac2"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "dcccf48d286c5ef0944415c3"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "ac2aa4a089ef568a9f1a1a61"
       }
     ],
     "issuer_review": {
@@ -588,17 +618,19 @@
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3111",
           "role": "activity",
+          "label": "",
           "status": 200,
           "sha256": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a",
-          "checked_at": "2026-12-01T21:22:20.631359+00:00",
+          "checked_at": "2026-12-02T10:17:04.836894+00:00",
           "format": "html"
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
+          "label": "",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
           "format": "html"
         },
         {
@@ -607,22 +639,31 @@
           "label": "預約注意事項",
           "status": 200,
           "sha256": "714b27458c92c8323304dc3498e5ab53c556a84ef05f9147fcbadf48b3495820",
-          "checked_at": "2026-12-01T21:23:59.889211+00:00",
+          "checked_at": "2026-12-02T10:16:51.434833+00:00",
           "format": "html"
         }
       ],
-      "observations": {
-        "spend_period": [
-          {
-            "source": 0,
-            "quote": "活動期間：2026/11/1~2027/3/31"
-          },
-          {
-            "source": 0,
-            "quote": "活動期間：2026/10/1~2026/12/31"
-          }
-        ]
-      }
+      "observations": {},
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "適用卡別：玉山信用卡",
+          "source": 0,
+          "source_sha256": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a"
+        },
+        {
+          "field": "period_scope",
+          "quote": "限預訂AsiaYo站上之三井海洋富士號、三井海洋櫻花號日本出發航程，使用期間為2026/11/1~2027/3/31，行程出發時間不限，以AsiaYo亞洲遊官網公告為準。",
+          "source": 0,
+          "source_sha256": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a"
+        },
+        {
+          "field": "threshold",
+          "quote": "於AsiaYo APP訂購星野集團住宿單筆滿18,000元現折600元。",
+          "source": 0,
+          "source_sha256": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a"
+        }
+      ]
     }
   },
   "source_links": [
@@ -651,7 +692,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a",
-    "fetched_at": "2026-12-01T09:10:12.942126+00:00"
+    "fetched_at": "2026-12-02T10:16:42.198115+00:00"
   },
   "source_listing": {},
   "source_extraction": {
@@ -676,7 +717,7 @@
       "status_code": 200,
       "content_type": "text/html",
       "content_hash": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a",
-      "fetched_at": "2026-12-01T09:10:12.942126+00:00"
+      "fetched_at": "2026-12-02T10:16:42.198115+00:00"
     }
   },
   "source_aliases": [],

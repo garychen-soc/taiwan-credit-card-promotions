@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "tcbbank-e8edd5286a00",
   "bank_id": "tcbbank",
   "title": "道路救援服務",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "d97e58d5f6ca2306f9a446bb2c03671d4e8838d69fcb6bcf4d325d311692c14d",
-        "fetched_at": "2026-12-01T09:12:13.317829+00:00"
+        "fetched_at": "2026-12-02T10:17:55.627795+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -70,15 +70,17 @@
           "url": "https://www.tcbbank.com.tw/CreditCard/J_19.html",
           "role": "activity",
           "status": null,
-          "checked_at": "2026-12-01T21:22:29.710041+00:00",
-          "error": "[Errno 54] Connection reset by peer"
+          "checked_at": "2026-12-02T10:17:15.771037+00:00",
+          "error": "[Errno 54] Connection reset by peer",
+          "label": ""
         },
         {
           "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
           "role": "issuer_listing",
           "status": null,
-          "checked_at": "2026-12-01T21:22:14.599598+00:00",
-          "error": "[Errno 54] Connection reset by peer"
+          "checked_at": "2026-12-02T10:16:57.228825+00:00",
+          "error": "[Errno 54] Connection reset by peer",
+          "label": ""
         },
         {
           "role": "issuer_archive",
@@ -88,9 +90,18 @@
           "status": 200,
           "checked_at": "2026-12-01T09:12:13.317829+00:00",
           "format": "archive"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/pdf/CreditCard/Credit_Road_form.pdf?v1.5.78",
+          "role": "attachment",
+          "label": "道路救援服務登錄表",
+          "status": null,
+          "checked_at": "2026-12-02T10:16:54.894475+00:00",
+          "error": "[Errno 54] Connection reset by peer"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -116,7 +127,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "d97e58d5f6ca2306f9a446bb2c03671d4e8838d69fcb6bcf4d325d311692c14d",
-    "fetched_at": "2026-12-01T09:12:13.317829+00:00"
+    "fetched_at": "2026-12-02T10:17:55.627795+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

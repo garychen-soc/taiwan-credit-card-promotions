@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "obank-083ed6e41ef9",
   "bank_id": "obank",
   "title": "王道愛減碳 一卡通卡友完成任務享100元iPASS MONEY 儲值金",
@@ -33,7 +33,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -146,9 +146,37 @@
           "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
           "checked_at": "2026-12-01T21:22:05.730735+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20250213",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "0012c8e127d3e29f6c15f0e7b2bd5ecb7cbcadb9dcfbdb43351684ebaa14278f",
+          "checked_at": "2026-12-02T10:16:47.974126+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20250213",
+          "role": "source_document",
+          "label": "",
+          "status": 200,
+          "sha256": "93473a05a98472d2ffe1767453cb592142e50f714c8f3039204c4a948eddafda",
+          "checked_at": "2026-12-02T10:16:47.831543+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "ddef29971db74483a34d227efbe5b0191bea3db9ced4ffd49597defded21036f",
+          "checked_at": "2026-12-02T10:16:49.038227+00:00",
+          "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],

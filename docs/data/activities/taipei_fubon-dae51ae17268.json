@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-dae51ae17268",
   "bank_id": "taipei_fubon",
   "title": "12月統一超商現折活動",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "fe3b6bcee342af858c43f75e658c0ba8c370732ca464fce6d1e981a7a8f5ce97",
-        "fetched_at": "2026-12-01T09:13:01.858535+00:00"
+        "fetched_at": "2026-12-02T10:18:27.967602+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -107,6 +107,24 @@
         "start": 802,
         "end": 846,
         "quote": "本活動順序以交易日期時間之先後認定；如活動提前額滿將於統一超商門市及官網公告活動提前結束"
+      },
+      {
+        "id": "56e93d8958552da775fc64af",
+        "field": "offer_condition",
+        "document_hash": "d4ef114b4287af03c90b4d3ac9cff2959efa14c8a1846b6dbbc8b095f732eb86",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000005",
+        "start": 148,
+        "end": 194,
+        "quote": "※活動期間每卡折抵上限為600元(即6次)，限量32,720筆，以統一超商門市公告贈完為止。"
+      },
+      {
+        "id": "8f2417c79d32589c65402d91",
+        "field": "offer_condition",
+        "document_hash": "d4ef114b4287af03c90b4d3ac9cff2959efa14c8a1846b6dbbc8b095f732eb86",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000005",
+        "start": 286,
+        "end": 316,
+        "quote": "活動期間限量32,720筆，每卡折抵上限600元(即6次)。"
       }
     ],
     "issues": [
@@ -122,7 +140,8 @@
       {
         "fields": [
           "card",
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "3baf585a8a3985a3851d3bbd"
       },
@@ -145,6 +164,18 @@
           "channel"
         ],
         "evidence_id": "ededb8c34764a36e0dcd3345"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "56e93d8958552da775fc64af"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "8f2417c79d32589c65402d91"
       }
     ],
     "issuer_review": {
@@ -158,8 +189,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "fe3b6bcee342af858c43f75e658c0ba8c370732ca464fce6d1e981a7a8f5ce97",
-          "checked_at": "2026-12-01T21:22:22.717477+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:07.978346+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -167,6 +199,15 @@
           "status": 200,
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
           "format": "html"
         }
       ],
@@ -181,7 +222,28 @@
             "quote": "本活動以實際成功交易之金額進行計算，若付款失敗、交易取消、退貨，該筆交易將不列入優惠計算範圍。信用卡產品回饋詳細規範請詳參本行官網公告各產品回饋說明。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "使用富邦信用卡購買指定商品單筆結帳金額滿999元立折100元",
+          "source": 0,
+          "source_sha256": "fe3b6bcee342af858c43f75e658c0ba8c370732ca464fce6d1e981a7a8f5ce97",
+          "value": "discount"
+        },
+        {
+          "field": "cap",
+          "quote": "※活動期間每卡折抵上限為600元(即6次)，限量32,720筆，以統一超商門市公告贈完為止。",
+          "source": 0,
+          "source_sha256": "fe3b6bcee342af858c43f75e658c0ba8c370732ca464fce6d1e981a7a8f5ce97"
+        },
+        {
+          "field": "cap",
+          "quote": "活動期間限量32,720筆，每卡折抵上限600元(即6次)。",
+          "source": 0,
+          "source_sha256": "fe3b6bcee342af858c43f75e658c0ba8c370732ca464fce6d1e981a7a8f5ce97"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -202,7 +264,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "fe3b6bcee342af858c43f75e658c0ba8c370732ca464fce6d1e981a7a8f5ce97",
-    "fetched_at": "2026-12-01T09:13:01.858535+00:00"
+    "fetched_at": "2026-12-02T10:18:27.967602+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-55636e3ebc50",
   "bank_id": "esun",
-  "title": "百貨週年慶",
+  "title": "百貨週年慶，刷玉山卡滿額好禮袋著走",
   "source_url": "https://event.esunbank.com.tw/credit/1080718de/index.html",
   "registration_text": "",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "esun-55636e3ebc50",
     "campaign_id": "esun-55636e3ebc50",
     "bank_id": "esun",
-    "title": "百貨週年慶",
+    "title": "百貨週年慶，刷玉山卡滿額好禮袋著走",
     "product_kind": "credit_card",
     "source": {
       "url": "https://event.esunbank.com.tw/credit/1080718de/index.html",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "08f7d4c64333f30ec61caa7359bf7caacfcfb932af7a6811e59379f29b4d8424",
-        "fetched_at": "2026-12-01T09:09:55.809249+00:00"
+        "fetched_at": "2026-12-02T10:16:35.432325+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -186,6 +186,11 @@
         "evidence_id": "7bc32a83a21bfbb178f3c0b2"
       }
     ],
+    "title_source": {
+      "url": "https://event.esunbank.com.tw/credit/1080718de/index.html",
+      "content_hash": "08f7d4c64333f30ec61caa7359bf7caacfcfb932af7a6811e59379f29b4d8424",
+      "quote": "百貨週年慶，刷玉山卡滿額好禮袋著走"
+    },
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -198,16 +203,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "08f7d4c64333f30ec61caa7359bf7caacfcfb932af7a6811e59379f29b4d8424",
-          "checked_at": "2026-12-01T21:22:23.843613+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:09.856763+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         }
       ],
       "observations": {
@@ -215,13 +222,17 @@
           {
             "source": 0,
             "quote": "百貨週年慶，刷玉山卡滿額好禮袋著走"
-          },
-          {
-            "source": 0,
-            "quote": "百貨週年慶，刷玉山卡滿額好禮袋著走"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "指定百貨單筆滿8,000元享",
+          "source": 0,
+          "source_sha256": "08f7d4c64333f30ec61caa7359bf7caacfcfb932af7a6811e59379f29b4d8424"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -241,7 +252,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "08f7d4c64333f30ec61caa7359bf7caacfcfb932af7a6811e59379f29b4d8424",
-    "fetched_at": "2026-12-01T09:09:55.809249+00:00"
+    "fetched_at": "2026-12-02T10:16:35.432325+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

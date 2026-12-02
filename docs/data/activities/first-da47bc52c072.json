@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-da47bc52c072",
   "bank_id": "first",
   "title": "【FUN旅遊】",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -296,22 +296,24 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709773007",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:10.187830+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:53.502318+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
           "role": "linked_page",
           "label": "登錄",
           "status": 504,
-          "checked_at": "2026-12-02T02:34:15.751158+00:00",
+          "checked_at": "2026-12-02T10:17:00.043668+00:00",
           "error": "HTTP Error 504: Gateway Timeout"
         },
         {
@@ -320,7 +322,7 @@
           "label": "登錄",
           "status": 200,
           "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
-          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "checked_at": "2026-12-02T10:16:57.476403+00:00",
           "format": "html"
         },
         {
@@ -332,6 +334,14 @@
           "page": 1,
           "status": 200,
           "sha256": "41d5eba734c0aad332b177aab05eddb44a61d165a32fbe03b8c65ec09919e246"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "【FUN旅遊】",
+          "page": "1",
+          "status": 200,
+          "sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
         }
       ],
       "observations": {
@@ -341,7 +351,15 @@
             "quote": "活動期間至優選旅行社及航空公司消費達門檻享滿額回饋，旅行社分期再享加碼禮。各門檻擇優回饋一次，每戶每月最高回饋 8,500 元，需完成登錄。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿18,000元(含)以上，",
+          "source": 5,
+          "source_sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
+        }
+      ]
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "sunny-994cc70b5d3b",
   "bank_id": "sunny",
   "title": "115年刷陽信卡 單筆消費分期",
@@ -30,7 +30,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "75356818b68a78a470869bbd7df7d720db66c87a60c1e3e53b4ca1600bcff700",
-        "fetched_at": "2026-12-01T09:15:39.064630+00:00",
+        "fetched_at": "2026-12-02T10:16:49.917830+00:00",
         "text_coverage": "ocr_reviewed"
       },
       "listing": {
@@ -42,7 +42,7 @@
           "status_code": 200,
           "content_type": "text/html",
           "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
-          "fetched_at": "2026-12-01T09:15:35.886242+00:00"
+          "fetched_at": "2026-12-02T10:16:49.380351+00:00"
         },
         "grid_cards": 41,
         "campaign_cards": 30
@@ -80,10 +80,10 @@
           ]
         }
       },
-      "detail_fetched_at": "2026-12-01T17:15:34+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": "2026-12-01",
+      "start": "2026-12-02",
       "end": "2026-12-31",
       "verification": "unknown",
       "evidence_id": null
@@ -92,7 +92,7 @@
     "reward_rules": [],
     "offer_period": {
       "kind": "program",
-      "start": "2026-12-01",
+      "start": "2026-12-02",
       "end": "2026-12-31",
       "verification": "unknown"
     },
@@ -162,16 +162,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "75356818b68a78a470869bbd7df7d720db66c87a60c1e3e53b4ca1600bcff700",
-          "checked_at": "2026-12-01T21:22:07.176894+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:16:50.875264+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
-          "checked_at": "2026-12-01T21:22:27.602936+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:14.185916+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "role": "issuer_archive",
@@ -183,7 +185,8 @@
           "format": "archive"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],
@@ -194,7 +197,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "75356818b68a78a470869bbd7df7d720db66c87a60c1e3e53b4ca1600bcff700",
-    "fetched_at": "2026-12-01T09:15:39.064630+00:00",
+    "fetched_at": "2026-12-02T10:16:49.917830+00:00",
     "text_coverage": "ocr_reviewed"
   },
   "source_listing": {
@@ -206,7 +209,7 @@
       "status_code": 200,
       "content_type": "text/html",
       "content_hash": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
-      "fetched_at": "2026-12-01T09:15:35.886242+00:00"
+      "fetched_at": "2026-12-02T10:16:49.380351+00:00"
     },
     "grid_cards": 41,
     "campaign_cards": 30

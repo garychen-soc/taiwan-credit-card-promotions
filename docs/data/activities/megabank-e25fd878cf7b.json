@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-e25fd878cf7b",
   "bank_id": "megabank",
   "title": "生日刷兆豐卡享好利！消費享最高10%回饋",
@@ -29,12 +29,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "f2402c24ca5d354238d2a3f1e484b0e65133d0bff8e722c302e05a4b7245dc8d",
-        "fetched_at": "2026-12-01T09:16:21.370260+00:00"
+        "content_hash": "8d85a31c06687ab29ced2d31032825e80da73feaa2a11331014263b0c56d8f38",
+        "fetched_at": "2026-12-02T10:19:25.904816+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -202,7 +202,7 @@
     "title_source": {
       "quote": "生日刷兆豐卡享好利！消費享最高10%回饋",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
-      "content_hash": "f2402c24ca5d354238d2a3f1e484b0e65133d0bff8e722c302e05a4b7245dc8d"
+      "content_hash": "8d85a31c06687ab29ced2d31032825e80da73feaa2a11331014263b0c56d8f38"
     },
     "condition_clauses": [
       {
@@ -290,6 +290,24 @@
           "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
           "checked_at": "2026-12-01T21:22:08.145636+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "e18e088a55dbc75c3140689e01023de289f7de5dd71fca25831603d8723635dc",
+          "checked_at": "2026-12-02T10:17:03.591339+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -313,7 +331,8 @@
             "quote": "本活動回饋需完成登錄（登錄與消費完成順序不影響回饋資格），本行分別於每月第一個銀行營業日上午10:30開放登錄，限正卡持卡人登錄，恕不受理人工登錄。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -334,8 +353,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "f2402c24ca5d354238d2a3f1e484b0e65133d0bff8e722c302e05a4b7245dc8d",
-    "fetched_at": "2026-12-01T09:16:21.370260+00:00"
+    "content_hash": "8d85a31c06687ab29ced2d31032825e80da73feaa2a11331014263b0c56d8f38",
+    "fetched_at": "2026-12-02T10:19:25.904816+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

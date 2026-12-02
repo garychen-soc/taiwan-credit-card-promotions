@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-3bb09dab65e6",
   "bank_id": "ubot",
   "title": "聯邦紅利換高鐵TGo",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "ae2977928917a55fba4cedb55e2da3c0e94a525fa4cabf9861ebf6c5c229f6b7",
-        "fetched_at": "2026-12-01T09:15:59.879929+00:00"
+        "fetched_at": "2026-12-02T10:19:21.380544+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -139,16 +139,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "ae2977928917a55fba4cedb55e2da3c0e94a525fa4cabf9861ebf6c5c229f6b7",
-          "checked_at": "2026-12-01T21:24:01.251603+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:55.126722+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/eCard/bonus/TGo.aspx",
@@ -167,9 +169,35 @@
           "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
           "checked_at": "2026-12-01T21:24:02.626878+00:00",
           "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/bonus/TGo.aspx",
+          "role": "linked_page",
+          "label": "立即兌換",
+          "status": 200,
+          "sha256": "d71fed7e93f1d77b94815b37aa8627813b31b009e3aa31af11eaddff6bf7b45b",
+          "checked_at": "2026-12-02T10:16:52.737369+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "bbd32e3d8fb80b225b9f71d9df83ef3676ad76d22a597974865323e5849f4e1c",
+          "checked_at": "2026-12-02T10:16:57.696889+00:00",
+          "format": "no_readable_text"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "活動對象：聯邦銀行信用卡持卡人",
+          "source": 0,
+          "source_sha256": "ae2977928917a55fba4cedb55e2da3c0e94a525fa4cabf9861ebf6c5c229f6b7"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -184,7 +212,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "ae2977928917a55fba4cedb55e2da3c0e94a525fa4cabf9861ebf6c5c229f6b7",
-    "fetched_at": "2026-12-01T09:15:59.879929+00:00"
+    "fetched_at": "2026-12-02T10:19:21.380544+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

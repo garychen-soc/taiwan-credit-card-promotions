@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-3df4d8f22627",
   "bank_id": "esun",
   "title": "Expedia",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729",
-        "fetched_at": "2026-12-01T09:10:08.357086+00:00"
+        "fetched_at": "2026-12-02T10:16:40.427322+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -89,12 +89,73 @@
         "start": 1841,
         "end": 1927,
         "quote": "玉山Mastercard信用卡於專屬網頁輸入「MASTERTW600」，預訂全球指定飯店單筆旅遊預訂價格消費滿5,000元以上 (不包括稅項 / 費用)，立即現折600元！"
+      },
+      {
+        "id": "6a9ffff9f8d313d454fd1253",
+        "field": "offer_condition",
+        "document_hash": "f48d6f8a766ec884ebadd0f14e757591345b73967dcbbfcda7d6579a97d2f698",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10032",
+        "start": 1366,
+        "end": 1389,
+        "quote": "入住期限：2026/2/1~2027/6/30"
+      },
+      {
+        "id": "ea0d059ce42dabeba2768b35",
+        "field": "offer_condition",
+        "document_hash": "f48d6f8a766ec884ebadd0f14e757591345b73967dcbbfcda7d6579a97d2f698",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10032",
+        "start": 1734,
+        "end": 1749,
+        "quote": "入住期限：2027/6/30前"
+      },
+      {
+        "id": "7622b31936f7523d8b26c87d",
+        "field": "offer_condition",
+        "document_hash": "f48d6f8a766ec884ebadd0f14e757591345b73967dcbbfcda7d6579a97d2f698",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10032",
+        "start": 2095,
+        "end": 2118,
+        "quote": "入住期限：2026/1/1~2027/6/30"
+      },
+      {
+        "id": "a4f95cb21232fed63a17e14d",
+        "field": "offer_condition",
+        "document_hash": "f48d6f8a766ec884ebadd0f14e757591345b73967dcbbfcda7d6579a97d2f698",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10032",
+        "start": 2428,
+        "end": 2452,
+        "quote": "入住期限：2026/7/1~2027/12/31"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "6a9ffff9f8d313d454fd1253"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "ea0d059ce42dabeba2768b35"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "7622b31936f7523d8b26c87d"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "a4f95cb21232fed63a17e14d"
+      }
+    ],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -107,16 +168,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729",
-          "checked_at": "2026-12-01T21:22:08.017465+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:51.541842+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
@@ -124,7 +187,7 @@
           "label": "詳情請見",
           "status": 200,
           "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
-          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "checked_at": "2026-12-02T10:16:56.773412+00:00",
           "format": "html"
         },
         {
@@ -132,7 +195,7 @@
           "role": "linked_page",
           "label": "專屬網頁享折扣",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:01.578467+00:00",
+          "checked_at": "2026-12-02T10:16:56.168344+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -140,7 +203,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:05.575683+00:00",
+          "checked_at": "2026-12-02T10:17:01.648665+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -148,7 +211,7 @@
           "role": "linked_page",
           "label": "專屬網頁",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:01.220822+00:00",
+          "checked_at": "2026-12-02T10:16:54.839603+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -156,7 +219,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:10.166434+00:00",
+          "checked_at": "2026-12-02T10:17:08.814611+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -164,7 +227,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:15.177202+00:00",
+          "checked_at": "2026-12-02T10:17:13.261368+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -173,7 +236,7 @@
           "label": "了解玉山Unicard",
           "status": 200,
           "sha256": "7da958915e37d1fa42ac9b70efe9c59574377367a4a8a784e8974cee7e12ac8e",
-          "checked_at": "2026-12-01T21:24:09.114493+00:00",
+          "checked_at": "2026-12-02T10:17:06.162771+00:00",
           "format": "html"
         },
         {
@@ -181,7 +244,7 @@
           "role": "linked_page",
           "label": "專屬網頁",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:14.445981+00:00",
+          "checked_at": "2026-12-02T10:17:12.935401+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -189,7 +252,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:02.882977+00:00",
+          "checked_at": "2026-12-02T10:16:58.747417+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         }
       ],
@@ -204,7 +267,33 @@
             "quote": "玉山Unicard訂房滿額享10%折扣無上限！再享卡片最高4.5%回饋"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2026/2/1~2027/6/30",
+          "source": 0,
+          "source_sha256": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2027/6/30前",
+          "source": 0,
+          "source_sha256": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2026/1/1~2027/6/30",
+          "source": 0,
+          "source_sha256": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2026/7/1~2027/12/31",
+          "source": 0,
+          "source_sha256": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729"
+        }
+      ]
     }
   },
   "source_links": [
@@ -233,7 +322,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729",
-    "fetched_at": "2026-12-01T09:10:08.357086+00:00"
+    "fetched_at": "2026-12-02T10:16:40.427322+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

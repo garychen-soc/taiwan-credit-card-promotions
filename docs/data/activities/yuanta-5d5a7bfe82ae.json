@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "yuanta-5d5a7bfe82ae",
   "bank_id": "yuanta",
   "title": "《肯德基、必勝客》元大卡專屬優惠",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "3099bde4ab0f1dbf75498bb57806a2456691b0dc36d9ddfd79967d2d2b37a2b6",
-        "fetched_at": "2026-12-01T09:09:41.973271+00:00"
+        "fetched_at": "2026-12-02T10:16:28.976986+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "3099bde4ab0f1dbf75498bb57806a2456691b0dc36d9ddfd79967d2d2b37a2b6",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -238,16 +238,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "3099bde4ab0f1dbf75498bb57806a2456691b0dc36d9ddfd79967d2d2b37a2b6",
-          "checked_at": "2026-12-01T21:22:26.415019+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:12.772013+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
-          "checked_at": "2026-12-01T21:22:06.976328+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:50.601442+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.pizzahut.com.tw/",
@@ -266,6 +268,33 @@
           "sha256": "6a951994e25db944f3f6907fa4a4052998221d263f844e4df017c1955313a071",
           "checked_at": "2026-12-01T21:24:09.531783+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.pizzahut.com.tw/",
+          "role": "linked_page",
+          "label": "http://www.pizzahut.com.tw",
+          "status": 200,
+          "sha256": "8aa43d917a57c7fd8d0646e2589f48c99e3501fa7955fdf80bf72b824b811f52",
+          "checked_at": "2026-12-02T10:17:14.261074+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kfcclub.com.tw/coupon",
+          "role": "linked_page",
+          "label": "https://www.kfcclub.com.tw/Coupon",
+          "status": 200,
+          "sha256": "2b06292fa1bd94b08261d48c6c8304f1333ee7cf52fd671daf80d94a5874940f",
+          "checked_at": "2026-12-02T10:17:07.533234+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bankwebIMG/dwn/DWN_6479ddabe6000000924ee83afef133a6.pdf",
+          "role": "attachment",
+          "label": "匯率避險專屬優惠方案",
+          "status": 200,
+          "sha256": "b403836ca9522b86147f7edb4a6b8c17f14a9b0ff1261060df7ced7cfbe60b38",
+          "checked_at": "2026-12-02T10:17:03.585893+00:00",
+          "format": "pdf"
         }
       ],
       "observations": {
@@ -279,7 +308,8 @@
             "quote": "3.必勝客外帶套餐之比薩口味餅皮升級，須依門市加價規範加價，其他加價規範依門市公告及官網為準。(*外送服務為限區服務，購買商品實際付款金額滿$399，外送服務一律免費；購買商品實際付款金額未滿$399，酌收官網定價外送服務費用)。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -357,7 +387,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "3099bde4ab0f1dbf75498bb57806a2456691b0dc36d9ddfd79967d2d2b37a2b6",
-    "fetched_at": "2026-12-01T09:09:41.973271+00:00"
+    "fetched_at": "2026-12-02T10:16:28.976986+00:00"
   },
   "source_listing": {},
   "source_extraction": {

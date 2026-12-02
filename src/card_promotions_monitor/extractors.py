@@ -231,6 +231,10 @@ def _registration_windows(
     seen: set[tuple[str, str | None]] = set()
     range_spans: list[tuple[int, int]] = []
 
+    normalized = re.sub(r"起統一開放正卡人於玉山銀行官網或玉山Wallet登錄活動", "起開放登錄", normalized)
+    normalized = re.sub(r"起\s*[,，]\s*開放正卡人登錄", "起開放登錄", normalized)
+    normalized = re.sub(r"登錄時間\s*[:：]\s*即日起~(?=20\d{2}/)", "登錄期限", normalized)
+    normalized = re.sub(r"並於(?=20\d{2}/\d{1,2}/\d{1,2}\s*\d{1,2}:\d{2}前~登錄網址完成登錄)", "登錄期限", normalized)
     # Explicit lists share one time (not a guessed monthly recurrence).
     date_list_pattern = re.compile(
         r"((?:(?:20\d{2}/)?\d{1,2}/\d{1,2}\s*[、,]\s*)+"

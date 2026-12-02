@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-ca5e0a91eff9",
   "bank_id": "esun",
   "title": "臺北表演藝術中心",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "852e8796a9c47ff89113c988297224e66f73dfe4c5ecb6e335ec3b101f002f37",
-        "fetched_at": "2026-12-01T09:10:05.828721+00:00"
+        "fetched_at": "2026-12-02T10:16:39.388945+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -124,16 +124,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "852e8796a9c47ff89113c988297224e66f73dfe4c5ecb6e335ec3b101f002f37",
-          "checked_at": "2026-12-01T21:22:11.750711+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:54.593531+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.opentix.life/",
@@ -142,6 +144,15 @@
           "status": 200,
           "sha256": "a838ab0673b15e5e20d1a7da58cba1b559e9a40ede0eb00c4927e8e445eb2c8d",
           "checked_at": "2026-12-01T21:24:11.586880+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.opentix.life/",
+          "role": "linked_page",
+          "label": "https://www.opentix.life/",
+          "status": 200,
+          "sha256": "d241e0b1364bc8662a2b7da9d19ef499461cae8d446d595d8d8a43c283c02133",
+          "checked_at": "2026-12-02T10:17:11.870488+00:00",
           "format": "html"
         }
       ],
@@ -152,7 +163,8 @@
             "quote": "本活動優惠僅限主辦為「臺北表演藝術中心」，且於OPENTIX售票網及OPENTIX售票服務據點，使用玉山信用卡或簽帳金融卡 (限持卡本人) 購買始可享有優惠。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -181,7 +193,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "852e8796a9c47ff89113c988297224e66f73dfe4c5ecb6e335ec3b101f002f37",
-    "fetched_at": "2026-12-01T09:10:05.828721+00:00"
+    "fetched_at": "2026-12-02T10:16:39.388945+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

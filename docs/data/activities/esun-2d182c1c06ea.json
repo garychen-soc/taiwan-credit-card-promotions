@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-2d182c1c06ea",
   "bank_id": "esun",
   "title": "高鐵聯票",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "8aef69dff67f9ce708516c621714eeb9c52e3935587dcade2a72d24247e2ae73",
-        "fetched_at": "2026-12-01T09:10:07.958190+00:00"
+        "fetched_at": "2026-12-02T10:16:40.137205+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-05-01",
@@ -150,6 +150,15 @@
         "start": 1602,
         "end": 1652,
         "quote": "限制說明：折扣碼數量有限，領取完畢提早結束，活動期間每會員限領5次，結帳全額刷玉山銀行信用卡方可折抵"
+      },
+      {
+        "id": "f7d97d9d052ac87297367224",
+        "field": "offer_condition",
+        "document_hash": "f6758a7a4c6e934a1ba64d70950845a05e4f829f9ef7f87f5873ac347bef223a",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3239",
+        "start": 1336,
+        "end": 1349,
+        "quote": "※ 適用卡別：玉山全卡友。"
       }
     ],
     "issues": [
@@ -181,6 +190,12 @@
           "card"
         ],
         "evidence_id": "e09ef5e7983a720808dbbaf5"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f7d97d9d052ac87297367224"
       }
     ],
     "issuer_review": {
@@ -194,23 +209,25 @@
           "role": "activity",
           "status": 200,
           "sha256": "8aef69dff67f9ce708516c621714eeb9c52e3935587dcade2a72d24247e2ae73",
-          "checked_at": "2026-12-01T21:22:06.290127+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:49.693340+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://activity.eztravel.com.tw/activity/thsr/",
           "role": "linked_page",
           "label": "活動詳情",
           "status": 403,
-          "checked_at": "2026-12-01T21:24:05.272386+00:00",
+          "checked_at": "2026-12-02T10:17:01.366433+00:00",
           "error": "HTTP Error 403: Forbidden"
         }
       ],
@@ -221,7 +238,15 @@
             "quote": "易遊網｜高鐵聯票 單筆滿額領券現折180 - 玉山銀行"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "※ 適用卡別：玉山全卡友。",
+          "source": 0,
+          "source_sha256": "8aef69dff67f9ce708516c621714eeb9c52e3935587dcade2a72d24247e2ae73"
+        }
+      ]
     }
   },
   "source_links": [
@@ -250,7 +275,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "8aef69dff67f9ce708516c621714eeb9c52e3935587dcade2a72d24247e2ae73",
-    "fetched_at": "2026-12-01T09:10:07.958190+00:00"
+    "fetched_at": "2026-12-02T10:16:40.137205+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

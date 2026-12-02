@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-e7d892be374e",
   "bank_id": "taipei_fubon",
   "title": "KKday",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "de5d458571fec06182c2af63edc99d0b7b973d39864d67e5a489996ce74b8a7e",
-        "fetched_at": "2026-12-01T09:13:27.756134+00:00"
+        "fetched_at": "2026-12-02T10:18:30.425759+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -126,6 +126,24 @@
         "start": 1093,
         "end": 1140,
         "quote": "5.若以LINE Pay、街口支付等第三方支付綁定富邦信用卡方式結帳，不符合本次活動的支付方式"
+      },
+      {
+        "id": "2d2e16b776231dcd29a65b40",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 122,
+        "end": 182,
+        "quote": "優惠1.輸入指定折扣代碼「KKFUBON4」，並以富邦信用卡及金融簽帳卡刷卡付款，不限新、舊戶皆享單筆 4% 折扣無上限"
+      },
+      {
+        "id": "671d67b64046b827c74eaa3a",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 645,
+        "end": 806,
+        "quote": "1.每次結帳僅限使用一個折扣碼，實際可折抵商品與金額以結帳頁面顯示為準。折扣碼須於結帳時使用，請務必注意確認折抵金額正確再進行付款，若於結帳流程中未成功使用折扣碼，不得於交易完成後要求折抵或另行要求以任何其他方式提供此優惠。此折扣碼僅限 KKday台灣會員使用。折扣碼不得轉售、轉讓。行程一旦兌換完畢後，不得更改出發時間。"
       }
     ],
     "issues": [
@@ -161,6 +179,18 @@
           "card"
         ],
         "evidence_id": "3f92b600588749a1331d973e"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2d2e16b776231dcd29a65b40"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "671d67b64046b827c74eaa3a"
       }
     ],
     "issuer_review": {
@@ -175,8 +205,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "de5d458571fec06182c2af63edc99d0b7b973d39864d67e5a489996ce74b8a7e",
-          "checked_at": "2026-12-01T21:22:29.192086+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:15.299707+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -185,6 +216,23 @@
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kkday.com/zh-tw/affiliate/whlb/fubonbankall?cid=20945",
+          "role": "linked_page",
+          "label": "【KKdayｘ台北富邦銀行專屬合作網頁】",
+          "status": 403,
+          "checked_at": "2026-12-02T10:16:57.110551+00:00",
+          "error": "HTTP Error 403: Forbidden"
         }
       ],
       "observations": {
@@ -198,7 +246,22 @@
             "quote": "優惠1.輸入指定折扣代碼「KKFUBON4」，並以富邦信用卡及金融簽帳卡刷卡付款，不限新、舊戶皆享單筆 4% 折扣無上限。本活動無折抵次數上限。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "優惠1.輸入指定折扣代碼「KKFUBON4」，並以富邦信用卡及金融簽帳卡刷卡付款，不限新、舊戶皆享單筆 4% 折扣無上限",
+          "source": 0,
+          "source_sha256": "de5d458571fec06182c2af63edc99d0b7b973d39864d67e5a489996ce74b8a7e",
+          "value": "discount"
+        },
+        {
+          "field": "period_scope",
+          "quote": "1.每次結帳僅限使用一個折扣碼，實際可折抵商品與金額以結帳頁面顯示為準。折扣碼須於結帳時使用，請務必注意確認折抵金額正確再進行付款，若於結帳流程中未成功使用折扣碼，不得於交易完成後要求折抵或另行要求以任何其他方式提供此優惠。此折扣碼僅限 KKday台灣會員使用。折扣碼不得轉售、轉讓。行程一旦兌換完畢後，不得更改出發時間。",
+          "source": 0,
+          "source_sha256": "de5d458571fec06182c2af63edc99d0b7b973d39864d67e5a489996ce74b8a7e"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -219,7 +282,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "de5d458571fec06182c2af63edc99d0b7b973d39864d67e5a489996ce74b8a7e",
-    "fetched_at": "2026-12-01T09:13:27.756134+00:00"
+    "fetched_at": "2026-12-02T10:18:30.425759+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

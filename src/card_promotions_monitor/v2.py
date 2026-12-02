@@ -1090,7 +1090,7 @@ def compile_public_catalog(activities, health):
         from .offer_conditions import classify_source_terms
         reviewed = audit.get(item["id"])
         if reviewed and reviewed["url"] == item["source_url"] and reviewed["raw_sha256"] == digest(item["terms_raw"]):
-            registration = reviewed.get("confirmed_registration")
+            registration = reviewed.get("registration_schedule") or reviewed.get("confirmed_registration")
             if registration and item["official_status"] not in {"ended_by_official", "cancelled", "registration_closed"}:
                 bind_reviewed_registration(item, registration)
             point_rate = reviewed.get("confirmed_point_rate")
@@ -1137,6 +1137,8 @@ def compile_public_catalog(activities, health):
             for key, reason in reviewed["missing_evidence"].items():
                 if fields.get(key) in ("listing_only", "unknown") and not (key == "reward" and fields.get("benefit_types")):
                     fields["review_notes"][key] = reason
+            from .issuer_review import apply_clauses
+            apply_clauses(item, reviewed)
         validate_offer(item)
     return result
 
@@ -1145,30 +1147,43 @@ def bind_reviewed_registration(item, reviewed):
     from .extractors import _registration_windows
 
     raw, current = item["terms_raw"], item["offer_v2"]
-    quote, target = reviewed["quote"], reviewed["target"]
+    quote = reviewed["quote"]
     if quote not in scoped_derivation_text(raw, item["title"]):
         return
-    year = re.search(r"20\d{2}/", quote)
-    parsed = _registration_windows(quote, int(year.group()[:4])) if year else []
-    if len(parsed) != 1 or not parsed[0].end:
+    starts = reviewed.get("starts")
+    target = item.get("registration_url") if starts else reviewed["target"]
+    if not target:
+        return
+    year = int(starts[0][:4]) if starts else int(re.search(r"20\d{2}/", quote).group()[:4])
+    parsed = _registration_windows(quote, year)
+    if starts:
+        if [window.start for window in parsed] != starts or any(window.end for window in parsed):
+            raise ValueError("Invalid reviewed opening times for " + item["id"])
+    elif len(parsed) != 1 or not parsed[0].end:
         raise ValueError("Invalid reviewed registration range for " + item["id"])
-    window = parsed[0]
     proof = evidence(raw, quote, "registration", item["source_url"])
     destination = evidence(raw, quote, "registration_destination", item["source_url"])
     destination["target_url"] = target
     current["evidence"] = [p for p in current["evidence"] if p["field"] not in {"registration", "registration_destination"}]
     current["evidence"].extend([proof, destination])
-    window.kind = "open"
-    window.verification = "supported"
-    window.evidence_id = proof["id"]
-    window.source_text = quote
-    window.action_id = digest(f"{item['id']}|open|{window.start[:10]}|0")[:24]
-    item.update(registration_required=True, registration_windows=[window.to_dict()],
-                registration_url=target, registration_url_kind="merchant", registration_text=quote)
-    current["registration_actions"] = [{"id":window.action_id, "offer_id":item["id"], "kind":"open",
-                                        "opens_at":window.start, "closes_at":window.end, "precision":window.precision,
-                                        "verification":"supported", "timezone":"Asia/Taipei", "evidence_id":proof["id"],
-                                        "calendar_uid":window.action_id+"@card-promotion-radar"}]
+    current["registration_actions"] = []
+    for window in parsed:
+        window.kind = action_kind(window.to_dict()) if starts else "open"
+        if window.kind != reviewed.get("kind", "open"):
+            raise ValueError("Registration action differs from reviewed terms for " + item["id"])
+        window.verification = "supported"
+        window.evidence_id = proof["id"]
+        window.source_text = quote
+        window.action_id = digest(f"{item['id']}|{window.kind}|{window.start[:10]}|0")[:24]
+        current["registration_actions"].append({"id":window.action_id, "offer_id":item["id"], "kind":window.kind,
+            "opens_at":window.start if window.kind == "open" else None,
+            "closes_at":window.start if window.kind == "deadline" else window.end, "precision":window.precision,
+            "verification":"supported", "timezone":"Asia/Taipei", "evidence_id":proof["id"],
+            "calendar_uid":window.action_id+"@card-promotion-radar"})
+    item.update(registration_required=True, registration_windows=[window.to_dict() for window in parsed],
+                registration_url=target, registration_text=quote)
+    if not starts:
+        item["registration_url_kind"] = "merchant"
     item["verification"].update(registration="supported", registration_requirement="required")
 
 

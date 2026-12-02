@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "yuanta-7d86c32dc057",
   "bank_id": "yuanta",
   "title": "元大卡友專享Klook優惠，您旅遊規劃的最佳夥伴!",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "8932c3b741cca5e1cbfaf842a8f82087c140cbca96bf89d979cb5cfd797db954",
-        "fetched_at": "2026-12-01T09:09:40.754162+00:00"
+        "fetched_at": "2026-12-02T10:16:28.312548+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "8932c3b741cca5e1cbfaf842a8f82087c140cbca96bf89d979cb5cfd797db954",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -149,7 +149,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "discount"
         ],
         "evidence_id": "31cc93d7c21789330f863fda"
       },
@@ -177,16 +178,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "8932c3b741cca5e1cbfaf842a8f82087c140cbca96bf89d979cb5cfd797db954",
-          "checked_at": "2026-12-01T21:22:09.067682+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:52.963462+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
-          "checked_at": "2026-12-01T21:22:06.976328+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:50.601442+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bankwebIMG/dwn/DWN_6479ddabe6000000924ee83afef133a6.pdf",
+          "role": "attachment",
+          "label": "匯率避險專屬優惠方案",
+          "status": 200,
+          "sha256": "b403836ca9522b86147f7edb4a6b8c17f14a9b0ff1261060df7ced7cfbe60b38",
+          "checked_at": "2026-12-02T10:17:03.585893+00:00",
+          "format": "pdf"
         }
       ],
       "observations": {
@@ -200,7 +212,16 @@
             "quote": "元大銀行優惠碼限量500組，數量有限，換完為止，以實際結帳時間及先後順序為準；若結帳時出現優惠碼不適用之警示，可能表示優惠碼已達使用數量上限，實際折扣金額以最終結帳頁面為準。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "活動期間刷元大信用卡透過 Klook x 元大銀行卡友專屬優惠 進入Klook網站，結帳輸入指定優惠碼 「YUANTA2696Q4」 ，享 Klook全站商品96折優惠",
+          "source": 0,
+          "source_sha256": "8932c3b741cca5e1cbfaf842a8f82087c140cbca96bf89d979cb5cfd797db954",
+          "value": "discount"
+        }
+      ]
     }
   },
   "source_links": [
@@ -278,7 +299,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "8932c3b741cca5e1cbfaf842a8f82087c140cbca96bf89d979cb5cfd797db954",
-    "fetched_at": "2026-12-01T09:09:40.754162+00:00"
+    "fetched_at": "2026-12-02T10:16:28.312548+00:00"
   },
   "source_listing": {},
   "source_extraction": {

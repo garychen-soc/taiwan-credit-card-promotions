@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-f40e07d858c3",
   "bank_id": "ubot",
   "title": "聯邦銀行 | JCB綁Google Pay",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b",
-        "fetched_at": "2026-12-01T09:16:03.220729+00:00"
+        "fetched_at": "2026-12-02T10:19:21.972254+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
@@ -185,6 +185,33 @@
         "start": 595,
         "end": 705,
         "quote": "若凡於活動期間前後信用卡正、附卡有遭強制停用、申請停用、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、信用卡到期不續卡、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用之情形，聯邦銀行得撤銷其兌獎或回饋資格"
+      },
+      {
+        "id": "e88ede3805fcc4fe28718606",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 104,
+        "end": 129,
+        "quote": "※活動期間限量15,000戶，每戶回饋上限50元。"
+      },
+      {
+        "id": "cf80e8f9e7e6331a2fcb6fd3",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 201,
+        "end": 271,
+        "quote": "活動期間限量15,000戶，每戶回饋上限50元，贈完為止，若活動回饋達總回饋上限，即提前結束活動，並公告於聯邦銀行信用卡網站，恕不另行通知。"
+      },
+      {
+        "id": "c61dfcc1d1cb7b57b4ce8a1a",
+        "field": "offer_condition",
+        "document_hash": "ff300ede1f0412a03ad15aaa56b7fd614b424ed3de684bc8ebae9ef0a98561ee",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+        "start": 436,
+        "end": 532,
+        "quote": "本活動以正卡持卡人為參加活動之名義人，正、附卡消費合併計算，活動期間限量15,000戶，每戶回饋上限50元，當月1日至當月月底消費需於次月10日前入帳，將於次月15日回饋至正卡人之信用卡帳戶。"
       }
     ],
     "issues": [
@@ -246,6 +273,24 @@
           "card"
         ],
         "evidence_id": "adbbd0cf36a33520f7a71c41"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e88ede3805fcc4fe28718606"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "cf80e8f9e7e6331a2fcb6fd3"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "c61dfcc1d1cb7b57b4ce8a1a"
       }
     ],
     "title_source": {
@@ -265,16 +310,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b",
-          "checked_at": "2026-12-01T21:22:24.844982+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:11.174574+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         }
       ],
       "observations": {
@@ -288,7 +335,33 @@
             "quote": "※活動期間限量15,000戶，每戶回饋上限50元。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "活動對象：聯邦卡持卡人",
+          "source": 0,
+          "source_sha256": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b"
+        },
+        {
+          "field": "cap",
+          "quote": "※活動期間限量15,000戶，每戶回饋上限50元。",
+          "source": 0,
+          "source_sha256": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b"
+        },
+        {
+          "field": "cap",
+          "quote": "活動期間限量15,000戶，每戶回饋上限50元，贈完為止，若活動回饋達總回饋上限，即提前結束活動，並公告於聯邦銀行信用卡網站，恕不另行通知。",
+          "source": 0,
+          "source_sha256": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b"
+        },
+        {
+          "field": "cap",
+          "quote": "本活動以正卡持卡人為參加活動之名義人，正、附卡消費合併計算，活動期間限量15,000戶，每戶回饋上限50元，當月1日至當月月底消費需於次月10日前入帳，將於次月15日回饋至正卡人之信用卡帳戶。",
+          "source": 0,
+          "source_sha256": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -305,7 +378,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b",
-    "fetched_at": "2026-12-01T09:16:03.220729+00:00"
+    "fetched_at": "2026-12-02T10:19:21.972254+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,0 +1,88 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-02T18:16:09+08:00",
+  "activity_id": "first-b76fa5b5416f",
+  "bank_id": "first",
+  "title": "福懋台灣Pay加油享回饋",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713924947",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "福懋台灣Pay加油享回饋\n活動期間：2026.10.1~2026.12.31\n汽油每公升回饋新臺幣0.7元\n活動地點：\n受理「台灣 Pay」之福懋人工加油站\n(參與本活動之加油站據點，詳福懋加油站官網公告)\n活動內容：\n活動期間內至活動地點進行人工加油服務，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費汽油 1 公升(含)以上，即享有每公升現折新臺幣0.7元優惠。\n活動限制及其它注意事項以主、協辦單位活動訊息頁面為準。主、協辦單位有權決定取消、終止、修改或暫停本活動，亦有權對本活動之所有事項做出最終解釋，無須另行通知。\n主辦單位：彰化商業銀行股份有限公司、福懋興業股份有限公司\n協辦單位：財金資訊股份有限公司\n[Asset Included(Id:1565707506830;Type:CardImage)]",
+  "terms_sections": {
+    "period": "活動期間：2026.10.1~2026.12.31\n汽油每公升回饋新臺幣0.7元\n活動地點：\n受理「台灣 Pay」之福懋人工加油站\n(參與本活動之加油站據點，詳福懋加油站官網公告)\n活動期間內至活動地點進行人工加油服務，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費汽油 1 公升(含)以上，即享有每公升現折新臺幣0.7元優惠。\n活動限制及其它注意事項以主、協辦單位活動訊息頁面為準。主、協辦單位有權決定取消、終止、修改或暫停本活動，亦有權對本活動之所有事項做出最終解釋，無須另行通知。\n主辦單位：彰化商業銀行股份有限公司、福懋興業股份有限公司\n協辦單位：財金資訊股份有限公司\n[Asset Included(Id:1565707506830;Type:CardImage)]",
+    "offer": "活動內容：",
+    "overview": "福懋台灣Pay加油享回饋"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-b76fa5b5416f",
+    "campaign_id": "first-b76fa5b5416f",
+    "bank_id": "first",
+    "title": "福懋台灣Pay加油享回饋",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713924947",
+      "text_hash": "e257748824d200bb0bf59e77cf10b038e9b5e61b40cbf5bccea8299b57c33472",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "c44dbb7dfdf7647cd2950719"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "c44dbb7dfdf7647cd2950719",
+        "field": "spend_period",
+        "document_hash": "e257748824d200bb0bf59e77cf10b038e9b5e61b40cbf5bccea8299b57c33472",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713924947",
+        "start": 13,
+        "end": 38,
+        "quote": "活動期間：2026.10.1~2026.12.31"
+      },
+      {
+        "id": "84d101d7a9a6294e4089050f",
+        "field": "offer_condition",
+        "document_hash": "e257748824d200bb0bf59e77cf10b038e9b5e61b40cbf5bccea8299b57c33472",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713924947",
+        "start": 110,
+        "end": 195,
+        "quote": "活動期間內至活動地點進行人工加油服務，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費汽油 1 公升(含)以上，即享有每公升現折新臺幣0.7元優惠"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "84d101d7a9a6294e4089050f"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

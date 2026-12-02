@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-c80f044b9b37",
   "bank_id": "esun",
-  "title": "週週掃2筆，50元週週送",
+  "title": "玉山Wallet樂掃全家｜週週掃2筆，50元週週送 每週領券，全家不限金額掃2筆送50元 - 玉山銀行",
   "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8021",
   "registration_text": "活動登錄 活動登錄中獎名單卡友權益",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "esun-c80f044b9b37",
     "campaign_id": "esun-c80f044b9b37",
     "bank_id": "esun",
-    "title": "週週掃2筆，50元週週送",
+    "title": "玉山Wallet樂掃全家｜週週掃2筆，50元週週送 每週領券，全家不限金額掃2筆送50元 - 玉山銀行",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8021",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "c00ed7d86f4222e760e4d018da21022c5224ece39703d7951206d93f9d0f8f85",
-        "fetched_at": "2026-12-01T09:09:54.537890+00:00"
+        "fetched_at": "2026-12-02T10:16:35.540481+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-11-02",
@@ -151,6 +151,24 @@
         "start": 1975,
         "end": 2045,
         "quote": "符合活動資格者，將於次週一18:00前獲得「玉山Wallet購物金」（限於全家便利商店使用），可至「玉山Wallet支付頁 → 數位券」查看"
+      },
+      {
+        "id": "a85a56633d99f271687675c0",
+        "field": "offer_condition",
+        "document_hash": "a0e45542ae3dbe88300163d99ef661bae933b0d9411f091ee52741bf269171b4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8021",
+        "start": 1393,
+        "end": 1441,
+        "quote": "活動共5週，每週限量回饋10,000張，總計50,000張；每人活動期間累計回饋上限為100元。"
+      },
+      {
+        "id": "73d85491b1bb2b17b1e8f1c0",
+        "field": "offer_condition",
+        "document_hash": "a0e45542ae3dbe88300163d99ef661bae933b0d9411f091ee52741bf269171b4",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8021",
+        "start": 2266,
+        "end": 2376,
+        "quote": "活動期間如多週符合回饋資格，獲得之「玉山Wallet購物金」面額將自動累加，每人活動期間累計回饋上限為100元。例如：第一週獲得50元，第二週再獲得50元，購物金面額將合併累計為100元；達回饋上限後，後續週次不再回饋。"
       }
     ],
     "issues": [
@@ -218,8 +236,25 @@
           "voucher"
         ],
         "evidence_id": "d9a067e468d8c2ef6ee3afb2"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "a85a56633d99f271687675c0"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "73d85491b1bb2b17b1e8f1c0"
       }
     ],
+    "title_source": {
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8021",
+      "content_hash": "c00ed7d86f4222e760e4d018da21022c5224ece39703d7951206d93f9d0f8f85",
+      "quote": "玉山Wallet樂掃全家｜週週掃2筆，50元週週送 每週領券，全家不限金額掃2筆送50元 - 玉山銀行"
+    },
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -231,19 +266,42 @@
           "role": "activity",
           "status": 200,
           "sha256": "c00ed7d86f4222e760e4d018da21022c5224ece39703d7951206d93f9d0f8f85",
-          "checked_at": "2026-12-01T21:22:10.970123+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:54.039187+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         }
       ],
-      "observations": {}
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "玉山Wallet樂掃全家｜週週掃2筆，50元週週送 每週領券，全家不限金額掃2筆送50元 - 玉山銀行"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "活動共5週，每週限量回饋10,000張，總計50,000張；每人活動期間累計回饋上限為100元。",
+          "source": 0,
+          "source_sha256": "c00ed7d86f4222e760e4d018da21022c5224ece39703d7951206d93f9d0f8f85"
+        },
+        {
+          "field": "cap",
+          "quote": "活動期間如多週符合回饋資格，獲得之「玉山Wallet購物金」面額將自動累加，每人活動期間累計回饋上限為100元。例如：第一週獲得50元，第二週再獲得50元，購物金面額將合併累計為100元；達回饋上限後，後續週次不再回饋。",
+          "source": 0,
+          "source_sha256": "c00ed7d86f4222e760e4d018da21022c5224ece39703d7951206d93f9d0f8f85"
+        }
+      ]
     }
   },
   "source_links": [
@@ -280,7 +338,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "c00ed7d86f4222e760e4d018da21022c5224ece39703d7951206d93f9d0f8f85",
-    "fetched_at": "2026-12-01T09:09:54.537890+00:00"
+    "fetched_at": "2026-12-02T10:16:35.540481+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

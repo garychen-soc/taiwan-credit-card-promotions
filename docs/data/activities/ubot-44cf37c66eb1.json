@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-44cf37c66eb1",
   "bank_id": "ubot",
   "title": "聯邦銀行｜逛三越伊勢丹刷聯邦JCB卡 最高享3萬日圓回饋金",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "5db6222e92ff066eef61c21ba063588d799aa53e741538ba266a457935bb6e8b",
-        "fetched_at": "2026-12-01T09:16:07.616236+00:00"
+        "fetched_at": "2026-12-02T10:19:22.787964+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -247,16 +247,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "5db6222e92ff066eef61c21ba063588d799aa53e741538ba266a457935bb6e8b",
-          "checked_at": "2026-12-01T21:22:10.789201+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.732748+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
@@ -265,6 +267,15 @@
           "status": 200,
           "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
           "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "bbd32e3d8fb80b225b9f71d9df83ef3676ad76d22a597974865323e5849f4e1c",
+          "checked_at": "2026-12-02T10:16:57.696889+00:00",
           "format": "no_readable_text"
         }
       ],
@@ -279,7 +290,21 @@
             "quote": "活動期間每波段累積消費達檻即可享回饋金"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "活動對象：聯邦銀行JCB卡持卡人",
+          "source": 0,
+          "source_sha256": "5db6222e92ff066eef61c21ba063588d799aa53e741538ba266a457935bb6e8b"
+        },
+        {
+          "field": "channel",
+          "quote": "活動地點：三越伊勢丹東京3家門市(伊勢丹新宿店、日本橋三越總店、銀座三越店)",
+          "source": 0,
+          "source_sha256": "5db6222e92ff066eef61c21ba063588d799aa53e741538ba266a457935bb6e8b"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -298,7 +323,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "5db6222e92ff066eef61c21ba063588d799aa53e741538ba266a457935bb6e8b",
-    "fetched_at": "2026-12-01T09:16:07.616236+00:00"
+    "fetched_at": "2026-12-02T10:19:22.787964+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

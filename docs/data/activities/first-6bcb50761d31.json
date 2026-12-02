@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-6bcb50761d31",
   "bank_id": "first",
   "title": "第一銀行 X 喜鴻假期",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -98,15 +98,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712258835",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:07.882341+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:51.452713+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
@@ -114,7 +116,7 @@
           "label": "登錄",
           "status": 200,
           "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
-          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "checked_at": "2026-12-02T10:16:57.476403+00:00",
           "format": "html"
         },
         {
@@ -126,6 +128,14 @@
           "page": 3,
           "status": 200,
           "sha256": "66307ac426d1385fa1a9da20c68dd5c9b3f14f034de344d0eb40159146e78c50"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "第一銀行 X 喜鴻假期",
+          "page": "3",
+          "status": 200,
+          "sha256": "4df00f0b5f70532f82fb75dd7733e341f3ee018a968cbbb74fc1aa17ca35c99e"
         }
       ],
       "observations": {
@@ -139,7 +149,8 @@
             "quote": "※如欲使用優惠，請告知業務要使用第一銀行卡友優惠即可享此優惠。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [],

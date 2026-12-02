@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-bec6bee969a6",
   "bank_id": "megabank",
   "title": "Mega One海外消費最高4%",
@@ -31,12 +31,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "987502f7941161b64c14975ebff304b57f32af3a9f70caa409e792acf42881f3",
-        "fetched_at": "2026-12-01T09:16:21.951522+00:00"
+        "content_hash": "12e192a96de86ea33f7ef5ab1c318c7e5166c9f26081ddce5a33a6cee226e615",
+        "fetched_at": "2026-12-02T10:19:27.281824+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -191,6 +191,42 @@
           "sha256": "455ebc15a4fc6a73fb0be96c3b61b0ec34d1944025df43d68f795d39036799bd",
           "checked_at": "2026-12-01T21:24:16.680445+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "7b689b52af58ac1d80bbb71dc8eaebe0d46a7f52016e0a16195944b6263722bd",
+          "checked_at": "2026-12-02T10:17:08.479281+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4ftc",
+          "role": "linked_page",
+          "label": "＜優惠自由選活動詳情及登錄＞",
+          "status": 200,
+          "sha256": "a34912bb4db5e82975d205b40f9e1be3530b95251216a5840dadf40c5f2d4d7b",
+          "checked_at": "2026-12-02T10:17:13.667002+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/mega-one",
+          "role": "linked_page",
+          "label": "更多Mega One卡優惠",
+          "status": 200,
+          "sha256": "229f4337faf91eaabff8a09d22100db2d32bfc7e5c8d10df6b67b0cab4c3dd8e",
+          "checked_at": "2026-12-02T10:17:13.234805+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -204,7 +240,8 @@
             "quote": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋。活動期間內帳單自動扣繳加碼只須登錄一次，完成網頁登錄當月至115/12/31享本活動加碼資格，已完成114年活動登錄者，無需重新登錄，即享本活動資格。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -229,8 +266,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "987502f7941161b64c14975ebff304b57f32af3a9f70caa409e792acf42881f3",
-    "fetched_at": "2026-12-01T09:16:21.951522+00:00"
+    "content_hash": "12e192a96de86ea33f7ef5ab1c318c7e5166c9f26081ddce5a33a6cee226e615",
+    "fetched_at": "2026-12-02T10:19:27.281824+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

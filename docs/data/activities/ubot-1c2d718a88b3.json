@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-1c2d718a88b3",
   "bank_id": "ubot",
   "title": "全臺捷運及指定海外大眾運",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "8aa272978e09404c6452ae08441c5e745b1dbd2129f04d21f438268c21fc2316",
-        "fetched_at": "2026-12-01T09:15:56.231910+00:00"
+        "fetched_at": "2026-12-02T10:19:20.909922+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -131,6 +131,15 @@
         "start": 417,
         "end": 543,
         "quote": "交易統計規則：持卡人須使用已成功報名的合格之聯邦Visa卡綁定國際行動支付(Apple Pay、Google Pay或Samsung Pay)搭乘全臺捷運及指定海外大眾運輸，並通過Visa清算網路，方視作合格交易，不包含以實體卡或其他方式之感應支付方式"
+      },
+      {
+        "id": "7f64977a27d514b14ed3eedd",
+        "field": "offer_condition",
+        "document_hash": "99661d35dd3c7fffab543f61256c8c7cada331f1d4155bfe94fd678020bc85ff",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/tpemetro/index.htm",
+        "start": 293,
+        "end": 347,
+        "quote": "活動期間，每人每月回饋上限新臺幣100元。每月回饋筆數上限為20,000筆；額滿時將於Visa活動官網公告。"
       }
     ],
     "issues": [
@@ -167,6 +176,12 @@
           "card"
         ],
         "evidence_id": "27d39d20ed7aadaf1c2ec62c"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7f64977a27d514b14ed3eedd"
       }
     ],
     "issuer_review": {
@@ -180,16 +195,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "8aa272978e09404c6452ae08441c5e745b1dbd2129f04d21f438268c21fc2316",
-          "checked_at": "2026-12-01T21:22:29.145247+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:15.125700+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         }
       ],
       "observations": {
@@ -203,7 +220,15 @@
             "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，使用活動報名的Visa卡綁定國際行動支付(Apple Pay、Google Pay或Samsung"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "活動期間，每人每月回饋上限新臺幣100元。每月回饋筆數上限為20,000筆；額滿時將於Visa活動官網公告。",
+          "source": 0,
+          "source_sha256": "8aa272978e09404c6452ae08441c5e745b1dbd2129f04d21f438268c21fc2316"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -223,7 +248,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "8aa272978e09404c6452ae08441c5e745b1dbd2129f04d21f438268c21fc2316",
-    "fetched_at": "2026-12-01T09:15:56.231910+00:00"
+    "fetched_at": "2026-12-02T10:19:20.909922+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-d7dc33f8887a",
   "bank_id": "taipei_fubon",
   "title": "J卡KLOOK優惠",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b",
-        "fetched_at": "2026-12-01T09:13:12.466382+00:00"
+        "fetched_at": "2026-12-02T10:18:28.778729+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -135,6 +135,15 @@
         "start": 280,
         "end": 327,
         "quote": "優惠四: 指定日韓一日遊商品享9折優惠，活動期間限量1,440組，每人限用乙次折抵上限200元"
+      },
+      {
+        "id": "3ec6dda3ced6fd66f699cd25",
+        "field": "offer_condition",
+        "document_hash": "927cb8011e8bb50ebc44e937a711dfafee7825fad37d4a575f1718f5b648e53d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+        "start": 280,
+        "end": 328,
+        "quote": "優惠四: 指定日韓一日遊商品享9折優惠，活動期間限量1,440組，每人限用乙次折抵上限200元。"
       }
     ],
     "issues": [
@@ -155,19 +164,22 @@
       },
       {
         "fields": [
-          "discount"
+          "discount",
+          "cap"
         ],
         "evidence_id": "30cae57dea3e54232221c8ed"
       },
       {
         "fields": [
-          "discount"
+          "discount",
+          "cap"
         ],
         "evidence_id": "d8bba551dccc6e9cf6645516"
       },
       {
         "fields": [
-          "discount"
+          "discount",
+          "cap"
         ],
         "evidence_id": "8c6569532cf40ed8546f6fb4"
       },
@@ -176,6 +188,12 @@
           "discount"
         ],
         "evidence_id": "7986393f23d011dfe911c537"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "3ec6dda3ced6fd66f699cd25"
       }
     ],
     "issuer_review": {
@@ -189,8 +207,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b",
-          "checked_at": "2026-12-01T21:22:20.432406+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:04.381044+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -198,6 +217,15 @@
           "status": 200,
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
           "format": "html"
         }
       ],
@@ -212,7 +240,33 @@
             "quote": "優惠四: 指定日韓一日遊商品享9折優惠，活動期間限量1,440組，每人限用乙次折抵上限200元。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "優惠一: 韓國鐵路最高享75折優惠，每月限量200組，每戶每月折抵上限200元",
+          "source": 0,
+          "source_sha256": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b"
+        },
+        {
+          "field": "cap",
+          "quote": "優惠二: 日本星野集團指定飯店享9折優惠，每月限量100組，每戶每月折抵上限500元",
+          "source": 0,
+          "source_sha256": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b"
+        },
+        {
+          "field": "cap",
+          "quote": "優惠三: 指定海外商品享95折優惠，每月限量30組，每戶每月折抵上限1,000元",
+          "source": 0,
+          "source_sha256": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b"
+        },
+        {
+          "field": "cap",
+          "quote": "優惠四: 指定日韓一日遊商品享9折優惠，活動期間限量1,440組，每人限用乙次折抵上限200元。",
+          "source": 0,
+          "source_sha256": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -233,7 +287,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b",
-    "fetched_at": "2026-12-01T09:13:12.466382+00:00"
+    "fetched_at": "2026-12-02T10:18:28.778729+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

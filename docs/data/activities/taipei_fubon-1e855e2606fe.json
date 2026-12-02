@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-1e855e2606fe",
   "bank_id": "taipei_fubon",
   "title": "日本三大交通卡最高10%",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492",
-        "fetched_at": "2026-12-01T09:13:15.966199+00:00"
+        "fetched_at": "2026-12-02T10:18:29.070648+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-04-01",
@@ -188,6 +188,24 @@
         "start": 240,
         "end": 328,
         "quote": "※此活動每季僅需登錄一次即符合當季活動資格，不需每月重覆登錄(ex.4月登錄成功，4月~6月之日本交通卡消費皆符合活動資格)各月登錄人數上限及登錄時間請詳閱下方活動注意事項說明"
+      },
+      {
+        "id": "46fa3ee5ebc071ba827b5b19",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 116,
+        "end": 184,
+        "quote": "活動內容：以Apple Pay綁定J卡並刷付日本Suica、PASMO或ICOCA卡儲值金，單筆滿新台幣2,000元，享最高10%回饋。"
+      },
+      {
+        "id": "e3aa6547a97e5c032a87e4ab",
+        "field": "offer_condition",
+        "document_hash": "23a2a5701bc0e7c32a17bfaeda30b64f30b6cdfa8c7636a314464a296c18d165",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+        "start": 476,
+        "end": 582,
+        "quote": "本活動須以正卡持卡人資料登錄且消費達指定門檻後始符合回饋活動資格，每戶加碼上限200元，每季限量30,000名，額滿為止，不另行通知。額滿後恕無法補登及享有回饋資格，登錄未成功者亦同，登錄結果以本行系統顯示為準。"
       }
     ],
     "issues": [
@@ -252,6 +270,18 @@
           "registration_scope"
         ],
         "evidence_id": "1ce6a6799962cb09de3633e5"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "46fa3ee5ebc071ba827b5b19"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e3aa6547a97e5c032a87e4ab"
       }
     ],
     "issuer_review": {
@@ -265,8 +295,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492",
-          "checked_at": "2026-12-01T21:22:17.389032+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:00.151782+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -275,6 +306,42 @@
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+          "role": "linked_page",
+          "label": "立即登錄",
+          "status": 200,
+          "sha256": "56e5509e35249e53e67016b52780ce117ad1af40b19fd10494005d4f01b30063",
+          "checked_at": "2026-12-02T10:16:56.368788+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm",
+          "role": "linked_page",
+          "label": "更多優惠",
+          "status": 200,
+          "sha256": "a0944ce2f87b61a607bb651ed3af350d356ce5516bb62a7a6b16dd7cad92d767",
+          "checked_at": "2026-12-02T10:16:54.810685+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://ebankcld.taipeifubon.com.tw/start/FubonPlus?taskId=NCCAG005",
+          "role": "linked_page",
+          "label": "【Fubon+台北富邦行動銀行】",
+          "status": 200,
+          "sha256": "acc22d89b190c8bbe8773f49cc449a0f1c5da40d2f7294d6f7ff91dcbd9ef5be",
+          "checked_at": "2026-12-02T10:16:56.140158+00:00",
+          "format": "no_readable_text"
         }
       ],
       "observations": {
@@ -288,7 +355,21 @@
             "quote": "※此活動每季僅需登錄一次即符合當季活動資格，不需每月重覆登錄(ex.4月登錄成功，4月~6月之日本交通卡消費皆符合活動資格)各月登錄人數上限及登錄時間請詳閱下方活動注意事項說明。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "活動內容：以Apple Pay綁定J卡並刷付日本Suica、PASMO或ICOCA卡儲值金，單筆滿新台幣2,000元，享最高10%回饋。",
+          "source": 0,
+          "source_sha256": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492"
+        },
+        {
+          "field": "cap",
+          "quote": "本活動須以正卡持卡人資料登錄且消費達指定門檻後始符合回饋活動資格，每戶加碼上限200元，每季限量30,000名，額滿為止，不另行通知。額滿後恕無法補登及享有回饋資格，登錄未成功者亦同，登錄結果以本行系統顯示為準。",
+          "source": 0,
+          "source_sha256": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492"
+        }
+      ]
     }
   },
   "source_links": [
@@ -314,7 +395,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492",
-    "fetched_at": "2026-12-01T09:13:15.966199+00:00"
+    "fetched_at": "2026-12-02T10:18:29.070648+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

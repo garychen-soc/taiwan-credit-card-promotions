@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-64f6a8978776",
   "bank_id": "first",
   "title": "理想旅遊 X 璽寶遊輪",
@@ -34,7 +34,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -114,15 +114,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711700601",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:23.564020+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:09.247869+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://www.perfect.com.tw/RWEB/GO/L_MGRUP.asp?MGRUP_CD=CUR11-2021A",
@@ -130,7 +132,7 @@
           "label": "活動詳情",
           "status": 200,
           "sha256": "1c57c8a1beb8c920eb064e1b8712cd835ee226e7848854c0b7303bb6a451af09",
-          "checked_at": "2026-12-02T02:34:15.751696+00:00",
+          "checked_at": "2026-12-02T10:17:10.812203+00:00",
           "format": "html"
         },
         {
@@ -139,7 +141,7 @@
           "label": "活動詳情",
           "status": 200,
           "sha256": "61d7737ad350d224dee9a8b94f5e23efaa32bc3fcb071010919407e05fee5e64",
-          "checked_at": "2026-12-02T02:34:15.751877+00:00",
+          "checked_at": "2026-12-02T10:17:15.881834+00:00",
           "format": "html"
         },
         {
@@ -148,7 +150,7 @@
           "label": "登錄",
           "status": 200,
           "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
-          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "checked_at": "2026-12-02T10:16:57.476403+00:00",
           "format": "html"
         },
         {
@@ -160,9 +162,18 @@
           "page": 2,
           "status": 200,
           "sha256": "ceb6f787301c1e41cb37ca52f1694ab48a1ff81cec315e8fdcdd10b618ead117"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "理想旅遊 X 璽寶遊輪",
+          "page": "2",
+          "status": 200,
+          "sha256": "02bac4e0d42b188a34b66aaa3a553bbd63e1ceb1725ec87b09827ddd995ced7a"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-ef33061fd98b",
   "bank_id": "first",
   "title": "中油直營站",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -182,6 +182,15 @@
         "start": 240,
         "end": 305,
         "quote": "活動回饋之刷卡金將於消費月之次月回饋，回饋當時需為有效卡，若遭限制或停止使用、延遲繳款或其他違反信用卡契約之情事，將喪失本活動資格"
+      },
+      {
+        "id": "f220c455bd6f460dbc407723",
+        "field": "offer_condition",
+        "document_hash": "612cf5be3e1e2c9331f541a9e8cd9303a8ef7ca755dfe95fb2fcaea8c4e0bede",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+        "start": 40,
+        "end": 103,
+        "quote": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋。每月限量1,250名，每戶每月回饋上限100元，須完成登錄。"
       }
     ],
     "issues": [
@@ -229,6 +238,13 @@
           "card"
         ],
         "evidence_id": "a15e980424ffac8202d90778"
+      },
+      {
+        "fields": [
+          "cap",
+          "threshold"
+        ],
+        "evidence_id": "f220c455bd6f460dbc407723"
       }
     ],
     "issuer_review": {
@@ -241,22 +257,25 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.988621+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:58.712299+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565708116959&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
           "role": "source_document",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:06.159071+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:49.548064+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -267,6 +286,14 @@
           "page": 3,
           "status": 200,
           "sha256": "c6a0a122cc43c62023e64b4094aaaa5220bd71c03aa0eae239774917532d2618"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "中油直營站",
+          "page": "3",
+          "status": 200,
+          "sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
         }
       ],
       "observations": {
@@ -280,7 +307,21 @@
             "quote": "※限量名額(採每月登錄，無須先完成消費即可登錄)"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋。每月限量1,250名，每戶每月回饋上限100元，須完成登錄。",
+          "source": 4,
+          "source_sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
+        },
+        {
+          "field": "threshold",
+          "quote": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋。每月限量1,250名，每戶每月回饋上限100元，須完成登錄。",
+          "source": 4,
+          "source_sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
+        }
+      ]
     }
   },
   "source_links": [

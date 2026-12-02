@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "tcbbank-c7b676f7a732",
   "bank_id": "tcbbank",
   "title": "世界卡 專屬禮遇！",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "a3e94a8ebb92881122acb21e34e405484f5f7508add79258daed3a9dcc05c943",
-        "fetched_at": "2026-12-01T09:12:15.108414+00:00"
+        "fetched_at": "2026-12-02T10:17:55.908762+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "a3e94a8ebb92881122acb21e34e405484f5f7508add79258daed3a9dcc05c943",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -593,15 +593,17 @@
           "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_World/index.html",
           "role": "activity",
           "status": null,
-          "checked_at": "2026-12-01T21:22:29.584734+00:00",
-          "error": "[Errno 54] Connection reset by peer"
+          "checked_at": "2026-12-02T10:17:15.602050+00:00",
+          "error": "[Errno 54] Connection reset by peer",
+          "label": ""
         },
         {
           "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
           "role": "issuer_listing",
           "status": null,
-          "checked_at": "2026-12-01T21:22:14.599598+00:00",
-          "error": "[Errno 54] Connection reset by peer"
+          "checked_at": "2026-12-02T10:16:57.228825+00:00",
+          "error": "[Errno 54] Connection reset by peer",
+          "label": ""
         },
         {
           "role": "issuer_archive",
@@ -611,9 +613,92 @@
           "status": 200,
           "checked_at": "2026-12-01T09:12:15.108414+00:00",
           "format": "archive"
+        },
+        {
+          "url": "https://specials.priceless.com/zh-tw/offers/Sisley_?Oid=202511300001&issuerId=&productId=",
+          "role": "linked_page",
+          "label": "兌換詳情",
+          "status": 403,
+          "checked_at": "2026-12-02T10:16:50.588746+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_16.html",
+          "role": "linked_page",
+          "label": "了解詳情",
+          "status": null,
+          "checked_at": "2026-12-02T10:17:02.726941+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://specials.priceless.com/zh-tw/benefitsDetail/%E6%B5%B7%E5%A4%96%E6%97%85%E9%81%8A%E4%BF%9D%E9%9A%AA?Oid=202208030001&issuerId=&productId=",
+          "role": "linked_page",
+          "label": "萬事達獨享海外旅遊保險",
+          "status": 403,
+          "checked_at": "2026-12-02T10:16:52.302429+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_19.html",
+          "role": "linked_page",
+          "label": "了解詳情",
+          "status": null,
+          "checked_at": "2026-12-02T10:17:15.771037+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=407",
+          "role": "linked_page",
+          "label": "了解詳情",
+          "status": null,
+          "checked_at": "2026-12-02T10:17:12.273067+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=/news/1040605_1news.html&newstype=1",
+          "role": "linked_page",
+          "label": "了解詳情",
+          "status": null,
+          "checked_at": "2026-12-02T10:17:01.443749+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=1071228_7news.html&newstype=1",
+          "role": "linked_page",
+          "label": "了解詳情",
+          "status": null,
+          "checked_at": "2026-12-02T10:16:53.731826+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.johoo777.com/index.php?id=234&card_- type=2",
+          "role": "linked_page",
+          "label": "優惠詳情",
+          "status": 200,
+          "sha256": "1fd3a0b7bd33a76f400269b17ec84b20b759c9ac1dc15658ab727352cf760e33",
+          "checked_at": "2026-12-02T10:16:47.395541+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.johoo777.com/index.php?id=247&card_- type=2",
+          "role": "linked_page",
+          "label": "優惠詳情",
+          "status": 200,
+          "sha256": "3b2b1298c34ae6c0893e45e74e4bfa09b70be963d15d4d1d1b6b2e2b0f4d2de3",
+          "checked_at": "2026-12-02T10:16:59.586211+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_50.html",
+          "role": "linked_page",
+          "label": "一般消費定義(或點此確認)",
+          "status": null,
+          "checked_at": "2026-12-02T10:17:14.713958+00:00",
+          "error": "[Errno 54] Connection reset by peer"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],
@@ -624,7 +709,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "a3e94a8ebb92881122acb21e34e405484f5f7508add79258daed3a9dcc05c943",
-    "fetched_at": "2026-12-01T09:12:15.108414+00:00"
+    "fetched_at": "2026-12-02T10:17:55.908762+00:00"
   },
   "source_listing": {},
   "source_extraction": {

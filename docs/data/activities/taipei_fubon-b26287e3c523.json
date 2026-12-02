@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-b26287e3c523",
   "bank_id": "taipei_fubon",
   "title": "Klook eSIM 5折",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "2a720ceb6c26a3923a3537807b21d7c98c5740472d8a198a7ff0628c9fa993df",
-        "fetched_at": "2026-12-01T09:13:11.339254+00:00"
+        "fetched_at": "2026-12-02T10:18:28.708845+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -109,8 +109,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "2a720ceb6c26a3923a3537807b21d7c98c5740472d8a198a7ff0628c9fa993df",
-          "checked_at": "2026-12-01T21:22:15.340992+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:58.172752+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -118,6 +119,24 @@
           "status": 200,
           "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
           "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.klook.com/zh-TW/conditions/",
+          "role": "linked_page",
+          "label": "網站使用條款",
+          "status": 200,
+          "sha256": "0d5869a6439d1b471e124b2f84fa8cba79440430930f3f2218f3cd9e57597098",
+          "checked_at": "2026-12-02T10:16:52.178729+00:00",
           "format": "html"
         }
       ],
@@ -132,7 +151,8 @@
             "quote": "1. Klook eSIM 5折，折抵上限100元，折扣碼「FUBONES265」，限量200組"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [],
@@ -153,7 +173,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "2a720ceb6c26a3923a3537807b21d7c98c5740472d8a198a7ff0628c9fa993df",
-    "fetched_at": "2026-12-01T09:13:11.339254+00:00"
+    "fetched_at": "2026-12-02T10:18:28.708845+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

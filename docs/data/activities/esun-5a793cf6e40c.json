@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-5a793cf6e40c",
   "bank_id": "esun",
-  "title": "momo購物12月網購活動｜玉山Unicard｜momo專屬活動 新申辦最高享12.5%",
+  "title": "【玉山Unicard｜momo專屬活動】新申辦最高享12.5%",
   "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
   "registration_text": "",
   "registration_windows": [],
@@ -18,7 +18,7 @@
     "id": "esun-5a793cf6e40c",
     "campaign_id": "esun-08b9effbf473",
     "bank_id": "esun",
-    "title": "momo購物12月網購活動｜玉山Unicard｜momo專屬活動 新申辦最高享12.5%",
+    "title": "【玉山Unicard｜momo專屬活動】新申辦最高享12.5%",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "b507b77086e64a508743de3918534db0f7debf0b498f64199c753e2299f6bd4d",
-        "fetched_at": "2026-12-01T09:10:02.970471+00:00"
+        "fetched_at": "2026-12-02T10:16:38.425971+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -101,6 +101,11 @@
         "evidence_id": "c4d3d01ecb214b6a909c683f"
       }
     ],
+    "title_source": {
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2008_12",
+      "content_hash": "b507b77086e64a508743de3918534db0f7debf0b498f64199c753e2299f6bd4d",
+      "quote": "【玉山Unicard｜momo專屬活動】新申辦最高享12.5%"
+    },
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -112,16 +117,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "b507b77086e64a508743de3918534db0f7debf0b498f64199c753e2299f6bd4d",
-          "checked_at": "2026-12-01T21:22:22.954846+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:08.475147+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
@@ -129,11 +136,19 @@
           "label": "玉山e point",
           "status": 200,
           "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
-          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "checked_at": "2026-12-02T10:16:56.773412+00:00",
           "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "【玉山Unicard｜momo專屬活動】新申辦最高享12.5%"
+          }
+        ]
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -182,7 +197,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "b507b77086e64a508743de3918534db0f7debf0b498f64199c753e2299f6bd4d",
-    "fetched_at": "2026-12-01T09:10:02.970471+00:00"
+    "fetched_at": "2026-12-02T10:16:38.425971+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

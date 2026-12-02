@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-6b11d8be8dfb",
   "bank_id": "first",
   "title": "居家好生活-歐德傢俱",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -260,7 +260,8 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "registration_rule"
         ],
         "evidence_id": "2efdbc105928a8b1c5b6a864"
       },
@@ -312,15 +313,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696437492",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:09.953129+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:53.312463+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -331,6 +334,14 @@
           "page": 3,
           "status": 200,
           "sha256": "99fc38ce72f84d69e25d8b620db56c289273b0e104856caca1f732f85fc7f569"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "居家好生活-歐德傢俱",
+          "page": "3",
+          "status": 200,
+          "sha256": "69323bc16dc79de70dad8d78879746386b21317d0c79d8d4fd173e623116e22c"
         }
       ],
       "observations": {
@@ -344,7 +355,45 @@
             "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加，且計入【居家好生活】活動特店交易(即本活動特店：特力屋、HOLA、hoi! 好好生活、詩肯柚木、歐德、優渥、宜得利、床的世界、大成鋼隆美家居、有情門、億進寢具、席伊麗、丹普、瑪荷尼、上品寢具、睡眠王國、KIKY睡眠概念館、居家先生，每季交易金額一併計算)，每戶每季十八特店擇優回饋一次，十八特店每季最高回饋4,500元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元",
+          "source": 3,
+          "source_sha256": "69323bc16dc79de70dad8d78879746386b21317d0c79d8d4fd173e623116e22c"
+        },
+        {
+          "field": "channel",
+          "quote": "指定通路：歐德傢俱",
+          "source": 3,
+          "source_sha256": "69323bc16dc79de70dad8d78879746386b21317d0c79d8d4fd173e623116e22c"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿20,000元",
+          "source": 3,
+          "source_sha256": "69323bc16dc79de70dad8d78879746386b21317d0c79d8d4fd173e623116e22c"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿50,000元",
+          "source": 3,
+          "source_sha256": "69323bc16dc79de70dad8d78879746386b21317d0c79d8d4fd173e623116e22c"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿80,000元",
+          "source": 3,
+          "source_sha256": "69323bc16dc79de70dad8d78879746386b21317d0c79d8d4fd173e623116e22c"
+        },
+        {
+          "field": "cap",
+          "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元",
+          "source": 3,
+          "source_sha256": "69323bc16dc79de70dad8d78879746386b21317d0c79d8d4fd173e623116e22c"
+        }
+      ]
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-043abaadea82",
   "bank_id": "megabank",
   "title": "兆豐銀行悠遊聯名卡轉換記名式申請",
@@ -30,12 +30,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "84f7264d4ee90b2068e52171f0d33496638ad199bf884f6ee425ec8ab69ca71b",
-        "fetched_at": "2026-12-01T09:16:26.369398+00:00"
+        "content_hash": "8dda93155a69da916a6eb1eac7703675f1c27e4c5f5bf3cba619498f7b1691a0",
+        "fetched_at": "2026-12-02T10:19:28.041369+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -114,7 +114,7 @@
     "title_source": {
       "quote": "兆豐銀行悠遊聯名卡轉換記名式申請",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
-      "content_hash": "84f7264d4ee90b2068e52171f0d33496638ad199bf884f6ee425ec8ab69ca71b"
+      "content_hash": "8dda93155a69da916a6eb1eac7703675f1c27e4c5f5bf3cba619498f7b1691a0"
     },
     "condition_clauses": [
       {
@@ -183,7 +183,7 @@
           "label": "兆豐國際商業銀行個人網路銀行/行動銀行業務服務契約約定條款",
           "status": 200,
           "sha256": "7cc2462a74e7532f195b8e9553fd420ba657679eecbe7ab2f6a8de411200b7fe",
-          "checked_at": "2026-12-01T21:24:00.375848+00:00",
+          "checked_at": "2026-12-02T10:16:53.240915+00:00",
           "format": "pdf",
           "pages": 5
         },
@@ -193,6 +193,68 @@
           "status": 200,
           "sha256": "4b3632ed06b422f8318689ac298d80916b9f71997efd51505559b4cf28648c39",
           "checked_at": "2026-12-01T21:23:59.188898+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "eae51d87c4b35fb4b0f6d1cd64252270acdc69ce9b0096c87ab272096dd4d5fe",
+          "checked_at": "2026-12-02T10:17:15.350926+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/-/media/mega/files/bank/about/download/group-4/credit-card-version/contract-6/c_v20210302.pdf?la=zh-tw&hash=2F99BC122A0EF737F64E6586AB086684",
+          "role": "attachment",
+          "label": "",
+          "status": 200,
+          "sha256": "b8dd45ef0bb1ea287b8213da267223e56fe6518361876c7208d9c1b1eb08b9fe",
+          "checked_at": "2026-12-02T10:16:48.869161+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
+          "role": "linked_page",
+          "label": "優惠總覽",
+          "status": 200,
+          "sha256": "ac401faa671dd750e8624e1fddc10d6dcbb147c6118690c04fbc40fd7dac8fbe",
+          "checked_at": "2026-12-02T10:16:54.811050+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/about/announcement/public/public-detail?sno={352814DA-BDCE-4789-A953-428C4668965B}",
+          "role": "linked_page",
+          "label": "約定條款修訂公告",
+          "status": 404,
+          "checked_at": "2026-12-02T10:17:13.010543+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/booking",
+          "role": "linked_page",
+          "label": "刷兆豐Visa卡，享booking訂房網站精選優惠",
+          "status": 200,
+          "sha256": "9aeb7d04c2f053d2de77b9f65329b3550df9c00ada5230ff431ebb85dd354594",
+          "checked_at": "2026-12-02T10:17:06.314603+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vkr11403",
+          "role": "linked_page",
+          "label": "兆豐Visa卡 輕鬆暢遊韓國 享多重優惠!",
+          "status": 200,
+          "sha256": "031a8ff99c92a3364fc3d62e89e45a71c18b5730eaf788d2a29475db4aac51a7",
+          "checked_at": "2026-12-02T10:17:03.812800+00:00",
           "format": "html"
         }
       ],
@@ -209,7 +271,8 @@
             "quote": "活動期間：即日起至115/12/31"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [
@@ -230,8 +293,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "84f7264d4ee90b2068e52171f0d33496638ad199bf884f6ee425ec8ab69ca71b",
-    "fetched_at": "2026-12-01T09:16:26.369398+00:00"
+    "content_hash": "8dda93155a69da916a6eb1eac7703675f1c27e4c5f5bf3cba619498f7b1691a0",
+    "fetched_at": "2026-12-02T10:19:28.041369+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

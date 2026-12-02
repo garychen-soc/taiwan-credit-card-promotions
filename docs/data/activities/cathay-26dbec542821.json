@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "cathay-26dbec542821",
   "bank_id": "cathay",
   "title": "台塑生醫 刷卡優惠 (11/1~12/31)",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -225,24 +225,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "d9efaf7f4121b16d9b4e0ca413ae992164be9a35df5f51df466fd121cf53885a",
-          "checked_at": "2026-12-01T21:22:12.175445+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:55.086658+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/fbshop_202611",
           "role": "source_document",
           "status": 200,
           "sha256": "d9efaf7f4121b16d9b4e0ca413ae992164be9a35df5f51df466fd121cf53885a",
-          "checked_at": "2026-12-01T21:22:17.079735+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:59.840968+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
-          "checked_at": "2026-12-01T21:22:20.244988+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:03.831785+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "status": 200,
@@ -251,9 +254,19 @@
           "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202611/fbshop_202611.model.json",
           "role": "issuer_api",
           "label": "國泰活動明細"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202611/fbshop_202611.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細",
+          "status": 200,
+          "sha256": "b017a0f93fa992d81a2d2b143e51fd82cc83b7331fc78e841a635c789a5f49ea",
+          "checked_at": "2026-12-02T10:17:03.917149+00:00",
+          "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     }
   },
   "source_links": [],

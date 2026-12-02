@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-5a327b14d671",
   "bank_id": "first",
   "title": "藍皮解憂號全系列/鳴日號",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -128,6 +128,24 @@
         "start": 108,
         "end": 158,
         "quote": "雄獅旅遊刷一銀卡報名鳴日號行程，單筆滿30,000元(含)以上，回饋1,000元(每月限量100名)"
+      },
+      {
+        "id": "cac21e6852c1673a0d3512d0",
+        "field": "offer_condition",
+        "document_hash": "3f5c65c7fd15a2b33ca7d717421771c83597197aba30ba44a3349a1ec22a4f7a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565693904327",
+        "start": 52,
+        "end": 107,
+        "quote": "雄獅旅遊刷一銀卡報名藍皮解憂號全系列，單筆滿3,000元(含)以上，回饋100元(每月限量100名)。立即訂位"
+      },
+      {
+        "id": "e9ef046e1b5f79782a41cc65",
+        "field": "offer_condition",
+        "document_hash": "3f5c65c7fd15a2b33ca7d717421771c83597197aba30ba44a3349a1ec22a4f7a",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565693904327",
+        "start": 108,
+        "end": 163,
+        "quote": "雄獅旅遊刷一銀卡報名鳴日號行程，單筆滿30,000元(含)以上，回饋1,000元(每月限量100名)。立即訂位"
       }
     ],
     "issues": [
@@ -145,6 +163,18 @@
           "threshold"
         ],
         "evidence_id": "dd4da5e004f11f92eac6e3bf"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "cac21e6852c1673a0d3512d0"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "e9ef046e1b5f79782a41cc65"
       }
     ],
     "issuer_review": {
@@ -157,15 +187,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565693904327",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:23.471551+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:09.207564+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://ccard.firstbank.com.tw/caweb/act/index",
@@ -173,7 +205,7 @@
           "label": "登錄",
           "status": 200,
           "sha256": "17e70b569f4abdd4f25bed3e3ffdc96bfc04566037f6d8f1fdf7ea9ebd3383cf",
-          "checked_at": "2026-12-02T02:34:15.751262+00:00",
+          "checked_at": "2026-12-02T10:17:01.429095+00:00",
           "format": "html"
         },
         {
@@ -185,6 +217,14 @@
           "page": 2,
           "status": 200,
           "sha256": "b7a1ba37a591b97bc95acfefc240c2eac3b6c937fd3c700ec14dadf4f9284012"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "藍皮解憂號全系列/鳴日號",
+          "page": "2",
+          "status": 200,
+          "sha256": "a2104d43fab56166c486cec9290e128d8d04d44870c1305e8e194d3c855ad6ca"
         }
       ],
       "observations": {
@@ -198,7 +238,21 @@
             "quote": "雄獅旅遊刷一銀卡報名鳴日號行程，單筆滿30,000元(含)以上，回饋1,000元(每月限量100名)。立即訂位"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "雄獅旅遊刷一銀卡報名藍皮解憂號全系列，單筆滿3,000元(含)以上，回饋100元(每月限量100名)。立即訂位",
+          "source": 4,
+          "source_sha256": "a2104d43fab56166c486cec9290e128d8d04d44870c1305e8e194d3c855ad6ca"
+        },
+        {
+          "field": "threshold",
+          "quote": "雄獅旅遊刷一銀卡報名鳴日號行程，單筆滿30,000元(含)以上，回饋1,000元(每月限量100名)。立即訂位",
+          "source": 4,
+          "source_sha256": "a2104d43fab56166c486cec9290e128d8d04d44870c1305e8e194d3c855ad6ca"
+        }
+      ]
     }
   },
   "source_links": [],

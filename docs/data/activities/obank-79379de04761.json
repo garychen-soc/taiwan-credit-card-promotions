@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "obank-79379de04761",
   "bank_id": "obank",
   "title": "你的 iPhone 就是你的王道銀行簽帳金融卡",
@@ -28,12 +28,12 @@
         "requested_url": "https://www.o-bank.com/retail/event/event-compaign",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "111ff12c112e8cfcdbd013a7321ecde9f2cfe5ecdaa6bb451bb7ab37aad02d05",
-        "fetched_at": "2026-12-01T09:09:37.305622+00:00"
+        "content_hash": "c6c8e4b47f13612d4a4ced07ff26c8c751beda7f281292053a6f10b41e801397",
+        "fetched_at": "2026-12-02T10:16:27.138089+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -78,9 +78,28 @@
           "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
           "checked_at": "2026-12-01T21:22:05.730735+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-compaign",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "a7098373ca7520eafa4c746117cb5303c1d23cc9b03c43036ec49ce1335e72c9",
+          "checked_at": "2026-12-02T10:17:14.863099+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "ddef29971db74483a34d227efbe5b0191bea3db9ced4ffd49597defded21036f",
+          "checked_at": "2026-12-02T10:16:49.038227+00:00",
+          "format": "html"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": []
     },
     "condition_clauses": []
   },
@@ -155,8 +174,8 @@
     "requested_url": "https://www.o-bank.com/retail/event/event-compaign",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "111ff12c112e8cfcdbd013a7321ecde9f2cfe5ecdaa6bb451bb7ab37aad02d05",
-    "fetched_at": "2026-12-01T09:09:37.305622+00:00"
+    "content_hash": "c6c8e4b47f13612d4a4ced07ff26c8c751beda7f281292053a6f10b41e801397",
+    "fetched_at": "2026-12-02T10:16:27.138089+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

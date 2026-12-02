@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-bcb68e3fe9eb",
   "bank_id": "megabank",
   "title": "「利多御璽卡」國外消費最高3.1%回饋",
@@ -31,12 +31,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026h1lidoforeign",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "8d8bb6837cc3b1838f40cd14af9c417cce7e2ff4e51af1365961e003104c38c9",
-        "fetched_at": "2026-12-01T09:16:15.682591+00:00"
+        "content_hash": "fc4368babe440d5fcb56ad7dd963fc0abf1129498096b07bb29ba750528bd9df",
+        "fetched_at": "2026-12-02T10:19:25.625963+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -241,6 +241,15 @@
         "start": 2370,
         "end": 2460,
         "quote": "【114年至115年6月間已有成功登錄國外消費加碼0.1%活動者，本活動(115年7~12月)毋須重新登錄，活動期間利多御璽卡正卡人僅需登錄乙次即可，並自登錄之月份起享有回饋資格】"
+      },
+      {
+        "id": "7c9c2210d910ae4cb7a48d59",
+        "field": "offer_condition",
+        "document_hash": "b46a8706ac7fb9ac939b85a71684f2e4107a4f72c3eb8df9264ed90267695a64",
+        "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026h1lidoforeign",
+        "start": 2601,
+        "end": 2689,
+        "quote": "國外「再加碼0.1%現金回饋」活動需由正卡持卡人成功登錄，並符合以下兩項條件方可享有加碼，每期帳單回饋上限為500元，至遲於結帳月份之次月份起三個月內回饋至正卡人信用卡帳戶中："
       }
     ],
     "issues": [
@@ -327,6 +336,12 @@
           "period_scope"
         ],
         "evidence_id": "01b83557a005b21d162e4746"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7c9c2210d910ae4cb7a48d59"
       }
     ],
     "issuer_review": {
@@ -369,6 +384,60 @@
           "sha256": "7ebfe6a60f105df74ed7f23cb76999cce6370f79684327bed1ea98326d96d01c",
           "checked_at": "2026-12-01T21:24:18.662224+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026h1lidoforeign",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "b07d15ca0250013a2bf6611e5232c30e77d750b52c41526f412ac4201b1dc8f7",
+          "checked_at": "2026-12-02T10:17:11.688481+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+          "role": "linked_page",
+          "label": "詳活動網站說明及登錄＞＞",
+          "status": 200,
+          "sha256": "56c157f7561faed25d3ca2e61c411df31e469e25554bfe22bddfd46a5a5ce534",
+          "checked_at": "2026-12-02T10:17:08.574223+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/lido10pay2026h2",
+          "role": "linked_page",
+          "label": "詳活動網站說明及登錄＞＞",
+          "status": 200,
+          "sha256": "af9941565d82e1611abe2864441017cb5fa60b8ef0bb8e3bbeebd70d0fd4861f",
+          "checked_at": "2026-12-02T10:17:14.318868+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
+          "role": "linked_page",
+          "label": "優惠總覽",
+          "status": 200,
+          "sha256": "ac401faa671dd750e8624e1fddc10d6dcbb147c6118690c04fbc40fd7dac8fbe",
+          "checked_at": "2026-12-02T10:16:54.811050+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/rights/general-consumption",
+          "role": "linked_page",
+          "label": "一般消費定義",
+          "status": 200,
+          "sha256": "aa20cc18e9e4cd728386ce548aecf0f2129e4db761cec256ca8f2f01bf592ec5",
+          "checked_at": "2026-12-02T10:16:48.549146+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -392,7 +461,15 @@
             "quote": "國外「再加碼0.1%現金回饋」活動需由正卡持卡人成功登錄，並符合以下兩項條件方可享有加碼，每期帳單回饋上限為500元，至遲於結帳月份之次月份起三個月內回饋至正卡人信用卡帳戶中："
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "國外「再加碼0.1%現金回饋」活動需由正卡持卡人成功登錄，並符合以下兩項條件方可享有加碼，每期帳單回饋上限為500元，至遲於結帳月份之次月份起三個月內回饋至正卡人信用卡帳戶中：",
+          "source": 4,
+          "source_sha256": "b07d15ca0250013a2bf6611e5232c30e77d750b52c41526f412ac4201b1dc8f7"
+        }
+      ]
     }
   },
   "source_links": [
@@ -421,8 +498,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026h1lidoforeign",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "8d8bb6837cc3b1838f40cd14af9c417cce7e2ff4e51af1365961e003104c38c9",
-    "fetched_at": "2026-12-01T09:16:15.682591+00:00"
+    "content_hash": "fc4368babe440d5fcb56ad7dd963fc0abf1129498096b07bb29ba750528bd9df",
+    "fetched_at": "2026-12-02T10:19:25.625963+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

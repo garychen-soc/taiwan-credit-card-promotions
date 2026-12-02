@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-34b9f4fbbf18",
   "bank_id": "first",
   "title": "大全聯分期滿額送",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -222,6 +222,24 @@
         "start": 46,
         "end": 71,
         "quote": "檔期2：2026/11/20-12/3 每周六、日"
+      },
+      {
+        "id": "4977cfc65fc501ef4ae42954",
+        "field": "offer_condition",
+        "document_hash": "4ddf9a5fdd35d6b35bfa4b64939fe1118741cbc004be2e6b4cced69c9b3200ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565694304259",
+        "start": 197,
+        "end": 227,
+        "quote": "活動期間每波每戶每日擇優回饋一次，每波每戶回饋上限500元。"
+      },
+      {
+        "id": "72eeaa152721d68f70173649",
+        "field": "offer_condition",
+        "document_hash": "4ddf9a5fdd35d6b35bfa4b64939fe1118741cbc004be2e6b4cced69c9b3200ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565694304259",
+        "start": 308,
+        "end": 363,
+        "quote": "本活動交易金額係正附卡合併計算，限正卡持卡人登錄參加。活動期間每戶每日擇優回饋一次，每波每戶回饋上限500元。"
       }
     ],
     "issues": [
@@ -309,6 +327,18 @@
           "period_scope"
         ],
         "evidence_id": "bbb4695834273770e4a54eed"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "4977cfc65fc501ef4ae42954"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "72eeaa152721d68f70173649"
       }
     ],
     "issuer_review": {
@@ -322,22 +352,25 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565694304259",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:11.855073+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:54.631163+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565694304259&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
           "role": "source_document",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:18.077744+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:00.678077+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -348,6 +381,14 @@
           "page": 1,
           "status": 200,
           "sha256": "1defa9d6a701b96d937fe0c41e7aa131b127396c566a3ef070ed168921358fda"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "大全聯分期滿額送",
+          "page": "1",
+          "status": 200,
+          "sha256": "cb26b36be1d29b53eba275a9481b1046568a54a0f3b9e53c79ae8bbc2c8028d7"
         }
       ],
       "observations": {
@@ -371,7 +412,33 @@
             "quote": "本活動需登錄，額滿即關閉登錄功能。活動登錄一次即可。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿8,000元",
+          "source": 4,
+          "source_sha256": "cb26b36be1d29b53eba275a9481b1046568a54a0f3b9e53c79ae8bbc2c8028d7"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿18,000元",
+          "source": 4,
+          "source_sha256": "cb26b36be1d29b53eba275a9481b1046568a54a0f3b9e53c79ae8bbc2c8028d7"
+        },
+        {
+          "field": "cap",
+          "quote": "活動期間每波每戶每日擇優回饋一次，每波每戶回饋上限500元。",
+          "source": 4,
+          "source_sha256": "cb26b36be1d29b53eba275a9481b1046568a54a0f3b9e53c79ae8bbc2c8028d7"
+        },
+        {
+          "field": "cap",
+          "quote": "本活動交易金額係正附卡合併計算，限正卡持卡人登錄參加。活動期間每戶每日擇優回饋一次，每波每戶回饋上限500元。",
+          "source": 4,
+          "source_sha256": "cb26b36be1d29b53eba275a9481b1046568a54a0f3b9e53c79ae8bbc2c8028d7"
+        }
+      ]
     }
   },
   "source_links": [

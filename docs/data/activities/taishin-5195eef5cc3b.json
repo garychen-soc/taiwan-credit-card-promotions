@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taishin-5195eef5cc3b",
   "bank_id": "taishin",
   "title": "Hotels.com專屬訂房網，享最高現折8%",
@@ -33,12 +33,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "15b7b73d0c0b38ca55a32d8b310b3c3d9da3b8d3faf0893c918cd036f6fd1340",
-        "fetched_at": "2026-12-01T09:14:10.070958+00:00"
+        "content_hash": "6564c525a9e08c8fc7028cb1a31d4aa331b0bdf08b03a028fad40011db66ac56",
+        "fetched_at": "2026-12-02T10:18:37.937863+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -266,6 +266,24 @@
         "start": 2476,
         "end": 2520,
         "quote": "Hotels.com訂房網站為國外授權網站，使用信用卡消費將依消費金額收取國外交易服務費"
+      },
+      {
+        "id": "d63b2c899b44fa7961c531ca",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 389,
+        "end": 412,
+        "quote": "入住期間：2026/1/1-2027/6/30"
+      },
+      {
+        "id": "1b42ea77c512b87cac730fff",
+        "field": "offer_condition",
+        "document_hash": "750440b85e3680a771571a029bcb3c07c02204ee83a217265d155847d73e03c5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+        "start": 562,
+        "end": 586,
+        "quote": "入住期間：2024/11/1-2027/3/31"
       }
     ],
     "issues": [
@@ -378,6 +396,18 @@
           "card"
         ],
         "evidence_id": "4af8d14d9213031aa3ba1153"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "d63b2c899b44fa7961c531ca"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "1b42ea77c512b87cac730fff"
       }
     ],
     "issuer_review": {
@@ -408,7 +438,25 @@
           "label": "活動詳情",
           "status": 200,
           "sha256": "1868ff6d659c723af52aaba6fcc51d7d6929cdbd9a1afd831b1a365966306865",
-          "checked_at": "2026-12-01T21:24:14.400255+00:00",
+          "checked_at": "2026-12-02T10:17:12.932700+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "45c6a043ffde98eebae21f977e8ed55cdd2a975cc7cf5a7ae531c3e342ce0103",
+          "checked_at": "2026-12-02T10:17:12.190202+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "85a4e18bc0106b0567ff367a103de99e8205a01cc6fbb188491651be22e6522c",
+          "checked_at": "2026-12-02T10:16:55.831475+00:00",
           "format": "html"
         }
       ],
@@ -419,7 +467,27 @@
             "quote": "活動期間\n2026-01-01~2026-12-31"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "period_scope",
+          "quote": "入住期間：2026/1/1-2027/6/30",
+          "source": 3,
+          "source_sha256": "45c6a043ffde98eebae21f977e8ed55cdd2a975cc7cf5a7ae531c3e342ce0103"
+        },
+        {
+          "field": "card",
+          "quote": "適用卡別：台新信用卡",
+          "source": 3,
+          "source_sha256": "45c6a043ffde98eebae21f977e8ed55cdd2a975cc7cf5a7ae531c3e342ce0103"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期間：2024/11/1-2027/3/31",
+          "source": 3,
+          "source_sha256": "45c6a043ffde98eebae21f977e8ed55cdd2a975cc7cf5a7ae531c3e342ce0103"
+        }
+      ]
     }
   },
   "source_links": [
@@ -456,8 +524,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "15b7b73d0c0b38ca55a32d8b310b3c3d9da3b8d3faf0893c918cd036f6fd1340",
-    "fetched_at": "2026-12-01T09:14:10.070958+00:00"
+    "content_hash": "6564c525a9e08c8fc7028cb1a31d4aa331b0bdf08b03a028fad40011db66ac56",
+    "fetched_at": "2026-12-02T10:18:37.937863+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-f5d3c00284d4",
   "bank_id": "first",
   "title": "Klook【刷一銀卡享專屬折扣】",
@@ -27,7 +27,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -173,15 +173,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712015828",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:16.543955+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:59.245715+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://ccard.firstbank.com.tw/caweb/act/index",
@@ -189,7 +191,7 @@
           "label": "登錄",
           "status": 200,
           "sha256": "17e70b569f4abdd4f25bed3e3ffdc96bfc04566037f6d8f1fdf7ea9ebd3383cf",
-          "checked_at": "2026-12-02T02:34:15.751262+00:00",
+          "checked_at": "2026-12-02T10:17:01.429095+00:00",
           "format": "html"
         },
         {
@@ -201,6 +203,14 @@
           "page": 1,
           "status": 200,
           "sha256": "85a0056d29974c249c48ddb025997f365e7b055e0cf267acda91ee181bff55a0"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "Klook【刷一銀卡享專屬折扣】",
+          "page": "1",
+          "status": 200,
+          "sha256": "449c521e4b1cab9b474fa6a5d3177e223fafb34a1c8c92e75eace515d2b82bb5"
         }
       ],
       "observations": {
@@ -214,7 +224,8 @@
             "quote": "透過指定連結消費Klook全站商品，綁定第一銀行信用卡結帳，並輸入指定活動優惠碼(如下)成功完成付款，方可適用「Klook 全站商品96折」優惠；本優惠碼不適用於「美食品嚐」類別，亦不得與第三方平台回饋併用。"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taipei_fubon-684958979009",
   "bank_id": "taipei_fubon",
   "title": "雄獅旅遊 鐵道旅遊季",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "61e86c4863513e7b6b875a192450b05a4fb43c3da0423114912bcaae848bf186",
-        "fetched_at": "2026-12-01T09:13:03.654370+00:00"
+        "fetched_at": "2026-12-02T10:18:28.180345+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -89,6 +89,15 @@
         "start": 109,
         "end": 130,
         "quote": "刷富邦信用卡訂購，國內外鐵道行程享折價優惠"
+      },
+      {
+        "id": "63cbcdd11fe12cefbfcc9cdf",
+        "field": "offer_condition",
+        "document_hash": "da9e2ee087f36d8f19c53fcbd1dbc140a66040c9d340056aca32270f0eeebf05",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000313",
+        "start": 75,
+        "end": 86,
+        "quote": "最高折價1000元優惠"
       }
     ],
     "issues": [
@@ -100,6 +109,12 @@
           "card"
         ],
         "evidence_id": "3a422dcaecf2b017cca76b7d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "63cbcdd11fe12cefbfcc9cdf"
       }
     ],
     "issuer_review": {
@@ -114,8 +129,9 @@
           "role": "activity",
           "status": 200,
           "sha256": "61e86c4863513e7b6b875a192450b05a4fb43c3da0423114912bcaae848bf186",
-          "checked_at": "2026-12-01T21:22:18.130956+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:00.728835+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
@@ -133,9 +149,36 @@
           "sha256": "d4ef907707b56c3b9fd56daeaa2dd6d76d493b10c02907df82fd0951ff568609",
           "checked_at": "2026-12-01T21:24:00.149479+00:00",
           "format": "no_readable_text"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://lion.tours/0vT5beSa",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "640a293688933dfa760053510c8b702e110e221dd6df71da8bb088edbc182a39",
+          "checked_at": "2026-12-02T10:16:52.392160+00:00",
+          "format": "no_readable_text"
         }
       ],
-      "observations": {}
+      "observations": {},
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "最高折價1000元優惠",
+          "source": 0,
+          "source_sha256": "61e86c4863513e7b6b875a192450b05a4fb43c3da0423114912bcaae848bf186",
+          "value": "discount"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -156,7 +199,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "61e86c4863513e7b6b875a192450b05a4fb43c3da0423114912bcaae848bf186",
-    "fetched_at": "2026-12-01T09:13:03.654370+00:00"
+    "fetched_at": "2026-12-02T10:18:28.180345+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

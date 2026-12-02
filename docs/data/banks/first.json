@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T13:27:27+08:00",
+  "generated_at": "2026-12-03T01:25:29+08:00",
   "bank_id": "first",
   "bank_name": "第一銀行",
   "activity_count": 162,
@@ -80,6 +80,78 @@
         "review_notes": {}
       },
       "detail_ref": "activities/first-e1325575558a.json"
+    },
+    {
+      "id": "first-f2e14ca72fb4",
+      "bank_id": "first",
+      "bank_name": "第一銀行",
+      "title": "學費滿額贈｜活動一",
+      "merchant": "學費滿額贈",
+      "categories": [
+        "其他優惠",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-09-30",
+      "summary": "官方條款摘錄：2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)",
+      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+      "registration_required": true,
+      "parent_activity_id": "first-a70b25005771",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 0.5,
+      "max_reward_amount_twd": 200,
+      "reward_label": "2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)",
+      "featured": false,
+      "tags": [
+        "學費滿額贈",
+        "第一銀行",
+        "activity_other",
+        "其他優惠",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/first-f2e14ca72fb4.json"
     },
     {
       "id": "first-69b1bd65edd6",
@@ -607,7 +679,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -684,7 +756,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -755,7 +827,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -763,7 +835,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
+          "registration": "(活動需每季登錄，採每季回饋，每戶每季回饋上限800元)。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -827,7 +899,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1051,7 +1123,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1284,7 +1356,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -1354,7 +1426,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1428,7 +1500,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1501,7 +1573,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1510,7 +1582,7 @@
         ],
         "review_notes": {
           "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1576,7 +1648,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1645,7 +1717,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -1722,7 +1794,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1801,7 +1873,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1881,7 +1953,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1954,7 +2026,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -2034,7 +2106,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -2044,6 +2116,80 @@
         }
       },
       "detail_ref": "activities/first-a70b25005771.json"
+    },
+    {
+      "id": "first-611c320c5bb7",
+      "bank_id": "first",
+      "bank_name": "第一銀行",
+      "title": "學費滿額贈｜活動二",
+      "merchant": "學費滿額贈",
+      "categories": [
+        "其他優惠",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)",
+      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+      "registration_required": true,
+      "parent_activity_id": "first-a70b25005771",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 0.5,
+      "max_reward_amount_twd": null,
+      "reward_label": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)",
+      "featured": false,
+      "tags": [
+        "學費滿額贈",
+        "第一銀行",
+        "activity_other",
+        "其他優惠",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "installment"
+        ],
+        "review_notes": {
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/first-611c320c5bb7.json"
     },
     {
       "id": "first-001c0a7760c9",
@@ -2103,7 +2249,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -2273,7 +2419,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2441,7 +2587,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2609,7 +2755,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2777,7 +2923,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2945,7 +3091,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3113,7 +3259,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3187,7 +3333,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3195,7 +3341,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)"
         }
       },
       "detail_ref": "activities/first-0f999f15ca15.json"
@@ -3262,7 +3408,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3270,8 +3416,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-0f6b3e341952.json"
@@ -3338,7 +3484,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3346,8 +3492,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-9bb33e5baf09.json"
@@ -3414,7 +3560,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3422,8 +3568,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-af855b31e977.json"
@@ -3490,7 +3636,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3498,8 +3644,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-188cde65ebcf.json"
@@ -3566,7 +3712,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3574,8 +3720,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-d6c78717ca01.json"
@@ -3642,7 +3788,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3650,8 +3796,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-6b11d8be8dfb.json"
@@ -3718,7 +3864,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3726,8 +3872,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-0a0a69345d6e.json"
@@ -3794,7 +3940,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3802,8 +3948,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-bef6bd53b606.json"
@@ -3870,7 +4016,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3878,8 +4024,8 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
+          "registration": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。"
         }
       },
       "detail_ref": "activities/first-52ec88be20dc.json"
@@ -3946,7 +4092,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3954,7 +4100,7 @@
           "discount"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "活動期間至屈臣氏全台實體門市(百貨商場門市不參加)、官方網路商店及屈臣氏APP刷第一銀行信用卡，單筆結帳金額滿888元(含)以上且登錄，享100元刷卡金回饋。(每戶每月限贈一筆，每季登錄一次，每季限量2,000份)"
         }
       },
       "detail_ref": "activities/first-a5ae3de0f0af.json"
@@ -4027,7 +4173,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4096,7 +4242,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -4171,7 +4317,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4179,7 +4325,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(活動須每季登錄，每季限量1000份，每戶每月限贈二次合計上限30元)。"
         }
       },
       "detail_ref": "activities/first-5299b5853556.json"
@@ -4246,7 +4392,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4254,7 +4400,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(活動須每季登錄，每季限量1000份，每戶每月限贈二次合計上限30元)。"
         }
       },
       "detail_ref": "activities/first-7ae2e557e0bd.json"
@@ -4323,7 +4469,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4331,7 +4477,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
         }
       },
       "detail_ref": "activities/first-19db90f20fcd.json"
@@ -4400,7 +4546,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4408,7 +4554,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
         }
       },
       "detail_ref": "activities/first-2b3103e320c6.json"
@@ -4477,7 +4623,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4485,7 +4631,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
         }
       },
       "detail_ref": "activities/first-4fbc88cbc504.json"
@@ -4554,7 +4700,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4562,7 +4708,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
         }
       },
       "detail_ref": "activities/first-a3136b403a39.json"
@@ -4631,7 +4777,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4639,7 +4785,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
         }
       },
       "detail_ref": "activities/first-96ebae6bc938.json"
@@ -4708,7 +4854,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4716,7 +4862,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
         }
       },
       "detail_ref": "activities/first-bd3366460bfb.json"
@@ -4785,7 +4931,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4793,7 +4939,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。",
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4863,7 +5009,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4871,7 +5017,7 @@
           "cashback"
         ],
         "review_notes": {
-          "registration": "條款要求每季登錄，缺少可定位到日期及時刻的起始規則。"
+          "registration": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
         }
       },
       "detail_ref": "activities/first-23beb94cd692.json"
@@ -4986,7 +5132,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -5063,7 +5209,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -5288,7 +5434,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -5372,7 +5518,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -5442,7 +5588,7 @@
           "registration_time_unknown",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -5455,146 +5601,6 @@
         }
       },
       "detail_ref": "activities/first-34b9f4fbbf18.json"
-    },
-    {
-      "id": "first-f2e14ca72fb4",
-      "bank_id": "first",
-      "bank_name": "第一銀行",
-      "title": "學費滿額贈｜活動一",
-      "merchant": "學費滿額贈",
-      "categories": [
-        "其他優惠",
-        "繳費稅款",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "官方條款摘錄：2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)",
-      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
-      "registration_required": true,
-      "parent_activity_id": "first-a70b25005771",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": 0.5,
-      "max_reward_amount_twd": 200,
-      "reward_label": "2026/7~2026/9透過「第e學雜費入口網、聯卡中心繳學費平台、i繳費平台、台灣銀行學雜費入口網」刷卡繳學雜費，單筆達1萬元以上，完成登錄後回饋刷卡金0.5% (每戶回饋上限200元)",
-      "featured": false,
-      "tags": [
-        "學費滿額贈",
-        "第一銀行",
-        "activity_other",
-        "其他優惠",
-        "繳費稅款",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed",
-          "registration_time_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "reward_condition_excerpt": true,
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/first-f2e14ca72fb4.json"
-    },
-    {
-      "id": "first-611c320c5bb7",
-      "bank_id": "first",
-      "bank_name": "第一銀行",
-      "title": "學費滿額贈｜活動二",
-      "merchant": "學費滿額贈",
-      "categories": [
-        "其他優惠",
-        "繳費稅款",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "官方條款摘錄：2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)",
-      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
-      "registration_required": true,
-      "parent_activity_id": "first-a70b25005771",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": 0.5,
-      "max_reward_amount_twd": null,
-      "reward_label": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)",
-      "featured": false,
-      "tags": [
-        "學費滿額贈",
-        "第一銀行",
-        "activity_other",
-        "其他優惠",
-        "繳費稅款",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "required",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed",
-          "registration_time_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "reward_condition_excerpt": true,
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "installment"
-        ],
-        "review_notes": {
-          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/first-611c320c5bb7.json"
     },
     {
       "id": "first-675d58242078",
@@ -5653,7 +5659,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -5991,7 +5997,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -6062,7 +6068,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -6134,7 +6140,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -6205,7 +6211,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -6277,7 +6283,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -6348,7 +6354,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -6419,7 +6425,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -6490,7 +6496,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -6564,7 +6570,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -6634,7 +6640,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -6704,7 +6710,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -6780,7 +6786,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -6848,7 +6854,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -6921,7 +6927,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -6987,7 +6993,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -7056,7 +7062,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -7126,7 +7132,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -7200,7 +7206,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -7269,7 +7275,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -7340,7 +7346,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -7411,7 +7417,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -7482,7 +7488,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -7555,7 +7561,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -7625,7 +7631,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -7699,7 +7705,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "listing_only",
         "benefit_types": [
@@ -7708,7 +7714,7 @@
         "review_notes": {
           "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7773,7 +7779,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "listing_only",
         "benefit_types": [],
@@ -7845,7 +7851,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -7918,7 +7924,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -7990,7 +7996,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -8061,7 +8067,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -8137,7 +8143,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -8203,7 +8209,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -8273,7 +8279,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -8345,13 +8351,15 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "upgrade"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8414,7 +8422,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -8485,7 +8493,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -8556,7 +8564,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -8629,7 +8637,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -8697,7 +8705,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -8775,7 +8783,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -8852,7 +8860,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -8920,7 +8928,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -8991,7 +8999,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -9062,7 +9070,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -9137,7 +9145,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -9207,7 +9215,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -9281,7 +9289,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -9349,7 +9357,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -9417,7 +9425,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -9488,7 +9496,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -9559,7 +9567,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -9631,7 +9639,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -9704,7 +9712,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -9777,7 +9785,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -9850,7 +9858,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -9924,7 +9932,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -9996,7 +10004,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10067,7 +10075,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10141,7 +10149,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -10215,7 +10223,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -10288,7 +10296,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10360,7 +10368,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -10433,7 +10441,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -10503,7 +10511,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10579,7 +10587,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10651,7 +10659,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10721,7 +10729,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10793,7 +10801,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10863,7 +10871,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -10933,7 +10941,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11003,7 +11011,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11073,7 +11081,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11143,7 +11151,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11213,7 +11221,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -11286,7 +11294,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -11357,7 +11365,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11427,7 +11435,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11498,7 +11506,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -11568,7 +11576,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -11635,7 +11643,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11705,7 +11713,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -11715,6 +11723,75 @@
         }
       },
       "detail_ref": "activities/first-880cea20a89f.json"
+    },
+    {
+      "id": "first-11f728143338",
+      "bank_id": "first",
+      "bank_name": "第一銀行",
+      "title": "世界卡agoda訂房最優享88折優惠",
+      "merchant": "世界卡agoda訂房最優享88折優惠",
+      "categories": [
+        "旅遊交通"
+      ],
+      "start_date": "2026-04-01",
+      "end_date": "2027-03-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702034231",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-04-01",
+          "end": "2027-03-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "世界卡agoda訂房最優享88折優惠",
+        "第一銀行",
+        "travel_acommodation",
+        "旅遊交通"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/first-11f728143338.json"
     },
     {
       "id": "first-7d6472346431",
@@ -11771,7 +11848,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -11837,7 +11914,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11903,7 +11980,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -11915,72 +11992,6 @@
         }
       },
       "detail_ref": "activities/first-bf7df48f0def.json"
-    },
-    {
-      "id": "first-11f728143338",
-      "bank_id": "first",
-      "bank_name": "第一銀行",
-      "title": "世界卡agoda訂房最優享88折優惠",
-      "merchant": "世界卡agoda訂房最優享88折優惠",
-      "categories": [
-        "旅遊交通"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702034231",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "世界卡agoda訂房最優享88折優惠",
-        "第一銀行",
-        "travel_acommodation",
-        "旅遊交通"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/first-11f728143338.json"
     },
     {
       "id": "first-6d375a15b624",
@@ -12036,7 +12047,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -12106,7 +12117,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -12175,7 +12186,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -12243,7 +12254,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -12254,7 +12265,7 @@
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -12310,7 +12321,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -12376,7 +12387,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",

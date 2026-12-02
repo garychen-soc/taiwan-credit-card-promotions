@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-20c98e573efd",
   "bank_id": "esun",
   "title": "Gogoro購車享優惠｜【玉山數位e卡支付Gogoro電池資費 最高享5%回饋】",
@@ -90,6 +90,15 @@
         "start": 93,
         "end": 148,
         "quote": "※指定類別消費加碼4.5%活動需登錄及同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費，歸戶每期回饋上限250點"
+      },
+      {
+        "id": "8b6ddbae6c772ad4b21510eb",
+        "field": "offer_condition",
+        "document_hash": "2db36edb6709fcbc1f8150b95ccd400d1cff460d1e90d3e081474191f0091e83",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7017",
+        "start": 93,
+        "end": 149,
+        "quote": "※指定類別消費加碼4.5%活動需登錄及同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費，歸戶每期回饋上限250點。"
       }
     ],
     "issues": [
@@ -102,6 +111,12 @@
           "cap"
         ],
         "evidence_id": "72d8b64c797d76c410c5defd"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "8b6ddbae6c772ad4b21510eb"
       }
     ],
     "issuer_review": {
@@ -117,16 +132,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "3558265f7ad1b8aed9c503c46e769ee86a1273ea53d611857184e3aed0f2bb7d",
-          "checked_at": "2026-12-01T21:22:20.922862+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:05.157629+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/e-card",
@@ -134,7 +151,7 @@
           "label": "活動詳情",
           "status": 200,
           "sha256": "18e4a8f570c39ea808eff3b7b5a40d8b5abbf680c9d5c2737ed852595bf33789",
-          "checked_at": "2026-12-01T21:24:02.481134+00:00",
+          "checked_at": "2026-12-02T10:16:57.501811+00:00",
           "format": "html"
         }
       ],
@@ -159,7 +176,15 @@
             "quote": "※指定類別消費加碼4.5%活動需登錄及同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費，歸戶每期回饋上限250點。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "※指定類別消費加碼4.5%活動需登錄及同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費，歸戶每期回饋上限250點。",
+          "source": 0,
+          "source_sha256": "3558265f7ad1b8aed9c503c46e769ee86a1273ea53d611857184e3aed0f2bb7d"
+        }
+      ]
     }
   },
   "source_links": [],

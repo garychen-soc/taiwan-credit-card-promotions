@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T13:24:51+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "cathay-d15f388ca192",
   "bank_id": "cathay",
   "title": "蝦皮卡指定外送、交通、旅遊最高7%",
@@ -35,7 +35,7 @@
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -438,24 +438,27 @@
           "role": "activity",
           "status": 200,
           "sha256": "5244c98040f9d074344fdc2def503ee1f503a44e00cb06fd45dd18de56a2db73",
-          "checked_at": "2026-12-01T21:22:06.327417+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:16:49.744794+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202506/sp-travel",
           "role": "source_document",
           "status": 200,
           "sha256": "5244c98040f9d074344fdc2def503ee1f503a44e00cb06fd45dd18de56a2db73",
-          "checked_at": "2026-12-01T21:22:29.512123+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:15.445477+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
-          "checked_at": "2026-12-01T21:22:20.244988+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:03.831785+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "status": 200,
@@ -468,7 +471,7 @@
         {
           "status": 403,
           "error": "HTTP Error 403: Forbidden",
-          "checked_at": "2026-12-02T05:23:57.426862+00:00",
+          "checked_at": "2026-12-02T10:16:54.475670+00:00",
           "url": "https://www.kkday.com/zh-tw/promo/cub_shopee?cid=21740",
           "label": "KKday專屬活動頁",
           "role": "linked_page"
@@ -476,26 +479,38 @@
         {
           "status": 200,
           "sha256": "8414fe31038bf43d0c39491c5f00f43427fd23a760e7374e5e95a39d29db25e4",
-          "checked_at": "2026-12-02T05:23:57.427233+00:00",
+          "checked_at": "2026-12-02T10:17:07.894866+00:00",
           "url": "https://www.colatour.com.tw/webDM/bankCard/cathay/theme/sale.html?utm_campaign=bankcamp&utm_medium=payad&utm_source=cathay&utm_content=cathayEDM",
           "label": "可樂旅遊專屬活動頁",
-          "role": "linked_page"
+          "role": "linked_page",
+          "format": "html"
         },
         {
           "status": 200,
           "sha256": "a07ba36e7eb9a5116bd29149bb33af13bd2ef111be8473b7ce9d63974e9f4245",
-          "checked_at": "2026-12-02T05:23:57.427126+00:00",
+          "checked_at": "2026-12-02T10:17:04.951861+00:00",
           "url": "https://www.settour.com.tw/info/card/cathaybk/index1.html",
           "label": "東南旅遊專屬活動頁",
-          "role": "linked_page"
+          "role": "linked_page",
+          "format": "html"
         },
         {
           "status": 200,
           "sha256": "740616414879de32f88a668e9ae5c4aaa9765182944663e7093a76cc8909bfa2",
-          "checked_at": "2026-12-02T05:23:57.426642+00:00",
+          "checked_at": "2026-12-02T10:16:52.186743+00:00",
           "url": "https://help.shopee.tw/tw/s/",
           "label": "蝦皮購物幫助中心",
-          "role": "linked_page"
+          "role": "linked_page",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202506/sp-travel.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細",
+          "status": 200,
+          "sha256": "7672e960adacfbb369fe490636c111a3c13caa8f141bc2bb61a3b4515757bbf5",
+          "checked_at": "2026-12-02T10:16:47.526873+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -505,7 +520,8 @@
             "quote": "持卡人須於2026/12/22 16:00至2026/12/24 23:59透過本行官網登錄專區、國泰優惠APP完成活動登錄始符合資格"
           }
         ]
-      }
+      },
+      "field_clauses": []
     }
   },
   "source_links": [],

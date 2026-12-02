@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-80fd7c50352d",
   "bank_id": "esun",
   "title": "Hotels.com",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce",
-        "fetched_at": "2026-12-01T09:10:08.305908+00:00"
+        "fetched_at": "2026-12-02T10:16:40.379514+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -206,12 +206,103 @@
         "start": 7159,
         "end": 7328,
         "quote": "Hotels.com訂房活動需預訂參加價格保證飯店，並使用對應優惠代碼，您所預訂的第一間客房即可享優惠。您必須在訂房時支付住宿費用。此折扣不適用於任何稅金、服務費或其他費用，同時您必須支付本次訂房中所有其他客房的全額費用，每筆交易僅得使用1次優惠代碼，同時預訂多間客房時，折扣僅適用1間客房且不得與其他優惠合併使用。每人最多僅能使用5次。"
+      },
+      {
+        "id": "c19a3a2498911973fd7690f1",
+        "field": "offer_condition",
+        "document_hash": "953aad1f2c0a00a2932bf4cb5401ff70d95d5bd397ca49eff5684d7cb9fe53f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
+        "start": 1375,
+        "end": 1398,
+        "quote": "入住期限：2026/2/1~2027/6/30"
+      },
+      {
+        "id": "507c9fe42d08f071c07732b0",
+        "field": "offer_condition",
+        "document_hash": "953aad1f2c0a00a2932bf4cb5401ff70d95d5bd397ca49eff5684d7cb9fe53f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
+        "start": 1782,
+        "end": 1805,
+        "quote": "入住期限：2026/5/1至2027/6/30"
+      },
+      {
+        "id": "c4bb1832e70be07a49f0ca9e",
+        "field": "offer_condition",
+        "document_hash": "953aad1f2c0a00a2932bf4cb5401ff70d95d5bd397ca49eff5684d7cb9fe53f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
+        "start": 3088,
+        "end": 3137,
+        "quote": "1. 必須僅透過指定活動頁面進行預訂。活動預訂期間，透過指定頁面搜尋符合條件的住宿設施及入住日期。"
+      },
+      {
+        "id": "a575d6ac21c8a36876acce23",
+        "field": "offer_condition",
+        "document_hash": "953aad1f2c0a00a2932bf4cb5401ff70d95d5bd397ca49eff5684d7cb9fe53f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
+        "start": 5621,
+        "end": 5644,
+        "quote": "入住期限：2026/2/1至2027/6/30"
+      },
+      {
+        "id": "642f6e6de1969cec00386766",
+        "field": "offer_condition",
+        "document_hash": "953aad1f2c0a00a2932bf4cb5401ff70d95d5bd397ca49eff5684d7cb9fe53f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
+        "start": 6805,
+        "end": 6820,
+        "quote": "入住期限：2027/6/30前"
+      },
+      {
+        "id": "47fcc04bfb941677741b9e04",
+        "field": "offer_condition",
+        "document_hash": "953aad1f2c0a00a2932bf4cb5401ff70d95d5bd397ca49eff5684d7cb9fe53f6",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
+        "start": 8012,
+        "end": 8036,
+        "quote": "入住期限：2026/7/1~2027/12/31"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "c19a3a2498911973fd7690f1"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "507c9fe42d08f071c07732b0"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "c4bb1832e70be07a49f0ca9e"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "a575d6ac21c8a36876acce23"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "642f6e6de1969cec00386766"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "47fcc04bfb941677741b9e04"
+      }
+    ],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -224,16 +315,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce",
-          "checked_at": "2026-12-01T21:22:15.151027+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:58.033263+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
@@ -241,7 +334,7 @@
           "label": "詳情請見",
           "status": 200,
           "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
-          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "checked_at": "2026-12-02T10:16:56.773412+00:00",
           "format": "html"
         },
         {
@@ -249,7 +342,7 @@
           "role": "linked_page",
           "label": "專屬網頁享折扣",
           "status": 429,
-          "checked_at": "2026-12-01T21:23:59.188153+00:00",
+          "checked_at": "2026-12-02T10:16:47.787739+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -257,7 +350,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:00.601996+00:00",
+          "checked_at": "2026-12-02T10:16:53.761078+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -265,7 +358,7 @@
           "role": "linked_page",
           "label": "專屬網頁",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:18.696793+00:00",
+          "checked_at": "2026-12-02T10:17:14.458038+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -273,7 +366,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:00.033230+00:00",
+          "checked_at": "2026-12-02T10:16:51.952868+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -281,7 +374,7 @@
           "role": "linked_page",
           "label": "專屬網頁",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:09.967452+00:00",
+          "checked_at": "2026-12-02T10:17:08.493802+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -289,7 +382,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:09.557633+00:00",
+          "checked_at": "2026-12-02T10:17:07.598863+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -297,7 +390,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:01.117047+00:00",
+          "checked_at": "2026-12-02T10:16:54.808467+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -305,7 +398,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:13.716652+00:00",
+          "checked_at": "2026-12-02T10:17:12.815033+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -314,7 +407,7 @@
           "label": "了解玉山Unicard",
           "status": 200,
           "sha256": "7da958915e37d1fa42ac9b70efe9c59574377367a4a8a784e8974cee7e12ac8e",
-          "checked_at": "2026-12-01T21:24:09.114493+00:00",
+          "checked_at": "2026-12-02T10:17:06.162771+00:00",
           "format": "html"
         },
         {
@@ -322,7 +415,7 @@
           "role": "linked_page",
           "label": "專屬網頁",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:15.741573+00:00",
+          "checked_at": "2026-12-02T10:17:13.345499+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         },
         {
@@ -330,7 +423,7 @@
           "role": "linked_page",
           "label": "注意事項",
           "status": 429,
-          "checked_at": "2026-12-01T21:24:09.235237+00:00",
+          "checked_at": "2026-12-02T10:17:06.432723+00:00",
           "error": "HTTP Error 429: Too Many Requests"
         }
       ],
@@ -351,7 +444,45 @@
             "quote": "活動1與活動2的總優惠上限金額為新臺幣7,000,000元。若活動期間達到優惠總金額上限，本活動將於達總回饋上限金額之時間點提早結束並於JCB官網、Hotels.com指定網站頁公告，Hotels.com將依信用卡交易之時間順序為準判定符合資格之持卡人，已達上限之事項不另個別通知持卡人，持卡人不得以未獲知本活動回饋額滿訊息為理由要求補贈回饋，請視最新情況評估參與。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2026/2/1~2027/6/30",
+          "source": 0,
+          "source_sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2026/5/1至2027/6/30",
+          "source": 0,
+          "source_sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce"
+        },
+        {
+          "field": "period_scope",
+          "quote": "1. 必須僅透過指定活動頁面進行預訂。活動預訂期間，透過指定頁面搜尋符合條件的住宿設施及入住日期。",
+          "source": 0,
+          "source_sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2026/2/1至2027/6/30",
+          "source": 0,
+          "source_sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2027/6/30前",
+          "source": 0,
+          "source_sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce"
+        },
+        {
+          "field": "period_scope",
+          "quote": "入住期限：2026/7/1~2027/12/31",
+          "source": 0,
+          "source_sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce"
+        }
+      ]
     }
   },
   "source_links": [
@@ -380,7 +511,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce",
-    "fetched_at": "2026-12-01T09:10:08.305908+00:00"
+    "fetched_at": "2026-12-02T10:16:40.379514+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-d8fdfea4df6e",
   "bank_id": "ubot",
   "title": "聯邦銀行 | 買床墊刷聯邦 多樣好禮溫暖你",
@@ -32,11 +32,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "9ba6404aff597746975914f8503b932037e9b81f4e6cc04b6938a8cfe13a13ad",
-        "fetched_at": "2026-12-01T09:16:08.951482+00:00"
+        "fetched_at": "2026-12-02T10:19:22.899629+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-19",
@@ -118,6 +118,24 @@
         "start": 642,
         "end": 761,
         "quote": "凡於活動期間或兌換贈品前後，信用卡正、附卡有遭強制停用、申請停用、結清銷戶、掛失不補發、逾期繳款、參加前置協商、聲請更生清算或破產、到期不續卡者、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其兌獎資格"
+      },
+      {
+        "id": "9187599606540953b27147ee",
+        "field": "offer_condition",
+        "document_hash": "0d6b79c860804665feb84dcbd81e51dfb0d829bebfd1f2e796764deb7b7b566a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202601sealy/index.htm",
+        "start": 66,
+        "end": 81,
+        "quote": "活動對象：聯邦銀行信用卡持卡人"
+      },
+      {
+        "id": "8322c40fd93965ab05b1ab1f",
+        "field": "offer_condition",
+        "document_hash": "0d6b79c860804665feb84dcbd81e51dfb0d829bebfd1f2e796764deb7b7b566a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202601sealy/index.htm",
+        "start": 410,
+        "end": 447,
+        "quote": "活動通路：Sealy席伊麗床墊自營精品館、TEMPUR丹普床墊自營專賣店。"
       }
     ],
     "issues": [
@@ -141,6 +159,18 @@
           "card"
         ],
         "evidence_id": "da0288140a3dfb746e1b7177"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9187599606540953b27147ee"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8322c40fd93965ab05b1ab1f"
       }
     ],
     "title_source": {
@@ -160,16 +190,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "9ba6404aff597746975914f8503b932037e9b81f4e6cc04b6938a8cfe13a13ad",
-          "checked_at": "2026-12-01T21:22:07.866217+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:51.434965+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         },
         {
           "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
@@ -178,6 +210,15 @@
           "status": 200,
           "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
           "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "bbd32e3d8fb80b225b9f71d9df83ef3676ad76d22a597974865323e5849f4e1c",
+          "checked_at": "2026-12-02T10:16:57.696889+00:00",
           "format": "no_readable_text"
         }
       ],
@@ -188,7 +229,27 @@
             "quote": "門市消費：以聯邦信用卡消費並達指定條件，由門市人員辨視確認後，當場提供贈品與折扣。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "活動對象：聯邦銀行信用卡持卡人",
+          "source": 0,
+          "source_sha256": "9ba6404aff597746975914f8503b932037e9b81f4e6cc04b6938a8cfe13a13ad"
+        },
+        {
+          "field": "channel",
+          "quote": "活動通路：Sealy席伊麗床墊自營精品館、TEMPUR丹普床墊自營專賣店",
+          "source": 0,
+          "source_sha256": "9ba6404aff597746975914f8503b932037e9b81f4e6cc04b6938a8cfe13a13ad"
+        },
+        {
+          "field": "channel",
+          "quote": "活動通路：Sealy席伊麗床墊自營精品館、TEMPUR丹普床墊自營專賣店。",
+          "source": 0,
+          "source_sha256": "9ba6404aff597746975914f8503b932037e9b81f4e6cc04b6938a8cfe13a13ad"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -205,7 +266,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "9ba6404aff597746975914f8503b932037e9b81f4e6cc04b6938a8cfe13a13ad",
-    "fetched_at": "2026-12-01T09:16:08.951482+00:00"
+    "fetched_at": "2026-12-02T10:19:22.899629+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

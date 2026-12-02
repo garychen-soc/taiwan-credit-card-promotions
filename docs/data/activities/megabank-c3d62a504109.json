@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "megabank-c3d62a504109",
   "bank_id": "megabank",
   "title": "指定信用卡自動分期設定",
@@ -30,12 +30,12 @@
         "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "90e5a1cd9ecde54c155bfed2874c8ebf4d938e522a7bd46dd2d2802f9428ab90",
-        "fetched_at": "2026-12-01T09:16:27.325606+00:00"
+        "content_hash": "82a340ca2e629b273d2679e4b065e7fae6a9a2ef0fc4130f95a49233414ccd14",
+        "fetched_at": "2026-12-02T10:19:27.688678+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": null,
@@ -431,6 +431,114 @@
           "sha256": "50ba579cd706ad29f84d23da033ce17e9862a87465fffebecdad6983ebed2b5c",
           "checked_at": "2026-12-01T21:24:12.658757+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "75b080455aeebd4e990b36c1f8e9bf1e558c7dd38e044ec6bcdf5c457f6feabf",
+          "checked_at": "2026-12-02T10:16:58.646891+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "1e144846be4d5f72cd5028f24bc3dbb3df86e51d02219f4dc8a43fc819893660",
+          "checked_at": "2026-12-02T10:16:51.880970+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/premium-installment",
+          "role": "linked_page",
+          "label": "保費刷兆豐 0 利率分期輕鬆繳",
+          "status": 200,
+          "sha256": "6cfdc7c452c07c5e07f196888eb2f06286cd3f482691061f85d64c1292831e27",
+          "checked_at": "2026-12-02T10:17:12.083809+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
+          "role": "linked_page",
+          "label": "優惠總覽",
+          "status": 200,
+          "sha256": "ac401faa671dd750e8624e1fddc10d6dcbb147c6118690c04fbc40fd7dac8fbe",
+          "checked_at": "2026-12-02T10:16:54.811050+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/young",
+          "role": "linked_page",
+          "label": "e秒刷卡",
+          "status": 200,
+          "sha256": "5c57f984df6bc504ee8670a5ff0913cfe346e9b26dd09e74ef724d5128cc4f3f",
+          "checked_at": "2026-12-02T10:17:13.807035+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/young-combo",
+          "role": "linked_page",
+          "label": "e秒萬事通金融信用卡",
+          "status": 200,
+          "sha256": "26dc2bb579eeab21da850220c5e8ce63364468723bcfea0a55103536ef163f92",
+          "checked_at": "2026-12-02T10:17:14.706530+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/happy",
+          "role": "linked_page",
+          "label": "e秒Happy卡",
+          "status": 200,
+          "sha256": "2a4d53764afea886d98ead3b4a239d07ea8991df725fbf5b7355d02c26ddedc9",
+          "checked_at": "2026-12-02T10:17:00.858545+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/happycombo",
+          "role": "linked_page",
+          "label": "e秒Happy悠遊金融信用卡",
+          "status": 200,
+          "sha256": "ccfaf9fc9f7213428930564476233a509cc8db69d6b893a0db669afbec25ba2b",
+          "checked_at": "2026-12-02T10:16:48.332543+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/mega-one",
+          "role": "linked_page",
+          "label": "Mega One卡",
+          "status": 200,
+          "sha256": "229f4337faf91eaabff8a09d22100db2d32bfc7e5c8d10df6b67b0cab4c3dd8e",
+          "checked_at": "2026-12-02T10:17:13.234805+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/workinghouse",
+          "role": "linked_page",
+          "label": "原生活工場聯名卡",
+          "status": 200,
+          "sha256": "98e9d87b4af497339a1fecb8a84f64c62947cdf3c43542582de5afda318c7bf4",
+          "checked_at": "2026-12-02T10:16:58.602174+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/santacruz",
+          "role": "linked_page",
+          "label": "原聖德科斯聯名卡",
+          "status": 200,
+          "sha256": "742ac54bdb6e9d44825c933b6c843758f981b4d7055a4336fc1577f2f78ce886",
+          "checked_at": "2026-12-02T10:16:55.830747+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/classic-card",
+          "role": "linked_page",
+          "label": "經典鈦金卡",
+          "status": 200,
+          "sha256": "3f9bbc09a6d3947a10616a98ade9003fdc1e5c92e5a6413f9b34dcd07c318325",
+          "checked_at": "2026-12-02T10:17:11.616036+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -444,7 +552,15 @@
             "quote": "活動期間：115/1/1~12/31"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "★ 活動對象：e秒刷卡、e秒萬事通金融信用卡、e秒Happy卡、e秒Happy悠遊金融信用卡、Mega One卡、原生活工場聯名卡、原聖德科斯聯名卡及換發之經典鈦金卡卡友",
+          "source": 3,
+          "source_sha256": "75b080455aeebd4e990b36c1f8e9bf1e558c7dd38e044ec6bcdf5c457f6feabf"
+        }
+      ]
     }
   },
   "source_links": [
@@ -465,8 +581,8 @@
     "requested_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "90e5a1cd9ecde54c155bfed2874c8ebf4d938e522a7bd46dd2d2802f9428ab90",
-    "fetched_at": "2026-12-01T09:16:27.325606+00:00"
+    "content_hash": "82a340ca2e629b273d2679e4b065e7fae6a9a2ef0fc4130f95a49233414ccd14",
+    "fetched_at": "2026-12-02T10:19:27.688678+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

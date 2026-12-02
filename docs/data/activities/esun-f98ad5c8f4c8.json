@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "esun-f98ad5c8f4c8",
   "bank_id": "esun",
   "title": "台南晶英酒店",
@@ -31,11 +31,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "a1a62ab3fca9d87487c08a294cb888ec32a833e8de1e7147336afcefad873272",
-        "fetched_at": "2026-12-01T09:10:17.838584+00:00"
+        "fetched_at": "2026-12-02T10:16:43.018794+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-01-02",
@@ -76,12 +76,28 @@
         "start": 1805,
         "end": 2032,
         "quote": "優惠限平日 (週日~週五) 適用，週六及特殊假日及春節不適用。不適用入住的日期：農曆春節期間 2026/2/14~2026/2/22；連續假日2026/2/27~2026/3/1、2026/4/3~2026/4/6、2026/5/1~2026/5/3、2026/6/19~2026/6/21、2026//9/25~2026/9/28、2026/10/9~10/11、2026/10/24~2026/10/26、2026/12/25~2026/12/27。"
+      },
+      {
+        "id": "b98cc4ed51cba0b384644bd0",
+        "field": "offer_condition",
+        "document_hash": "7a0279699aeac26380ba4b01851ec0f1a5fe7095f8d0f01d599082e8ea67ce85",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3253",
+        "start": 1479,
+        "end": 1501,
+        "quote": "好禮二、每房贈送泰迪熊一隻 (市值999元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "b98cc4ed51cba0b384644bd0"
+      }
+    ],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -93,16 +109,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "a1a62ab3fca9d87487c08a294cb888ec32a833e8de1e7147336afcefad873272",
-          "checked_at": "2026-12-01T21:22:13.215435+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:55.894226+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
-          "checked_at": "2026-12-01T21:22:10.877254+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:16:53.851832+00:00",
+          "format": "html",
+          "label": ""
         }
       ],
       "observations": {
@@ -116,7 +134,16 @@
             "quote": "好禮二、每房贈送泰迪熊一隻 (市值999元)。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "好禮二、每房贈送泰迪熊一隻 (市值999元)",
+          "source": 0,
+          "source_sha256": "a1a62ab3fca9d87487c08a294cb888ec32a833e8de1e7147336afcefad873272",
+          "value": "gift"
+        }
+      ]
     }
   },
   "source_links": [
@@ -146,7 +173,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "a1a62ab3fca9d87487c08a294cb888ec32a833e8de1e7147336afcefad873272",
-    "fetched_at": "2026-12-01T09:10:17.838584+00:00"
+    "fetched_at": "2026-12-02T10:16:43.018794+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

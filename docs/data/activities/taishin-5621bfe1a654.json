@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "taishin-5621bfe1a654",
   "bank_id": "taishin",
   "title": "海外/航空、旅行社消費分期享3.88%起優惠利率",
@@ -31,12 +31,12 @@
         "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "8b9e17916beccb946bd353b0f91907c8182b11a83dcedf3a56177d845cdb110b",
-        "fetched_at": "2026-12-01T09:14:04.780459+00:00"
+        "content_hash": "1b85feae3ce270a870a9feda9082ab24f83d3da65a55f6c53a6ade14d2216745",
+        "fetched_at": "2026-12-02T10:18:37.282348+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-10-01",
@@ -227,6 +227,24 @@
           "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
           "checked_at": "2026-12-01T21:22:13.066500+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "c2c2ee3c1eb271beb519f6b5e7544388aa40a97c68656e1a4f60a11f3a799f39",
+          "checked_at": "2026-12-02T10:17:14.481936+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "85a4e18bc0106b0567ff367a103de99e8205a01cc6fbb188491651be22e6522c",
+          "checked_at": "2026-12-02T10:16:55.831475+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -236,7 +254,15 @@
             "quote": "👉【3千元分3期 總利息最低18元】：活動期間登錄本活動「分３期享3.88%利率」後，以「海外/航旅單筆消費NT3,000元」試算，分３期之總利息為NT18元"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "threshold",
+          "quote": "2026/10/1-2027/3/31於海外、航空公司、全臺旅行社使用台新信用卡消費，單筆滿1,000元(含)以上，",
+          "source": 2,
+          "source_sha256": "c2c2ee3c1eb271beb519f6b5e7544388aa40a97c68656e1a4f60a11f3a799f39"
+        }
+      ]
     }
   },
   "source_links": [
@@ -270,8 +296,8 @@
     "requested_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "8b9e17916beccb946bd353b0f91907c8182b11a83dcedf3a56177d845cdb110b",
-    "fetched_at": "2026-12-01T09:14:04.780459+00:00"
+    "content_hash": "1b85feae3ce270a870a9feda9082ab24f83d3da65a55f6c53a6ade14d2216745",
+    "fetched_at": "2026-12-02T10:18:37.282348+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

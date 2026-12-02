@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "first-d2b867b9bd0a",
   "bank_id": "first",
   "title": "橡木桶刷台灣Pay",
@@ -29,7 +29,7 @@
       "document": {},
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-11-10",
@@ -127,6 +127,15 @@
         "start": 689,
         "end": 784,
         "quote": "各參與金融機構及財金資訊股份有限公司並未介入商品、服務之提供或交付、或商品服務買賣等實體法律關係，不負擔任何瑕疵擔保或賠償責任，相關商品退換貨或瑕疵擔保所衍生之爭議事宜，悉由活動地點門市處理"
+      },
+      {
+        "id": "ce5c1fce61776d1aa20bc283",
+        "field": "offer_condition",
+        "document_hash": "9a5825db3ea5b2e0824398d7daeabfd963cb52bf166b3f0bfcfd37122c98152e",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714536798",
+        "start": 51,
+        "end": 77,
+        "quote": "活動地點：橡木桶指定門市(參與店家詳土地銀行官網)。"
       }
     ],
     "issues": [
@@ -176,6 +185,12 @@
           "channel"
         ],
         "evidence_id": "f1cc9d6cb47fd15296cd55bc"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ce5c1fce61776d1aa20bc283"
       }
     ],
     "issuer_review": {
@@ -188,15 +203,17 @@
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714536798",
           "role": "activity",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:26.852584+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:17:13.203896+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
           "role": "issuer_listing",
           "status": 403,
-          "checked_at": "2026-12-01T21:22:15.110963+00:00",
-          "error": "HTTP Error 403: Forbidden"
+          "checked_at": "2026-12-02T10:16:57.979052+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "label": ""
         },
         {
           "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
@@ -207,6 +224,14 @@
           "page": 2,
           "status": 200,
           "sha256": "8f539dbb215c3cea0a6b6435be6dfc89ca679c0c692ac33d811b39393f08f56e"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "橡木桶刷台灣Pay",
+          "page": "2",
+          "status": 200,
+          "sha256": "73281b5fe3f493dfe33a8c41be96e89941e3778dfdf17c78d2ab228e2d37d6d0"
         }
       ],
       "observations": {
@@ -220,7 +245,15 @@
             "quote": "本活動將依用戶交易時序核算回饋資格，且整筆交易金額不得拆刷。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "channel",
+          "quote": "活動地點：橡木桶指定門市(參與店家詳土地銀行官網)。",
+          "source": 3,
+          "source_sha256": "73281b5fe3f493dfe33a8c41be96e89941e3778dfdf17c78d2ab228e2d37d6d0"
+        }
+      ]
     }
   },
   "source_links": [],

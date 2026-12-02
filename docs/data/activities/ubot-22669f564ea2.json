@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T10:42:31+08:00",
+  "generated_at": "2026-12-03T01:20:27+08:00",
   "activity_id": "ubot-22669f564ea2",
   "bank_id": "ubot",
   "title": "網購雙12購物節",
@@ -30,11 +30,11 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "5587b74b581dbc11471b0f392bfed5fa91cac292f7460315b461b3392b89463e",
-        "fetched_at": "2026-12-01T09:15:56.500163+00:00"
+        "fetched_at": "2026-12-02T10:19:21.201619+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
       "start": "2026-12-01",
@@ -110,16 +110,18 @@
           "role": "activity",
           "status": 200,
           "sha256": "5587b74b581dbc11471b0f392bfed5fa91cac292f7460315b461b3392b89463e",
-          "checked_at": "2026-12-01T21:22:26.719296+00:00",
-          "format": "html"
+          "checked_at": "2026-12-02T10:17:13.144198+00:00",
+          "format": "html",
+          "label": ""
         },
         {
           "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
           "role": "issuer_listing",
           "status": 200,
           "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
-          "checked_at": "2026-12-01T21:22:19.246613+00:00",
-          "format": "no_readable_text"
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
         }
       ],
       "observations": {
@@ -143,7 +145,15 @@
             "quote": "活動名額限量，需於指定登錄開放期間(詳各活動網頁)完成登錄始符合活動參與資格，如額滿系統將提前關閉並於登錄頁面公告。活動回饋名額取符合活動門檻且以登錄成功時間依序回饋，登錄時間以本行信用卡管理系統為準。"
           }
         ]
-      }
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者",
+          "source": 0,
+          "source_sha256": "5587b74b581dbc11471b0f392bfed5fa91cac292f7460315b461b3392b89463e"
+        }
+      ]
     }
   },
   "source_links": [],
@@ -158,7 +168,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "5587b74b581dbc11471b0f392bfed5fa91cac292f7460315b461b3392b89463e",
-    "fetched_at": "2026-12-01T09:15:56.500163+00:00"
+    "fetched_at": "2026-12-02T10:19:21.201619+00:00"
   },
   "source_listing": {},
   "source_extraction": {},
