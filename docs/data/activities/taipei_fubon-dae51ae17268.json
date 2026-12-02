@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-dae51ae17268",
   "bank_id": "taipei_fubon",
   "title": "12月統一超商現折活動",
@@ -146,7 +146,43 @@
         ],
         "evidence_id": "ededb8c34764a36e0dcd3345"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000005",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fe3b6bcee342af858c43f75e658c0ba8c370732ca464fce6d1e981a7a8f5ce97",
+          "checked_at": "2026-12-01T21:22:22.717477+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "持富邦信用卡消費即享滿額現折優惠"
+          },
+          {
+            "source": 0,
+            "quote": "本活動以實際成功交易之金額進行計算，若付款失敗、交易取消、退貨，該筆交易將不列入優惠計算範圍。信用卡產品回饋詳細規範請詳參本行官網公告各產品回饋說明。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

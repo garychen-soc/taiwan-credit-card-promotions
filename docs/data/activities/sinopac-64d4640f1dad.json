@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-64d4640f1dad",
   "bank_id": "sinopac",
   "title": "2026年高鐵升等 頂級禮遇",
@@ -370,7 +370,52 @@
         ],
         "evidence_id": "aa431be81ebb4a677e7b9f0b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/536198523.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a28b9de9ea18eccf0508b8fc90ca5b1a9417ef179dc13895d62842b4827d423a",
+          "checked_at": "2026-12-01T21:22:14.557786+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/webevents/2001_vip/index.html",
+          "role": "linked_page",
+          "label": "永豐尊榮理財活動網頁",
+          "status": 200,
+          "sha256": "3513d107c4b755ed8d2f59f482d2144807b94a12b295c40a82cbd84d87236da7",
+          "checked_at": "2026-12-01T21:23:59.477251+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "優惠內容：適用本優惠卡別之正卡持卡人為永傳會員，歸戶享每月2張免費升等商務車廂(前述所有適用卡別之正附卡合併計算，共享最多2張)，限於當月使用完畢。"
+          },
+          {
+            "source": 0,
+            "quote": "【滿額升等】"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

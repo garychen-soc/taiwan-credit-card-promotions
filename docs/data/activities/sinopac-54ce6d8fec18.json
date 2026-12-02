@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "sinopac-54ce6d8fec18",
   "bank_id": "sinopac",
   "title": "【優惠一】新戶獨享行動支付加碼贈300元刷卡金",
@@ -299,7 +299,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "0460f5e3769ef1e0611599af"
       },
@@ -319,7 +320,8 @@
         "fields": [
           "card",
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "cfbae4d7f442be83a4b42799"
       },

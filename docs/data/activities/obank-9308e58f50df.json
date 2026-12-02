@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-9308e58f50df",
   "bank_id": "obank",
-  "title": "用王道 Visa 卡綁定Apple Pay搭乘全台捷運及指定海外大眾運輸，享筆筆現金回饋最高 100%",
+  "title": "用王道 Visa 卡綁定Apple Pay搭乘北捷及指定海外大眾運輸，享筆筆現金回饋最高 100%",
   "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20260814_1",
   "registration_text": "",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "obank-9308e58f50df",
     "campaign_id": "obank-9308e58f50df",
     "bank_id": "obank",
-    "title": "用王道 Visa 卡綁定Apple Pay搭乘全台捷運及指定海外大眾運輸，享筆筆現金回饋最高 100%",
+    "title": "用王道 Visa 卡綁定Apple Pay搭乘北捷及指定海外大眾運輸，享筆筆現金回饋最高 100%",
     "product_kind": "debit_card",
     "source": {
       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20260814_1",
@@ -129,7 +129,45 @@
         ],
         "evidence_id": "b0f942d8088934bb841fbc60"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "用王道 Visa 卡綁定Apple Pay搭乘北捷及指定海外大眾運輸，享筆筆現金回饋最高 100%",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20260814_1",
+      "content_hash": "e4969597407f167b8fe7ee7758bea9da6097bbaf22444d5b2ca6a78f2f2c6bb1"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20260814_1",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d7f44596d041bee1f0fa56df26b14c25cb09c959a7eb434e524910309944a491",
+          "checked_at": "2026-12-01T21:22:18.735571+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20260814_1",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "49179eca900d2c72db5f6697f723b4dda110ffc45965263270b6ab7fc160ee41",
+          "checked_at": "2026-12-01T21:22:27.165212+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-234c44e873d2",
   "bank_id": "sinopac",
   "title": "費用代繳輕鬆享回饋｜首扣優惠 雙重回饋，最高回饋300元刷卡金！",
@@ -204,7 +204,53 @@
         ],
         "evidence_id": "8581caa68eeb32ee84fc4645"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "46789da9b835c03951dfa585658720d4b01ad0f8d27f3152879c2d9d9aa942d8",
+          "checked_at": "2026-12-01T21:22:24.844244+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/MMA8/DocDownload/CPM202.pdf",
+          "role": "attachment",
+          "label": "公用事業費代繳約定書",
+          "status": 200,
+          "sha256": "456c08838b3e4354712da3cea57f388934afe890972e0ce70619ae107b9378a9",
+          "checked_at": "2026-12-01T21:24:02.393151+00:00",
+          "format": "pdf",
+          "pages": 2
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內，持永豐信用卡透過指定申請方式(線上申請、DACARD大咖APP、公用事業費代繳約定書或於信用卡申請書)申請公共事業費(水費、電費、瓦斯費、公有路邊停車費、中華電信費)並完成自動代扣繳，可享雙重優惠(上限300元，限量4萬名，須登錄)"
+          },
+          {
+            "source": 0,
+            "quote": "※首次代繳係指2025/1/1~2025/12/31未曾使用永豐信用卡申請自動代扣繳並成功繳納上述費用者。本活動須於繳納當月完成登錄，次月登錄無效，登錄後符合活動條件即享活動資格。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

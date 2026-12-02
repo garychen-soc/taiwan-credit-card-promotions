@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-4a3bc85d0eab",
   "bank_id": "taishin",
   "title": "【海島行程，享500元折扣 】(已結束)",
@@ -98,6 +98,15 @@
         "start": 65,
         "end": 128,
         "quote": "雄獅旅遊「沖繩/濟州島/普吉島/富國島/峇里島/長灘島/宿霧/蘭卡威/沙巴」團體行程，刷台新信用卡並支付全額，享每人折500元"
+      },
+      {
+        "id": "aa73988ff81490bc5688dfdf",
+        "field": "offer_condition",
+        "document_hash": "7cc42274cb5c498eab3786e8154e660c61c4056c584ec29c2dd535812c0be117",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 0,
+        "end": 20,
+        "quote": "【海島行程，享500元折扣 】(已結束)"
       }
     ],
     "issues": [
@@ -115,8 +124,46 @@
           "card"
         ],
         "evidence_id": "65fc95f8a702f0311fa30bee"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "aa73988ff81490bc5688dfdf"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fb27c0c03cf96b34189ba3ea74134abbb7de058724e0312f47feb970c7bdf901",
+          "checked_at": "2026-12-01T21:22:19.662733+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【海島行程，享500元折扣 】(已結束)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-6c70bec2162c",
   "bank_id": "esun",
   "title": "OwlJourney訂房",
@@ -85,6 +85,15 @@
         "start": 1398,
         "end": 1416,
         "quote": "本活動限刷玉山信用卡結帳才能享有優惠"
+      },
+      {
+        "id": "032b8dd6d9e2cb13e2d98df8",
+        "field": "offer_condition",
+        "document_hash": "ab99b395cb23a6d792c0d959de316fa8109ce1ccc7ae13ebb2bec300ec1fff97",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3078",
+        "start": 1294,
+        "end": 1362,
+        "quote": "OwlJourney訂房：全球各類住宿 (飯店、旅宿、民宿)，不限訂單消費金額，於結帳時輸入折扣碼【ESUN2026】，得享6%折扣優惠"
       }
     ],
     "issues": [
@@ -96,8 +105,50 @@
           "card"
         ],
         "evidence_id": "2ece99ad1054d0c9b1663502"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "032b8dd6d9e2cb13e2d98df8"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3078",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c4585aefcdb1f430cb69a9ac82b939b93cc4270cd60e1b4a0203568508c70ef4",
+          "checked_at": "2026-12-01T21:22:24.797230+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "OwlJourney訂房 全站不限金額享6%折扣優惠 - 玉山銀行"
+          },
+          {
+            "source": 0,
+            "quote": "全站不限金額享6%折扣優惠"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

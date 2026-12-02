@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-ace82055c25d",
   "bank_id": "scsb",
   "title": "【海外醫療保險】",
@@ -69,7 +69,49 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/news_221213.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e19d96b598a96c08e1b17c3b7ffc95486cccbb317ebdb0df4fc7f4a4a04443a5",
+          "checked_at": "2026-12-01T21:22:22.204908+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/files/news_221213 .pdf",
+          "role": "attachment",
+          "label": "保險內容及理賠說明",
+          "status": 200,
+          "sha256": "12933247735ee3aa32091071e40355e0d68dcbc1704b553171c94b9a4c6542a9",
+          "checked_at": "2026-12-01T21:23:59.187957+00:00",
+          "format": "pdf",
+          "pages": 18
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "以上海銀行世界商務卡全額支付公共運輸工具票價，並於行程開始前至以下指定網址完成海外旅遊保險登記流程，即可享有以下保障："
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

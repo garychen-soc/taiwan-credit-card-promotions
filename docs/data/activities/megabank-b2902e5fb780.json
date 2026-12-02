@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-b2902e5fb780",
   "bank_id": "megabank",
   "title": "保費刷兆豐 0利率分期輕鬆繳",
@@ -172,7 +172,52 @@
         ],
         "evidence_id": "01264fcd9bf1ba0da99239c3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/premium-installment",
+          "role": "activity",
+          "status": 200,
+          "sha256": "50ba579cd706ad29f84d23da033ce17e9862a87465fffebecdad6983ebed2b5c",
+          "checked_at": "2026-12-01T21:24:12.658757+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/loan/layaway-plan",
+          "role": "linked_page",
+          "label": "單筆簽單分期注意事項",
+          "status": 200,
+          "sha256": "e91e88e7960564b32f9f6aefa9fa77445fa7536a5b1e20a0164c226b8e16d5a8",
+          "checked_at": "2026-12-01T21:24:02.840950+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "兆豐信用卡刷保費，單筆金額達NT$10,000，登錄享分期10期0利率。"
+          },
+          {
+            "source": 0,
+            "quote": "※自登錄日之次日起至115/12/31止之單筆滿額保費交易始享本優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

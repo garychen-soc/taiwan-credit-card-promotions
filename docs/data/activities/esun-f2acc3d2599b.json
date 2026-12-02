@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-f2acc3d2599b",
   "bank_id": "esun",
   "title": "AsiaYo亞洲遊 週三全站享8%折扣",
@@ -239,6 +239,15 @@
         "quote": "滿10,000元"
       },
       {
+        "id": "75a62ca32b98c54c7acec3c0",
+        "field": "offer_condition",
+        "document_hash": "9a3148baec16fb51670bbeeff27d00d1a2040fcd890794ef603ba4c3a7837d52",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3111",
+        "start": 0,
+        "end": 19,
+        "quote": "AsiaYo亞洲遊 週三全站享8%折扣"
+      },
+      {
         "id": "9012b6d3854c3f1ff06f5913",
         "field": "offer_condition",
         "document_hash": "9a3148baec16fb51670bbeeff27d00d1a2040fcd890794ef603ba4c3a7837d52",
@@ -347,6 +356,24 @@
         "quote": "AsiaYo APP全站滿25,000元現折800元"
       },
       {
+        "id": "63bf2067419feb79bc9cc6b7",
+        "field": "offer_condition",
+        "document_hash": "9a3148baec16fb51670bbeeff27d00d1a2040fcd890794ef603ba4c3a7837d52",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3111",
+        "start": 1303,
+        "end": 1335,
+        "quote": "【獨家加碼】 週三玉山日，AsiaYo APP全站最高享8%折扣"
+      },
+      {
+        "id": "e42bb9b3a087bd7e6bf15988",
+        "field": "offer_condition",
+        "document_hash": "9a3148baec16fb51670bbeeff27d00d1a2040fcd890794ef603ba4c3a7837d52",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3111",
+        "start": 1393,
+        "end": 1431,
+        "quote": "週三AsiaYo APP全站商品享8%折扣，單筆折扣金額最高折抵1,000元"
+      },
+      {
         "id": "28865e04a7296c21cdc8e54f",
         "field": "offer_condition",
         "document_hash": "9a3148baec16fb51670bbeeff27d00d1a2040fcd890794ef603ba4c3a7837d52",
@@ -445,6 +472,12 @@
       },
       {
         "fields": [
+          "discount"
+        ],
+        "evidence_id": "75a62ca32b98c54c7acec3c0"
+      },
+      {
+        "fields": [
           "voucher"
         ],
         "evidence_id": "9012b6d3854c3f1ff06f5913"
@@ -519,6 +552,18 @@
         "fields": [
           "discount"
         ],
+        "evidence_id": "63bf2067419feb79bc9cc6b7"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e42bb9b3a087bd7e6bf15988"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
         "evidence_id": "28865e04a7296c21cdc8e54f"
       },
       {
@@ -533,7 +578,52 @@
         ],
         "evidence_id": "f92d3540e62d1ba01bf51ac2"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3111",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e094962c6039d4849401cf9d2875efc310ba8c270c1708236b807cc264a45a8a",
+          "checked_at": "2026-12-01T21:22:20.631359+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://callcarbar.canlead.com.tw/airport_notice.aspx",
+          "role": "linked_page",
+          "label": "預約注意事項",
+          "status": 200,
+          "sha256": "714b27458c92c8323304dc3498e5ab53c556a84ef05f9147fcbadf48b3495820",
+          "checked_at": "2026-12-01T21:23:59.889211+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：2026/11/1~2027/3/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：2026/10/1~2026/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

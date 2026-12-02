@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-63a46253f43e",
   "bank_id": "ubot",
-  "title": "萊爾富刷聯邦不限金額５%",
+  "title": "聯邦銀行 | 萊爾富享現折",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026hilife/index.htm",
   "registration_text": "或12期0利率 (需登錄)",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "ubot-63a46253f43e",
     "campaign_id": "ubot-63a46253f43e",
     "bank_id": "ubot",
-    "title": "萊爾富刷聯邦不限金額５%",
+    "title": "聯邦銀行 | 萊爾富享現折",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/2026hilife/index.htm",
@@ -434,7 +434,143 @@
         ],
         "evidence_id": "41842c73c2dfc54ed8ad606b"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | 萊爾富享現折",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/2026hilife/index.htm",
+      "content_hash": "ec63e391d1a46d80a9a97ddb290d492c52d6d94c7bf23baafcb7665a65881f12"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026hilife/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ec63e391d1a46d80a9a97ddb290d492c52d6d94c7bf23baafcb7665a65881f12",
+          "checked_at": "2026-12-01T21:24:15.730352+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
+          "role": "linked_page",
+          "label": "滿額贈10%活動詳情",
+          "status": 200,
+          "sha256": "be21776584c4b105cc37ee94b6fa3d8bf20f7659a03b177d0acfdee7f7d5aa0e",
+          "checked_at": "2026-12-01T21:24:02.517987+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/20261111hilife/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "1719366dee5c06b4ce2cadded3ff55d8a54241b0f23a5c05b96a3abd2fdba4b9",
+          "checked_at": "2026-12-01T21:23:59.983206+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/card_apply/?GID=99&IDE=A&PJN=HLF&UTC=HL2024&USC=",
+          "role": "linked_page",
+          "label": "立即申辦",
+          "status": 200,
+          "sha256": "601f069bb3b1ebd4e3b62a2911255a1c90364a1723da9fd9a2422c8676abbd56",
+          "checked_at": "2026-12-01T21:24:04.661700+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "211a05f48d1945b3b3a1197da97dfc85f8b613dbdb750e2a06d9177605fd0363",
+          "checked_at": "2026-12-01T21:24:06.790474+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/card_apply/?GID=59&IDE=A&PJN=HLF&UTC=HL2024&USC=",
+          "role": "linked_page",
+          "label": "立即申辦",
+          "status": 200,
+          "sha256": "601f069bb3b1ebd4e3b62a2911255a1c90364a1723da9fd9a2422c8676abbd56",
+          "checked_at": "2026-12-01T21:24:05.971466+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/2026JiHoCard/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "38f935bf5ee292324c4821aad2cc2ad5c6702e88340875f48cabfda9dcd7ec7c",
+          "checked_at": "2026-12-01T21:24:09.119386+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/card_apply/?GID=39&IDE=C&PJN=HLF&UTC=HL2024&USC=",
+          "role": "linked_page",
+          "label": "立即申辦",
+          "status": 200,
+          "sha256": "601f069bb3b1ebd4e3b62a2911255a1c90364a1723da9fd9a2422c8676abbd56",
+          "checked_at": "2026-12-01T21:24:00.113492+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "c5a931209a6cae17065af71b25f21cdf45faabcdd62123e16809ad13e2a7d3fb",
+          "checked_at": "2026-12-01T21:24:05.749870+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://newnewbank.ubot.com.tw/web/?utm_source=115_hilife_card&utm_medium=ads&utm_campaign=115_hilife_card_open.account",
+          "role": "linked_page",
+          "label": "立即開戶",
+          "status": 200,
+          "sha256": "fa4daa3e0548a0ab2840a30bd332796fe325d5e8ca3d5a766536bebac2505fd9",
+          "checked_at": "2026-12-01T21:24:16.231789+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://newnewbank.com.tw/index",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 404,
+          "checked_at": "2026-12-01T21:24:08.924659+00:00",
+          "error": "HTTP Error 404: "
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "或12期0利率 (需登錄)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

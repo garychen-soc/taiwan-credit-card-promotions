@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-25efb0c26a98",
   "bank_id": "sinopac",
   "title": "壽/產險代繳享優惠",
@@ -131,6 +131,15 @@
         "start": 358,
         "end": 528,
         "quote": "正、附卡合併計算，排除該筆保費於特約商店採用分期付款或消費者向本行申請之單筆消費分期之交易，當月符合保費之現金回饋將於下期帳單中產出(元以下四捨五入)，將統一回饋回饋金予正卡持卡人，用以折抵帳單消費款，不得提領或兌現；本活動所提供之現金回饋已包含原卡片指定保費代繳或一般消費之現金回饋或紅利回饋，各卡現金回饋相關內容及限制條件依各卡公告為準"
+      },
+      {
+        "id": "2f5aea2077659ea37e329634",
+        "field": "offer_condition",
+        "document_hash": "166e97b5c110b0bbf9120a6b4c5697a0a7fe941aa8a35cd4152f1b83e3459391",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/931137313.html",
+        "start": 121,
+        "end": 140,
+        "quote": "※已分期之保費交易即不再享有刷卡金回饋"
       }
     ],
     "issues": [
@@ -153,8 +162,50 @@
           "card"
         ],
         "evidence_id": "aa24a753683df6efaae773b4"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "2f5aea2077659ea37e329634"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/931137313.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e470c657c92a993807c64bd1a814eea94875700e829d3914a1c0ff3f07af5dfc",
+          "checked_at": "2026-12-01T21:22:04.088636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "代繳保費回饋"
+          },
+          {
+            "source": 0,
+            "quote": "一、活動名稱：壽/產險代繳享回饋"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

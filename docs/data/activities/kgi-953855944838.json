@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-953855944838",
   "bank_id": "kgi",
   "title": "PChome線上購物 滿額最高回饋1,700元 - 凱基銀行 KGI Bank",
@@ -256,7 +256,32 @@
         ],
         "evidence_id": "358591d93e0f8f88d6342058"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/pchome-a",
+          "role": "activity",
+          "status": 200,
+          "sha256": "698078f9a91ffa10337a5495c8cb915ccb3d34753d5d85418f8bd03601749f47",
+          "checked_at": "2026-12-01T21:22:17.815619+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

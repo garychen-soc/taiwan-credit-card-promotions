@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-e5fd5d2d50a4",
   "bank_id": "esun",
   "title": "Yahoo購物中心12月網購活動｜活動四 玉山U Bear信用卡｜Yahoo 10%回饋",
@@ -130,7 +130,39 @@
         ],
         "evidence_id": "d135f1e3359bf37d32ab2b05"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_12",
+          "role": "activity",
+          "status": 200,
+          "sha256": "11af6ae4b51c0f9fb3c4244180ce1366faa24dc6c3e9bf3eb73bcf971741c9f8",
+          "checked_at": "2026-12-01T21:22:07.019882+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "【活動四】玉山U Bear信用卡｜Yahoo 10%回饋"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

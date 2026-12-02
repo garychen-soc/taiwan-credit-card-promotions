@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-40c1cfbf1684",
   "bank_id": "ubot",
-  "title": "精選特店分期享回饋",
+  "title": "聯邦銀行 | 115年Q3精選商店分期滿額贈3600元刷卡金",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/202607storeinstallment/index.htm",
   "registration_text": "(每月25日下午3點開放登錄2,000名) 註1：活動期間僅需登錄乙次即符合活動參與資格，無須每月登錄，登錄時間依本行系統為準。 每月20日上午10點開放登錄 (限量登錄3,500名/月) 註2：活動限量登錄3,500名/月，當月活動於當月20號10:00開放登錄至當月月底，額滿為止，需於消費當月完成登錄，始符合當月活動參與資格，完成登錄時間悉以本行信用卡管理系統為準。 登錄時間：每月25日下午3點開放登錄至當月月底，額滿為止。 範例：小聯於7/28完成活動登錄，7月於Panasonic單筆分期消費2萬元、大學眼鏡單筆分期消費6萬元、8月於486團購網單筆分期消費2萬元，第一波活動結束後將可回饋1,750元刷卡金=7月回饋(1,500元)+8月回饋(250元) 活動登錄",
   "registration_windows": [
@@ -171,7 +171,7 @@
     "id": "ubot-40c1cfbf1684",
     "campaign_id": "ubot-40c1cfbf1684",
     "bank_id": "ubot",
-    "title": "精選特店分期享回饋",
+    "title": "聯邦銀行 | 115年Q3精選商店分期滿額贈3600元刷卡金",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/202607storeinstallment/index.htm",
@@ -616,7 +616,64 @@
         ],
         "evidence_id": "89fd9aede782ba20fa35007e"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | 115年Q3精選商店分期滿額贈3600元刷卡金",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/202607storeinstallment/index.htm",
+      "content_hash": "41b769af71e4f1d865f9e029a4032089950db6124abfc13556a853041edd4738"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607storeinstallment/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "41b769af71e4f1d865f9e029a4032089950db6124abfc13556a853041edd4738",
+          "checked_at": "2026-12-01T21:24:10.901067+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+          "role": "linked_page",
+          "label": "活動登錄",
+          "status": 200,
+          "sha256": "e56f884ce97dd97cdcd146f98262f214d23288bafaa58ddc1d6b8c1be73d81e3",
+          "checked_at": "2026-12-01T21:24:08.851916+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607elife/index.htm",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 200,
+          "sha256": "35c81910a453fa728102b9eee855b7b3be43b170285cf1ae0a1ed3ea9d26a3bd",
+          "checked_at": "2026-12-01T21:24:07.128427+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

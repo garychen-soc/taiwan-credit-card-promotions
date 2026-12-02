@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-48532db6da60",
   "bank_id": "ubot",
-  "title": "百貨歡慶聖誕",
+  "title": "聯邦銀行 | 百貨慶聖誕．最高享3%",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/202611departmentstoreall/index.htm",
   "registration_text": "活動暨登錄期間：115/10/1-12/31。 活動暨登錄期間：115/12/3-12/31。 需於活動期間完成登錄，正附卡合併計算，活動門檻以活動期間三館交易合併累積，可累贈，每戶最高贈3,000元刷卡金，預計於116年1月底前回饋。 【刷卡金】正附卡合併計算，需於活動期間完成登錄。 需於活動期間完成登錄，正附卡合併計算，活動期間交易累積計算，可累贈，每戶最高贈3,000元刷卡金，預計於116年1月底前回饋。 需於活動期間完成登錄，正附卡合併計算，活動期間交易累積計算，可累贈，每戶最高贈3,000元，預計於116年1月底前回饋。 刷卡金活動需於活動期間完成登錄始符合活動資格，並統一回饋至正卡持卡人信用卡帳戶，實際回饋時間依本行作業時程為準。 參加本活動之持卡人須有符合門檻之消費且於活動期間完成登錄始符合活動資格，完成登錄時間悉以本行信用卡管理系統為準。",
   "registration_windows": [],
@@ -22,7 +22,7 @@
     "id": "ubot-48532db6da60",
     "campaign_id": "ubot-48532db6da60",
     "bank_id": "ubot",
-    "title": "百貨歡慶聖誕",
+    "title": "聯邦銀行 | 百貨慶聖誕．最高享3%",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/202611departmentstoreall/index.htm",
@@ -1176,7 +1176,58 @@
         ],
         "evidence_id": "bb9d758639e4cb931c25a85a"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | 百貨慶聖誕．最高享3%",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/202611departmentstoreall/index.htm",
+      "content_hash": "998f5511feb104e95ffd9ff0150455eac3fc46958618d1c02be551cc953c310b"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202611departmentstoreall/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "998f5511feb104e95ffd9ff0150455eac3fc46958618d1c02be551cc953c310b",
+          "checked_at": "2026-12-01T21:22:15.717662+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "需於活動期間完成登錄，正附卡合併計算，活動門檻以活動期間三館交易合併累積，可累贈，每戶最高贈3,000元刷卡金，預計於116年1月底前回饋。"
+          },
+          {
+            "source": 0,
+            "quote": "【刷卡金】正附卡合併計算，需於活動期間完成登錄。\n註3："
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

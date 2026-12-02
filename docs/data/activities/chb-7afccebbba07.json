@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-7afccebbba07",
   "bank_id": "chb",
   "title": "【百貨購物】遠東SOGO百貨週年慶 刷彰銀信用卡 享當日最高54,000元回饋",
@@ -174,7 +174,32 @@
         ],
         "evidence_id": "543b7b90fa1c408a430e7ccf"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3749",
+          "role": "activity",
+          "status": 200,
+          "sha256": "786493117e77cef0e25ff86ecb064815632adf82f0344d29396ff49d5c41b073",
+          "checked_at": "2026-12-01T21:22:12.853499+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

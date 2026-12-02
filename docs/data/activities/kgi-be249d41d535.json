@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-be249d41d535",
   "bank_id": "kgi",
   "title": "宜蘭在地領路人~地方志 走讀行程折價50元優惠 - 凱基銀行 KGI Bank",
@@ -95,7 +95,43 @@
         ],
         "evidence_id": "27dea6ce564572fc886e1165"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/street",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c896afe45ff54e88173fa624d907c3b4a8ecd9df6dd110914ab9962855e4fa19",
+          "checked_at": "2026-12-01T21:22:04.229436+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "街角游擊指定活動頁預訂體驗或行程輸入折扣碼【2026KGIB】享折價50元優惠"
+          },
+          {
+            "source": 0,
+            "quote": "專屬折扣碼每訂單限折抵乙次"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-1c1ac8dcc8a3",
   "bank_id": "taishin",
   "title": "活動期間，於博客來網路書店刷台新信用卡，享下列優惠：",
@@ -59,7 +59,33 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165136410",
+          "role": "activity",
+          "status": 200,
+          "sha256": "58785eb9a2c5b01b8b65c961a2e171a5239502194d982c2c8772feccf1b507d8",
+          "checked_at": "2026-12-01T21:22:25.702568+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-7aa727b3ede1",
   "bank_id": "sunny",
   "title": "陽信現金紅利點亮您的質感生活！",
@@ -118,7 +118,33 @@
         ],
         "evidence_id": "827b7c5e91e91a015e69c207"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/2026_Points/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "4afad30512106ebee63708120b268ab985c103598f501e72331fd67ed8c1aef2",
+          "checked_at": "2026-12-01T21:22:14.462533+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

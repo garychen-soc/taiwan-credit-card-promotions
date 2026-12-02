@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-dd8f1e0a0770",
   "bank_id": "ubot",
   "title": "美廉社、小北百貨最高８％",
@@ -289,7 +289,62 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607supermarket/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "25040d97122ad9996ca8c5633ab1f01defe56c2dec1bb9e7b0ad422232382a2e",
+          "checked_at": "2026-12-01T21:23:59.943234+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+          "role": "linked_page",
+          "label": "活動登錄",
+          "status": 200,
+          "sha256": "e56f884ce97dd97cdcd146f98262f214d23288bafaa58ddc1d6b8c1be73d81e3",
+          "checked_at": "2026-12-01T21:24:08.851916+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "需每月完成登錄始符合當月活動回饋資格。"
+          },
+          {
+            "source": 0,
+            "quote": "正附卡合併計算，交易依回饋率擇優回饋，每月每戶各通路合計最高贈150元刷卡金，刷卡金預計於消費月次月月底前回饋至正卡人之信用卡帳戶，實際回饋時間依本行作業時間為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

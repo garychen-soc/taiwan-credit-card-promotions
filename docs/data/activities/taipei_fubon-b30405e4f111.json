@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-b30405e4f111",
   "bank_id": "taipei_fubon",
   "title": "首綁全支付，滿額送50全點｜活動二 百大品牌最高5%全點回饋",
@@ -41,10 +41,10 @@
       "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-06-29",
+      "end": "2027-01-03",
+      "verification": "supported",
+      "evidence_id": "be9f751e09df4ced8a80bf9b"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -65,9 +65,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-06-29",
+      "end": "2027-01-03",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -88,12 +88,26 @@
         "start": 40,
         "end": 55,
         "quote": "百大品牌單筆滿額享5%全點回饋"
+      },
+      {
+        "id": "be9f751e09df4ced8a80bf9b",
+        "field": "spend_period",
+        "document_hash": "34090fe5f843ef4b675888cba050f8bc46335bc70fee70fc054dc63eadd5ac39",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000278",
+        "start": 0,
+        "end": 21,
+        "quote": "2026/06/29~2027/01/03"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
     ],
+    "title_source": {
+      "quote": "【活動二】百大品牌最高5%全點回饋",
+      "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000278",
+      "content_hash": "fcad51df4f21aecb22b24a77d8a03b306c71b86eddcb3ecfdd09737f528f8285"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -107,7 +121,62 @@
         ],
         "evidence_id": "bb048e191c17a1d5d6465789"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [
+        "card",
+        "channel"
+      ],
+      "requested": [
+        "title",
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000278",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fcad51df4f21aecb22b24a77d8a03b306c71b86eddcb3ecfdd09737f528f8285",
+          "checked_at": "2026-12-01T21:22:25.637115+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※限量且每月需於消費前至全支付App登錄"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/06/29~2027/01/03\n富邦信用卡綁定全支付，享全點加碼贈!"
+          }
+        ],
+        "card": [
+          {
+            "source": 0,
+            "quote": "富邦信用卡綁定全支付，享全點加碼贈!"
+          }
+        ],
+        "channel": [
+          {
+            "source": 0,
+            "quote": "富邦信用卡綁定全支付，享全點加碼贈!"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

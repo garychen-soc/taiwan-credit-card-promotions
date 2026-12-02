@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-9abc18c40151",
   "bank_id": "taishin",
   "title": "清新溫泉飯店",
@@ -275,7 +275,43 @@
         ],
         "evidence_id": "41c39d5edfd303c568034f6a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fd311df3e842233c3dcc25328fe56ccab7fe777c248ab50d0391c53c6bec181d",
+          "checked_at": "2026-12-01T21:22:28.341716+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "本活動限正、附卡持卡人以台新信用卡/簽帳金融卡支付全額款項始得享有，各活動適用卡別請見各活動說明，折扣不得與飯店館內其他優惠、餐券、抵用券同時併用，亦不得要求折抵現金、退款。"
+          },
+          {
+            "source": 0,
+            "quote": "本活動專案所指之2人同行，須含持卡人本人在內，所贈送之免費名額，限當次使用完畢，且須同時入場使用，不得以任何理由分開使用。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

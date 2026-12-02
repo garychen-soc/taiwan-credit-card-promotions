@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "cathay-6513253e8fa8",
   "bank_id": "cathay",
   "title": "CUBE JCB信用卡 驚喜推出 JCB冬日遊 陪您精彩每一刻",
@@ -118,7 +118,48 @@
         ],
         "evidence_id": "ffd4c0403a8a60f65b2185f8"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/travel/202611/jcbjprewards.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "60abbe15a7e6eb284b956875721f2b7b439ecf08f7dccde59f12a36f60cadbce",
+          "checked_at": "2026-12-01T21:22:09.582558+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202611/jcbjprewards",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "60abbe15a7e6eb284b956875721f2b7b439ecf08f7dccde59f12a36f60cadbce",
+          "checked_at": "2026-12-01T21:22:19.409641+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "4662faf6b883738a7f7cd0e320e4014b7c0ec2fff5a58f586c0ed03b14947e1d",
+          "checked_at": "2026-12-02T02:35:22.683138+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/travel/202611/jcbjprewards.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

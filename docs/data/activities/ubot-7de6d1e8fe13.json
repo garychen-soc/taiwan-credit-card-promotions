@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-7de6d1e8fe13",
   "bank_id": "ubot",
   "title": "全球飯店訂房",
@@ -115,7 +115,48 @@
         ],
         "evidence_id": "ee6969306a8c6bf482f33801"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202605jcb_hotels/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "28968eae7f90190a24dfbaa0dc1ffe255121c22c8df55d78227d5f6d7f0a1583",
+          "checked_at": "2026-12-01T21:22:22.817266+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "需透過『JCB x Hotels.com專屬網頁』預訂住宿且須於預訂時付款。恕不適用於直接進入Hotels.com網頁或Hotels.com App之預訂交易，且客戶將不會獲得退還相關折扣款項，實際折扣金額以Hotels.com為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

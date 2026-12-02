@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-500a885ed6ad",
   "bank_id": "sinopac",
   "title": "活動一｜免手續費優惠",
@@ -95,7 +95,41 @@
         ],
         "evidence_id": "a2ab381192119d217797de31"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "46789da9b835c03951dfa585658720d4b01ad0f8d27f3152879c2d9d9aa942d8",
+          "checked_at": "2026-12-01T21:22:24.844244+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "【活動一｜免手續費優惠】"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

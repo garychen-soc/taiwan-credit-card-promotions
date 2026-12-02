@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-0372ebe5ce7b",
   "bank_id": "megabank",
   "title": "Mega One自動分期滿萬送百",
@@ -252,7 +252,52 @@
         ],
         "evidence_id": "3265bfc7c175c553a80b63ca"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megaone2025ins",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6f26317b31aacd8ae8a749a2101f654e21c5b07a36413fbfcfa2d8304640dba9",
+          "checked_at": "2026-12-01T21:22:23.653185+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026mastercardins",
+          "role": "linked_page",
+          "label": "<活動詳情及登錄>",
+          "status": 200,
+          "sha256": "53de89608ca1ad3e536512fcad502dddb4a4c18b153447d206e8ea44a570137e",
+          "checked_at": "2026-12-01T21:24:04.397608+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "以Mega One卡扣繳保費自動分期且完成登錄，即享單筆滿NT$10,000送NT$100刷卡金，滿NT$20,000送NT$200刷卡金…依此類推，回饋無上限。"
+          },
+          {
+            "source": 0,
+            "quote": "※本活動僅認列完成活動登錄當月至115/12/31之保費交易。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

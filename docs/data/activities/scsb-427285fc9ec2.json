@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-427285fc9ec2",
   "bank_id": "scsb",
   "title": "【綁定全支付】 首綁滿額送50全點，筆筆消費最高5%全點回饋｜活動二 筆筆消費最高享5%全點回饋：本活動不適用於全聯場域（包括但不限於全聯福利中心實體門市、Px Pay儲值或全聯線上購購物（包含全電商、小時達、分批取）、大全聯實體門市、大全聯線上購物",
@@ -107,7 +107,42 @@
         ],
         "evidence_id": "5ee738fd43ca676eb1f26b51"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+          "role": "activity",
+          "status": 200,
+          "sha256": "88f1be43168efc7d5be430d0d856be8e8d6d27baf92e2372fed82f9847a100f1",
+          "checked_at": "2026-12-01T21:22:18.866978+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=97",
+          "role": "linked_page",
+          "label": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=97",
+          "status": 200,
+          "sha256": "a7cbcd8d7bf7eebcdd66071931ea4240b08f490a9f586bc280944d35c13e9b9c",
+          "checked_at": "2026-12-01T21:24:22.745139+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

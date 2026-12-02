@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-1d00212b9766",
   "bank_id": "taishin",
   "title": "gonnaEXPRESS消費贈湯，Richart卡享3.3%｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185053979",
       "content_hash": "ae1b5c64f2fe633e00b13d345055f5745a551b22a13b1a74619cb676153d5b36"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185053979",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bed81b5e9020a02bb377313bd4e715c1e75ce58f8aa909a26a582e4036450cf5",
+          "checked_at": "2026-12-01T21:22:08.138724+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

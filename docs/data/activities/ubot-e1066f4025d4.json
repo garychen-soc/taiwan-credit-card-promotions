@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-e1066f4025d4",
   "bank_id": "ubot",
   "title": "多慶屋專屬優惠",
@@ -87,7 +87,53 @@
         ],
         "evidence_id": "dce3d79b8fd027293553767f"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026TAKEYA/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d19ee1c00962d09db418eb8a79bb111b302bd4186dfc6c816b030d933fc84115",
+          "checked_at": "2026-12-01T21:22:08.972217+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/2026JiHoCard/index.htm",
+          "role": "linked_page",
+          "label": "吉鶴卡活動詳情",
+          "status": 200,
+          "sha256": "38f935bf5ee292324c4821aad2cc2ad5c6702e88340875f48cabfda9dcd7ec7c",
+          "checked_at": "2026-12-01T21:24:09.119386+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "享折扣12%"
+          },
+          {
+            "source": 0,
+            "quote": "+新戶加碼3%(2026/7/1~2026/12/31上限600元)+多慶屋專屬折扣12%"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

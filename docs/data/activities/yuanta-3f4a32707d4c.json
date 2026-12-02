@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-3f4a32707d4c",
   "bank_id": "yuanta",
   "title": "【已額滿】Apple Pay綁定元大指定Visa信用卡 消費滿額享200元超商購物金",
@@ -234,7 +234,52 @@
         ],
         "evidence_id": "c511221f1379f4fbcdaf01c0"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+          "role": "activity",
+          "status": 200,
+          "sha256": "36538a2fdf548a12e33e08cd2acd7aa10b827dff78680b6d9bee987681c50768",
+          "checked_at": "2026-12-01T21:22:11.009974+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/right/list.do?right_id=%E5%85%B6%E4%BB%96%E6%AC%8A%E7%9B%8A&quest=3",
+          "role": "linked_page",
+          "label": "一般消費",
+          "status": 200,
+          "sha256": "61662b91f8cb3bae3cdbf35dad23ca9d9339638a6166ceed9738fb4d0fed430b",
+          "checked_at": "2026-12-01T21:24:09.340291+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內Apple Pay綁定元大指定Visa信用卡，新增一般消費累計達新臺幣3,000元，並於指定時間內完成官網登錄，可獲得『200元超商購物金即享券』乙份。"
+          },
+          {
+            "source": 0,
+            "quote": "3.本活動係以登錄成功且符合活動條件之先後順序計算。持卡人須於2026/12/31 23:59前至活動登錄專區完成登錄，贈品限量18,000名，滿額即止。若未於登錄截止時間內完成登錄（包括但不限於任何因電腦、網路、電話、技術問題等事由）或資料輸入錯誤者（最終登錄資料以元大銀行系統留存紀錄為準），即視為自動放棄參加活動資格，恕無法補登錄或要求延期，亦不得額外要求以其他方式獲得回饋或主張任何權益。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

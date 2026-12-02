@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-ef3402af398c",
   "bank_id": "taipei_fubon",
   "title": "礁溪寒沐酒店",
@@ -131,7 +131,32 @@
         ],
         "evidence_id": "eba2bd9443c33dae24a40c8c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000260",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e667f31ed20be1ce99d0436bcb8dc3b628fc5d3d12ff1d788eb8c9a2620dbd8a",
+          "checked_at": "2026-12-01T21:22:14.135696+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

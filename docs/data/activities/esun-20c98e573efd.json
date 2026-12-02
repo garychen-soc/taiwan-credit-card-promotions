@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-20c98e573efd",
   "bank_id": "esun",
   "title": "Gogoro購車享優惠｜【玉山數位e卡支付Gogoro電池資費 最高享5%回饋】",
@@ -103,7 +103,64 @@
         ],
         "evidence_id": "72d8b64c797d76c410c5defd"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7017",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3558265f7ad1b8aed9c503c46e769ee86a1273ea53d611857184e3aed0f2bb7d",
+          "checked_at": "2026-12-01T21:22:20.922862+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/e-card",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "18e4a8f570c39ea808eff3b7b5a40d8b5abbf680c9d5c2737ed852595bf33789",
+          "checked_at": "2026-12-01T21:24:02.481134+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【玉山數位e卡支付Gogoro電池資費 最高享5%回饋】"
+          },
+          {
+            "source": 0,
+            "quote": "2026/12/31 前使用玉山數位e卡支付電池資費，登錄最高享 5% 回饋(含基本回饋0.5%+指定類別消費加碼4.5%)。"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "2026/12/31 前使用玉山數位e卡支付電池資費，登錄最高享 5% 回饋(含基本回饋0.5%+指定類別消費加碼4.5%)。"
+          },
+          {
+            "source": 0,
+            "quote": "※指定類別消費加碼4.5%活動需登錄及同時申請帳單e化及玉山銀行臺幣帳戶自動扣繳卡費，歸戶每期回饋上限250點。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-9e86ab8a10ac",
   "bank_id": "taishin",
   "title": "全支付首綁台新卡，送全點50點｜活動一 全支付首綁，送最高全點50點",
@@ -97,7 +97,44 @@
         ],
         "evidence_id": "e401fd9ce064e713a5001756"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260907173036187",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6ecba077eccce14ff8e2c0b5f799cd98ad38a7ca9cead926b83505a26bfe8740",
+          "checked_at": "2026-12-01T21:22:29.369303+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "首次以全支付綁定台新信用卡，不限通路首筆支付滿299元回饋全點50點(每週限量700份，共計9,800份)。"
+          },
+          {
+            "source": 0,
+            "quote": "*限未曾使用任何一張台新信用卡於全支付綁定之卡友參與，並以全支付系統判定為準，且依用戶符合回饋條件之時序核算回饋資格，詳情依全支付APP公告為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

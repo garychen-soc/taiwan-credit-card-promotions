@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-9d7484f35d2a",
   "bank_id": "esun",
   "title": "玉山Wallet即享券使用教學",
@@ -55,7 +55,42 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8099",
+          "role": "activity",
+          "status": 200,
+          "sha256": "4954da2df9f3218ca58d84615ea9fe5a7ada08356c2af0e97469f33b7f474997",
+          "checked_at": "2026-12-01T21:22:08.409026+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/1070425wallet/tutorial.html",
+          "role": "linked_page",
+          "label": "https://event.esunbank.com.tw/credit/1070425wallet/tutorial.html",
+          "status": 200,
+          "sha256": "b1b81354b1870fb109b88f8f7e2635ce19690d73b5944e6c4c9418e83b7866ab",
+          "checked_at": "2026-12-01T21:24:00.898711+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

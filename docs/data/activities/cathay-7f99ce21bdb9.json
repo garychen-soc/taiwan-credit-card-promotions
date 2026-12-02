@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "activity_id": "cathay-7f99ce21bdb9",
   "bank_id": "cathay",
   "title": "momo購物網 累積滿額加碼 (12/1~12/31)",
@@ -39,10 +39,10 @@
       "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "c34ccf37e8132e1637c818d6"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -175,9 +175,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -455,6 +455,15 @@
         "quote": "※分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋"
       },
       {
+        "id": "c34ccf37e8132e1637c818d6",
+        "field": "spend_period",
+        "document_hash": "b9f8ab03e8ee8481e29368b50dddadc5f9ad08ad58177c4edd8762ecc9eb4ff0",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4.html",
+        "start": 2563,
+        "end": 2652,
+        "quote": "2026/12/1~2026/12/31於momo購物網刷國泰世華信用卡消費，登錄享累積消費(須分期付款)滿NT$150,000，加碼再贈1,500點小樹點(信用卡) *活動限量"
+      },
+      {
         "id": "99516ba326f37a9d7f5f666a",
         "field": "offer_condition",
         "document_hash": "b9f8ab03e8ee8481e29368b50dddadc5f9ad08ad58177c4edd8762ecc9eb4ff0",
@@ -620,7 +629,63 @@
         ],
         "evidence_id": "99516ba326f37a9d7f5f666a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bda1a248b1af70ad6c26ca33bc3ae11d6ddbc0c41fbd582b34f583300d1bf263",
+          "checked_at": "2026-12-01T21:22:28.159668+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "bda1a248b1af70ad6c26ca33bc3ae11d6ddbc0c41fbd582b34f583300d1bf263",
+          "checked_at": "2026-12-01T21:22:29.310434+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "4d8214e3aa7994f10b7e76fe6baf3ea1fd5922e61e76a2da8c79d59882fbf0a5",
+          "checked_at": "2026-12-02T02:35:22.306320+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        },
+        {
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T05:23:57.427297+00:00",
+          "url": "https://www.momoshop.com.tw/edm/cmmedm.jsp?lpn=O7x0Cprfkd8",
+          "label": "momo 登錄網頁",
+          "role": "linked_page"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 3,
+            "quote": "2026/12/1~2026/12/31於momo購物網刷國泰世華信用卡消費，登錄享累積消費(須分期付款)滿NT$150,000，加碼再贈1,500點小樹點(信用卡) *活動限量"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

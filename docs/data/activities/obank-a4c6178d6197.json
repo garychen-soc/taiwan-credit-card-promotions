@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-a4c6178d6197",
   "bank_id": "obank",
-  "title": "iPASS MONEY綁王道卡消費，樂享5%回饋(11月份活動已於11/09額滿)",
+  "title": "iPASS MONEY綁王道卡消費，樂享5%回饋",
   "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
   "registration_text": "",
   "registration_windows": [],
@@ -17,7 +17,7 @@
     "id": "obank-a4c6178d6197",
     "campaign_id": "obank-a4c6178d6197",
     "bank_id": "obank",
-    "title": "iPASS MONEY綁王道卡消費，樂享5%回饋(11月份活動已於11/09額滿)",
+    "title": "iPASS MONEY綁王道卡消費，樂享5%回饋",
     "product_kind": "debit_card",
     "source": {
       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
@@ -122,7 +122,45 @@
         ],
         "evidence_id": "5d5d424cd8de0cd02012d8cd"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "iPASS MONEY綁王道卡消費，樂享5%回饋",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_3",
+      "content_hash": "2020c564521c521593cef3a3a47bde920550a8d9ca6d8b2188b18b18193d3739"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ddc9859669f5d227d9113f9944d0e3b3d52ab6b26f29ae665977ea70f420d928",
+          "checked_at": "2026-12-01T21:22:27.183685+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_3",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "b9941405dc7bdfa749b8194605570d924d45b468a2f992927e32c2bbc71b6c1d",
+          "checked_at": "2026-12-01T21:22:08.787835+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

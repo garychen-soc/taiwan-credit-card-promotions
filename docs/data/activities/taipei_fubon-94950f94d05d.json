@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-94950f94d05d",
   "bank_id": "taipei_fubon",
   "title": "Victoria最高15%",
@@ -112,7 +112,39 @@
         ],
         "evidence_id": "c587cba6721add0762612dbb"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000200",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2388b8157e6a41219a77d9936981d2a8142c3491f5800e346ba6e42ff64de8f6",
+          "checked_at": "2026-12-01T21:22:18.773605+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "退稅優惠10%：持非日本護照購物且入境日本不超過6個月，可享退稅優惠，詳情請至各店免稅櫃檯、官方網站或日本政府觀光局相關網站查詢。部分商品之消費稅為8％。免稅相關規範詳情請洽各店現場人員。從2026年11月1日起，退稅方式將有大幅度的調整，遊客需要在消費時先支付店家消費稅，後續帶著護照及商品，經海關人員確認後方可退稅。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "dbs-e2993e4e1144",
   "bank_id": "dbs",
   "title": "星展PChome Prime聯名卡優惠",
@@ -296,7 +296,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "points"
         ],
         "evidence_id": "0a7a3cb1dd1fbaea90c59edb"
       },
@@ -336,7 +337,43 @@
         ],
         "evidence_id": "e5f7fefde581d47241f9fac3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "19bec05b0c576703aa0103283a4212c51b0cb0c68a2aa0832299f3459a10f578",
+          "checked_at": "2026-12-01T21:22:07.392883+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.dbs.com.tw/personal-zh/cards/cards-offers/default.page",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "30886e23533819bd9d699a056a59d143210f614da81c9c34bbabaa5d0532e1d8",
+          "checked_at": "2026-12-01T21:22:10.444430+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "滿額最高享11,000P幣回饋"
+          },
+          {
+            "source": 0,
+            "quote": "並於指定期間內完成登錄，即可享："
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:23:28+08:00",
   "activity_id": "tcbbank-21e01126fa6c",
   "bank_id": "tcbbank",
   "title": "新卡友首刷禮！",
@@ -56,6 +56,56 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=1080110_1news.html&newstype=1",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:07.171773+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=1080110_1news.html&newstype=1",
+          "label": "上次取得的銀行明細",
+          "sha256": "d63f82a0ccd4bbb8e236da8b8a13ccf9b125016e501f781715828d366e640d70",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:14.164556+00:00",
+          "format": "archive"
+        },
+        {
+          "status": null,
+          "error": "[Errno 54] Connection reset by peer",
+          "checked_at": "2026-12-02T05:23:00.752588+00:00",
+          "role": "attachment",
+          "url": "https://www.tcbbank.com.tw/pdf/CreditCard/1080110_1.pdf",
+          "label": "銀行明細內嵌附件"
+        },
+        {
+          "status": null,
+          "error": "[Errno 54] Connection reset by peer",
+          "checked_at": "2026-12-02T05:23:00.754074+00:00",
+          "role": "attachment",
+          "url": "https://www.tcbbank.com.tw/pdf/CreditCard/AutoTransferPay.pdf",
+          "label": "銀行明細內嵌附件"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [],

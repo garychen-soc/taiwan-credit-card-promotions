@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-bbd17a9fe32c",
   "bank_id": "taipei_fubon",
   "title": "可樂旅遊",
@@ -102,7 +102,48 @@
         ],
         "evidence_id": "9420d6247789ccdc5bb23cce"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000126",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9e22f0a6d7b4aaf0cc8d3a9e53a145522fb83321a34f4c206c995ff653498da5",
+          "checked_at": "2026-12-01T21:22:26.727279+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.colatour.com.tw/webDM/bankCard/fubon/thsr/pkg.html?utm_campaign=bankcamp&utm_medium=payAD&utm_source=fubon&utm_content=fubonEDM_thsr",
+          "role": "linked_page",
+          "label": "高鐵假期活動網頁",
+          "status": 200,
+          "sha256": "1697069e91e20943d01c24bf46785afbfa2218b03b80403434e457d20ce3cba0",
+          "checked_at": "2026-12-01T21:24:04.933034+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2.本優惠行程限於活動期間內以指定銀行信用卡刷付訂單全額費用方可享有。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

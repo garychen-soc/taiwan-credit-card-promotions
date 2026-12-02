@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-7c9152c24088",
   "bank_id": "megabank",
   "title": "精選網購刷兆豐卡 滿額筆筆享5%",
@@ -257,7 +257,43 @@
         ],
         "evidence_id": "dc6767e754422d7ff309a70d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ecselect2026q4",
+          "role": "activity",
+          "status": 200,
+          "sha256": "04442f7168da388ea9c946f8c5a19cbb9b8f5b371c2acbe15861dccbf63809cf",
+          "checked_at": "2026-12-01T21:22:06.286540+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※活動將於活動期間每月23日下午2點開放當月登錄，持卡人需於消費之同月份完成登錄始符合活動參加資格，每月限量500名，累積消費採單月計算，每月每戶回饋上限200元。"
+          },
+          {
+            "source": 0,
+            "quote": "本活動於活動期間每月23日下午2點開放當月登錄，持卡人需於消費之同月份完成登錄始符合活動參加資格，每月限量500名。逾期未登錄或登錄資料輸入錯誤以致無法登錄成功者，恕無法補登錄。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

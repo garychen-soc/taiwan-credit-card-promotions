@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-9a93a39373c2",
   "bank_id": "chb",
   "title": "【線上購物】PChome線上購物11月促刷活動",
@@ -56,6 +56,33 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3752",
+          "role": "activity",
+          "status": 200,
+          "sha256": "209a4ad05be0204fd6933197c1e17fc4f9cbdf7f3f8efb8b950ec7f5e2ca5dfb",
+          "checked_at": "2026-12-01T21:22:20.608567+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [

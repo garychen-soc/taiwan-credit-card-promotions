@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-d20e45ac7fb4",
   "bank_id": "ubot",
   "title": "聯邦陪您輕鬆玩世界｜注意事項",
@@ -222,7 +222,53 @@
         ],
         "evidence_id": "a7dd94252c0e1ca7c5036c08"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "cbff52fbecad8b037f64d1be8075f01b1499d0730fd86972657123e2e8ae7d9a",
+          "checked_at": "2026-12-01T21:24:10.287520+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+          "role": "linked_page",
+          "label": "活動登錄",
+          "status": 200,
+          "sha256": "e56f884ce97dd97cdcd146f98262f214d23288bafaa58ddc1d6b8c1be73d81e3",
+          "checked_at": "2026-12-01T21:24:08.851916+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動期間每月每戶擇優回饋乙次，最高回饋9,500元刷卡金，將於消費次月底前回饋至正卡人之信用卡帳戶，實際回饋時間依本行作業時程為準。"
+          },
+          {
+            "source": 0,
+            "quote": "回饋範例："
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

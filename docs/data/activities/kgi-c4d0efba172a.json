@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-c4d0efba172a",
   "bank_id": "kgi",
   "title": "momo購物網 滿額最高回饋1,700元 - 凱基銀行 KGI Bank",
@@ -295,7 +295,32 @@
         ],
         "evidence_id": "def19eddcbf8d233459902ee"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/momo-a",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9a0cd102693f8432b176847a2a6b267068f2149796be828191ccf7b0383013cc",
+          "checked_at": "2026-12-01T21:22:13.419205+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

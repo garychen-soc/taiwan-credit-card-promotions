@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-f25c1169b76e",
   "bank_id": "taipei_fubon",
   "title": "Trip.com",
@@ -144,6 +144,33 @@
         "start": 852,
         "end": 893,
         "quote": "每張訂單只可以使用一個優惠代碼，並以台北富邦銀行合資格信用卡以新台幣（NT$）付款"
+      },
+      {
+        "id": "4a73773c0700624077b1fbf8",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 389,
+        "end": 408,
+        "quote": "訂單未滿NT$10,000享5%折扣，"
+      },
+      {
+        "id": "bccfa331b89f1fa9a9f6c451",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 409,
+        "end": 427,
+        "quote": "訂單滿NT$10,000享6%折扣，"
+      },
+      {
+        "id": "c889504feaf9b4d1da920985",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 428,
+        "end": 445,
+        "quote": "訂單滿NT$15,000享7%折扣"
       }
     ],
     "issues": [
@@ -173,8 +200,51 @@
           "card"
         ],
         "evidence_id": "e6b0cf914e18ab1552f19201"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4a73773c0700624077b1fbf8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "bccfa331b89f1fa9a9f6c451"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "c889504feaf9b4d1da920985"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e3a2726f6fbe30c4c838749d5277900b21cdb7f7028e67720a9853421b0488c7",
+          "checked_at": "2026-12-01T21:22:22.584618+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

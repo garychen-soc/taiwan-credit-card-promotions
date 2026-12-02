@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-f08f73b1a094",
   "bank_id": "sunny",
   "title": "冬季旅遊優惠｜滿額刷卡金、抽獎與卡片權益分開計算",
@@ -558,7 +558,33 @@
         ],
         "evidence_id": "992e2fbc5e6863ad7dff3374"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/2026travel_q4/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "eee080730fef6306f6cd48111844b4cb87f414a5d580cd4b2595bc386cb58fb3",
+          "checked_at": "2026-12-01T21:22:03.790764+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

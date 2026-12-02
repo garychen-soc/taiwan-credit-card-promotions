@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-88e9719455cf",
   "bank_id": "sinopac",
   "title": "活動效力與變更",
@@ -116,7 +116,40 @@
         ],
         "evidence_id": "0cbfdbfde6a74bb4940c4f58"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "49ab097a7ea6b301b445e305e5e08e4c25993af1fde342973ede3f1d6dbf83f6",
+          "checked_at": "2026-12-01T21:22:12.035348+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "三、倘因特約商店／合作廠商歇業、更名、系統異常等不可歸責於永豐銀行之因素，致無法提供原定服務或回饋時，相關異動將即時公告於永豐銀行官網。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

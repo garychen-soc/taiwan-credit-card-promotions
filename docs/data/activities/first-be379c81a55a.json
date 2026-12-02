@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-be379c81a55a",
   "bank_id": "first",
   "title": "【FUN旅宿】",
@@ -131,7 +131,64 @@
         ],
         "evidence_id": "a4f6c5d1fae334596ccffaaa"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709773414",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.340831+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 504,
+          "checked_at": "2026-12-02T02:34:15.751158+00:00",
+          "error": "HTTP Error 504: Gateway Timeout"
+        },
+        {
+          "url": "https://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 200,
+          "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
+          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "【FUN旅宿】",
+          "record_id": "1565709773414",
+          "category": "travel_acommodation",
+          "page": 1,
+          "status": 200,
+          "sha256": "17854c419ce221dfc973073b48c41096a157d6a26d195746a28325c367e57e08"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 4,
+            "quote": "活動期間於國內住宿及優選訂房網，單筆消費滿5,000元享2%回饋，每戶每月最高回饋1,000元(每月限量250名)，需完成登錄。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

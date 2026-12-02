@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "activity_id": "cathay-94c0e42c2e00",
   "bank_id": "cathay",
   "title": "全家My FamiPay或全盈+PAY綁定CUBE信用卡使用【小樹點(信用卡)馬上折】，享專屬優惠",
@@ -727,7 +727,56 @@
         ],
         "evidence_id": "c46d4b34f9f1cbbc0b1ab76a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202605/202605-familymart_CUBE_all.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f7d24ee80379631283f304d7be96e90398c9c7e89799de4e876299312080efe7",
+          "checked_at": "2026-12-01T21:22:19.145847+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202605/202605-familymart_CUBE_all",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "f7d24ee80379631283f304d7be96e90398c9c7e89799de4e876299312080efe7",
+          "checked_at": "2026-12-01T21:22:14.904834+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "51a8213379ff383aae66edb39603d8826aaa9f9a578523e4ce76c9cf6634dcd8",
+          "checked_at": "2026-12-02T02:35:22.307898+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202605/202605-familymart_CUBE_all.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        },
+        {
+          "status": 200,
+          "sha256": "bf013270fb4e18d61efff3584f9881d2597ffe717f0fedc7b7ccd8586ff44cc3",
+          "checked_at": "2026-12-02T05:23:57.427350+00:00",
+          "url": "https://nevent.family.com.tw/1150527cathaybk/",
+          "label": "全家活動網頁",
+          "role": "linked_page"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

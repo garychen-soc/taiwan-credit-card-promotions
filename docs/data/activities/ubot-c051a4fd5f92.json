@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-c051a4fd5f92",
   "bank_id": "ubot",
   "title": "天天都是網購聯邦日",
@@ -193,14 +193,16 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "b696e1d1fa90985b137fd114"
       },
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "736cef71e458a59826fef892"
       },
@@ -234,7 +236,61 @@
         ],
         "evidence_id": "5afd5a2bec5a7cf360dc8a92"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/20260701ecubday/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9adc0dde9a33c66c422192448c1c5b2bfebb7a0ef516f33dc4e111a41dd2a028",
+          "checked_at": "2026-12-01T21:22:08.366321+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://cardweb.ubot.com.tw/register_extra",
+          "role": "linked_page",
+          "label": "限時登錄",
+          "status": 200,
+          "sha256": "4c74c0a2128976ae72f55d09b4ecd7100aa5a0767414326d7d32b6b72188fc58",
+          "checked_at": "2026-12-01T21:24:02.159579+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動對象：聯邦銀行信用卡持卡人且於指定期間完成登錄者"
+          },
+          {
+            "source": 0,
+            "quote": "(每月限量登錄1,000名)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

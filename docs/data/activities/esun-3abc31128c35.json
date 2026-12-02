@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-3abc31128c35",
   "bank_id": "esun",
   "title": "分期滿額贈",
@@ -186,7 +186,52 @@
         ],
         "evidence_id": "cc13a40a9f947e25cd7c4fe0"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0008",
+          "role": "activity",
+          "status": 200,
+          "sha256": "675f78f486ae45e9aae0c16a730a1650b7d152dc1eb2e6d1f5d30f0f4194d6c8",
+          "checked_at": "2026-12-01T21:22:15.569934+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint-operate/index.html",
+          "role": "linked_page",
+          "label": "詳情請見",
+          "status": 200,
+          "sha256": "c1cfa11cbd7a4eecd528b1790dfbb5268be9b0d9f81cc1e4d042eadb619af911",
+          "checked_at": "2026-12-01T21:24:00.234407+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※ 登錄辦法：2026/12/15 12:00起統一開放正卡人於玉山銀行官網或玉山Wallet登錄活動，限量登錄1,000名，額滿為止。"
+          },
+          {
+            "source": 0,
+            "quote": "12/15登錄"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

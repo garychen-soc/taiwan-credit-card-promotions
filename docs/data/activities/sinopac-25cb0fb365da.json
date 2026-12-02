@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-25cb0fb365da",
   "bank_id": "sinopac",
   "title": "特店分期享雙重好禮",
@@ -254,7 +254,52 @@
         ],
         "evidence_id": "c6e86d4990f6d5c7dccaef94"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/502664361.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1f0ab4f8a2ffdd7fa3c5ffd6c122e3a083ec3e0e652a426dfd4c8fde245dec75",
+          "checked_at": "2026-12-01T21:22:17.182043+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/354768986.html",
+          "role": "linked_page",
+          "label": "網購/電視購物優惠",
+          "status": 200,
+          "sha256": "e192f08047465f6c9bf5392f71d8af426893efbab90906bd3adc1daa5ace8f38",
+          "checked_at": "2026-12-01T21:24:00.147576+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "不限通路、不限金額，刷永豐信用卡，分期消費(限分3期、6期、12期)並完成登錄，享最高回饋2%刷卡金"
+          },
+          {
+            "source": 0,
+            "quote": "不限通路，刷永豐信用卡，單月分期消費滿3筆（限分6期含以上）且每筆消費須滿3,000元並完成登錄，加碼再送100元刷卡金"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

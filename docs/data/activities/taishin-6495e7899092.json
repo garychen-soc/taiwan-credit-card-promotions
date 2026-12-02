@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-6495e7899092",
   "bank_id": "taishin",
   "title": "滿額贈「半尾龍蝦卷」",
@@ -168,7 +168,43 @@
         ],
         "evidence_id": "bd265c2ede4f9c2b4009d4b6"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261001151000849",
+          "role": "activity",
+          "status": 200,
+          "sha256": "84d3b361d30d77ce3e27c22edf17e793bb0a697fec36a7507b4aca6f545daaa4",
+          "checked_at": "2026-12-01T21:22:24.268415+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "滿額贈「半尾龍蝦卷」"
+          },
+          {
+            "source": 0,
+            "quote": "於全臺【雅室牛排】刷台新Richart卡，依需求切換權益，享台新Point(信用卡)回饋 (適用2026/7/1-2027/12/31消費)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-cfe01a52f47c",
   "bank_id": "megabank",
   "title": "Visa Account Updater服務說明",
@@ -77,7 +77,43 @@
         ],
         "evidence_id": "c8fdf04bca494dbc1d15b86e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/vau",
+          "role": "activity",
+          "status": 200,
+          "sha256": "41cdd3a35b7e8aa224ce73d0929a6d9f6c45c3f6aa520780e5d32b107d52b679",
+          "checked_at": "2026-12-01T21:22:24.149681+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/-/media/mega/files/bankv2/personal/credit-card/event/discount-detail/vau-merchant-list.pdf",
+          "role": "attachment",
+          "label": "現行特約商店名單",
+          "status": 200,
+          "sha256": "b13427649e31d19f34bb62b37361d1aafd7adf75675a688ed1f05df371770ac7",
+          "checked_at": "2026-12-01T21:24:04.929234+00:00",
+          "format": "pdf",
+          "pages": 394
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

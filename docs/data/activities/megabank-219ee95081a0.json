@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-219ee95081a0",
   "bank_id": "megabank",
   "title": "使用Apple Pay快速交通卡搭乘台北捷運最高5次免費！",
@@ -59,6 +59,32 @@
       "quote": "使用Apple Pay快速交通卡搭乘台北捷運最高5次免費！",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/aptrc115h2",
       "content_hash": "69fdd4723a74b4931dc93a18c3b0f3bff09a3b33a9a55d7a30cf800362097de1"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/aptrc115h2",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d1db5bd9b6c7df331bffa358de04c308ddb3cf512028c0546feb9d14edc1d370",
+          "checked_at": "2026-12-01T21:22:21.584068+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
     },
     "condition_clauses": []
   },

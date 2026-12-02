@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-6ae0b8add595",
   "bank_id": "sinopac",
   "title": "豐點生活圈",
@@ -140,7 +140,43 @@
         ],
         "evidence_id": "bee74c7a61c6a829a210a904"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/326609214.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a2441edc896212ffc9c99d9474ce2ccc7701fc362461ea3df9bdd25ba3cd9db0",
+          "checked_at": "2026-12-01T21:22:06.525283+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "※ 如未設定豐點折抵，將以1豐點*20換算為紅利點數在信用卡帳上(例：10豐點=200點紅利)，紅利使用效期為2年(不含點數累積當年度)，相關使用悉依永豐銀行信用卡「紅利享樂回饋計劃」活動辦法規定。"
+          },
+          {
+            "source": 0,
+            "quote": "每月獲得之豐點回饋金，將於當月第一個營業日，以每100豐點為單位折抵。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

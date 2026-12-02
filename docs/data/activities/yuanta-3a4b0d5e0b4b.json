@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-3a4b0d5e0b4b",
   "bank_id": "yuanta",
   "title": "【寶雅】POYA Pay單筆消費滿699元贈寶雅會員點數20,000點",
@@ -53,7 +53,15 @@
       "evidence_id": "5bf06cd123160f98d7271fd5"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 20000,
+        "conditions": "【寶雅】POYA Pay單筆消費滿699元贈寶雅會員點數20,000點",
+        "unit": "points",
+        "evidence_id": "3f78f403b8a7c51dab4e130a"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -234,7 +242,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "reward"
         ],
         "evidence_id": "3f78f403b8a7c51dab4e130a"
       },
@@ -294,7 +303,51 @@
         ],
         "evidence_id": "7e7394bd78f443f4145ad50d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f5d1b56460000063396",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2ae34463fd673e464d402828704c6934e7dd7d09f59da1757232129854456dad",
+          "checked_at": "2026-12-01T21:22:21.542478+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.poyabuy.com.tw/page/joinapp",
+          "role": "linked_page",
+          "label": "【寶雅官方網站】",
+          "status": 404,
+          "checked_at": "2026-12-01T21:24:09.800411+00:00",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "1.本活動僅限使用元大信用卡(不含VISA金融卡)綁定POYA Pay消費達活動門檻始取得寶雅點數回饋資格，持卡人不得要求變更回饋內容或改以折換現金等其他方式回饋。"
+          },
+          {
+            "source": 0,
+            "quote": "2.本活動每寶雅會員帳戶每月限回饋乙次，由寶雅確認符合回饋資格後，回饋之寶雅點數將於交易成功後21日內回饋至會員帳戶中，實際回饋時間、相關作業處理等依寶雅作業時間及規定為準，持卡人若於回饋日前發生信用卡逾期繳款、解除信用卡綁定，或所綁定之卡片有失效、停卡(含信用卡強制停用、申請停用、掛失不補發、到期不續卡)或其他違反元大銀行信用卡約定條款或本活動注意事項之情事，即視為不符合本活動之資格，若有點數問題，請與寶雅客服聯絡(客服專線0800-033-168/手機請改撥付費電話02-8772-4981)。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

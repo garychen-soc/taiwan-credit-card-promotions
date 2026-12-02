@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-578d6e46899a",
   "bank_id": "esun",
   "title": "玉山Unicard最高享4.5%玉山e point回饋",
@@ -73,6 +73,15 @@
         "start": 55,
         "end": 120,
         "quote": "持玉山Unicard至臺灣地區屈臣氏實體門市消費或至屈臣氏官方網路商店及官方APP線上付款，最高享4.5%玉山e point回饋！"
+      },
+      {
+        "id": "65c7ab5c4d503897743fa91d",
+        "field": "offer_condition",
+        "document_hash": "ea3b30199cd7e826c02d06eba3f30bfa0f89411c6c5070a19ec53a99b686ebaf",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4010",
+        "start": 156,
+        "end": 173,
+        "quote": "回饋玉山e point，1點=1元"
       }
     ],
     "issues": [
@@ -89,8 +98,50 @@
           "channel"
         ],
         "evidence_id": "c2e4e315b19fb7f0818b99da"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "65c7ab5c4d503897743fa91d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=4010",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bdd33d5a721901e19347965aba2ecf8017bda96a51845b4b222bcbcca622c4fe",
+          "checked_at": "2026-12-01T21:22:17.150458+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【玉山Unicard最高享4.5%玉山e point回饋】"
+          },
+          {
+            "source": 0,
+            "quote": "持玉山Unicard至臺灣地區屈臣氏實體門市消費或至屈臣氏官方網路商店及官方APP線上付款，最高享4.5%玉山e point回饋！"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

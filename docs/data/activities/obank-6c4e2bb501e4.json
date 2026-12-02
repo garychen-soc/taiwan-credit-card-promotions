@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-6c4e2bb501e4",
   "bank_id": "obank",
   "title": "全支付首次綁定王道銀行簽帳金融卡，單筆消費滿額享最高50全點限量回饋！",
@@ -117,7 +117,40 @@
         ],
         "evidence_id": "1c9b08159008912ec4fce432"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103",
+          "role": "activity",
+          "status": 200,
+          "sha256": "abc5de30b220bab4a63bd1ab2f4c59fb192748dd674ba3db511d8cd28b1ae1cc",
+          "checked_at": "2026-12-01T21:22:13.493806+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20270103",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "4489e566ad48b995d5f7cb33a725e8d20efce275be14e95ae4c7e5b31f636dc8",
+          "checked_at": "2026-12-01T21:22:03.790265+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

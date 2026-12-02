@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "bank_id": "ubot",
   "bank_name": "聯邦銀行",
   "activity_count": 126,
@@ -76,7 +76,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "registration": "依明細所列登錄條件，尚未確認完整開放時段。"
+          "registration": "已找到按消費月份或帳期登錄的規定，須確認各期對應的開放時段。"
         }
       },
       "detail_ref": "activities/ubot-7800e5ec92cb.json"
@@ -150,7 +150,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "已找到名額或登錄資格條款，仍須能對應本方案的登錄時段。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -221,11 +221,12 @@
         "title": "supported",
         "reward_condition_excerpt": true,
         "benefit_types": [
+          "cashback",
           "discount",
           "voucher"
         ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -298,9 +299,11 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -379,7 +382,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -458,7 +461,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -650,7 +653,7 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -722,9 +725,11 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "已找到名額或登錄資格條款，仍須能對應本方案的登錄時段。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -805,7 +810,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -924,7 +929,9 @@
         "detail_checked_at": "2026-12-01T09:16:03.041059+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {}
       },
       "detail_ref": "activities/ubot-99adbb00aa54.json"
@@ -1022,7 +1029,9 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {}
       },
       "detail_ref": "activities/ubot-414fc6bb5fbe.json"
@@ -1116,7 +1125,9 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {}
       },
       "detail_ref": "activities/ubot-6698352e7f8a.json"
@@ -1208,9 +1219,11 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1290,9 +1303,11 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1371,92 +1386,11 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-61678cf4d662.json"
-    },
-    {
-      "id": "ubot-88054727f0db",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "海外實體消費優惠層層加碼",
-      "merchant": "海外實體消費優惠層層加碼",
-      "categories": [
-        "旅遊交通",
-        "行動支付",
-        "海外消費"
-      ],
-      "start_date": "2026-07-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：(每戶每月回饋上限1,000元刷卡金，每月限量回饋1,350名)",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
-      "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-07-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [
-        {
-          "start": "2026-07-01",
-          "end": "2026-12-31",
-          "label": "活動登錄期間（時間未確認）",
-          "precision": "date",
-          "kind": "open",
-          "verification": "supported"
-        }
-      ],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "海外實體消費優惠層層加碼",
-        "聯邦銀行",
-        "旅遊優惠",
-        "旅遊交通",
-        "行動支付",
-        "海外消費"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "required",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": true,
-        "registration": "supported",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-88054727f0db.json"
     },
     {
       "id": "ubot-86bf1f56fe56",
@@ -1529,7 +1463,9 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -1625,7 +1561,9 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {}
       },
       "detail_ref": "activities/ubot-92550d59d7da.json"
@@ -1702,7 +1640,9 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -1710,10 +1650,197 @@
       "detail_ref": "activities/ubot-f597222be943.json"
     },
     {
+      "id": "ubot-22669f564ea2",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "網購雙12購物節",
+      "merchant": "網購雙12購物節",
+      "categories": [
+        "網購"
+      ],
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/20261201ec/index.htm",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "網購雙12購物節",
+        "聯邦銀行",
+        "網購數位",
+        "網購"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "已找到名額或登錄資格條款，仍須能對應本方案的登錄時段。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-22669f564ea2.json"
+    },
+    {
+      "id": "ubot-dd8f1e0a0770",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "美廉社、小北百貨最高８％",
+      "merchant": "美廉社、小北百貨最高８％",
+      "categories": [
+        "百貨購物",
+        "行動支付"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：回饋計算方式：回饋刷卡金150元=美廉社回饋49元（消費金額988元x活動回饋率5%）+小北百貨回饋127元（消費金額1,588元x活動回饋率8%），因每月上限150元，故次月月底前回饋150元刷卡金",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202607supermarket/index.htm",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [
+        {
+          "start": "2026-07-20T11:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-08-20T11:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-09-20T11:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-10-20T11:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-11-20T11:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-12-20T11:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "美廉社、小北百貨最高８％",
+        "聯邦銀行",
+        "百貨零售",
+        "百貨購物",
+        "行動支付"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "listing_only",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-dd8f1e0a0770.json"
+    },
+    {
       "id": "ubot-40c1cfbf1684",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
-      "title": "精選特店分期享回饋",
+      "title": "聯邦銀行 | 115年Q3精選商店分期滿額贈3600元刷卡金",
       "merchant": "精選特店分期享回饋",
       "categories": [
         "網購",
@@ -1873,96 +2000,27 @@
         ],
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。"
-        }
+        "review_notes": {}
       },
       "detail_ref": "activities/ubot-40c1cfbf1684.json"
     },
     {
-      "id": "ubot-22669f564ea2",
+      "id": "ubot-88054727f0db",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
-      "title": "網購雙12購物節",
-      "merchant": "網購雙12購物節",
+      "title": "聯邦銀行 | 115年下半年海外最高14%回饋",
+      "merchant": "海外實體消費優惠層層加碼",
       "categories": [
-        "網購"
-      ],
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/20261201ec/index.htm",
-      "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-12-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "網購雙12購物節",
-        "聯邦銀行",
-        "網購數位",
-        "網購"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "required",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed",
-          "registration_time_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-22669f564ea2.json"
-    },
-    {
-      "id": "ubot-dd8f1e0a0770",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "美廉社、小北百貨最高８％",
-      "merchant": "美廉社、小北百貨最高８％",
-      "categories": [
-        "百貨購物",
-        "行動支付"
+        "旅遊交通",
+        "行動支付",
+        "海外消費"
       ],
       "start_date": "2026-07-01",
       "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：回饋計算方式：回饋刷卡金150元=美廉社回饋49元（消費金額988元x活動回饋率5%）+小北百貨回饋127元（消費金額1,588元x活動回饋率8%），因每月上限150元，故次月月底前回饋150元刷卡金",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202607supermarket/index.htm",
+      "summary": "官方條款摘錄：(每戶每月回饋上限1,000元刷卡金，每月限量回饋1,350名)",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
       "registration_required": true,
       "parent_activity_id": "",
       "activity_periods": [
@@ -1977,50 +2035,10 @@
       "registration_url_kind": "bank_portal",
       "registration_windows": [
         {
-          "start": "2026-07-20T11:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        },
-        {
-          "start": "2026-08-20T11:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        },
-        {
-          "start": "2026-09-20T11:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        },
-        {
-          "start": "2026-10-20T11:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        },
-        {
-          "start": "2026-11-20T11:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        },
-        {
-          "start": "2026-12-20T11:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "活動登錄期間（時間未確認）",
+          "precision": "date",
           "kind": "open",
           "verification": "supported"
         }
@@ -2031,11 +2049,12 @@
       "reward_label": "",
       "featured": false,
       "tags": [
-        "美廉社、小北百貨最高８％",
+        "海外實體消費優惠層層加碼",
         "聯邦銀行",
-        "百貨零售",
-        "百貨購物",
-        "行動支付"
+        "旅遊優惠",
+        "旅遊交通",
+        "行動支付",
+        "海外消費"
       ],
       "official_status": "published",
       "review_required": true,
@@ -2050,23 +2069,108 @@
         "benefit_kind": null,
         "reward": "unknown",
         "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
+        "point_value_confirmed": true,
         "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback",
+          "discount",
+          "installment",
+          "points"
+        ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
-      "detail_ref": "activities/ubot-dd8f1e0a0770.json"
+      "detail_ref": "activities/ubot-88054727f0db.json"
+    },
+    {
+      "id": "ubot-63a46253f43e",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 萊爾富享現折",
+      "merchant": "萊爾富刷聯邦不限金額５%",
+      "categories": [
+        "百貨購物",
+        "網購",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：【滿額贈10%】每人每月回饋上限50點，每月總回饋上限25萬點，消費前請至APP公告與聯邦官網留意當月是否已額滿",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026hilife/index.htm",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 10.0,
+      "max_reward_amount_twd": null,
+      "reward_label": "【滿額贈10%】每人每月回饋上限50點，每月總回饋上限25萬點，消費前請至APP公告與聯邦官網留意當月是否已額滿",
+      "featured": false,
+      "tags": [
+        "萊爾富刷聯邦不限金額５%",
+        "聯邦銀行",
+        "百貨零售",
+        "百貨購物",
+        "網購",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "海外消費"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "points",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "registration_time_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "discount",
+          "installment",
+          "voucher"
+        ],
+        "review_notes": {
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。"
+        }
+      },
+      "detail_ref": "activities/ubot-63a46253f43e.json"
     },
     {
       "id": "ubot-d20e45ac7fb4",
@@ -2164,94 +2268,12 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-d20e45ac7fb4.json"
-    },
-    {
-      "id": "ubot-63a46253f43e",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "萊爾富刷聯邦不限金額５%",
-      "merchant": "萊爾富刷聯邦不限金額５%",
-      "categories": [
-        "百貨購物",
-        "網購",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "海外消費"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：【滿額贈10%】每人每月回饋上限50點，每月總回饋上限25萬點，消費前請至APP公告與聯邦官網留意當月是否已額滿",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026hilife/index.htm",
-      "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-01-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": 10.0,
-      "max_reward_amount_twd": null,
-      "reward_label": "【滿額贈10%】每人每月回饋上限50點，每月總回饋上限25萬點，消費前請至APP公告與聯邦官網留意當月是否已額滿",
-      "featured": false,
-      "tags": [
-        "萊爾富刷聯邦不限金額５%",
-        "聯邦銀行",
-        "百貨零售",
-        "百貨購物",
-        "網購",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "海外消費"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "required",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "points",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed",
-          "registration_time_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [
-          "discount",
-          "installment",
-          "voucher"
-        ],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。"
-        }
-      },
-      "detail_ref": "activities/ubot-63a46253f43e.json"
     },
     {
       "id": "ubot-f788cfb624f3",
@@ -2418,7 +2440,7 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2487,9 +2509,11 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2658,7 +2682,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2827,7 +2851,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2949,7 +2973,9 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {}
       },
       "detail_ref": "activities/ubot-535a54535525.json"
@@ -3105,8 +3131,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -3185,7 +3211,7 @@
         ],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
@@ -3257,8 +3283,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -3328,7 +3354,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -3338,7 +3364,7 @@
       "id": "ubot-48532db6da60",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
-      "title": "百貨歡慶聖誕",
+      "title": "聯邦銀行 | 百貨慶聖誕．最高享3%",
       "merchant": "百貨歡慶聖誕",
       "categories": [
         "百貨購物",
@@ -3392,14 +3418,13 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
+        "title": "supported",
         "benefit_types": [
           "voucher"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
@@ -3409,7 +3434,7 @@
       "id": "ubot-dab677957eea",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
-      "title": "農金卡新戶首刷禮",
+      "title": "聯邦銀行︱聯邦農金卡首刷好禮",
       "merchant": "農金卡新戶首刷禮",
       "categories": [
         "卡片權益",
@@ -3471,16 +3496,15 @@
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
+        "title": "supported",
         "benefit_types": [
           "discount",
           "gift",
           "voucher"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -3559,9 +3583,9 @@
           "voucher"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
@@ -3721,75 +3745,6 @@
       "detail_ref": "activities/ubot-88061c555dbf.json"
     },
     {
-      "id": "ubot-244e9c36a7f2",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "2026年聯邦卡做公益",
-      "merchant": "2026年聯邦卡做公益",
-      "categories": [
-        "繳費稅款",
-        "生活消費"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "紅利點數以每3,000點為1單位，每單位價值約等同新臺幣120元，捐贈6,000點，約同等捐贈新台幣240元，以此類推",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-01-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "紅利點數以每3,000點為1單位，每單位價值約等同新臺幣120元，捐贈6,000點，約同等捐贈新台幣240元，以此類推",
-      "featured": false,
-      "tags": [
-        "2026年聯邦卡做公益",
-        "聯邦銀行",
-        "生活繳費",
-        "繳費稅款",
-        "生活消費"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-244e9c36a7f2.json"
-    },
-    {
       "id": "ubot-3a24d853c68c",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
@@ -3921,82 +3876,11 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-53825b339e97.json"
-    },
-    {
-      "id": "ubot-f40e07d858c3",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "JCB綁定行動支付滿額贈",
-      "merchant": "JCB綁定行動支付滿額贈",
-      "categories": [
-        "生活消費",
-        "行動支付"
-      ],
-      "start_date": "2026-04-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：※活動期間限量15,000戶，每戶回饋上限50元",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-04-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "JCB綁定行動支付滿額贈",
-        "聯邦銀行",
-        "購物娛樂",
-        "生活消費",
-        "行動支付"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-f40e07d858c3.json"
     },
     {
       "id": "ubot-ed4bfeb20483",
@@ -4197,7 +4081,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4634,7 +4518,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4703,7 +4587,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4782,7 +4666,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5073,83 +4957,11 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-cff3b856d99e.json"
-    },
-    {
-      "id": "ubot-ac061c5c3112",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "大立大樂聯名卡首刷禮",
-      "merchant": "大立大樂聯名卡首刷禮",
-      "categories": [
-        "卡片權益",
-        "分期"
-      ],
-      "start_date": "2026-07-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-07-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": 300,
-      "reward_label": "刷卡金300元",
-      "featured": false,
-      "tags": [
-        "大立大樂聯名卡首刷禮",
-        "聯邦銀行",
-        "卡片優惠",
-        "卡片權益",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [
-          "gift"
-        ],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-ac061c5c3112.json"
     },
     {
       "id": "ubot-17cb4e028177",
@@ -5216,7 +5028,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5374,7 +5186,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5744,82 +5556,11 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-3fb0d8017dc8.json"
-    },
-    {
-      "id": "ubot-0d5cf4b6719e",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "易遊網高鐵假期",
-      "merchant": "易遊網高鐵假期",
-      "categories": [
-        "加油交通"
-      ],
-      "start_date": "2026-05-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：於活動期間內訂購高鐵國旅聯票，結帳輸入【ubot180】並刷聯邦銀行信用卡，單筆訂單滿3,000元，現折180元",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/20260501eztravel/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-05-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "易遊網高鐵假期",
-        "聯邦銀行",
-        "交通汽修",
-        "加油交通"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-0d5cf4b6719e.json"
     },
     {
       "id": "ubot-49b5e72ff0a4",
@@ -5901,80 +5642,6 @@
       "detail_ref": "activities/ubot-49b5e72ff0a4.json"
     },
     {
-      "id": "ubot-44cf37c66eb1",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "東京三越伊勢丹百貨",
-      "merchant": "東京三越伊勢丹百貨",
-      "categories": [
-        "旅遊交通",
-        "行動支付",
-        "百貨購物",
-        "海外消費"
-      ],
-      "start_date": "2026-07-01",
-      "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202607jcbmitsukoshi/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-07-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "東京三越伊勢丹百貨",
-        "聯邦銀行",
-        "旅遊優惠",
-        "旅遊交通",
-        "行動支付",
-        "百貨購物",
-        "海外消費"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-44cf37c66eb1.json"
-    },
-    {
       "id": "ubot-52c2382566f5",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
@@ -6049,7 +5716,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6206,84 +5873,11 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-9e24fe162116.json"
-    },
-    {
-      "id": "ubot-f4da6e6ba51e",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "王品瘋Pay享6%回饋",
-      "merchant": "王品瘋Pay享6%回饋",
-      "categories": [
-        "生活消費",
-        "行動支付",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "2026-10-01",
-      "end_date": "2026-12-31",
-      "summary": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-10-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": 6.0,
-      "max_reward_amount_twd": null,
-      "reward_label": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告",
-      "featured": false,
-      "tags": [
-        "王品瘋Pay享6%回饋",
-        "聯邦銀行",
-        "購物娛樂",
-        "生活消費",
-        "行動支付",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "points",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-f4da6e6ba51e.json"
     },
     {
       "id": "ubot-dd58a0b78765",
@@ -6360,7 +5954,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6427,7 +6021,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6504,7 +6098,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6583,7 +6177,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6654,7 +6248,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6739,76 +6333,6 @@
       "detail_ref": "activities/ubot-21894889c835.json"
     },
     {
-      "id": "ubot-7f4644cac6f2",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "聯邦租ｗｉｆｉ享優惠",
-      "merchant": "聯邦租ｗｉｆｉ享優惠",
-      "categories": [
-        "旅遊交通",
-        "海外消費"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026wifi/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-01-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "聯邦租ｗｉｆｉ享優惠",
-        "聯邦銀行",
-        "旅遊優惠",
-        "旅遊交通",
-        "海外消費"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-7f4644cac6f2.json"
-    },
-    {
       "id": "ubot-3bb09dab65e6",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
@@ -6869,17 +6393,448 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-3bb09dab65e6.json"
     },
     {
+      "id": "ubot-8fb35e0378d3",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 115年KKday刷聯邦趣亞太",
+      "merchant": "ＫＫｄａｙ趣亞太",
+      "categories": [
+        "旅遊交通",
+        "行動支付",
+        "海外消費"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：於活動期間內消費指定日本、韓國、泰國、越南、香港、澳門玩樂商品，單筆訂單滿新台幣(下同) 2,000 元或以上，使用聯邦JCB卡付款，並輸入該月份指定之優惠碼，即享該筆訂單現折抵200元",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "ＫＫｄａｙ趣亞太",
+        "聯邦銀行",
+        "旅遊優惠",
+        "旅遊交通",
+        "行動支付",
+        "海外消費"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-8fb35e0378d3.json"
+    },
+    {
+      "id": "ubot-f4da6e6ba51e",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 115年Q4王品瘋美食",
+      "merchant": "王品瘋Pay享6%回饋",
+      "categories": [
+        "生活消費",
+        "行動支付",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 6.0,
+      "max_reward_amount_twd": null,
+      "reward_label": "註1：6%瘋點數=王品瘋美食會員3%瘋點數回饋無上限+聯邦加碼3%瘋點數贈完為止，詳王品瘋美食活動頁公告",
+      "featured": false,
+      "tags": [
+        "王品瘋Pay享6%回饋",
+        "聯邦銀行",
+        "購物娛樂",
+        "生活消費",
+        "行動支付",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "points",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-f4da6e6ba51e.json"
+    },
+    {
+      "id": "ubot-f40e07d858c3",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | JCB綁Google Pay",
+      "merchant": "JCB綁定行動支付滿額贈",
+      "categories": [
+        "生活消費",
+        "行動支付"
+      ],
+      "start_date": "2026-04-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：※活動期間限量15,000戶，每戶回饋上限50元",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-04-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "JCB綁定行動支付滿額贈",
+        "聯邦銀行",
+        "購物娛樂",
+        "生活消費",
+        "行動支付"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-f40e07d858c3.json"
+    },
+    {
+      "id": "ubot-ac061c5c3112",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 大立、大樂一卡通聯名卡首刷禮",
+      "merchant": "大立大樂聯名卡首刷禮",
+      "categories": [
+        "卡片權益",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026ipass/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 300,
+      "reward_label": "刷卡金300元",
+      "featured": false,
+      "tags": [
+        "大立大樂聯名卡首刷禮",
+        "聯邦銀行",
+        "卡片優惠",
+        "卡片權益",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "gift"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-ac061c5c3112.json"
+    },
+    {
+      "id": "ubot-0d5cf4b6719e",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 易遊網",
+      "merchant": "易遊網高鐵假期",
+      "categories": [
+        "加油交通"
+      ],
+      "start_date": "2026-05-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：於活動期間內訂購高鐵國旅聯票，結帳輸入【ubot180】並刷聯邦銀行信用卡，單筆訂單滿3,000元，現折180元",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/20260501eztravel/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-05-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "易遊網高鐵假期",
+        "聯邦銀行",
+        "交通汽修",
+        "加油交通"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-0d5cf4b6719e.json"
+    },
+    {
+      "id": "ubot-f1fa39d99a97",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 聯邦順發3C聯名卡新戶首刷滿額享精選好禮！",
+      "merchant": "順發３Ｃ首刷禮",
+      "categories": [
+        "卡片權益",
+        "百貨購物",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 0.6,
+      "max_reward_amount_twd": 300,
+      "reward_label": "每筆回饋0.6%回饋金(銀行點)，再加0.2%順發會員迴轉金",
+      "featured": false,
+      "tags": [
+        "順發３Ｃ首刷禮",
+        "聯邦銀行",
+        "卡片優惠",
+        "卡片權益",
+        "百貨購物",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "points",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "gift",
+          "installment"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-f1fa39d99a97.json"
+    },
+    {
       "id": "ubot-d8fdfea4df6e",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
-      "title": "買床刷聯邦 送好禮溫暖你",
+      "title": "聯邦銀行 | 買床墊刷聯邦 多樣好禮溫暖你",
       "merchant": "買床刷聯邦 送好禮溫暖你",
       "categories": [
         "生活消費"
@@ -6932,16 +6887,225 @@
         ],
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-d8fdfea4df6e.json"
+    },
+    {
+      "id": "ubot-7f4644cac6f2",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行| 115年聯邦卡租WiFi享優惠",
+      "merchant": "聯邦租ｗｉｆｉ享優惠",
+      "categories": [
+        "旅遊交通",
+        "海外消費"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026wifi/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "聯邦租ｗｉｆｉ享優惠",
+        "聯邦銀行",
+        "旅遊優惠",
+        "旅遊交通",
+        "海外消費"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-7f4644cac6f2.json"
+    },
+    {
+      "id": "ubot-244e9c36a7f2",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行－2026聯邦卡做公益",
+      "merchant": "2026年聯邦卡做公益",
+      "categories": [
+        "繳費稅款",
+        "生活消費"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "紅利點數以每3,000點為1單位，每單位價值約等同新臺幣120元，捐贈6,000點，約同等捐贈新台幣240元，以此類推",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "紅利點數以每3,000點為1單位，每單位價值約等同新臺幣120元，捐贈6,000點，約同等捐贈新台幣240元，以此類推",
+      "featured": false,
+      "tags": [
+        "2026年聯邦卡做公益",
+        "聯邦銀行",
+        "生活繳費",
+        "繳費稅款",
+        "生活消費"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-244e9c36a7f2.json"
+    },
+    {
+      "id": "ubot-44cf37c66eb1",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行｜逛三越伊勢丹刷聯邦JCB卡 最高享3萬日圓回饋金",
+      "merchant": "東京三越伊勢丹百貨",
+      "categories": [
+        "旅遊交通",
+        "行動支付",
+        "百貨購物",
+        "海外消費"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202607jcbmitsukoshi/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "東京三越伊勢丹百貨",
+        "聯邦銀行",
+        "旅遊優惠",
+        "旅遊交通",
+        "行動支付",
+        "百貨購物",
+        "海外消費"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-44cf37c66eb1.json"
     },
     {
       "id": "ubot-fea60134cc3d",
@@ -7097,81 +7261,6 @@
       "detail_ref": "activities/ubot-0fd028f5273c.json"
     },
     {
-      "id": "ubot-f1fa39d99a97",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "順發３Ｃ首刷禮",
-      "merchant": "順發３Ｃ首刷禮",
-      "categories": [
-        "卡片權益",
-        "百貨購物",
-        "分期"
-      ],
-      "start_date": "2026-07-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：符合首刷禮條件者定義：新戶核卡後30日內，消費累積滿1,288元(含)以上，享新戶首刷好禮：刷卡金300元、聯邦租車一日體驗券二選一",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-07-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": 0.6,
-      "max_reward_amount_twd": 300,
-      "reward_label": "每筆回饋0.6%回饋金(銀行點)，再加0.2%順發會員迴轉金",
-      "featured": false,
-      "tags": [
-        "順發３Ｃ首刷禮",
-        "聯邦銀行",
-        "卡片優惠",
-        "卡片權益",
-        "百貨購物",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "points",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [
-          "gift",
-          "installment"
-        ],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-f1fa39d99a97.json"
-    },
-    {
       "id": "ubot-90be82a4107c",
       "bank_id": "ubot",
       "bank_name": "聯邦銀行",
@@ -7234,7 +7323,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7303,7 +7392,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7447,86 +7536,11 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-d8e7e507d087.json"
-    },
-    {
-      "id": "ubot-8fb35e0378d3",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "ＫＫｄａｙ趣亞太",
-      "merchant": "ＫＫｄａｙ趣亞太",
-      "categories": [
-        "旅遊交通",
-        "行動支付",
-        "海外消費"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：於活動期間內消費指定日本、韓國、泰國、越南、香港、澳門玩樂商品，單筆訂單滿新台幣(下同) 2,000 元或以上，使用聯邦JCB卡付款，並輸入該月份指定之優惠碼，即享該筆訂單現折抵200元",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [
-        {
-          "start": "2026-01-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "ＫＫｄａｙ趣亞太",
-        "聯邦銀行",
-        "旅遊優惠",
-        "旅遊交通",
-        "行動支付",
-        "海外消費"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-8fb35e0378d3.json"
     },
     {
       "id": "ubot-3501f6ce5942",
@@ -7889,7 +7903,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7958,7 +7972,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8029,7 +8043,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8254,7 +8268,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8323,7 +8337,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8470,7 +8484,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8541,7 +8555,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8612,7 +8626,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8679,9 +8693,9 @@
           "discount"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -8757,7 +8771,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -8835,7 +8849,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -8913,8 +8927,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -8976,10 +8990,12 @@
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -9055,77 +9071,10 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。"
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。"
         }
       },
       "detail_ref": "activities/ubot-8b3d82d1d5ea.json"
-    },
-    {
-      "id": "ubot-57ccdebc49ce",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "世界展望會 紅包傳愛",
-      "merchant": "世界展望會 紅包傳愛",
-      "categories": [
-        "繳費稅款"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026redpocket/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "世界展望會 紅包傳愛",
-        "聯邦銀行",
-        "生活繳費",
-        "繳費稅款"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "本次來源僅能核對清單或部分條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/ubot-57ccdebc49ce.json"
     },
     {
       "id": "ubot-edb0b53aed25",
@@ -9186,8 +9135,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "本次來源僅能核對清單或部分條款。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "本次來源僅能核對清單或部分條款。"
         }
       },
@@ -9250,86 +9199,14 @@
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "本次來源僅能核對清單或部分條款。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "本次來源僅能核對清單或部分條款。"
         }
       },
       "detail_ref": "activities/ubot-665cbe4cf5dc.json"
-    },
-    {
-      "id": "ubot-bf50b2c5ca0a",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "國賓看電影６５折起",
-      "merchant": "國賓看電影６５折起",
-      "categories": [
-        "生活消費",
-        "網購",
-        "繳費稅款",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026ambassador/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "國賓看電影６５折起",
-        "聯邦銀行",
-        "購物娛樂",
-        "生活消費",
-        "網購",
-        "繳費稅款",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-bf50b2c5ca0a.json"
     },
     {
       "id": "ubot-e1066f4025d4",
@@ -9393,8 +9270,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -9471,8 +9348,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -9541,8 +9418,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -9608,86 +9485,12 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-92ad2bed2922.json"
-    },
-    {
-      "id": "ubot-13e146c1bf37",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "租車刷聯邦卡尊享優惠",
-      "merchant": "租車刷聯邦卡尊享優惠",
-      "categories": [
-        "加油交通",
-        "行動支付",
-        "旅遊交通"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "租車刷聯邦卡尊享優惠",
-        "聯邦銀行",
-        "交通汽修",
-        "加油交通",
-        "行動支付",
-        "旅遊交通"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "needs_review",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "ambiguous_offer_scope",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-01T17:08:24+08:00",
-        "detail_text_coverage": "unknown",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [
-          "discount",
-          "voucher"
-        ],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
-          "conditions": "同頁有多個方案，須依各方案分別認定。"
-        }
-      },
-      "detail_ref": "activities/ubot-13e146c1bf37.json"
     },
     {
       "id": "ubot-19ff4d725837",
@@ -9747,10 +9550,10 @@
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -9820,7 +9623,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -9884,12 +9687,222 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/ubot-5c261d126f4b.json"
+    },
+    {
+      "id": "ubot-57ccdebc49ce",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 世界展望會#紅包傳愛",
+      "merchant": "世界展望會 紅包傳愛",
+      "categories": [
+        "繳費稅款"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026redpocket/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "世界展望會 紅包傳愛",
+        "聯邦銀行",
+        "生活繳費",
+        "繳費稅款"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "incomplete_terms_text",
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "本次來源僅能核對清單或部分條款。"
+        }
+      },
+      "detail_ref": "activities/ubot-57ccdebc49ce.json"
+    },
+    {
+      "id": "ubot-bf50b2c5ca0a",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 國賓看電影，94刷聯邦",
+      "merchant": "國賓看電影６５折起",
+      "categories": [
+        "生活消費",
+        "網購",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026ambassador/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "國賓看電影６５折起",
+        "聯邦銀行",
+        "購物娛樂",
+        "生活消費",
+        "網購",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-bf50b2c5ca0a.json"
+    },
+    {
+      "id": "ubot-13e146c1bf37",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "聯邦銀行 | 租車出遊刷聯邦",
+      "merchant": "租車刷聯邦卡尊享優惠",
+      "categories": [
+        "加油交通",
+        "行動支付",
+        "旅遊交通"
+      ],
+      "start_date": "",
+      "end_date": null,
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026car/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "租車刷聯邦卡尊享優惠",
+        "聯邦銀行",
+        "交通汽修",
+        "加油交通",
+        "行動支付",
+        "旅遊交通"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "verification": {
+        "version": 2,
+        "scope": "needs_review",
+        "registration_requirement": "unknown",
+        "spend_period": "unknown",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "ambiguous_offer_scope",
+          "offer_conditions_unconfirmed",
+          "spend_period_unknown"
+        ],
+        "detail_checked_at": "2026-12-01T17:08:24+08:00",
+        "detail_text_coverage": "unknown",
+        "spend_period_reason": "no_bound_spending_period",
+        "period_note": "消費期間尚未確認，請核對官方方案。",
+        "title": "supported",
+        "benefit_types": [
+          "discount",
+          "voucher"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "conditions": "同頁有多個方案，須依各方案分別認定。"
+        }
+      },
+      "detail_ref": "activities/ubot-13e146c1bf37.json"
     }
   ]
 }

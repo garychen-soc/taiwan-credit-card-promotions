@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-207061b3bda4",
   "bank_id": "esun",
   "title": "玉山卡旅日必備",
@@ -89,7 +89,54 @@
         ],
         "evidence_id": "1992cd8bae3163c03dddaa48"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3209",
+          "role": "activity",
+          "status": 200,
+          "sha256": "becb9af804b0114155a42b236c98cab6f03368027ce345f7189b5f832ef3fd1e",
+          "checked_at": "2026-12-01T21:22:23.828585+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "日本BicCamera刷玉山卡並出示專屬優惠券最高享10%免稅+7%折扣！"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間於日本BicCamera刷玉山熊本熊卡，享10%免稅＋7%優惠＋玉山熊本熊卡最高享8.5%回饋"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：2026/11/1~2027/4/30"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間於日本BicCamera刷玉山熊本熊卡，享10%免稅＋7%優惠＋玉山熊本熊卡最高享8.5%回饋"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

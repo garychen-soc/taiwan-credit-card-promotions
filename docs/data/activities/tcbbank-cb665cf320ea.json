@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-cb665cf320ea",
   "bank_id": "tcbbank",
   "title": "2026家電信用卡優惠",
@@ -206,6 +206,15 @@
         "start": 1727,
         "end": 1765,
         "quote": "若有未符合或達反本活動規定事項者或持有本行信用卡遭限制使用或停卡或延滯繳款之"
+      },
+      {
+        "id": "1d5d2dceea96e99e1d6e9c0f",
+        "field": "offer_condition",
+        "document_hash": "81f88248def24becc342c65e493c0b193b8c24b531055f3bbf98e004d5161e6a",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=801",
+        "start": 173,
+        "end": 208,
+        "quote": "至指定商家刷卡消費,累積達所登錄門檻即可享刷卡金回饋;同一正卡持卡人同"
       }
     ],
     "issues": [
@@ -277,8 +286,55 @@
           "card"
         ],
         "evidence_id": "a7c3e30ab47a800fff49e011"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "1d5d2dceea96e99e1d6e9c0f"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=801",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:04.342954+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=801",
+          "role": "source_document",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:06.481592+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=801",
+          "label": "銀行 API 留存海報及文字辨識",
+          "sha256": "595f4d2c65c31fb54f3030c74a0dca421daba9db0fef6bfdd93be581e9c12463",
+          "status": 200,
+          "checked_at": "2026-11-15T03:53:19.740679+00:00",
+          "format": "archive",
+          "image_sha256": "98e3dc32d36294ae1890ff17a748b63db6091404261c39901f0487d194d22bb0"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-e68498a04a4d",
   "bank_id": "esun",
   "title": "台灣高鐵購票新攻略",
@@ -211,7 +211,97 @@
         ],
         "evidence_id": "f37e1c3ae78fcf12a25cbc3c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7009",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8d5df8a571f71698693402a7a2d82563c44c23bf2c98ecdd0e6168de65e2be94",
+          "checked_at": "2026-12-01T21:22:25.069161+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
+          "role": "linked_page",
+          "label": "官網說明",
+          "status": 200,
+          "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
+          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
+          "role": "linked_page",
+          "label": "卡片官網",
+          "status": 200,
+          "sha256": "b36fe38a5aa22303ab8667dccfb81f494bd9599ad6aae25451f4776258a18160",
+          "checked_at": "2026-12-01T21:24:04.205533+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/u-bear",
+          "role": "linked_page",
+          "label": "卡片官網",
+          "status": 200,
+          "sha256": "f45a1e97b4f746cf15dbe15b82931e789c78849e6eb243d4c2a2222272c06924",
+          "checked_at": "2026-12-01T21:24:11.394429+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/1061004hiway/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "a058b418b9c19311a8e0f54a9140e63a112e7bb08fa0350254fa4cced464641b",
+          "checked_at": "2026-12-01T21:24:23.510850+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.colatour.com.tw/webDM/bankCard/esun/thsr/pkg.html?utm_campaign=bankcamp&utm_medium=payad&utm_source=esun&utm_content=esunEDM",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "724ce9c26263dfc59bd433ef95a0f5e6cea996c12dcc1c7f4999843e874cbceb",
+          "checked_at": "2026-12-01T21:24:03.400709+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.settour.com.tw/act/mkt/esun/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "4218e6aa3d1c20b81262797e1a3c8bba7b2da2a727fedb1399e613b28cadcf28",
+          "checked_at": "2026-12-01T21:23:59.188691+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：2026/7/1~2026/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：2026/9/1~2027/2/28"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

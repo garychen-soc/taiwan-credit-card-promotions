@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-a4c06f3cf3b0",
   "bank_id": "obank",
   "title": "2026萬事達卡(Mastercard) 尊榮禮遇",
@@ -101,7 +101,39 @@
         ],
         "evidence_id": "bd775fb4ed60057bcd68aceb"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2026011406 ",
+          "role": "activity",
+          "status": 301,
+          "checked_at": "2026-12-01T21:22:19.433019+00:00",
+          "error": "HTTP Error 301: Moved Permanently"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026011406",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "ee44673f6ed972fdd6f038863ed2af59491377aad708b4b4eaf853be82cfb83b",
+          "checked_at": "2026-12-01T21:22:03.790399+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

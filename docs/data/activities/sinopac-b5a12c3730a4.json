@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-b5a12c3730a4",
   "bank_id": "sinopac",
   "title": "永豐隨意分期",
@@ -155,7 +155,33 @@
         ],
         "evidence_id": "16a5c668ac59563b3cf4d322"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/845537577.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9815a4c0ae2b9acba8841224234ff63d92d541202dfbaff3157c3dc2b9665035",
+          "checked_at": "2026-12-01T21:22:15.031111+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

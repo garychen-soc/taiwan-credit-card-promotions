@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-34b9f4fbbf18",
   "bank_id": "first",
   "title": "大全聯分期滿額送",
@@ -310,7 +310,69 @@
         ],
         "evidence_id": "bbb4695834273770e4a54eed"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565694304259",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:11.855073+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565694304259&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+          "role": "source_document",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:18.077744+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "大全聯分期滿額送",
+          "record_id": "1565694304259",
+          "category": "home_appliance",
+          "page": 1,
+          "status": 200,
+          "sha256": "1defa9d6a701b96d937fe0c41e7aa131b127396c566a3ef070ed168921358fda"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 3,
+            "quote": "活動期間每波每戶每日擇優回饋一次，每波每戶回饋上限500元。"
+          },
+          {
+            "source": 3,
+            "quote": "本活動交易金額係正附卡合併計算，限正卡持卡人登錄參加。活動期間每戶每日擇優回饋一次，每波每戶回饋上限500元。"
+          }
+        ],
+        "registration": [
+          {
+            "source": 3,
+            "quote": "本活動需登錄，額滿即關閉登錄功能。"
+          },
+          {
+            "source": 3,
+            "quote": "本活動需登錄，額滿即關閉登錄功能。活動登錄一次即可。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

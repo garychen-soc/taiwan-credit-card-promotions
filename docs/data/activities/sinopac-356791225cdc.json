@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-356791225cdc",
   "bank_id": "sinopac",
   "title": "KKday 全球商品享96折優惠",
@@ -820,7 +820,69 @@
         ],
         "evidence_id": "1c3c84bf3d2b1a67ae6f5525"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac78330db030f96b1c431391dffe68b1193c0b2803bf1de827609c13d9105641",
+          "checked_at": "2026-12-01T21:22:15.572314+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.travel.com.tw/TOU/TOU0010/26EUR13LLCIWEST/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "9fb77ab6b6e75692f00adbc6d5fea942d84ffc06237138b38eec9b339eef9e9d",
+          "checked_at": "2026-12-01T21:24:23.562679+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.travel.com.tw/TOU/TOU0010/26EUS11OL/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "c7c2500d5cb562ed5851f6ec8b52b694781f4b99c8beb69b06646adf8de7f8f6",
+          "checked_at": "2026-12-01T21:24:19.836390+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kkday.com/zh-tw/affiliate/whlb/banksinopac?cid=22937",
+          "role": "linked_page",
+          "label": "立即預訂",
+          "status": 403,
+          "checked_at": "2026-12-01T21:24:09.958900+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "一、活動期間：2026/7/1-2026/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "上述【日本飯店】、【日本以外之全球飯店】之活動期間總回饋上限金額為 2,000,000 美金，如活動期間內已達活動總回饋上限金額，本活動將於達總回饋上限金額之時間點提早結束並於 JCB 官網公告，Agoda 將依信用卡交易之時間順序為準判定符合資格之持卡人，已達上限之事項不另個別通知持卡人，持卡人不得以未獲知本活動回饋額滿訊息為理由要求補贈回饋，請視最新情況評估參與。若上述【日本飯店】最高14%OFF優惠、【日本以外之全球飯店】最高12%OFF優惠已達總回饋上限金額提早結束，則仍可享日本飯店最高7%OFF優惠、日本以外之全球飯店最高6%OFF折扣優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

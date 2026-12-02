@@ -356,7 +356,7 @@
     return `${start}－${shortDateFmt.format(parseDate(activity.end_date, true))}`;
   }
 
-  const benefitNames = {discount:"商家折扣", gift:"贈品", lottery:"抽獎", installment:"分期優惠", voucher:"優惠券／禮券"};
+  const benefitNames = {special_price:"卡友專案價", cashback:"刷卡金／現金回饋", points:"點數／平台幣", discount:"商家折扣", gift:"贈品", lottery:"抽獎", installment:"分期優惠", voucher:"優惠券／禮券"};
 
   function rewardLabel(activity) {
     if (activity.verification?.version === 2 && activity.verification.reward !== "supported") {
@@ -466,6 +466,32 @@
           state.detailCache.set(activity.id, detail);
         }
         loading.remove();
+        const audit = detail.offer_v2?.issuer_review;
+        if (audit) {
+          const section = document.createElement("details");
+          const heading = document.createElement("summary");
+          heading.textContent = "逐筆核對來源（" + audit.sources.length + "）";
+          section.append(heading);
+          const roles = {issuer_archive:"銀行留存明細", activity:"活動頁", source_document:"明細來源", issuer_listing:"銀行清單", issuer_api:"銀行活動 API", attachment:"附件", linked_page:"活動頁連結", linked_terms:"主辦方條款", api_url:"銀行 API", page_url:"活動網址"};
+          for (const [index, source] of audit.sources.entries()) {
+            const paragraph = document.createElement("p");
+            const link = document.createElement("a");
+            link.textContent = (index + 1) + ". " + (roles[source.role] || "來源") + (source.label ? " · " + source.label : "");
+            link.href = source.url;
+            const state = source.format === "archive" ? "留存於 " + source.checked_at.slice(0, 10) : source.format === "access_notice" ? "存取提示頁" : source.format === "no_readable_text" ? "缺少可讀文字" : source.status === 200 ? (source.pages ? "PDF 共 " + source.pages + " 頁" : "已取得回應") : source.status ? "HTTP " + source.status : "連線失敗";
+            paragraph.append(link, "　" + state);
+            section.append(paragraph);
+          }
+          const labels = {card:"適用卡別",channel:"適用通路",spend_period:"消費期間", registration:"登錄條件", reward:"優惠形式", title:"活動名稱"};
+          for (const [field, excerpts] of Object.entries(audit.observations)) {
+            for (const excerpt of excerpts) {
+              const paragraph = document.createElement("p");
+              paragraph.textContent = labels[field] + "（來源 " + (excerpt.source + 1) + "）　" + excerpt.quote;
+              section.append(paragraph);
+            }
+          }
+          details.append(section);
+        }
         if (!timeState.hasFieldEvidence(activity)) {
           const paragraph = document.createElement("p");
           paragraph.className = "terms-content source-quote";
@@ -502,7 +528,7 @@
             paragraph.append(label, proofs.get(row.evidence_id));
             section.append(paragraph);
           }
-          const known = new Set(clauses.flatMap(row => row.fields));
+          const known = new Set([...clauses.flatMap(row => row.fields), ...(audit?.confirmed_fields || [])]);
           const missing = ["card", "channel", "threshold", "cap"].filter(k => !known.has(k));
           if (missing.length) {
             const pending = document.createElement("p");

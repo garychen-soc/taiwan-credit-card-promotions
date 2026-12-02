@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-166cb2fed787",
   "bank_id": "megabank",
   "title": "刷兆豐換手機真輕鬆，分期滿額享1500元",
@@ -261,7 +261,43 @@
         ],
         "evidence_id": "a536a772c56523c71b20dc38"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q43c",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a94b2fd8624189d62832f7752b54353721c704e527a47556d5c6134014a6dd3d",
+          "checked_at": "2026-12-01T21:22:13.833741+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "本活動限量登錄500名，115/10/22 14:00"
+          },
+          {
+            "source": 0,
+            "quote": "本活動正附卡消費合併計算，正、附卡合併每戶(依正卡人身分證字號歸戶計算)限擇優回饋乙次，回饋上限為1,500元刷卡金；本活動持卡人最晚須於115/12/31前至本行網站完成登錄(恕不受理人工登錄申請)，以符合活動門檻且同時成功登錄時間先後依序回饋；活動登錄後即視同同意本注意事項；本活動獲贈之刷卡金將於116/2/28前匯入正卡持卡人信用卡帳戶，實際回饋時間皆依本行作業時間為準，自刷卡金入帳後連續抵用三期帳單之新增消費款及消費 帳款分期之每期應付分期本 金(不含帳單分期帳款)，未抵扣完則歸零，恕不得要求折現或以溢繳款方式領回。得抵扣刷卡金之「新增消費款及消費帳款分期本金」， 其消費項目限於「一般消費」，排除項目以本行「一般消費定義」網站公告為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

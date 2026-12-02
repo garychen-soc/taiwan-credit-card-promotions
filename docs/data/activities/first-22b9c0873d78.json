@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-22b9c0873d78",
   "bank_id": "first",
   "title": "消費分期超減擔",
@@ -43,7 +43,22 @@
       "evidence_id": "8ac1904a57202fed5d712bb8"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 30,
+        "conditions": "於智能客服小e申請單筆金額NTD10,000元(含)以上之信用卡消費分期，且分期期數為6/12/18/24期，於首期利息入帳後，贈粉獅幣30點，每月限量200名，每一會員最多回饋3筆，即最多贈粉獅幣90點",
+        "unit": "points",
+        "evidence_id": "3c3378e7079310bc29575250"
+      },
+      {
+        "kind": "amount",
+        "value": 90,
+        "conditions": "於智能客服小e申請單筆金額NTD10,000元(含)以上之信用卡消費分期，且分期期數為6/12/18/24期，於首期利息入帳後，贈粉獅幣30點，每月限量200名，每一會員最多回饋3筆，即最多贈粉獅幣90點",
+        "unit": "points",
+        "evidence_id": "3c3378e7079310bc29575250"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-02-02",
@@ -89,13 +104,96 @@
         "start": 1580,
         "end": 1661,
         "quote": "參加本活動即表示同意接受上述條款；若有違反者，第一銀行有權取消參加者之參加資格。如對本活動有任何疑義，請撥打第一銀行24小時客服專線：(02)2181-1111。"
+      },
+      {
+        "id": "3c3378e7079310bc29575250",
+        "field": "offer_condition",
+        "document_hash": "c1f7d1c8750bd51d9d80ff754a60f5c3bfa9fd59596b653286a896881e8cf029",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710747235",
+        "start": 45,
+        "end": 147,
+        "quote": "於智能客服小e申請單筆金額NTD10,000元(含)以上之信用卡消費分期，且分期期數為6/12/18/24期，於首期利息入帳後，贈粉獅幣30點，每月限量200名，每一會員最多回饋3筆，即最多贈粉獅幣90點"
+      },
+      {
+        "id": "90f87d437153a2cc0effa91a",
+        "field": "offer_condition",
+        "document_hash": "c1f7d1c8750bd51d9d80ff754a60f5c3bfa9fd59596b653286a896881e8cf029",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710747235",
+        "start": 33,
+        "end": 44,
+        "quote": "最高可獲得90點粉獅幣"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward",
+          "points"
+        ],
+        "evidence_id": "3c3378e7079310bc29575250"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "90f87d437153a2cc0effa91a"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710747235",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:10.467214+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "消費分期超減擔",
+          "record_id": "1565710747235",
+          "category": "activity_other",
+          "page": 1,
+          "status": 200,
+          "sha256": "9a6eb42f06bb34fe8460ab32b8da75cca7002055a69dda99f3b1375a3db6e3d8"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 2,
+            "quote": "於智能客服小e申請單筆金額NTD10,000元(含)以上之信用卡消費分期，且分期期數為6/12/18/24期，於首期利息入帳後，贈粉獅幣30點，每月限量200名，每一會員最多回饋3筆，即最多贈粉獅幣90點。"
+          },
+          {
+            "source": 2,
+            "quote": "第一銀行有權檢視各交易行為及回饋情況是否有人為操作或違反誠信之行為，對於有偽造、詐欺或冒名等行為，或以其他不正當方式違反活動公平性之行為，經第一銀行查證屬實者，第一銀行除有權立即取消其參加資格且取回贈點外，並對任何破壞本活動之行為保留法律追訴權，且第一銀行就前揭事項不負任何責任，參加者亦不得因此異議或對第一銀行有任何主張。"
+          }
+        ],
+        "registration": [
+          {
+            "source": 2,
+            "quote": "本活動項目需登錄，以成功登錄先後順序為準，如額滿一銀得關閉登錄功能。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

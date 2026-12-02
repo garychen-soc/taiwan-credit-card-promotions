@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-1a35045619da",
   "bank_id": "first",
   "title": "Apple Store滿額享回饋",
@@ -164,7 +164,8 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "0f2ca768cabed9ae6df5d8d6"
       },
@@ -172,7 +173,8 @@
         "fields": [
           "card",
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "5fef2fd059b58890b82db06b"
       },
@@ -201,7 +203,51 @@
         ],
         "evidence_id": "94bd13a2e74c36b4236bca5d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696862208",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:19.249300+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "Apple Store滿額享回饋",
+          "record_id": "1565696862208",
+          "category": "three_c_comm",
+          "page": 2,
+          "status": 200,
+          "sha256": "5489b6476ea46fe79fc2c8717cf370cc29484a9030c3a7594591e3d9986b72c0"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 2,
+            "quote": "(活動需每季登錄，採每季回饋，每戶每季回饋上限800元)。"
+          },
+          {
+            "source": 2,
+            "quote": "名額限量回饋，每季限量40名，如額滿第一銀行得關閉登錄功能。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

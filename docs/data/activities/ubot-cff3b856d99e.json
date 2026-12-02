@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-cff3b856d99e",
   "bank_id": "ubot",
   "title": "和風饗宴",
@@ -127,7 +127,43 @@
         ],
         "evidence_id": "7d4d937a539224b5bd73b6fe"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/restaurant/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2ae38b44d5f0ea08a87c1ec69c85f269854228a16a080e0f89c368888249656f",
+          "checked_at": "2026-12-01T21:22:23.563266+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "※透過JCB官網線上訂位系統，預約週一至週五平日午餐(不含國定假日)，於指定入席時間前往指定餐廳消費，使用與預約訂位同一卡號之JCB卡即可享有「兩人同行第二人半價優惠」之優惠。每週開放320組，座席有限，訂完為止。"
+          },
+          {
+            "source": 0,
+            "quote": "正、附卡可分開使用，且所持有JCB卡須為有效卡方可於消費結帳當下使用(已停卡者恕不適用)。現場消費結帳當下需使用與登錄預約訂位同一卡號之JCB卡消費方可享有優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

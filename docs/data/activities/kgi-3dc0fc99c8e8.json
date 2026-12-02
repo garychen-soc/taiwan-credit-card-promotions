@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-3dc0fc99c8e8",
   "bank_id": "kgi",
   "title": "身心療癒 完善治療｜凱基人壽卡友 (以上優惠每人每卡限用乙次)",
@@ -68,6 +68,15 @@
         "start": 23,
         "end": 46,
         "quote": "活動期間：115/11/1~116/10/31"
+      },
+      {
+        "id": "5d1ff801a51b69238aa58c56",
+        "field": "offer_condition",
+        "document_hash": "9ab547018c8a987fa717ef8713317fab71ace6a1954cdd982891a99e049f616b",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/treatment",
+        "start": 47,
+        "end": 88,
+        "quote": "預約心理諮商課程(線上/實體)，刷凱基卡​可享專案價2,000元(每人每卡限乙次)"
       }
     ],
     "issues": [
@@ -78,7 +87,46 @@
       "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/treatment",
       "content_hash": "3aeed00800325bde54be32a7291b8c9018328d6ce874440e4e6aae40d058a44a"
     },
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "5d1ff801a51b69238aa58c56"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/treatment",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9bd4ee560315b8f7fb465d8ddef1cefd700aa9178bfe58d18dfb5904f1e38452",
+          "checked_at": "2026-12-01T21:22:22.295983+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "預約心理諮商課程(線上/實體)，刷凱基卡​可享專案價2,000元(每人每卡限乙次)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

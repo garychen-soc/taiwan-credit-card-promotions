@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-22296c63ca90",
   "bank_id": "taishin",
   "title": "關西國際機場 JCB專屬優惠",
@@ -121,7 +121,267 @@
         ],
         "evidence_id": "9acd378a4a9ec95649b107e8"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+          "role": "activity",
+          "status": 200,
+          "sha256": "67ada085e358515df0707a017e49d95dff5200d2d5bceeb97db9cb24616ade4c",
+          "checked_at": "2026-12-01T21:22:08.747020+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/?utm_source=taishin&utm_medium=BANK&utm_campaign=airportlounge--taishin&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "6abc248f1fac3d3cd8a65ad68df9402e903c4ab82766a203d4583b45693c409c",
+          "checked_at": "2026-12-01T21:24:20.878525+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/budgetrentacar/15510/?tk_id=sp_otot_taishin_170&utm_source=taishin&utm_medium=BANK&utm_campaign=MOREJAPAN&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "49c4bd4efcaaed276185947aa7c04b0727f13d2bfb03c21909f5283b9715a41b",
+          "checked_at": "2026-12-01T21:24:11.457387+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/ktic/75918/?tk_id=sp_otot_taishin_169&utm_source=taishin&utm_medium=BANK&utm_campaign=MOREJAPAN&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 404,
+          "checked_at": "2026-12-01T21:23:59.188835+00:00",
+          "error": "HTTP Error 404: Not found"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/orix-rent-a-car/71913/",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "35f0e20145ff9fb42cab0641f23fa0cee168480c1c7dca64dfa4b7dd3be4c8a2",
+          "checked_at": "2026-12-01T21:24:01.776648+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/sagawa_narita/95148/?utm_source=taishin&utm_medium=BANK&utm_campaign=sagawa_narita-taishin&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "1ddd8a631d53c459131afdee48fe04b9c69f89a990dfb1a13ce43ba1a1e874dd",
+          "checked_at": "2026-12-01T21:24:08.178666+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/toyotarentacar/74473/?tk_id=sp_otot_taishin_171&utm_source=taishin&utm_medium=BANK&utm_campaign=MOREJAPAN&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "f8d60cc113174e469d98e3a2340cccfb4186d6b08e4ab7ecf914c77690a6961b",
+          "checked_at": "2026-12-01T21:24:03.234108+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/luup/77169/?tk_id=sp_otot_taishin_172&utm_source=taishin&utm_medium=BANK&utm_campaign=MOREJAPAN&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "c8b66ff1ad3359920a95f914d25cff0fb9a6b05fd8fffae984573b8800d37e41",
+          "checked_at": "2026-12-01T21:24:09.385752+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/mitsukoshiisetan/93855/",
+          "role": "linked_page",
+          "label": "👉活動網頁",
+          "status": 200,
+          "sha256": "68f8cb7daf11e867ec7fbd6b691c1829fc2b141a42b2e569f44e757bf14fdafd",
+          "checked_at": "2026-12-01T21:24:05.260950+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/yamadadenki_tsunenyutai/95870/?utm_source=taishin&utm_medium=BANK&utm_campaign=yamadadenki_tsunenyutai--taishin&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "3b1cfc95e5e0dbff104c23db7d7d0ea5c93f5ac1b1b7240ca163147f23cb50f8",
+          "checked_at": "2026-12-01T21:24:09.901535+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/edion_tsunenyutai/95743/?utm_source=taishin&utm_medium=BANK&utm_campaign=edion_tsunenyutai--taishin&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "545b55739417b610f4355175392709b08a4127d9ba29723149e8550f2c508b0e",
+          "checked_at": "2026-12-01T21:24:09.275145+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/joshin_tsunenyutai/95736/?utm_source=taishin&utm_medium=BANK&utm_campaign=joshin_tsunenyutai--taishin&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "349bfd82e0705b1dc7d10d383442265cb2bacdcd1043b29fef4a77b0c6e9c447",
+          "checked_at": "2026-12-01T21:24:06.449219+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/biccamera_tsunenyutai/95636/?utm_source=taishin&utm_medium=BANK&utm_campaign=biccamera_tsunenyutai--taishin&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "793d1f3d793bea3ee4648e5cb82f11de15a18689d8f7aded6e8e2177af45a308",
+          "checked_at": "2026-12-01T21:24:03.573545+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/satudora/89680/?utm_source=taishin&utm_medium=BANK&utm_campaign=satudora--taishin&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "2ee8b215dbb691bea7a13c54355e234a89f9ec2fb8c2f6db0f24e070d3f11beb",
+          "checked_at": "2026-12-01T21:24:05.165076+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/drugstore/41054/?tk_id=sp_otot_taishin_118&utm_source=taishin&utm_medium=BANK&utm_campaign=&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "2dbe91e7c424e00c702021ccff789011a800bb812f8b4eeda7266158f2eb8f2f",
+          "checked_at": "2026-12-01T21:24:01.015404+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/matsuya/84149/?tk_id=sp_otot_taishin_166&utm_source=taishin&utm_medium=BANK&utm_campaign=&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "88207b46b574b3add9cddf60b7befcdae5892661239b77e84a12d8ec32021518",
+          "checked_at": "2026-12-01T21:24:03.242657+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/aeon_mall/15507/?tk_id=sp_otot_taishin_184&utm_source=taishin&utm_medium=BANK&utm_campaign=MOREJAPAN&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "5e59add8539ebd4e48aa282e67c628762b0f73227b429c001c319186adec9d95",
+          "checked_at": "2026-12-01T21:23:59.393998+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/dutyfree/15509/?tk_id=sp_otot_taishin_134&utm_source=taishin&utm_medium=BANK&utm_campaign=&utm_content=HP",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "fc14c317daa6a03ac8bd7bc3e1f121a3dd654bc7ccd0504765f13a911fc95da3",
+          "checked_at": "2026-12-01T21:24:01.227407+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/kumamotoap_dutyfree/84520/?tk_id=sp_otot_taishin_183&utm_source=taishin&utm_medium=BANK&utm_campaign=MOREJAPAN&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "28067cf312b5fb6c25ae882d454eec8ed02ed26af1e31ebb2cb7df4b626cbff2",
+          "checked_at": "2026-12-01T21:24:17.629915+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/kintetsu_platinum/90189/?tk_id=sp_otot_taishin_44&utm_source=taishin&utm_medium=BANK&utm_campaign=More%20Japan&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "faaa3f27f9a3d7822b58f5f44144340c0a9f0175cc75ed74881fe2e589fee8e3",
+          "checked_at": "2026-12-01T21:24:08.847385+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/tokyocentral2026/93515/",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "da11848cc88bfaf937cadb9f70a6566eab3145c9bee93c5286fa45f2c074378f",
+          "checked_at": "2026-12-01T21:24:12.435183+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/services/dining-food/famous_stores2026/",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "30eda75370a58722912d193543448e866a48e49d21610bcfa0dfc0537266b572",
+          "checked_at": "2026-12-01T21:24:00.996746+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/services/online-store/fashion_shopping2026/",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "590a68b66ece0194074eea45d617ee7657143459dea373d8f53ccb3789d95e35",
+          "checked_at": "2026-12-01T21:24:07.293332+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/hotelscom/93357/",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "7e00a5920f9d4c522c0712d1d3cb83698f2048827fb51d90165e58a952d19845",
+          "checked_at": "2026-12-01T21:23:59.188962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/agoda2024/78847/?tk_id=sp_otot_taishin_108&utm_source=taishin&utm_medium=BANK&utm_campaign=HP&utm_content=taishin",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "ee84fa2cef74491624d7b928a6b7103957df5aa5bb9e9f5b90a8b28150080320",
+          "checked_at": "2026-12-01T21:24:02.185784+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/tripcom/91456/",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "f5db36dc402e64f3af1f285c1a9be3fbb8125da68b00903e561e5ed87370b08f",
+          "checked_at": "2026-12-01T21:24:09.906876+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "於關西國際機場-關西旅遊訊息服務中心(KTIC)出示台新JCB信用卡，即可使用JCB專屬通道，並享有以下折扣："
+          },
+          {
+            "source": 0,
+            "quote": "※折扣以現場銷售為準，詳情請諮詢櫃檯。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

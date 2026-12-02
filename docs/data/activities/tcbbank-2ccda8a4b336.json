@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-2ccda8a4b336",
   "bank_id": "tcbbank",
   "title": "樂購卡3大通路1.5%回饋",
@@ -56,6 +56,40 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:18.511665+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+          "label": "上次取得的銀行明細",
+          "sha256": "390207a54ad095e6eba6d5764314264a62faa1b1bfbadbf5f7b49d9afd40139c",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:15.049993+00:00",
+          "format": "archive"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [],

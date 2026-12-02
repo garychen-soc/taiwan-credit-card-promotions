@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-5d5a7bfe82ae",
   "bank_id": "yuanta",
   "title": "《肯德基、必勝客》元大卡專屬優惠",
@@ -226,7 +226,61 @@
         ],
         "evidence_id": "a670691204399323ce052c7b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f1ed8597f000001966e",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3099bde4ab0f1dbf75498bb57806a2456691b0dc36d9ddfd79967d2d2b37a2b6",
+          "checked_at": "2026-12-01T21:22:26.415019+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.pizzahut.com.tw/",
+          "role": "linked_page",
+          "label": "http://www.pizzahut.com.tw",
+          "status": 200,
+          "sha256": "041fbb3fe3972a14806ed7845e92a664923a4e62cca29bcf48e69756cf7e4afc",
+          "checked_at": "2026-12-01T21:24:17.270584+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kfcclub.com.tw/coupon",
+          "role": "linked_page",
+          "label": "https://www.kfcclub.com.tw/Coupon",
+          "status": 200,
+          "sha256": "6a951994e25db944f3f6907fa4a4052998221d263f844e4df017c1955313a071",
+          "checked_at": "2026-12-01T21:24:09.531783+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "※以上優惠代碼使用注意事項請參閱必勝客及肯德基之官方網站公告，且不可與店內其他折扣或促銷活動同時使用。"
+          },
+          {
+            "source": 0,
+            "quote": "3.必勝客外帶套餐之比薩口味餅皮升級，須依門市加價規範加價，其他加價規範依門市公告及官網為準。(*外送服務為限區服務，購買商品實際付款金額滿$399，外送服務一律免費；購買商品實際付款金額未滿$399，酌收官網定價外送服務費用)。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

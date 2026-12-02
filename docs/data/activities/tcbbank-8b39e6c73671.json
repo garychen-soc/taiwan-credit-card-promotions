@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-8b39e6c73671",
   "bank_id": "tcbbank",
   "title": "2027大甲媽祖文化季活動",
@@ -101,7 +101,49 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=812",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:23.046564+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=812",
+          "role": "source_document",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:19.629255+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=812",
+          "label": "銀行 API 留存海報及文字辨識",
+          "sha256": "c1f3d4942e9ee788c6843935082b958dd12d86640b1047c083d3295c23a3b993",
+          "status": 200,
+          "checked_at": "2026-11-15T03:53:21.887764+00:00",
+          "format": "archive",
+          "image_sha256": "639bf95315b09a46a40c5f27885f598edc0e2591192c42e22588fa3a61b79808"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

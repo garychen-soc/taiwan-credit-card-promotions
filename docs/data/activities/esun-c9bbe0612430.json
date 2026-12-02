@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-c9bbe0612430",
   "bank_id": "esun",
   "title": "耐斯廣場購物中心",
@@ -166,7 +166,43 @@
         ],
         "evidence_id": "2d42933057cd32c5f154fbb3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1050",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6db7a6a04e3352909a926af57e82c398929a7fe4a6281968813545c80ed996fb",
+          "checked_at": "2026-12-01T21:22:04.825852+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【耐斯廣場NP聯名卡滿額禮】"
+          },
+          {
+            "source": 0,
+            "quote": "欲享有滿額禮者，需使用分期付款，並請於結帳前告知專櫃人員。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

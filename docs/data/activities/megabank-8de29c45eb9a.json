@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-8de29c45eb9a",
   "bank_id": "megabank",
   "title": "利多御璽卡10大支付最高6%回饋",
@@ -93,7 +93,54 @@
         ],
         "evidence_id": "ed21a296c5bc331cb80d9293"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/lido10pay2026h2",
+          "role": "activity",
+          "status": 200,
+          "sha256": "7ebfe6a60f105df74ed7f23cb76999cce6370f79684327bed1ea98326d96d01c",
+          "checked_at": "2026-12-01T21:24:18.662224+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "利多御璽卡10大支付最高6%回饋"
+          },
+          {
+            "source": 0,
+            "quote": "「利多御璽卡」刷遍世界拿利多・回饋最高6%"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/7/1~9/30"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：115/7/15-9/1"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

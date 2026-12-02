@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-82d4ff604873",
   "bank_id": "ubot",
   "title": "Trip.com",
@@ -113,7 +113,43 @@
         ],
         "evidence_id": "3750ab1b9e6655ef57c82a72"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2025/2025visa_offers/tripcom07/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3fe39203143859bff2cbecbf3cc4ba93344cb6c240cd73f2681a84c8c5dd8166",
+          "checked_at": "2026-12-01T21:24:02.206274+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "刷聯邦Visa卡訂房最高享8%折扣、訂機票最高享3%折扣"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間於Visa x Trip.com專屬網頁使用聯邦Visa卡結帳並輸入優惠代碼，訂購飯店可享最高8% 折扣、機票可享最高3% 折扣。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

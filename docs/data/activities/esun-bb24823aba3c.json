@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-bb24823aba3c",
   "bank_id": "esun",
   "title": "玉山信用卡綁定icash Pay｜綁定玉山卡於萬家福、樂家康、萬家福線上購物 (含家速配)、Mia C'bon消費，登錄最高享5%回饋",
@@ -176,7 +176,15 @@
         "calendar_uid": "aaab6dab9f105cfa7a8a9535@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "unit": "percent",
+        "value": 5,
+        "conditions": "活動內容：指定活動日使用玉山信用卡綁定icash Pay於萬家福、樂家康、萬家福線上購物 (含家速配)、Mia C'bon消費不限金額，享5% OPENPOINT點數回饋。",
+        "evidence_id": "2d9a1bb88346f2c0bd02c1fc"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-09-10",
@@ -354,6 +362,15 @@
         "start": 1603,
         "end": 1667,
         "quote": "於匯入OPENPOINT點數時，所持之信用卡需為有效卡，若已遭停用、凍結或有延遲繳款、違反信用卡契約等情事，將喪失本活動回饋資格"
+      },
+      {
+        "id": "2d9a1bb88346f2c0bd02c1fc",
+        "field": "reward",
+        "document_hash": "cce47b971a0e8aaf050ea365753410ea5d0bee10f292c4615540af783da3593f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8023",
+        "start": 95,
+        "end": 181,
+        "quote": "活動內容：指定活動日使用玉山信用卡綁定icash Pay於萬家福、樂家康、萬家福線上購物 (含家速配)、Mia C'bon消費不限金額，享5% OPENPOINT點數回饋。"
       }
     ],
     "issues": [],
@@ -412,8 +429,95 @@
           "card"
         ],
         "evidence_id": "1b8271c57f810b6eef70c1e1"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2d9a1bb88346f2c0bd02c1fc"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8023",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e09c7738bb6a46e0fa4fa7cdb5f0767bfcd8dd354c03a06818a71e10eec70c53",
+          "checked_at": "2026-12-01T21:22:11.064815+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/ICwf09",
+          "role": "linked_page",
+          "label": "9月登錄",
+          "status": 200,
+          "sha256": "34d8965bab49e6747042d9f7c10bd08513db1e6eea13929c7812e228b140472f",
+          "checked_at": "2026-12-01T21:24:09.994808+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/ICwf10",
+          "role": "linked_page",
+          "label": "10月登錄",
+          "status": 200,
+          "sha256": "43a18348608ba9572e53bdfe12ae58da756a54533da68a7faa824100ef045195",
+          "checked_at": "2026-12-01T21:24:06.921508+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/ICwf11",
+          "role": "linked_page",
+          "label": "11月登錄",
+          "status": 200,
+          "sha256": "c81962c85359ca46140110916d1e374821237a31d61a88286a28cb792aed2675",
+          "checked_at": "2026-12-01T21:24:01.490677+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/ICwf12",
+          "role": "linked_page",
+          "label": "12月登錄",
+          "status": 200,
+          "sha256": "906d6bf33a358c02b07703fcf35bdd388c4639a03aac3fcb83c8a14b157ac3e8",
+          "checked_at": "2026-12-01T21:24:16.629861+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.icashpay.com.tw/advertMessage/view/id/2476",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "cb8130588e8ea075809267432a10b587dae5e30279ccb2838333918b2b07eff4",
+          "checked_at": "2026-12-01T21:24:03.707478+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "綁定玉山卡於萬家福、樂家康、萬家福線上購物 (含家速配)、Mia C'bon消費，登錄最高享5%回饋"
+          },
+          {
+            "source": 0,
+            "quote": "活動內容：指定活動日使用玉山信用卡綁定icash Pay於萬家福、樂家康、萬家福線上購物 (含家速配)、Mia C'bon消費不限金額，享5% OPENPOINT點數回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

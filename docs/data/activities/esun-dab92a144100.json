@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-dab92a144100",
   "bank_id": "esun",
   "title": "玉山信用卡綁定icash Pay｜綁定玉山U Bear信用卡/玉山icash聯名卡至7-ELEVEN消費登錄最高享6%回饋",
@@ -224,7 +224,15 @@
         "calendar_uid": "ced954063151675d7a10b561@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "unit": "percent",
+        "value": 6,
+        "conditions": "活動內容：使用玉山U Bear信用卡、玉山icash聯名卡綁定icash Pay至「7-ELEVEN實體門市」消費，登錄享6% OPENPOINT點數。(每歸戶每月上限200點)。",
+        "evidence_id": "2393cb7b50533d6cf40fa206"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -393,6 +401,15 @@
         "start": 1188,
         "end": 1252,
         "quote": "於匯入OPENPOINT點數時，所持之信用卡需為有效卡，若已遭停用、凍結或有延遲繳款、違反信用卡契約等情事，將喪失本活動回饋資格"
+      },
+      {
+        "id": "2393cb7b50533d6cf40fa206",
+        "field": "reward",
+        "document_hash": "41e95c8a994be96926546daadd2ee227fb8f835fe14784384306aa73387cd687",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8023",
+        "start": 70,
+        "end": 160,
+        "quote": "活動內容：使用玉山U Bear信用卡、玉山icash聯名卡綁定icash Pay至「7-ELEVEN實體門市」消費，登錄享6% OPENPOINT點數。(每歸戶每月上限200點)。"
       }
     ],
     "issues": [],
@@ -446,8 +463,77 @@
           "card"
         ],
         "evidence_id": "f65a0af11f0a2d1b12ab8114"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "2393cb7b50533d6cf40fa206"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8023",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e09c7738bb6a46e0fa4fa7cdb5f0767bfcd8dd354c03a06818a71e10eec70c53",
+          "checked_at": "2026-12-01T21:22:11.064815+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/ICwf10",
+          "role": "linked_page",
+          "label": "10月登錄",
+          "status": 200,
+          "sha256": "43a18348608ba9572e53bdfe12ae58da756a54533da68a7faa824100ef045195",
+          "checked_at": "2026-12-01T21:24:06.921508+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/ICwf11",
+          "role": "linked_page",
+          "label": "11月登錄",
+          "status": 200,
+          "sha256": "c81962c85359ca46140110916d1e374821237a31d61a88286a28cb792aed2675",
+          "checked_at": "2026-12-01T21:24:01.490677+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/ICwf12",
+          "role": "linked_page",
+          "label": "12月登錄",
+          "status": 200,
+          "sha256": "906d6bf33a358c02b07703fcf35bdd388c4639a03aac3fcb83c8a14b157ac3e8",
+          "checked_at": "2026-12-01T21:24:16.629861+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "綁定玉山U Bear信用卡/玉山icash聯名卡至7-ELEVEN消費登錄最高享6%回饋"
+          },
+          {
+            "source": 0,
+            "quote": "※ 本活動限具有icash Pay帳戶之持卡人方可獲得回饋，立即下載icash Pay APP。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

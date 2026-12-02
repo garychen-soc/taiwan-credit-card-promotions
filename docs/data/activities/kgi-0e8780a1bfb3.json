@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-0e8780a1bfb3",
   "bank_id": "kgi",
   "title": "繳學費免手續費",
@@ -120,7 +120,39 @@
         ],
         "evidence_id": "725fb771bbed6c62f1357be3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tuition",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6bd871a16d012007dae8862a00a31f8b4b743b2393345c90c6bacee429038a76",
+          "checked_at": "2026-12-01T21:22:12.826162+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "學雜費繳納金額不適用『３０而利紅利點數酬賓計劃』、『現金點/哩程點/幣享點/刷卡金回饋』。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

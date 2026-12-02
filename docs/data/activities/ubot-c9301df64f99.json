@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-c9301df64f99",
   "bank_id": "ubot",
   "title": "卡友募集中 注意事項",
@@ -116,7 +116,43 @@
         ],
         "evidence_id": "8cbc512cb253fffbea510eaf"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "211a05f48d1945b3b3a1197da97dfc85f8b613dbdb750e2a06d9177605fd0363",
+          "checked_at": "2026-12-01T21:24:06.790474+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "推薦人於活動期間內之聯邦賴點卡需為流通卡，始得回饋刷卡金。被推薦人符合成功推薦資格後，將於次月月底前回饋予推薦人，且不得要求折換現金或轉讓他人，如停卡後刷卡金將予以歸零。"
+          },
+          {
+            "source": 0,
+            "quote": "聯邦銀行將依所得稅法及各類所得扣繳稅率標準，就本活動推薦人回饋或贈品所得扣繳或申報，推薦人若為中華民國境內居住之個人或總機構在中華民國境內之營利事業，本行/本公司將依上述法令就贈品所得列單申報主管稽徵機關。若贈品之價值超過新臺幣20,000元，推薦人需自行負擔10%稅額(非中華民國境內居住之個人或總機構在中華民國境外之營利事業，無論金額多寡，依法扣繳20%稅額)並配合本行辦理代扣繳相關事宜，預扣稅金後，始得領取贈品，贈品一經領取恕無法退還，未於期限內領取贈品視同放棄權利。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

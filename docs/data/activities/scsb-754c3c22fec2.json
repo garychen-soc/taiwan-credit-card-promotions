@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-754c3c22fec2",
   "bank_id": "scsb",
   "title": "活動三：新朋友抽",
@@ -107,7 +107,48 @@
         ],
         "evidence_id": "0537972bb1c4a7ba44b5c432"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/5601",
+          "role": "activity",
+          "status": 200,
+          "sha256": "7de9c70ed39892d0e35e44de06d45d09f01dec65713a4537068e09a48827b08a",
+          "checked_at": "2026-12-01T21:22:10.916102+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/card18.html",
+          "role": "linked_page",
+          "label": "※各卡片回饋規範，請詳回饋/優惠注意事項。",
+          "status": 200,
+          "sha256": "a0329997ff4cc16423a60e716225cd1ff3a07cf44fb67406d9986f7041ac89d4",
+          "checked_at": "2026-12-01T21:24:02.668617+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "新會員投保抽：活動期間內首次註冊，並於明台官網投保達下列任一指定門檻(汽機車險強制險+任意險、旅遊險或旅平租車險單筆保費滿800元、住宅火險-屋主的好險)，免登錄即可獲抽獎資格。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

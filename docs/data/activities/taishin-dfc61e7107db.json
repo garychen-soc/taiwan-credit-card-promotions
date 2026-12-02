@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-dfc61e7107db",
   "bank_id": "taishin",
   "title": "康是美實體門市最高3.8%，網購滿額現折100元｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251201141904432",
       "content_hash": "e172a1d52d38dd672aa62f1bcce20c3bf7cfa8462476402d8f8f2fb6b1095899"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251201141904432",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3f0f22b99390bf881490a990907a5bdb22c82050cc7adb5c80f425222adaf536",
+          "checked_at": "2026-12-01T21:22:19.505474+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

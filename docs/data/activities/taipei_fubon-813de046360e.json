@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-813de046360e",
   "bank_id": "taipei_fubon",
   "title": "Costco聯名卡分期優惠",
@@ -150,7 +150,39 @@
         ],
         "evidence_id": "5368e83216a491b6ba1ecf32"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000018",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5751baa733c09b3eaa87de6bdcbaaef23f077a86ee83081227ca45c0386af25c",
+          "checked_at": "2026-12-01T21:22:18.425651+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間內，於Costco店內消費刷Costco聯名卡，單筆消費滿NT$1,000(含)以上即可申辦單筆分期，成功申辦12~30期，筆筆皆享該筆分期金額前3期免息!!"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

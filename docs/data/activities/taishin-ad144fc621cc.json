@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-ad144fc621cc",
   "bank_id": "taishin",
   "title": "Club Med精緻全包式假期，享5%折扣",
@@ -73,6 +73,15 @@
         "start": 42,
         "end": 103,
         "quote": "於可樂旅遊線上訂購指定「Club Med」系列商品，輸入優惠代碼【TSBCM2026】，並刷台新信用卡支付全額，享5%折扣"
+      },
+      {
+        "id": "911db698e8e18b48518fca99",
+        "field": "offer_condition",
+        "document_hash": "baf52d435bfbb43cc7ae4938d54105e28c36f2bd8d21034db54af4b287392b1e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+        "start": 0,
+        "end": 21,
+        "quote": "Club Med精緻全包式假期，享5%折扣"
       }
     ],
     "issues": [
@@ -81,11 +90,54 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "discount"
         ],
         "evidence_id": "8edfef583f190668a641c264"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "911db698e8e18b48518fca99"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9ac35a2c63b3052bdcf0f2cfffcab3a44c60131593f8fba238150fb5edf17bfc",
+          "checked_at": "2026-12-01T21:22:13.496913+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "Club Med精緻全包式假期，享5%折扣"
+          },
+          {
+            "source": 0,
+            "quote": "於可樂旅遊線上訂購指定「Club Med」系列商品，輸入優惠代碼【TSBCM2026】，並刷台新信用卡支付全額，享5%折扣"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

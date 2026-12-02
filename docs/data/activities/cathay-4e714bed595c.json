@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "activity_id": "cathay-4e714bed595c",
   "bank_id": "cathay",
   "title": "PChome 24h購物 累積滿額加碼 (12/1-12/31)",
@@ -39,10 +39,10 @@
       "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "12a654b33e8978aa106b6c22"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -189,9 +189,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -487,6 +487,15 @@
         "quote": "※分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋"
       },
       {
+        "id": "12a654b33e8978aa106b6c22",
+        "field": "spend_period",
+        "document_hash": "b94af1ed888dd6b753dc3cee74eccbca98e2ba6b5483706d96510474a0e5f4c5",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4.html",
+        "start": 2561,
+        "end": 2655,
+        "quote": "2026/12/1~2026/12/31於PChome 24h購物刷國泰世華信用卡消費，登錄享：累積消費(須分期付款)滿NT$150,000，加碼贈1,500點小樹點(信用卡) *活動限量"
+      },
+      {
         "id": "91e054ada122b6665b3883d2",
         "field": "offer_condition",
         "document_hash": "b94af1ed888dd6b753dc3cee74eccbca98e2ba6b5483706d96510474a0e5f4c5",
@@ -666,7 +675,63 @@
         ],
         "evidence_id": "91e054ada122b6665b3883d2"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3a1750693cf1c7565d7125047d6b8599f648b427be7a1de9b75ea97a2d5643b0",
+          "checked_at": "2026-12-01T21:22:27.664135+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "3a1750693cf1c7565d7125047d6b8599f648b427be7a1de9b75ea97a2d5643b0",
+          "checked_at": "2026-12-01T21:22:13.468496+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "8d3bfc86bb44df2f0a10bab3896c5cc7d40efcc672d69bd1448ad9e275615251",
+          "checked_at": "2026-12-02T02:35:22.308000+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        },
+        {
+          "status": 200,
+          "sha256": "c67c79496946e60e7b748761a8d0cda1cf253d64c9bc529389adb19cab5085ce",
+          "checked_at": "2026-12-02T05:23:57.427399+00:00",
+          "url": "https://24h.pchome.com.tw/edm/card/register/R17715048.htm",
+          "label": "PChome 活動網頁",
+          "role": "linked_page"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 3,
+            "quote": "2026/12/1~2026/12/31於PChome 24h購物刷國泰世華信用卡消費，登錄享：累積消費(須分期付款)滿NT$150,000，加碼贈1,500點小樹點(信用卡) *活動限量"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

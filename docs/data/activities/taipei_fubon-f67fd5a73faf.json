@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-f67fd5a73faf",
   "bank_id": "taipei_fubon",
   "title": "驫舞20《大群舞》",
@@ -73,7 +73,41 @@
         ],
         "evidence_id": "5d4dd2db480efa912bd42fcc"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000182",
+          "role": "activity",
+          "status": 200,
+          "sha256": "77ca6a7ea376af46c0094839a8ea6f1f7d14b7b2459efc59d6c138d1a5148630",
+          "checked_at": "2026-12-01T21:22:28.774433+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.npac-weiwuying.org/programs/6abf237c7a63f600076e6cb2?lang=zh",
+          "role": "linked_page",
+          "label": "官網",
+          "status": 200,
+          "sha256": "ffdb965c5c554429afe79ed6eb0d6ab77469f64db02e7b3d02d567c99110072b",
+          "checked_at": "2026-12-01T21:24:00.155223+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

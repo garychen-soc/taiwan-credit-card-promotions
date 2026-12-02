@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-23508d19e249",
   "bank_id": "taipei_fubon",
   "title": "KKBOX訂閱卡友優惠",
@@ -75,6 +75,24 @@
         "start": 77,
         "end": 91,
         "quote": "訂閱最高享家庭方案85折優惠"
+      },
+      {
+        "id": "a3a7f8916b3ec2399d3e44a6",
+        "field": "offer_condition",
+        "document_hash": "59e72f8962adb6f9d841b40994c27032e6619873f1e53e059947e5ecc2837e44",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000081",
+        "start": 179,
+        "end": 214,
+        "quote": "3人家庭方案85折 (365天，優惠價2,340元，原價2,748元)"
+      },
+      {
+        "id": "5e16fabd91e881becd795b95",
+        "field": "offer_condition",
+        "document_hash": "59e72f8962adb6f9d841b40994c27032e6619873f1e53e059947e5ecc2837e44",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000081",
+        "start": 215,
+        "end": 250,
+        "quote": "6人家庭方案85折 (365天，優惠價2,650元，原價3,120元)"
       }
     ],
     "issues": [
@@ -86,8 +104,45 @@
           "discount"
         ],
         "evidence_id": "cdbb1f0156aa0e8a3d360104"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "a3a7f8916b3ec2399d3e44a6"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "5e16fabd91e881becd795b95"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000081",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a47bbc65314930f1fd22d311768eae44b86306bab89b586adc5bb7b44136ba24",
+          "checked_at": "2026-12-01T21:22:13.021057+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

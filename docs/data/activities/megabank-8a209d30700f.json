@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-8a209d30700f",
   "bank_id": "megabank",
   "title": "宇宙明星BT21 VISA金融卡 首刷送BT21行李箱束帶",
@@ -118,7 +118,50 @@
         ],
         "evidence_id": "5a587db5ad0db198faea4731"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115h2bt21-vd",
+          "role": "activity",
+          "status": 200,
+          "sha256": "388f94b07d7a922417ed5b297f1209810145e41b227199285e910ce9325e396b",
+          "checked_at": "2026-12-01T21:22:06.529919+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "持卡人需於符合消費門檻後並完成登錄參加本活動，始符合回饋資格，完成登錄者視為同意本活動內容與注意事項。每人限兌領贈品乙份。"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內首次申辦BT21 VISA金融卡， 開卡後30日內新增一般消費累積達NT$1,000，即可獲得「BT21行李箱束帶」乙個。 (需登錄，限量1,500份)"
+          },
+          {
+            "source": 0,
+            "quote": "贈品限量登錄1,500份。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

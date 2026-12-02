@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "activity_id": "cathay-8d2ee73ee39c",
   "bank_id": "cathay",
   "title": "活動１：PChome會員刷卡滿額加碼享最高1% P幣回饋",
@@ -76,6 +76,11 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動１：PChome會員刷卡滿額加碼享最高1% P幣回饋】",
+      "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3.model.json",
+      "content_hash": "96613dc18810c674b0aae75299bd7dcaa66024c2c459a7dfb33852b8e177cf51"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -85,7 +90,64 @@
         ],
         "evidence_id": "d0c066fbe9706170185c4dab"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6301a4ec29d907516b08e3658f6c1c8c65fbd4627586818322afa8e89ae83d6a",
+          "checked_at": "2026-12-01T21:22:18.908200+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "6301a4ec29d907516b08e3658f6c1c8c65fbd4627586818322afa8e89ae83d6a",
+          "checked_at": "2026-12-01T21:22:27.155063+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "96613dc18810c674b0aae75299bd7dcaa66024c2c459a7dfb33852b8e177cf51",
+          "checked_at": "2026-12-02T02:35:22.681181+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        },
+        {
+          "status": 200,
+          "sha256": "c67c79496946e60e7b748761a8d0cda1cf253d64c9bc529389adb19cab5085ce",
+          "checked_at": "2026-12-02T05:23:57.427399+00:00",
+          "url": "https://24h.pchome.com.tw/edm/card/register/R17715048.htm",
+          "label": "PChome 活動網頁",
+          "role": "linked_page"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 3,
+            "quote": "【活動１：PChome會員刷卡滿額加碼享最高1% P幣回饋】"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

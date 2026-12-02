@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-5c261d126f4b",
   "bank_id": "ubot",
   "title": "聯邦好友健康力免費送",
@@ -120,7 +120,50 @@
         ],
         "evidence_id": "e0021c95011c723c51dff343"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2025/20251114010/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6ca796e1b7d3186a03d703aba862821d7399372c7fe2f8a8f79ed2efff103a87",
+          "checked_at": "2026-12-01T21:22:16.540836+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "聯邦銀行 | 聯邦好友健康力免費送"
+          },
+          {
+            "source": 0,
+            "quote": "【聯邦好友健康力免費送】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：即日起~115/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

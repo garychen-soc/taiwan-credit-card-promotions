@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-2aa76d1b00ac",
   "bank_id": "taipei_fubon",
   "title": "鑽保卡新戶享保費分期優惠",
@@ -277,7 +277,44 @@
         ],
         "evidence_id": "432f9cc473fecb285b9c260e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000273",
+          "role": "activity",
+          "status": 200,
+          "sha256": "714c58687476df6cb662e8be9821b07a37dd87c88434b91624ec37f39ba5e81b",
+          "checked_at": "2026-12-01T21:22:29.776776+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "新戶申辦鑽保卡正卡(限線上申辦)，核卡後60天內，單筆5萬元以下保費，享首年12期分期0利率 (需登錄，分期保費不再享原產品0.5%現金回饋)"
+          },
+          {
+            "source": 0,
+            "quote": "參加本活動之客戶(限正卡人參加)，須於申辦富邦鑽保卡時勾選保費優惠為「12期0利率」，且需於【Fubon+台北富邦行動銀行】完成活動登錄，登錄成功後透過各保險公司向本行申請扣繳之保費，始可享有首年12期分期0利率之優惠，期滿將依客戶於【Fubon+台北富邦行動銀行】或【網路銀行】設定之保費優惠，提供單筆5萬元以下保費3期、6期0利率或0.5%現金回饋。分期0利率：分期利率、手續費與總費用年百分率均為0%。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-8fc476663bb4",
   "bank_id": "obank",
   "title": "王道財富無限卡 國內精選住宿、美食、高鐵禮遇",
@@ -101,7 +101,40 @@
         ],
         "evidence_id": "adad99ba8bdfaacf1e66b8a4"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2026031605",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d84ea8ef95ea8e9fee90e522009de345c3c39714196f8781da575e74cf374669",
+          "checked_at": "2026-12-01T21:22:14.345477+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026031605",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "99581f09669d95ed3b9dcd802aa6ff282511a33285db92f672607433e7940dc8",
+          "checked_at": "2026-12-01T21:22:15.338799+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-747a83fbe2cf",
   "bank_id": "taipei_fubon",
   "title": "悍勇卡首刷滿額贈聯名保溫杯",
@@ -246,7 +246,39 @@
         ],
         "evidence_id": "60e063686342de646f19128b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000294",
+          "role": "activity",
+          "status": 200,
+          "sha256": "afabcfeec3469782fc1aec897ca94ed7c8f5188e9ac663a5accd1a6a73a5609c",
+          "checked_at": "2026-12-01T21:22:25.857503+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間內首次申辦悍將勇士聯名信用卡正卡，完成指定任務，贈「悍將勇士聯名保溫杯」乙個。\n新戶任務(自申辦日起前6個月未持有任一張富邦信用卡正卡者)：核卡後30天內累積一般消費滿3,000元，並完成活動登錄"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

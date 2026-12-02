@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-d6274ff9ae80",
   "bank_id": "sinopac",
   "title": "學費代繳享三重優惠，回饋最高500元刷卡金",
@@ -268,7 +268,60 @@
         ],
         "evidence_id": "b879a37205b655aaf7544642"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "46789da9b835c03951dfa585658720d4b01ad0f8d27f3152879c2d9d9aa942d8",
+          "checked_at": "2026-12-01T21:22:24.844244+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/manage/credit-staging-single.html",
+          "role": "linked_page",
+          "label": "單筆分期",
+          "status": 200,
+          "sha256": "9c4b43c266cbcd7fabe26b41dab2184838fe7327f782de39b50212fef065d8c6",
+          "checked_at": "2026-12-01T21:24:21.511853+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkt.ctbcbank.com/recent/202612/N2025121800001_01-31/index.html",
+          "role": "linked_page",
+          "label": "繳費活動網頁",
+          "status": 202,
+          "sha256": "ef0ac6282c6d376d5a4616468890cb209bbfdf20eb5eadd091919f901426262f",
+          "checked_at": "2026-12-01T21:24:16.326650+00:00"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※滿額享回饋」活動需登錄，自登錄當月起，繳納學費當月累積滿額享刷卡金回饋，上半年開放登錄2萬名，下半年分別於7/1及8/1各開放1萬名，上半年已登錄者毋須重新登錄，自登錄當月起享活動資格，不得溯及既往。"
+          },
+          {
+            "source": 0,
+            "quote": "限活動期間內，透過i繳費、聯卡中心學費通平台繳納，繳納費用達門檻並完成登錄（登錄當月起之繳納費用方可納入計算），方享回饋資格，逾期未登錄者視同放棄，上半年開放登錄2萬名，下半年分別於7/1及8/1各開放1萬名，上半年已登錄者毋須重新登錄，自登錄當月起享活動資格，不得溯及既往。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

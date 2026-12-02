@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-a38f720892cd",
   "bank_id": "chb",
   "title": "【線上購物】網購平台11月優惠活動",
@@ -56,6 +56,33 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3496",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f681e2ac079152223e4868349dbff54c1fed2346897b0a20fd910e12f50bd520",
+          "checked_at": "2026-12-01T21:22:11.951358+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [

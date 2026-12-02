@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-c39ae826314f",
   "bank_id": "first",
   "title": "義享時尚廣場",
@@ -74,7 +74,52 @@
         ],
         "evidence_id": "f578488a2f7ed3d2b34ba034"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/CardActivitySchedule?typeDepartment=ESKYLAND_shopping",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:05.072522+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "義享時尚廣場",
+          "record_id": "1565691487781",
+          "category": "department_store_shopping",
+          "page": 1,
+          "status": 200,
+          "sha256": "8a3a1f1a7929e376f289f662592a85f37731e973bea4337c690700b72cb84069"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 2,
+            "quote": "館內消費滿額享優惠"
+          },
+          {
+            "source": 2,
+            "quote": "館內消費滿額享優惠"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

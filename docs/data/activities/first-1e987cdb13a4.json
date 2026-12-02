@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-1e987cdb13a4",
   "bank_id": "first",
   "title": "JCB晶緻卡獨享禮遇",
@@ -58,7 +58,74 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710103101",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:09.848814+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.taodining.com.tw/home/event.php",
+          "role": "linked_page",
+          "label": "JCB晶緻卡專屬禮遇優惠網站",
+          "status": 200,
+          "sha256": "cf386f4885f7ad6c21365c7c4d012154f3bf55921c45899fca7563af2e47660e",
+          "checked_at": "2026-12-02T02:34:15.751599+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/services/dining-food/starbucks2026/",
+          "role": "linked_page",
+          "label": "星巴克優惠",
+          "status": 200,
+          "sha256": "ac1fed623a33cc83f7a6bb01e7080d5f05a6f244ea006a007442e663a9855293",
+          "checked_at": "2026-12-02T02:34:15.751351+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.specialoffers.jcb/zh-tw/services/travel/tigerairtw2026/",
+          "role": "linked_page",
+          "label": "台灣虎航優惠",
+          "status": 200,
+          "sha256": "e231c66d1caf3418d9e38923595cdcff75c7fb285eb94e8fe6bc48d25d9b88be",
+          "checked_at": "2026-12-02T02:34:15.751414+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "JCB晶緻卡獨享禮遇",
+          "record_id": "1565710103101",
+          "category": "activity_other",
+          "page": 2,
+          "status": 200,
+          "sha256": "f22f391775bd7592474e5235051c1bf104ed04b27d0ab78be54ff50efeb480ed"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 5,
+            "quote": "免費機場接送"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

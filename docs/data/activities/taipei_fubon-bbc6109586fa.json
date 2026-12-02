@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-bbc6109586fa",
   "bank_id": "taipei_fubon",
   "title": "和逸飯店台北民生館/忠孝館",
@@ -131,7 +131,32 @@
         ],
         "evidence_id": "b9b76ec422e79ee580e43d62"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000150",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a008220a10943513cfb913556b73b3301399e0d0c8facf937b50fe71fee62c69",
+          "checked_at": "2026-12-01T21:22:25.621196+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

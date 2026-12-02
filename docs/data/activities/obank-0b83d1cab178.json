@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-0b83d1cab178",
   "bank_id": "obank",
   "title": "王道O! Range Card 新卡上市 專屬優惠",
@@ -56,6 +56,40 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-compaign",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6a803a195ae932c388509d5912aa280141a14cd4e3f33dfb75d7b41a08351602",
+          "checked_at": "2026-12-01T21:22:28.825021+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "你的局，都有O! Range一卡搞定！ 新戶支付、外送 最高12.8%現金回饋 指定百貨餐飲、購票 最高3.8%現金回饋"
+          }
+        ]
+      }
+    },
     "condition_clauses": []
   },
   "source_links": [

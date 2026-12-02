@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-2b8c78ef6092",
   "bank_id": "obank",
   "title": "王道購物節！刷momo購物享最高新台幣1,088元現金回饋",
@@ -132,7 +132,40 @@
         ],
         "evidence_id": "843c1949453e61cf04efd471"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_10",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ae6b25ce8fdc25c538090114ab00eb367eb8d27d7bae219af21d4b7b50cee183",
+          "checked_at": "2026-12-01T21:22:24.775697+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_10",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "d52e7c09630681c2e3d3bd2a5d9b6aa09f8afc4c0b07184dbf2a481a4b94e5fe",
+          "checked_at": "2026-12-01T21:22:14.640166+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

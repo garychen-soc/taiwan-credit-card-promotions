@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-32aea5e364e8",
   "bank_id": "esun",
   "title": "帳單e化享回饋 生活簡單多e點｜活動二 不限首次申辦：享玉山e point 10,000點抽獎機會1次 (登錄不限名額，每階段各抽出1名)。",
@@ -69,6 +69,11 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動二】不限首次申辦：享玉山e point 10,000點抽獎機會1次 (登錄不限名額，每階段各抽出1名)。",
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8073",
+      "content_hash": "87d8e7efdc8c678a4aec8119923b553043d15cfa9c6fe82aaae84e960aaff1c5"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -76,7 +81,33 @@
         ],
         "evidence_id": "755a327868fb3fea0ca44e56"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8073",
+          "role": "activity",
+          "status": 200,
+          "sha256": "87d8e7efdc8c678a4aec8119923b553043d15cfa9c6fe82aaae84e960aaff1c5",
+          "checked_at": "2026-12-01T21:22:14.592861+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

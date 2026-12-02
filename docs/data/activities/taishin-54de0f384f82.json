@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-54de0f384f82",
   "bank_id": "taishin",
   "title": "馥蘭朵烏來渡假酒店",
@@ -106,7 +106,39 @@
         ],
         "evidence_id": "707a11b631dc62d8aaf7e2d9"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fd311df3e842233c3dcc25328fe56ccab7fe777c248ab50d0391c53c6bec181d",
+          "checked_at": "2026-12-01T21:22:28.341716+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "大浴場(2人同行優惠價)：淡季平日1,300元；淡季假日/旺季平日1,400元；旺季假日1,500元"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

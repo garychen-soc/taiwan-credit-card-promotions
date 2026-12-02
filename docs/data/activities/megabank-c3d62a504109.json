@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-c3d62a504109",
   "bank_id": "megabank",
   "title": "指定信用卡自動分期設定",
@@ -400,7 +400,52 @@
         ],
         "evidence_id": "3d6d9682a110b0a7d4a30770"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/auto_installment",
+          "role": "activity",
+          "status": 200,
+          "sha256": "744de86c929d4d864a545b63faf07cca8bc16d4d4855a7a783a5b204d517cf6b",
+          "checked_at": "2026-12-01T21:22:15.959832+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/premium-installment",
+          "role": "linked_page",
+          "label": "保費刷兆豐 0 利率分期輕鬆繳",
+          "status": 200,
+          "sha256": "50ba579cd706ad29f84d23da033ce17e9862a87465fffebecdad6983ebed2b5c",
+          "checked_at": "2026-12-01T21:24:12.658757+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間\n115/1/1~12/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：115/1/1~12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

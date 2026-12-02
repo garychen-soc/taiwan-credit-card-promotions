@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-bb4af28c02e6",
   "bank_id": "ubot",
   "title": "U幣自由換-注意事項",
@@ -69,7 +69,39 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b95083f207dbb628b043c4070226b58cde36fb07697f46f78dd659767786ba0f",
+          "checked_at": "2026-12-01T21:22:24.068957+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "U幣有效期限為2年，依該筆U幣回饋入系統當日起算2年後之當月底到期，限兌換MaiCoin指定加密貨幣序號，持卡人不得要求更換序號之幣種或折換現金，若到期U幣將予以歸零。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

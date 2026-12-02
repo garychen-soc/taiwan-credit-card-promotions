@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-b9f642442d1d",
   "bank_id": "kgi",
-  "title": "專業守護 全面檢測",
+  "title": "全方位專業健檢 成為最安心的守護",
   "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
   "registration_text": "本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠。",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "kgi-b9f642442d1d",
     "campaign_id": "kgi-b9f642442d1d",
     "bank_id": "kgi",
-    "title": "專業守護 全面檢測",
+    "title": "全方位專業健檢 成為最安心的守護",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
@@ -95,6 +95,15 @@
         "start": 1220,
         "end": 1303,
         "quote": "持卡人於美兆健康管理消費之10%刷卡金回饋，回饋時須為有效流通卡且無逾期未繳款之情形；倘回饋時未持有本行任一有效流通卡或違反本行信用卡契約等情事時，將喪失活動回饋資格"
+      },
+      {
+        "id": "955c74c489bacca6e0d29471",
+        "field": "offer_condition",
+        "document_hash": "9051d4492890db05a2c188dc6e01c6170236f67a1d9abc5633c345470eddd9f5",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
+        "start": 174,
+        "end": 207,
+        "quote": "各分院適用，預約健檢須註明為凱基卡友，若未告知恕無法享有刷卡金回饋"
       }
     ],
     "issues": [
@@ -114,8 +123,145 @@
           "reward"
         ],
         "evidence_id": "1b9531e0c64ce9d0cc0c7ad7"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "955c74c489bacca6e0d29471"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "全方位專業健檢 成為最安心的守護",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
+      "content_hash": "365320a6afefb0e8aacb950a990f51a1acb0b42bc01af131a78fd92e1f4af027"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/exam",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b420cd84f82dce6a4f9a165552a0094aba10078117fbf3d42cf9945f6373afa7",
+          "checked_at": "2026-12-01T21:22:20.885226+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/-/media/files/kgib/personal/promotion/card-campaign/health/fa-5000.pdf",
+          "role": "attachment",
+          "label": "基礎A方案5,000元",
+          "status": 200,
+          "sha256": "19a0d927cfa0b063bcae0c033b5e77a0caa160616230b11278d373e9cfbe29ab",
+          "checked_at": "2026-12-01T21:24:02.863478+00:00",
+          "format": "pdf",
+          "pages": 1
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/-/media/files/kgib/personal/promotion/card-campaign/health/b-8000.pdf",
+          "role": "attachment",
+          "label": "健康B方案8,000元",
+          "status": 200,
+          "sha256": "0c38d88d823913583eb94410e851ba3ccfd29ddb77a26b5b8c3f5a204710ada0",
+          "checked_at": "2026-12-01T21:24:04.299307+00:00",
+          "format": "pdf",
+          "pages": 1
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/-/media/files/kgib/personal/promotion/card-campaign/health/ec15000.pdf",
+          "role": "attachment",
+          "label": "高階C方案15,000元",
+          "status": 200,
+          "sha256": "5e85160fc0d3d35da606c9a0128c764a7970c350a3c3f56343233c4985fdf7b2",
+          "checked_at": "2026-12-01T21:24:19.597147+00:00",
+          "format": "pdf",
+          "pages": 2
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/-/media/files/kgib/personal/promotion/card-campaign/health/c.pdf",
+          "role": "attachment",
+          "label": "了解方案",
+          "status": 200,
+          "sha256": "14f547243ddb0020c11fa4d83cd562b1ed3948f212e8217623ff24d7707d14f5",
+          "checked_at": "2026-12-01T21:24:11.052434+00:00",
+          "format": "pdf",
+          "pages": 3
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/-/media/files/kgib/personal/promotion/card-campaign/health/d.pdf",
+          "role": "attachment",
+          "label": "了解方案",
+          "status": 200,
+          "sha256": "c7d3fe1c363a811b593fe3517b48cd4b0a90f5affc2ee64f881b7ed99841d987",
+          "checked_at": "2026-12-01T21:23:59.912955+00:00",
+          "format": "pdf",
+          "pages": 5
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/-/media/files/kgib/personal/promotion/card-campaign/health/h.pdf",
+          "role": "attachment",
+          "label": "了解方案",
+          "status": 200,
+          "sha256": "cade0bfc91992f8d981f8446b0ca2ffd604dc1e6f6af48affb2cdf20431a2333",
+          "checked_at": "2026-12-01T21:24:01.465383+00:00",
+          "format": "pdf",
+          "pages": 2
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/-/media/files/kgib/personal/promotion/card-campaign/health/g.pdf",
+          "role": "attachment",
+          "label": "了解方案",
+          "status": 200,
+          "sha256": "7512df9bdee1131bb8975d6e39a4219bd0a7b36460c8ca72e3bad6ef3aa13f9f",
+          "checked_at": "2026-12-01T21:24:03.302287+00:00",
+          "format": "pdf",
+          "pages": 2
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 2,
+            "quote": "基礎A方案5,000元（卡友健檢方案價格）"
+          },
+          {
+            "source": 3,
+            "quote": "健康B方案8,000元（卡友健檢方案價格）"
+          },
+          {
+            "source": 4,
+            "quote": "高階C方案15,000元（卡友健檢方案價格）"
+          },
+          {
+            "source": 5,
+            "quote": "了解方案（卡友健檢方案價格）"
+          },
+          {
+            "source": 6,
+            "quote": "了解方案（卡友健檢方案價格）"
+          },
+          {
+            "source": 7,
+            "quote": "了解方案（卡友健檢方案價格）"
+          },
+          {
+            "source": 8,
+            "quote": "了解方案（卡友健檢方案價格）"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

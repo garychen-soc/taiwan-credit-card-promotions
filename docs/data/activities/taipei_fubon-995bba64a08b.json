@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-995bba64a08b",
   "bank_id": "taipei_fubon",
   "title": "2027年春季巧虎大型舞臺",
@@ -73,7 +73,32 @@
         ],
         "evidence_id": "939e67464a88cd7d6670432e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000180",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fdd540e4efc4f5015781a47363723000889b2ef3c409ca34b138e29832127af5",
+          "checked_at": "2026-12-01T21:22:15.107279+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

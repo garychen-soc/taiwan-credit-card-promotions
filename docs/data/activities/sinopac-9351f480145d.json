@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-9351f480145d",
   "bank_id": "sinopac",
   "title": "KKday 全球商品滿4,000元折400元",
@@ -178,7 +178,51 @@
         ],
         "evidence_id": "16c0784f6174af241c585cba"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac78330db030f96b1c431391dffe68b1193c0b2803bf1de827609c13d9105641",
+          "checked_at": "2026-12-01T21:22:15.572314+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kkday.com/zh-tw/affiliate/whlb/banksinopac?cid=22937",
+          "role": "linked_page",
+          "label": "立即預訂",
+          "status": 403,
+          "checked_at": "2026-12-01T21:24:09.958900+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "於KKday X永豐銀行專屬網頁，以永豐信用卡預訂全球商品並支付全額，輸入折扣碼SINOPAC400，方可適用「單筆滿NT$4,000折扣NT$400」優惠！"
+          },
+          {
+            "source": 0,
+            "quote": "※折扣碼總限量共500組，先用先贏，用完為止；請於訂單結帳前輸入折扣碼，結帳完畢後恕不受理。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

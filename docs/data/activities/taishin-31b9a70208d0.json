@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-31b9a70208d0",
   "bank_id": "taishin",
   "title": "MyCard刷台新Richart卡最高送50點，再抽無線耳機｜活動期間",
@@ -74,7 +74,39 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028093409077",
       "content_hash": "2d6f6e3a23589cd2591a62f59ef1169f5e53d5368be88329ba56436740678890"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028093409077",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f5a10e5ca9c3f6b3d78d466effedfb3b8b442bdeb4ae1d30e1de07c5122a587f",
+          "checked_at": "2026-12-01T21:22:28.588801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "※每一會員限領一次，活動結束後10個工作天後進行回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

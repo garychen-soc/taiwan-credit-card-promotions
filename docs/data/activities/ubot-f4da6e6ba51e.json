@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-f4da6e6ba51e",
   "bank_id": "ubot",
-  "title": "王品瘋Pay享6%回饋",
+  "title": "聯邦銀行 | 115年Q4王品瘋美食",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
   "registration_text": "",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "ubot-f4da6e6ba51e",
     "campaign_id": "ubot-f4da6e6ba51e",
     "bank_id": "ubot",
-    "title": "王品瘋Pay享6%回饋",
+    "title": "聯邦銀行 | 115年Q4王品瘋美食",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
@@ -346,7 +346,46 @@
         ],
         "evidence_id": "01e1a6130dd7a5ffc8a25b0a"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | 115年Q4王品瘋美食",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+      "content_hash": "b2985ec604e60df7b7c4fefeb7f94889952fd187d5412071efe45da8fb45b522"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b2985ec604e60df7b7c4fefeb7f94889952fd187d5412071efe45da8fb45b522",
+          "checked_at": "2026-12-01T21:24:05.724353+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

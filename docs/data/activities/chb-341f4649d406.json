@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-341f4649d406",
   "bank_id": "chb",
   "title": "【交通/加油】刷彰銀卡搭高鐵 享商務車廂升等優惠",
@@ -212,7 +212,43 @@
         ],
         "evidence_id": "ab0c8792965dab689a66b280"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3388",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5881333b45eb41708f1036deaa2356536b5595d92c81cfd2355959543f2f8048",
+          "checked_at": "2026-12-01T21:22:24.625085+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "持卡人帳單累計一般消費金額達下列門檻享免費升等優惠："
+          },
+          {
+            "source": 0,
+            "quote": "1.114年度帳單累計一般消費金額100萬元（含）以上，VISA無限卡 mastercard世界卡 馬偕認同卡(世界商務卡) 每月免費升等2張，VISA商務/商旅御璽卡，每月免費升等1張。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

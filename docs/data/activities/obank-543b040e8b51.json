@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-543b040e8b51",
   "bank_id": "obank",
   "title": "王道財富無限卡刷海外 最高22.5%優惠",
@@ -87,7 +87,41 @@
         ],
         "evidence_id": "147e5d80e0216dbbe8b027fb"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2026030201",
+          "role": "activity",
+          "status": 200,
+          "sha256": "80f8dc8429fd68ee73651f398e885a4a3a427d2c4816f48920bf85685e054994",
+          "checked_at": "2026-12-01T21:22:09.882714+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026030201",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "30094676ae8b0ddd7403dbe818093f18f3ef86eed7111fd13cebbc39d8c9c879",
+          "checked_at": "2026-12-01T21:22:18.410884+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

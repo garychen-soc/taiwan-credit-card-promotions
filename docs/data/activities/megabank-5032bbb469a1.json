@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-5032bbb469a1",
   "bank_id": "megabank",
   "title": "Gogoro 購車分期滿額禮",
@@ -356,7 +356,43 @@
         ],
         "evidence_id": "4029beb9e6bc96c6bc310dbf"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/buygogoro",
+          "role": "activity",
+          "status": 200,
+          "sha256": "802fb1e68f9cdbf427795e9f47a1465e98a9c784f6b886d52be093a01c5dda0f",
+          "checked_at": "2026-12-01T21:22:06.823664+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動內容：Gogoro 聯名卡於實體門市購車單筆分期消費滿 NT$30,000，並完成【登錄】享加碼 NT$500 刷卡金回饋，總限量 2,000 名。"
+          },
+          {
+            "source": 0,
+            "quote": "※活動登錄開放期間：115/7/1~9/30開放1,000名、115/10/1~12/31開放1,000名。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

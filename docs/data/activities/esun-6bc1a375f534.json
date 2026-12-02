@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-6bc1a375f534",
   "bank_id": "esun",
   "title": "KKday 日本JR鐵路享93折；全球商品滿額現折10%",
@@ -989,7 +989,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "8bba7a5cc20829b4d694f101"
       },
@@ -1090,7 +1091,87 @@
         ],
         "evidence_id": "aeaa804dcb9094d6be7a5a70"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3200",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d13076abcd2f75989bfb4c2c8e5fd4c83469257fbb9ea2587eaf315452527045",
+          "checked_at": "2026-12-01T21:22:15.141859+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/service@kkday.com",
+          "role": "linked_page",
+          "label": "service@kkday.com",
+          "status": 200,
+          "sha256": "b19f3cc3bbc76fcd6c60fcf827a738d3c0f39f1a183978785160d9f77dcf6966",
+          "checked_at": "2026-12-01T21:23:59.188228+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kkday.com/zh-tw/promo/esun_FX",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 403,
+          "checked_at": "2026-12-01T21:24:14.091584+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://esun.co/OMDTX",
+          "role": "linked_page",
+          "label": "登錄問卷",
+          "status": 200,
+          "sha256": "71dafe01e3677b84d04468b5349ee57a5c4c41132c48597f9719b19600835415",
+          "checked_at": "2026-12-01T21:23:59.188485+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kkday.com/static/zh-tw/about/TermsAndConditions.html",
+          "role": "linked_page",
+          "label": "FAQ",
+          "status": 200,
+          "sha256": "d6adf655c2c70c02a626d048b95f15149b1240053a86a16f70c040d001e6e459",
+          "checked_at": "2026-12-01T21:24:01.922063+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
+          "role": "linked_page",
+          "label": "詳情請見",
+          "status": 200,
+          "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
+          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：2026/11/15~2026/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "※ 每次結帳限擇一折扣碼折抵，活動期間每會員限用2次。折扣碼數量有限，以實際結帳時間之順序為準，用完為止。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

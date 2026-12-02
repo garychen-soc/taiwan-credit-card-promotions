@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-cccd4717d78d",
   "bank_id": "taishin",
   "title": "新光三越贈最高21%，週年慶刷台新信用卡｜首七日skm pay獨享 每卡最高回饋上限50萬skm points，與名品/大家電/法雅客/[i]Store單筆滿10,000元贈5,000 點skm points擇一兌換",
@@ -517,7 +517,52 @@
         ],
         "evidence_id": "eb8212cd0f1370f9a570ffd1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814165339540",
+          "role": "activity",
+          "status": 200,
+          "sha256": "356bf731ab10975fecc4709d8b4c3dd8cdad4978b19aca86aa1a22a35ca11296",
+          "checked_at": "2026-12-01T21:22:06.046524+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
+          "role": "linked_page",
+          "label": "新新券活動網頁",
+          "status": 200,
+          "sha256": "833e4bcffa252b311d26023b10202f9b116dd342e4efd93940cc54d38722f3bd",
+          "checked_at": "2026-12-01T21:24:04.550073+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間，當日單店以skm pay/台新Pay綁定台新銀行信用卡，刷卡消費累計達檻，贈指定數額skm points乙份。\n滿8,000元，贈1,000 點skm points (限量12,000份)*此檻僅適用指定店別"
+          },
+          {
+            "source": 0,
+            "quote": "※活動期間每正卡ID限回饋一次\n※由台新銀行事後回饋，預計2027/2/28前回饋"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

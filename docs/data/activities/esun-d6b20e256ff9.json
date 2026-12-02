@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-d6b20e256ff9",
   "bank_id": "esun",
   "title": "明台產險線上投保，玉山專屬優惠開跑｜加碼活動 線上投保明台產險，玉山e point回饋再升級",
@@ -128,6 +128,24 @@
         "quote": "活動期間內於明台產險專屬網路投保頁面投保(輸入專案代碼:卡號前六碼)或玉山Wallet保好險投保(輸入專案代碼:WALLET)，登錄且核保成功，單筆保費達10,000元，再加碼贈「50點玉山e point 」! (活動期間內歸戶不限次數)"
       },
       {
+        "id": "43c21a438969e27717310aff",
+        "field": "offer_condition",
+        "document_hash": "e73b2d8dfd5954cd723491620a428cb1b000bc5e7cd9a74a1724b761d489d200",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10015",
+        "start": 30,
+        "end": 55,
+        "quote": "活動一、單筆滿額最高贈玉山e point 200點"
+      },
+      {
+        "id": "5c02aec26af4a5de9acd183b",
+        "field": "offer_condition",
+        "document_hash": "e73b2d8dfd5954cd723491620a428cb1b000bc5e7cd9a74a1724b761d489d200",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10015",
+        "start": 239,
+        "end": 252,
+        "quote": "加碼回饋玉山e point"
+      },
+      {
         "id": "d7017b49b1ca394647500489",
         "field": "offer_condition",
         "document_hash": "e73b2d8dfd5954cd723491620a428cb1b000bc5e7cd9a74a1724b761d489d200",
@@ -156,7 +174,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "points"
         ],
         "evidence_id": "1c5a4cbfce8bc9bc96bf1654"
       },
@@ -168,11 +187,77 @@
       },
       {
         "fields": [
+          "points"
+        ],
+        "evidence_id": "43c21a438969e27717310aff"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "5c02aec26af4a5de9acd183b"
+      },
+      {
+        "fields": [
           "registration_scope"
         ],
         "evidence_id": "d7017b49b1ca394647500489"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10015",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac6196d028574243c75d676ca94572cd35373de8cc570e6d7661d937a15de6ba",
+          "checked_at": "2026-12-01T21:22:27.426275+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
+          "role": "linked_page",
+          "label": "詳情請見",
+          "status": 200,
+          "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
+          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/about/announcement/announcement?i=q-QR0Y9cnkmk_9CPRwrbbA",
+          "role": "linked_page",
+          "label": "個人資料運用請見玉山銀行資料共享合作專區",
+          "status": 200,
+          "sha256": "ed0037ec4fe67048610898c9741709820889faf809dfa1e52bab91d322f512c9",
+          "checked_at": "2026-12-01T21:24:04.275510+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內於明台產險專屬網路投保頁面投保(輸入專案代碼:卡號前六碼)或玉山Wallet保好險投保(輸入專案代碼:WALLET)，登錄且核保成功，單筆保費達指定金額，最高贈「200點玉山e point 」! (玉山e point 1點＝1元)"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間內於明台產險專屬網路投保頁面投保(輸入專案代碼:卡號前六碼)或玉山Wallet保好險投保(輸入專案代碼:WALLET)，登錄且核保成功，單筆保費達10,000元，再加碼贈「50點玉山e point 」! (活動期間內歸戶不限次數)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

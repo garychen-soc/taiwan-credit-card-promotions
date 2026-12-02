@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-8b3d82d1d5ea",
   "bank_id": "ubot",
   "title": "yesgogogo即食購",
@@ -491,7 +491,70 @@
         ],
         "evidence_id": "5d248bdfe21ac746df914341"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "156dd04a17748943fc35af2ccc6386029d8c15edc9be09eb22557305df915b54",
+          "checked_at": "2026-12-01T21:24:09.821169+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://www.yesgogogo.com/activity/cardMemberGift_2026SecondHalf",
+          "role": "linked_page",
+          "label": "yesgogogo即食購",
+          "status": 200,
+          "sha256": "b58cc4000b3e441d439a96506558a4dacad80d28e5f034fcb7d33324da25f234",
+          "checked_at": "2026-12-01T21:24:08.568196+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://reurl.cc/1vVo18",
+          "role": "linked_page",
+          "label": "聯邦卡友專屬註冊頁",
+          "status": 200,
+          "sha256": "a107df41222a971b1b8d9fc707bc553b3acf39b220c7d43b67173bdd750749ff",
+          "checked_at": "2026-12-01T21:23:59.188319+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/dspActivateCard.aspx",
+          "role": "linked_page",
+          "label": "我要開卡",
+          "status": 200,
+          "sha256": "67c9b006d4d1723e48db11ed764488f07a9fd65687c621e063c296d924c1e543",
+          "checked_at": "2026-12-01T21:24:07.388044+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115.7.1-115.12.31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：115.7.1-115.12.31。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

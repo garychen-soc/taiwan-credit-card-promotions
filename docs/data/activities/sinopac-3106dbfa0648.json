@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-3106dbfa0648",
   "bank_id": "sinopac",
   "title": "月月超級Pay",
@@ -125,7 +125,39 @@
         ],
         "evidence_id": "d03db1bcec2592500a58ab89"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "51897941889e5c1869cf436d496db1b99ce48b9a5974c8dc53c154febecfd584",
+          "checked_at": "2026-12-01T21:22:27.567185+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動內容：使用指定支付刷永豐信用卡，登錄後單滿7,000元(含)以上，最高享「200元刷卡金」。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

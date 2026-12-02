@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-f66b64a91942",
   "bank_id": "taishin",
   "title": "【全站商品享4%折扣優惠】",
@@ -89,6 +89,24 @@
         "start": 35,
         "end": 51,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "2a3624622708d7a931618b39",
+        "field": "offer_condition",
+        "document_hash": "be21217829b384d3c3e780e8c4392205cfdb1af9d5086d1f0916a6342cb852f0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+        "start": 0,
+        "end": 13,
+        "quote": "【全站商品享4%折扣優惠】"
+      },
+      {
+        "id": "00a54792b6cfdb15c76b5e08",
+        "field": "offer_condition",
+        "document_hash": "be21217829b384d3c3e780e8c4392205cfdb1af9d5086d1f0916a6342cb852f0",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+        "start": 97,
+        "end": 115,
+        "quote": "並以台新卡支付全額，即享4%折扣優惠"
       }
     ],
     "issues": [
@@ -100,8 +118,64 @@
           "card"
         ],
         "evidence_id": "0f1313bd0c33609f7856819a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2a3624622708d7a931618b39"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "00a54792b6cfdb15c76b5e08"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8f518d126ed24d4328d6dd97bd9540109ab07eff9f75d6b1e1c0460131d3071f",
+          "checked_at": "2026-12-01T21:22:25.040424+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.klook.com/zh-TW/tetris/promo/taishinbank/?aid=27136&utm_medium=affiliate-alwayson&utm_source=non-network&utm_campaign=27136&utm_term=&utm_content=",
+          "role": "linked_page",
+          "label": "台新x Klook專屬活動網頁",
+          "status": 403,
+          "checked_at": "2026-12-01T21:24:07.417819+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【全站商品享4%折扣優惠】"
+          },
+          {
+            "source": 0,
+            "quote": "並以台新卡支付全額，即享4%折扣優惠"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

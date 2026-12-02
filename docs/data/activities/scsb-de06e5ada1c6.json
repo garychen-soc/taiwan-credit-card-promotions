@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-de06e5ada1c6",
   "bank_id": "scsb",
   "title": "生活小確幸!一般消費滿額 7-11、全家指定支付最高享5%",
@@ -290,7 +290,43 @@
         ],
         "evidence_id": "5b881def6a545caba156c243"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e4d6f6b87d3fe55eef25199aa4bafa5ad713d869502ba713f2860f67c9be7a8a",
+          "checked_at": "2026-12-01T21:22:24.552470+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動內容：辦理本行帳戶扣繳本行信用卡款，當月完成登錄並新增一般消費(註1)累計達NT$5,000以上，即享兩大超商以指定支付*消費最高5%現金回饋(每歸戶每月回饋上限$200)"
+          },
+          {
+            "source": 0,
+            "quote": "登錄方式：活動期間登錄一次即可，須於當月完成登錄始可參加當月活動"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

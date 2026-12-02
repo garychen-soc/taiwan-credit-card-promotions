@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-9a7a5de6f9e4",
   "bank_id": "esun",
   "title": "《高第逝世百年特展》",
@@ -88,7 +88,32 @@
         ],
         "evidence_id": "99db4bfd950998e4f4f39a64"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=9027",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1f491b18ad6319d96ebf710977e4e8c6d4ce72a3b5bbdae5f8327f7a1da38083",
+          "checked_at": "2026-12-01T21:22:23.425404+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

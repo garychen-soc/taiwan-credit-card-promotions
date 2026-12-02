@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-53703479c2de",
   "bank_id": "taishin",
   "title": "【紐澳行程，享1,000元折扣】",
@@ -107,6 +107,15 @@
         "start": 106,
         "end": 129,
         "quote": "※每卡最多折抵四人，每訂單每人限享乙次折扣優惠"
+      },
+      {
+        "id": "2323cd3d2f676f0d83ecad58",
+        "field": "offer_condition",
+        "document_hash": "8aae8198bf4b6981f3e175078926d5103867f121afc69474f46833cb2df86c12",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 0,
+        "end": 16,
+        "quote": "【紐澳行程，享1,000元折扣】"
       }
     ],
     "issues": [
@@ -130,8 +139,50 @@
           "cap"
         ],
         "evidence_id": "0b690462d562572d50cf9559"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2323cd3d2f676f0d83ecad58"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fb27c0c03cf96b34189ba3ea74134abbb7de058724e0312f47feb970c7bdf901",
+          "checked_at": "2026-12-01T21:22:19.662733+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【紐澳行程，享1,000元折扣】"
+          },
+          {
+            "source": 0,
+            "quote": "※每卡最多折抵四人，每訂單每人限享乙次折扣優惠"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-3bc9707d265e",
   "bank_id": "taishin",
   "title": "生活市集最高現折28%，台新Richart卡再享最高2.3%｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165221101",
       "content_hash": "20bd272f7755198b5a15cf49334cbc2a5d7f764c6f092d9a77f7ab2c122b1d73"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211165221101",
+          "role": "activity",
+          "status": 200,
+          "sha256": "878970985a011c1d6343a09dba56e1b911e6ad720aefc0e8a82ad900a519df8f",
+          "checked_at": "2026-12-01T21:22:22.332421+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

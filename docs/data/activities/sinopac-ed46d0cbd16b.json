@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-ed46d0cbd16b",
   "bank_id": "sinopac",
   "title": "永豐帳戶扣繳卡費活動",
@@ -218,7 +218,54 @@
         ],
         "evidence_id": "5c408c78db0198764b10ca12"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5400d8f3b77d126969d63eb0e0e9015a87010c2ad4fa8f4b134d93e98a42fbf4",
+          "checked_at": "2026-12-01T21:22:16.791363+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/MMA8/DocDownload/COM001.pdf",
+          "role": "attachment",
+          "label": "官網",
+          "status": 200,
+          "sha256": "5c7d8f7ae115cde365dd86db52f3c762df118caf6cdb4cf47858c72069482395",
+          "checked_at": "2026-12-01T21:24:05.234171+00:00",
+          "format": "pdf",
+          "pages": 2
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "2026/1/1~12/31期間首次成功以永豐銀行/京城銀行帳戶自動扣繳本人之永豐信用卡費，並完成登錄者，享500元刷卡金回饋(每戶限回饋一次)。"
+          },
+          {
+            "source": 0,
+            "quote": "需於成功自動扣繳之次月底前登錄（例：8月成功扣繳卡費，9月底前須登錄），限量登錄50,000名"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

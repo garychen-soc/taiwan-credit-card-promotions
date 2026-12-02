@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-551726e1e0d8",
   "bank_id": "sinopac",
   "title": "百貨購物優惠",
@@ -609,7 +609,43 @@
         ],
         "evidence_id": "ae16dce708d1e59cd2f1a92b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/821445043.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "93a6e791e31cc8c24b8c3a8c87d383c0e4039df334663b4511686274641d6a21",
+          "checked_at": "2026-12-01T21:22:04.526213+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間於下列特選百貨刷永豐信用卡，當日累積分期滿額享刷卡金回饋(需登錄)："
+          },
+          {
+            "source": 0,
+            "quote": "※本活動需於活動期間2026/10/1~2026/12/31完成登錄，總限量登錄15,000名。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

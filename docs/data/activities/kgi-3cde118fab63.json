@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-3cde118fab63",
   "bank_id": "kgi",
   "title": "凱基Visa御璽卡隨行 海外旅行輕鬆搞定",
@@ -331,7 +331,43 @@
         ],
         "evidence_id": "41a9f7ad9ffdcf9b3f0cd201"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/visaoverseas",
+          "role": "activity",
+          "status": 200,
+          "sha256": "14776b14d1dfdf28cc12d5b8139a88cede3d3d2f8887103a952782c60203c559",
+          "checked_at": "2026-12-01T21:22:06.152019+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/7/1~115/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：115/9/1~115/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

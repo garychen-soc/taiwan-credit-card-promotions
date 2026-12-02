@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-ee1c435f063a",
   "bank_id": "ubot",
   "title": "2026聯邦無限卡",
@@ -363,7 +363,52 @@
         ],
         "evidence_id": "23b9bd0616a968bc70339723"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/ubinfinite/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bb19f3b7f3163090a70aa8033c8107e3fb74918df7ec79df33bf400245eef4c6",
+          "checked_at": "2026-12-01T21:22:29.570449+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/AnnounceDescription/nofeedback",
+          "role": "linked_page",
+          "label": "聯邦銀行信用卡官方網站",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:24:21.756903+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/1/1-115/12/31止"
+          },
+          {
+            "source": 0,
+            "quote": "4. 活動期間更多店家，依 Visa x FunNow 預訂網站公告為主。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

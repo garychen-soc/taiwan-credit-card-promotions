@@ -1,12 +1,25 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-7fe8696792ae",
   "bank_id": "taipei_fubon",
   "title": "限時辦mo卡享店內最高10%",
   "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
   "registration_text": "※ 本活動需於Fubon+台北富邦行動銀行App登錄活動，2026/11/17 15點起，2027/1/10 23點登錄截止，登錄名額無上限。 活動登錄方式：登記時間自2026/11/17 15:00起，至2027/1/10 23:59止，無名額上限。",
-  "registration_windows": [],
+  "registration_windows": [
+    {
+      "start": "2026-11-17T15:00:00+08:00",
+      "end": "2027-01-10T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "活動登錄方式：登記時間自2026/11/17 15:00起，至2027/1/10 23:59止，無名額上限。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "2bcb0cbccf98929a5dd754a4",
+      "action_id": "443b0b351cdb432505864128"
+    }
+  ],
   "terms_raw": "限時辦mo卡享店內最高10%\n2026/11/17~2026/12/31\n《本活動限活動期間新註冊之momo購物網會員參加。尚未註冊 momo 會員者請至momo購物網完成註冊》\n新會員歡迎禮內容\n活動期間：2026/11/17-12/31\n活動辦法：活動期間註冊momo購物網新會員，並於活動期間首次申辦momo卡，登記享核卡後90天內於momo店內消費筆筆加碼5%（每戶回饋上限300元刷卡金）。\n※ 首次申辦momo卡：係指申辦日前未曾持有本行momo卡正卡者。\n※ momo店內：含購物網、電視購物、型錄、mo店+、跨境電商。\n※ 本活動需於Fubon+台北富邦行動銀行App登錄活動，2026/11/17 15點起，2027/1/10 23點登錄截止，登錄名額無上限。\n※ 限以活動期間新註冊之momo會員本人持momo卡正卡登記參加，每歸戶及每momo帳號限回饋一次。\n新會員再加碼攻略\n若您為富邦信用卡新戶｜享momo消費最高10% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金+mo卡新戶大禮包加碼2%mo幣)及免運券。新戶禮詳情及限制見活動內容\n若您為富邦信用卡舊戶｜享momo消費最高8% (含mo卡原權益3%mo幣+本活動歡迎禮5%刷卡金)\n※ 富邦信用卡新戶定義係指自申辦日起前6個月內，未曾持有任何一張富邦信用卡正卡者。\n申辦momo卡\n注意事項\nmo幣視同現金使用，1mo幣=新台幣1元，可於momo購物網消費時折抵使用。\n本活動消費金額為新台幣計算。正附卡消費合併計算。分期交易以分期前購買總金額歸入首期計算，消費金額須排除紅利金、momo幣付款或部分退貨之退款。\n使用第三方支付平台(如LINE Pay、街口支付、悠遊付)之交易(含LINE Pay綁定momo卡於momo購物網消費)皆屬店外一般消費回饋，消費不計入活動門檻。\n本活動需於2026/11/17~2026/12/31(含)前進件，且於2027/1/10(含)前核卡，進件及核卡日期皆以本行系統為準。\n活動登錄方式：登記時間自2026/11/17 15:00起，至2027/1/10 23:59止，無名額上限。\n下載【Fubon+ 台北富邦行動銀行】註冊/登入後，點選",
   "terms_sections": {
     "period": "《本活動限活動期間新註冊之momo購物網會員參加。尚未註冊 momo 會員者請至momo購物網完成註冊》\n新會員歡迎禮內容\n活動期間：2026/11/17-12/31",
@@ -49,7 +62,20 @@
       "verification": "supported",
       "evidence_id": "0187d5a278b428ffe241de6d"
     },
-    "registration_actions": [],
+    "registration_actions": [
+      {
+        "id": "443b0b351cdb432505864128",
+        "offer_id": "taipei_fubon-7fe8696792ae",
+        "kind": "open",
+        "opens_at": "2026-11-17T15:00:00+08:00",
+        "closes_at": "2027-01-10T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "2bcb0cbccf98929a5dd754a4",
+        "calendar_uid": "443b0b351cdb432505864128@card-promotion-radar"
+      }
+    ],
     "reward_rules": [
       {
         "kind": "percent",
@@ -140,6 +166,15 @@
         "quote": "活動期間：2026/11/17-12/31"
       },
       {
+        "id": "2bcb0cbccf98929a5dd754a4",
+        "field": "registration",
+        "document_hash": "39200b3caf98614f371e7139201563d322ff2e3ad3e63d20d5110767f0557f89",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
+        "start": 851,
+        "end": 905,
+        "quote": "活動登錄方式：登記時間自2026/11/17 15:00起，至2027/1/10 23:59止，無名額上限。"
+      },
+      {
         "id": "ded8a974662675a26112c9e4",
         "field": "reward_condition",
         "document_hash": "39200b3caf98614f371e7139201563d322ff2e3ad3e63d20d5110767f0557f89",
@@ -186,8 +221,7 @@
       }
     ],
     "issues": [
-      "offer_conditions_unconfirmed",
-      "registration_time_unknown"
+      "offer_conditions_unconfirmed"
     ],
     "condition_clauses": [
       {
@@ -215,7 +249,43 @@
         ],
         "evidence_id": "2681c914ba13525099705b14"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
+          "role": "activity",
+          "status": 200,
+          "sha256": "28cb9508cc925a7b344777f2e5553750310b363117ded04758c7102f1b780bcf",
+          "checked_at": "2026-12-01T21:22:05.111896+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動辦法：活動期間註冊momo購物網新會員，並於活動期間首次申辦momo卡，登記享核卡後90天內於momo店內消費筆筆加碼5%（每戶回饋上限300元刷卡金）。"
+          },
+          {
+            "source": 0,
+            "quote": "※ 本活動需於Fubon+台北富邦行動銀行App登錄活動，2026/11/17 15點起，2027/1/10 23點登錄截止，登錄名額無上限。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

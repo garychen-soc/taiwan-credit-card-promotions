@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-33bfc757f251",
   "bank_id": "obank",
   "title": "王道財富無限卡享Trip.com機票住宿優惠",
@@ -74,11 +74,46 @@
     "condition_clauses": [
       {
         "fields": [
-          "period_scope"
+          "period_scope",
+          "discount"
         ],
         "evidence_id": "698300585c56f422765dcb85"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9c474225d25ff7bd21bb7c76e5ce3ddabf9e5f9539d435c4170fb335e54a4ed7",
+          "checked_at": "2026-12-01T21:22:08.069329+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2025072110",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "fe27667139047522f13ffa84068c428e9ced0e827c00b3703c589cd6d8070856",
+          "checked_at": "2026-12-01T21:22:11.405815+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

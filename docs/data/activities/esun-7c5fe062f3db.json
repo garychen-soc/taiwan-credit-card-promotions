@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-7c5fe062f3db",
   "bank_id": "esun",
   "title": "分期滿額贈",
@@ -129,7 +129,43 @@
         ],
         "evidence_id": "d407f44f6980f502cf8038c4"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0014",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f3b790eecb3b45f95731fd8e0840dea353e5bed8267fbe3cdc3273c1b8006dbf",
+          "checked_at": "2026-12-01T21:22:13.904932+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【分期滿額贈】"
+          },
+          {
+            "source": 0,
+            "quote": "※ 全國電子點數由全國電子進行贈送，贈送份數依全國電子門市現場及官網公告為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

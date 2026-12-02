@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-b276ba20addd",
   "bank_id": "ubot",
   "title": "聯邦Visa卡",
@@ -85,7 +85,43 @@
         ],
         "evidence_id": "468f74efd6ecf3d8a5ca0b07"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026agoda/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "432c3c6a420aa4c9c8fc714cb8490b5e7906f4f763512c5a06c0cc822a31c5b0",
+          "checked_at": "2026-12-01T21:24:16.579752+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity/step_pdf/如何確認訂房優惠.pdf",
+          "role": "attachment",
+          "label": "如何確認訂房優惠",
+          "status": 200,
+          "sha256": "ebcd9280b30c7dc8fd5c6c086bf4e98d6d317ebf294960b55094656023239256",
+          "checked_at": "2026-12-01T21:24:12.277344+00:00",
+          "format": "pdf",
+          "pages": 2,
+          "ocr_pages": 2
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-35cf0538fcf6",
   "bank_id": "taipei_fubon",
   "title": "高鐵/臺鐵購票優惠",
@@ -242,7 +242,50 @@
         ],
         "evidence_id": "8ff594695c6a12ca0d442252"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000288",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b8b036c1faed74bc7a292360874fdd8b446263e75e513c2d6d740bc2abc73718",
+          "checked_at": "2026-12-01T21:22:20.333761+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間內需於購票當月登錄，可透過本行網路銀行/行動銀行或登錄專線02-8751-1313 >請說【語音登錄】進行登錄流程，完成正卡人資料登錄始符合活動參加資格，登錄未成功者恕無法補登及享有回饋資格，登錄結果以本行系統顯示為準。本活動之回饋，正、附卡消費合併計算。"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "富邦Costco聯名卡前月新增店外一般消費滿額，當月持該卡至高鐵/臺鐵購票並登錄，最高享8%回饋(每月需登錄，加碼回饋擇優提供，回饋含原權益1%)"
+          },
+          {
+            "source": 0,
+            "quote": "當月活動登錄"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-d8e7e507d087",
   "bank_id": "ubot",
   "title": "高鐵商務車廂升等優惠",
@@ -230,7 +230,88 @@
         ],
         "evidence_id": "d2401d3715b2c8c38c1140c4"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3113c5e16688e18f7c385b160bce75f3f83dcf53bdcbdbd6f42f4ca3f72a9f0b",
+          "checked_at": "2026-12-01T21:24:01.528884+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/note.htm",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 200,
+          "sha256": "346f78b25102058d90db4a8c69fef702891a59b9ef8d7ffb3f1625defdfb1844",
+          "checked_at": "2026-12-01T21:24:08.608966+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity/202601THSRC/check.aspx",
+          "role": "linked_page",
+          "label": "前月一般消費查詢",
+          "status": 200,
+          "sha256": "75221bab182e7f0e562c999cb9091a88e0e1916e12e559549464cef87fe46eb8",
+          "checked_at": "2026-12-01T21:24:09.852055+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026tgo/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "ae2977928917a55fba4cedb55e2da3c0e94a525fa4cabf9861ebf6c5c229f6b7",
+          "checked_at": "2026-12-01T21:24:01.251603+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/bonus/TGo.aspx",
+          "role": "linked_page",
+          "label": "立即兌換",
+          "status": 200,
+          "sha256": "27773f91dfb399504b3ef0e323546c355c9444e4518df6d71cd2c475f1e7df24",
+          "checked_at": "2026-12-01T21:24:00.351366+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "前月新增之一般消費累積滿8萬元，享免費升等車票2張"
+          },
+          {
+            "source": 0,
+            "quote": "【免費升等】前月一般消費及免費升等購票月份皆以消費月計(非乘車日期)；正附卡合併計算，每戶上限2張/月。免費升等優惠之購票如有刷退，優惠次數將於2個工作天後返還(實際依本行作業流程為準)。如因交易刷退或國旅卡身份異動，致未符合免費升等資格，將改提供加價升等優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

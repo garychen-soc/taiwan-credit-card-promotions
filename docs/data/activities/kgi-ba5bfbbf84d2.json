@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-ba5bfbbf84d2",
   "bank_id": "kgi",
   "title": "指定旅行社 / 訂房網 / 航空公司 最高4,500元刷卡金",
@@ -281,7 +281,43 @@
         ],
         "evidence_id": "aa552d2bc9ed505a6c6ca227"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/travelagency-b",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9f3b248209f5c8cef865e47eb44213d5efd2a8c2bbd7d2f4209b66a41a96da4b",
+          "checked_at": "2026-12-01T21:22:10.392428+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/10/1~115/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：115/1/1~115/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

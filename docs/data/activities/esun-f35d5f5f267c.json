@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-f35d5f5f267c",
   "bank_id": "esun",
   "title": "易遊網 團旅、高鐵假期，最高折1,200元",
@@ -410,6 +410,15 @@
         "quote": "優惠十二：國外訂房，輸入折扣碼【eztc002】，享7%折扣，折扣上限500元"
       },
       {
+        "id": "1ff28d8ebf203ec71d247b37",
+        "field": "offer_condition",
+        "document_hash": "33b55a2d0967eabf2d96986b61da4fcb035852dc081a762536fefa636e268662",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3278",
+        "start": 22,
+        "end": 54,
+        "quote": "【玉山公務人員國民旅遊卡專屬】限時活動 訂房滿額享11.1%折扣"
+      },
+      {
         "id": "7fa430b2eedbc007f372dd7f",
         "field": "offer_condition",
         "document_hash": "33b55a2d0967eabf2d96986b61da4fcb035852dc081a762536fefa636e268662",
@@ -595,45 +604,58 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "e49ad73df01db57779938e05"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "8d3de6e52655ea4d8c068a19"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "b2dab810f8163223014fd6c1"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "c46a5842d3f4bfde104b6a0e"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "b432cde9e7f7e2f33e72e169"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "b8c7a30c5a55839cc27feceb"
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "84fda66753c3232fb5133ebb"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "1ff28d8ebf203ec71d247b37"
       },
       {
         "fields": [
@@ -695,7 +717,43 @@
         ],
         "evidence_id": "0a669c8e4bbfbcc3cc29e9d1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3278",
+          "role": "activity",
+          "status": 200,
+          "sha256": "88a26b3b7ccc9045f7d8d8d6136c67cb948c6d63e9c28e9ce6ca6a7e7a497f2d",
+          "checked_at": "2026-12-01T21:22:17.089322+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：2026/10/14~2026/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：2026/8/1~2026/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

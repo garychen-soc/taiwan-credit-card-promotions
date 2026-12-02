@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-95467bfcb132",
   "bank_id": "esun",
   "title": "玉山信用卡 享旅遊優惠",
@@ -65,7 +65,49 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3264",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f634bb06ccae987c5803474605c842b1e0d06ac38fb709fdb83a8ac98bc375fa",
+          "checked_at": "2026-12-01T21:22:04.903461+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://100spotlights.taiwan.net.tw/index.php",
+          "role": "linked_page",
+          "label": "交通部觀光署台灣觀光100亮點官網",
+          "status": null,
+          "checked_at": "2026-12-01T21:24:06.155038+00:00",
+          "error": "The read operation timed out"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops/all?category=travel",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "4af4894fea336231dbca53d184c8950a2f95223cb3a768c74a4d0f249ab882b3",
+          "checked_at": "2026-12-01T21:24:21.748841+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

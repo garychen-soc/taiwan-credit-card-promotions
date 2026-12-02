@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-09430b71cc1d",
   "bank_id": "sunny",
   "title": "115年JCB彭大家族聯名晶緻卡 吃喝玩樂盡享回饋",
@@ -586,7 +586,33 @@
         ],
         "evidence_id": "12cedda4c6a203f9556bd0ea"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/2026pdfamily/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0e19e00f2d1fa6a86013de6db4b019b25870299b191febb83e8a0a3b3cbf76a3",
+          "checked_at": "2026-12-01T21:22:16.799371+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

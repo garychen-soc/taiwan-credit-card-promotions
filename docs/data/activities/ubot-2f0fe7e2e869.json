@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-2f0fe7e2e869",
   "bank_id": "ubot",
   "title": "繳帳單再賺1%回饋",
@@ -101,7 +101,52 @@
         ],
         "evidence_id": "764299d3bff09ae35d9ccb6d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026ubcanlead/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f37e95ff8e1718100c8250788328d731b3d079225194937cc9fd0a3bef431567",
+          "checked_at": "2026-12-01T21:22:12.918833+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm?notice",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 200,
+          "sha256": "cbff52fbecad8b037f64d1be8075f01b1499d0730fd86972657123e2e8ae7d9a",
+          "checked_at": "2026-12-01T21:24:06.492218+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：即日起至115/12/31。"
+          },
+          {
+            "source": 0,
+            "quote": "凡於活動期間、回饋前或回饋後，信用卡正附卡有遭強制停用、申請停用、結清銷戶、掛失不補發、逾期繳款、參加債務協商、聲請更生清算或破產、到期不續卡者、取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，刷卡金或贈品如已回饋，將於次期帳單扣回等值金額。\n10."
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-8fb35e0378d3",
   "bank_id": "ubot",
-  "title": "ＫＫｄａｙ趣亞太",
+  "title": "聯邦銀行 | 115年KKday刷聯邦趣亞太",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
   "registration_text": "",
   "registration_windows": [],
@@ -21,7 +21,7 @@
     "id": "ubot-8fb35e0378d3",
     "campaign_id": "ubot-8fb35e0378d3",
     "bank_id": "ubot",
-    "title": "ＫＫｄａｙ趣亞太",
+    "title": "聯邦銀行 | 115年KKday刷聯邦趣亞太",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
@@ -198,7 +198,37 @@
         ],
         "evidence_id": "bfb85a83933dcadeef30ddea"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | 115年KKday刷聯邦趣亞太",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+      "content_hash": "051690089a1f47d4525ce018fa38aa550ae2663bfd4caf80078552bed72c1da3"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/kkday/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "051690089a1f47d4525ce018fa38aa550ae2663bfd4caf80078552bed72c1da3",
+          "checked_at": "2026-12-01T21:22:17.080117+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

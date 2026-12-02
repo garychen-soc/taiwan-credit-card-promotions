@@ -1,0 +1,235 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-02T10:34:59+08:00",
+  "activity_id": "ctbc-5e1ebedc605a",
+  "bank_id": "ctbc",
+  "title": "早餐咖啡",
+  "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "早餐咖啡\n2026/10/1~2026/12/31\n週週領10元優惠券\n限綁定卡片並使用LINE Pay支付",
+  "terms_sections": {
+    "overview": "早餐咖啡\n2026/10/1~2026/12/31\n週週領10元優惠券\n限綁定卡片並使用LINE Pay支付"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ctbc-5e1ebedc605a",
+    "campaign_id": "ctbc-5e1ebedc605a",
+    "bank_id": "ctbc",
+    "title": "早餐咖啡",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "text_hash": "6e69809b0f2468ef4d07ff388543bcfebc6cf6ed2ae65c20a97d28ff0924fdcb",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "be1794ea8637bf9dc1787c9a255bc48698f578905ebf026246620c9856a799b3",
+        "fetched_at": "2026-12-01T09:09:19.946682+00:00"
+      },
+      "listing": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "be1794ea8637bf9dc1787c9a255bc48698f578905ebf026246620c9856a799b3",
+          "fetched_at": "2026-12-01T09:09:19.946682+00:00"
+        },
+        "text": "早餐咖啡\n2026/10/1~2026/12/31\n週週領10元優惠券\n限綁定卡片並使用LINE Pay支付",
+        "card_title": "早餐咖啡",
+        "period": "2026/10/1~2026/12/31",
+        "headline": "週週領10元優惠券",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/1~2026/12/31",
+          "reward_excerpts": [
+            "週週領10元優惠券"
+          ]
+        }
+      },
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+    },
+    "spend_period": {
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "b972695ef9bbd90d89d8cf92"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "b972695ef9bbd90d89d8cf92",
+        "field": "spend_period",
+        "document_hash": "6e69809b0f2468ef4d07ff388543bcfebc6cf6ed2ae65c20a97d28ff0924fdcb",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 5,
+        "end": 25,
+        "quote": "2026/10/1~2026/12/31"
+      },
+      {
+        "id": "184756591fedea86693ac68a",
+        "field": "offer_condition",
+        "document_hash": "6e69809b0f2468ef4d07ff388543bcfebc6cf6ed2ae65c20a97d28ff0924fdcb",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 0,
+        "end": 4,
+        "quote": "早餐咖啡"
+      },
+      {
+        "id": "3f06e6374899d87ce28d5200",
+        "field": "offer_condition",
+        "document_hash": "6e69809b0f2468ef4d07ff388543bcfebc6cf6ed2ae65c20a97d28ff0924fdcb",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 36,
+        "end": 54,
+        "quote": "限綁定卡片並使用LINE Pay支付"
+      },
+      {
+        "id": "9f4e8d68af107b05cec21739",
+        "field": "offer_condition",
+        "document_hash": "6e69809b0f2468ef4d07ff388543bcfebc6cf6ed2ae65c20a97d28ff0924fdcb",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 26,
+        "end": 35,
+        "quote": "週週領10元優惠券"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "184756591fedea86693ac68a"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "3f06e6374899d87ce28d5200"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "9f4e8d68af107b05cec21739"
+      }
+    ]
+  },
+  "source_links": [
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    }
+  ],
+  "source_headings": [
+    "中國信託LINE Pay卡：脆饗食，美食餐廳類",
+    "foodpanda活動・注意事項",
+    "優惠使用說明",
+    "【指定新用戶首購】",
+    "【每月優惠、早餐優惠】",
+    "【共同注意事項】",
+    "Uber Eats活動・注意事項",
+    "星巴克活動・注意事項",
+    "壽司郎・注意事項",
+    "客美多咖啡活動・注意事項",
+    "摩斯漢堡活動・注意事項",
+    "藏壽司活動・注意事項",
+    "板橋凱薩大飯店活動・注意事項",
+    "SHOPBACK活動・注意事項"
+  ],
+  "source_document": {
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+    "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "be1794ea8637bf9dc1787c9a255bc48698f578905ebf026246620c9856a799b3",
+    "fetched_at": "2026-12-01T09:09:19.946682+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "be1794ea8637bf9dc1787c9a255bc48698f578905ebf026246620c9856a799b3",
+      "fetched_at": "2026-12-01T09:09:19.946682+00:00"
+    },
+    "text": "早餐咖啡\n2026/10/1~2026/12/31\n週週領10元優惠券\n限綁定卡片並使用LINE Pay支付",
+    "card_title": "早餐咖啡",
+    "period": "2026/10/1~2026/12/31",
+    "headline": "週週領10元優惠券",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/1~2026/12/31",
+      "reward_excerpts": [
+        "週週領10元優惠券"
+      ]
+    }
+  },
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

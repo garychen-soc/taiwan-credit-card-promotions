@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-2164e16b34c7",
   "bank_id": "megabank",
   "title": "台灣Pay綁兆豐卡 掃碼購物享1.5%",
@@ -59,6 +59,32 @@
       "quote": "台灣Pay綁兆豐卡 掃碼購物享1.5%",
       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twponepointfive",
       "content_hash": "46a3455f9b557b407d822d131c693af0ab24ddd9275ead37af7fad1e24308e02"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twponepointfive",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9b081403f94b5fa9e7062a8270265852d18319136d29e9dc6f1f92d1afed6dc6",
+          "checked_at": "2026-12-01T21:22:10.972863+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
     },
     "condition_clauses": []
   },

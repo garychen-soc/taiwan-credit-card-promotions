@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-4573727a6698",
   "bank_id": "taishin",
   "title": "寶雅最高回饋3.3%，天天刷台新Richart卡｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
       "content_hash": "31bc472167795c51450c2f774cd516f0a88cd4e5c8a8cf23bc59625a9b63e5da"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+          "role": "activity",
+          "status": 200,
+          "sha256": "33cc145a0d08ff98a2b128c6457c086535ef6777cf85105aac95b72f81c13053",
+          "checked_at": "2026-12-01T21:22:22.533895+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

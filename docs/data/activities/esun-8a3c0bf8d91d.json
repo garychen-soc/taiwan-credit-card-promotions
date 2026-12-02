@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-8a3c0bf8d91d",
   "bank_id": "esun",
   "title": "Gogoro購車享優惠｜【Gogoro購車享優惠】",
@@ -363,7 +363,8 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "points"
         ],
         "evidence_id": "90f1908a58cef755a28d5c8d"
       },
@@ -379,7 +380,52 @@
         ],
         "evidence_id": "d202886483b86387ed4ecf43"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7017",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3558265f7ad1b8aed9c503c46e769ee86a1273ea53d611857184e3aed0f2bb7d",
+          "checked_at": "2026-12-01T21:22:20.922862+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
+          "role": "linked_page",
+          "label": "玉山e point官網",
+          "status": 200,
+          "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
+          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "※ 登錄辦法：活動期間每月限登錄1,200名，統一開放正卡人於活動次月5日早上10:00:00~次月20日23:59:59 於玉山銀行官網或玉山Wallet完成登錄，當月活動須於次月完成登錄始符合回饋資格。"
+          },
+          {
+            "source": 0,
+            "quote": "※ 每歸戶每月限擇優回饋1次，回饋上限玉山e point 1,600點。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

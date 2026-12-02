@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:23:28+08:00",
   "activity_id": "cathay-32ee165aadd5",
   "bank_id": "cathay",
   "title": "活動2：CUBE信用卡玩數位最高享3.3%回饋",
@@ -40,10 +40,10 @@
       "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "b054a8699de8ba57eed22cbe"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -113,9 +113,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -169,11 +169,25 @@
         "start": 538,
         "end": 617,
         "quote": "※分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋 ※活動辦法及注意事項詳『CUBE信用卡玩數位』活動網頁"
+      },
+      {
+        "id": "b054a8699de8ba57eed22cbe",
+        "field": "spend_period",
+        "document_hash": "9faed6d4029b0def3c62e57a9379f8fd7719dd8b12572f6f51c8ee3fb285068a",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
+        "start": 26,
+        "end": 141,
+        "quote": "2026/7/1~2026/12/31刷CUBE信用卡並選『玩數位』權益方案，指定消費(限一次付清，不含特店分期)享 2%~3.3%小樹點(信用卡)！ ※上述3.3%回饋係以Level 3權益等級計算 (持有CUBE信用卡＋本行財"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動2：CUBE信用卡玩數位最高享3.3%回饋】",
+      "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.model.json",
+      "content_hash": "c5ce19548257bcacf3e2ed0ab54ac7ddf011baf715757c1ab982e1eecdc23806"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -201,7 +215,62 @@
         ],
         "evidence_id": "2b8d3cee74ece871bc2e414c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a907d86ba89e123c7f3b77c7fbc73b38bd85ddb8cb54f7607103fef2a087761a",
+          "checked_at": "2026-12-01T21:22:23.348677+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "a907d86ba89e123c7f3b77c7fbc73b38bd85ddb8cb54f7607103fef2a087761a",
+          "checked_at": "2026-12-01T21:22:16.720851+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "c5ce19548257bcacf3e2ed0ab54ac7ddf011baf715757c1ab982e1eecdc23806",
+          "checked_at": "2026-12-02T02:35:22.307496+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 3,
+            "quote": "【活動2：CUBE信用卡玩數位最高享3.3%回饋】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 3,
+            "quote": "2026/7/1~2026/12/31刷CUBE信用卡並選『玩數位』權益方案，指定消費(限一次付清，不含特店分期)享 2%~3.3%小樹點(信用卡)！ ※上述3.3%回饋係以Level 3權益等級計算 (持有CUBE信用卡＋本行財"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-a13cb4c79850",
   "bank_id": "yuanta",
   "title": "中租租車 短租刷卡優惠",
@@ -106,7 +106,32 @@
         ],
         "evidence_id": "7dc94267bc25bdcbda0f3551"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6720fa7f97000005c21b",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1ee9d12757e8bac52131ceca2212a76d7d77c9880a5f335b9d738ce74e80dd2e",
+          "checked_at": "2026-12-01T21:22:11.194381+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

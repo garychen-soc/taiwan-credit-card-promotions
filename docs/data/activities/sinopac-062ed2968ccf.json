@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-062ed2968ccf",
   "bank_id": "sinopac",
   "title": "2026年簽署我同意 享抽刷卡金",
@@ -272,7 +272,50 @@
         ],
         "evidence_id": "6b3a833ca0311257211befbe"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "12d40233f55d16b9c19a7477ce47ec6700fa901a0704591eb5ee63d7d2eba9d8",
+          "checked_at": "2026-12-01T21:22:04.625008+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間\n第一波2026/01/01~03/31、第二波2026/04/01~06/30"
+          },
+          {
+            "source": 0,
+            "quote": "活動參加方式：活動期間已【同意第三人行銷】並於活動期間任刷1筆不限金額，每波活動可享一次抽獎機會(不可重複抽獎)，抽中卡友每位可獲得5,000元刷卡金。"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "四波活動僅需登錄一次。若已是【同意第三人行銷】狀態，且每波活動期間內皆有任刷一筆交易，每波活動皆可享有一次抽獎機會。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-3c374558da40",
   "bank_id": "first",
   "title": "寵愛卡友高鐵旅程",
@@ -178,7 +178,47 @@
         ],
         "evidence_id": "e6cd65b42eba4a6dc4b55f68"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565707801097",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:04.077937+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "寵愛卡友高鐵旅程",
+          "record_id": "1565707801097",
+          "category": "travel_acommodation",
+          "page": 2,
+          "status": 200,
+          "sha256": "74771d3c14e2896168583347284696a764d4b49678ec069e2b6efa21e5ca2a24"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 2,
+            "quote": "※​欲享商務車廂免費升等優惠，請點這裡。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

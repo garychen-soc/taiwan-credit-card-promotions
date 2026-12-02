@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-ddc126a5232b",
   "bank_id": "ubot",
   "title": "活動期間：115/1/1-115/12/31",
@@ -139,7 +139,8 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "1f720f3c416e719de4a3d50c"
       },
@@ -149,7 +150,54 @@
         ],
         "evidence_id": "41aee9645db7fd4b734865c6"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c5a931209a6cae17065af71b25f21cdf45faabcdd62123e16809ad13e2a7d3fb",
+          "checked_at": "2026-12-01T21:24:05.749870+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/2026Mcard/images/海外消費回饋加碼註冊流程.pdf",
+          "role": "attachment",
+          "label": "註冊流程",
+          "status": 200,
+          "sha256": "9a808d4fdf4dc3f9d31d055f289fe99ee47d9420538c157f0c85d88a98e7cee2",
+          "checked_at": "2026-12-01T21:24:04.453451+00:00",
+          "format": "pdf",
+          "pages": 4,
+          "ocr_pages": 4
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "保險分期零利率(需登錄)：自115/1/1-115/12/31止，凡自登錄分期活動當日起，所有入帳之保險類交易皆可選擇分三、六、十二期零利率。國內保險交易方可參與本保險分期活動，國外保險交易之回饋仍依國外一般消費回饋辦理，恕無法進行分期。保險交易之定義依本行判定為準。完成登錄並同意參與分期者，本行系統將主動撈取商店於同意之日起請款，且正附卡所為符合本專案條件之交易款項分期入帳，惟於結帳日前三天內入帳之交易及已逾持卡人帳單結帳日者將不列入。"
+          },
+          {
+            "source": 0,
+            "quote": "凡登錄聯邦M卡保險分期零利率活動，入帳分期成功者，該筆入帳交易則不再享最高1.2%回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

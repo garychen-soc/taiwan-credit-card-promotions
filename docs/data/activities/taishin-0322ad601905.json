@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:39:55+08:00",
   "activity_id": "taishin-0322ad601905",
   "bank_id": "taishin",
   "title": "看電影刷台新，喜樂時代影城平日最低６折",
@@ -159,6 +159,15 @@
         "start": 544,
         "end": 596,
         "quote": "比漾聯名卡優惠，每日每卡限同場次購買2張；全卡友優惠，每日限購組數4組，實際票價依影城現場或網路公告為主"
+      },
+      {
+        "id": "9771c8613085323a2ebfa1a2",
+        "field": "offer_condition",
+        "document_hash": "8cc327f6e1f21c91adc9422fbc178123d1fd66672eae6bc348abfe54260d6278",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+        "start": 448,
+        "end": 478,
+        "quote": "組合優惠價380元(電影票1張＋小杯可樂1杯＋小爆米花1份)"
       }
     ],
     "issues": [
@@ -206,7 +215,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "special_price"
         ],
         "evidence_id": "a395bb598cf758dcc270df0e"
       },
@@ -221,6 +231,12 @@
           "card"
         ],
         "evidence_id": "e053c80ed585eb8d8ae6c7e5"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "9771c8613085323a2ebfa1a2"
       }
     ]
   },

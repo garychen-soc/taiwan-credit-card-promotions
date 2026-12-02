@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "sunny-a5d3bd8f1826",
   "bank_id": "sunny",
   "title": "集食任務 集滿3家最高贈100元刷卡金",
@@ -361,13 +361,32 @@
         "start": 1225,
         "end": 1264,
         "quote": "8.持卡人於回饋前有停卡,延滯繳款或其他違反信用卡契約之情事者,將喪失回饋資格"
+      },
+      {
+        "id": "3dba51ef232a881b6ef1f25d",
+        "field": "offer_condition",
+        "document_hash": "7931e06aebfa48e26a060d22d354ba610956200b7143fea2625f9da5cafc4a2f",
+        "url": "https://www.sunnybank.com.tw/activityevent/GatherFood/web.html",
+        "start": 0,
+        "end": 19,
+        "quote": "集食任務 集滿3家最高贈100元刷卡金"
+      },
+      {
+        "id": "b71f81a44f046be8cdeac3e0",
+        "field": "offer_condition",
+        "document_hash": "7931e06aebfa48e26a060d22d354ba610956200b7143fea2625f9da5cafc4a2f",
+        "url": "https://www.sunnybank.com.tw/activityevent/GatherFood/web.html",
+        "start": 9,
+        "end": 19,
+        "quote": "最高贈100元刷卡金"
       }
     ],
     "issues": [],
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "cashback"
         ],
         "evidence_id": "249c63c3a5cd1d5cb143037a"
       },
@@ -385,7 +404,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "cashback"
         ],
         "evidence_id": "dcce532c27fd81b57fc8e104"
       },
@@ -412,6 +432,18 @@
           "card"
         ],
         "evidence_id": "35fd920f8e7853a74156cf48"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "3dba51ef232a881b6ef1f25d"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "b71f81a44f046be8cdeac3e0"
       }
     ]
   },

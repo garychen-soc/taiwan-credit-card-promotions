@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-bed20723bd27",
   "bank_id": "taishin",
   "title": "Agoda訂房享最高14%。Richart卡再享最高3.3%",
@@ -643,7 +643,48 @@
         ],
         "evidence_id": "0980b80d23fd89506c92cdbf"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251226092735504",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e621bd83535ff8d24b8ab21011d167eb05bca67bf5e87268edf70f7423ea3f6c",
+          "checked_at": "2026-12-01T21:22:04.885386+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "1868ff6d659c723af52aaba6fcc51d7d6929cdbd9a1afd831b1a365966306865",
+          "checked_at": "2026-12-01T21:24:14.400255+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間\n2026-04-01~2026-12-31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-369a3529ce7c",
   "bank_id": "tcbbank",
   "title": "暖冬回饋季，刷卡抽好禮",
@@ -277,7 +277,47 @@
         ],
         "evidence_id": "9d43db8dcd3b0d13c493ff69"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=799",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:08.265740+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=799",
+          "role": "source_document",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:04.969826+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=799",
+          "label": "銀行 API 留存海報及文字辨識",
+          "sha256": "4d2610b0abe2a430c2bed714780aa73835635c31c3030ed17cb38bdaf659c9bb",
+          "status": 200,
+          "checked_at": "2026-11-15T03:53:17.430453+00:00",
+          "format": "archive",
+          "image_sha256": "d523f1ee87f80d0704c032b5282abc880b087ffa025966592b19bcfdc4c9852e"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

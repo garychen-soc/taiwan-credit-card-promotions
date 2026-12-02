@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-7f0538102e78",
   "bank_id": "megabank",
   "title": "BT21信用卡新戶首刷好禮",
@@ -274,7 +274,39 @@
         ],
         "evidence_id": "73f5589f82c6eaa8f0fca156"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/bt21welcomegift2026h1",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c622069495470e9cbaaf0c853a8cb556beea0bd3e18f4aa3a22bb8428cebe018",
+          "checked_at": "2026-12-01T21:22:19.023661+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "新戶於活動期間申辦宇宙明星BT21信用卡正卡且核卡成功，並於核卡後30日內完成所有【新戶首刷禮指定任務】且登錄成功，享BT21摺疊購物車乙個。(限量2,400個)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

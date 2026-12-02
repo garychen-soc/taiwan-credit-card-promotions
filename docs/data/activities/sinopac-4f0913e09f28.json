@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-4f0913e09f28",
   "bank_id": "sinopac",
   "title": "環遊全球任你行，為今年畫下精彩句點",
@@ -397,7 +397,8 @@
         "fields": [
           "channel",
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "fe809cf3301033d24decc753"
       },
@@ -405,7 +406,8 @@
         "fields": [
           "channel",
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "18e8d059ddb1aabe42eca475"
       },
@@ -427,7 +429,43 @@
         ],
         "evidence_id": "32c48c5ee5ef6d9427393621"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac78330db030f96b1c431391dffe68b1193c0b2803bf1de827609c13d9105641",
+          "checked_at": "2026-12-01T21:22:15.572314+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "10/15、11/15、12/15的15:00開放登錄，每月限量登錄3,000名，共9,000名。活動期間內任一月份完成登錄，且有單月達消費門檻者，即享活動資格，無須重複登錄。"
+          },
+          {
+            "source": 0,
+            "quote": "本活動登錄須由正卡持卡人於活動期間透過永豐銀行網站進行線上登錄，時間以本行系統時間為準，登錄本活動時請勿同時開啟多個視窗，並請以半形英數字登錄。逾期未登錄或資料輸入錯誤者，視同放棄及未符合活動回饋資格，恕無法補登參加；符合回饋名單，以符合活動門檻且同時成功登錄進行回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-e45c3d6a0511",
   "bank_id": "taishin",
   "title": "賓士聯名卡卡友入住台南晶英酒店，最優享一泊二食7999元",
@@ -227,7 +227,54 @@
         ],
         "evidence_id": "8f82abe759083ecc580aa6e5"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240729142443738",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8f517231c394bf0299b0af1eba87fd5c7717972e46140f756dfd69a89b96e332",
+          "checked_at": "2026-12-01T21:22:12.451090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "賓士卡友於台南晶英酒店專屬網頁預訂小西門套房，尊享一泊二食優惠價7,999元"
+          },
+          {
+            "source": 0,
+            "quote": "平日入住且刷台新Mercedes-Benz信用卡，尊享一泊二食專案優惠價7,999元"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間\n2025-01-02~2026-12-31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：2026/1/2-12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

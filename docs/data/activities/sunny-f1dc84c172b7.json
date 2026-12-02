@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-f1dc84c172b7",
   "bank_id": "sunny",
   "title": "陽信信用卡綁定icash Pay，7-ELEVEN贈 10% OPEN POINT",
@@ -285,7 +285,32 @@
         ],
         "evidence_id": "05d96eda0334f0fa9470fb37"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115icashpay711/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a81bddad0f2cdc4830ee41a2117255d12d2a86bbb8691a527f05d75c68e26e97",
+          "checked_at": "2026-12-01T21:22:09.586209+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

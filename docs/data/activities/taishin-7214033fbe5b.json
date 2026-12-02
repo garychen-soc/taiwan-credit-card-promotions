@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-7214033fbe5b",
   "bank_id": "taishin",
   "title": "喜鴻假期，指定行程享最高7%",
@@ -131,7 +131,75 @@
         ],
         "evidence_id": "cf2130e3b8411ad75bcbf0f9"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2a07f2e98ca619965aaac32502db1a368d9d0440a05b22eacb8f1e0ada944326",
+          "checked_at": "2026-12-01T21:22:28.837196+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260617154220478",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "f92fb691f829115efc75f8e890606cf88b269d39b521b2351939c51d176c1392",
+          "checked_at": "2026-12-01T21:24:01.460125+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217172014146",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "4f3fb5187ab3ea1b4f5723bd96de6c9c37823c120e487e594c092d7c10a889fc",
+          "checked_at": "2026-12-01T21:24:02.730778+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217171924259",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "77f4910ed97c039193b981f162b9e5109e48ed5670399fa71329f05d2745e94f",
+          "checked_at": "2026-12-01T21:24:00.610452+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217103616886",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "19f68459e332aae0d2de79d8d09f642506f54d38211c96464e9e7060149718df",
+          "checked_at": "2026-12-01T21:24:02.024591+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "於喜鴻假期，訂購以下指定行程，刷Richart卡並支付全額，享最高7%折扣："
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

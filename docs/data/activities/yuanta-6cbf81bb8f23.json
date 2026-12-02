@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-6cbf81bb8f23",
   "bank_id": "yuanta",
   "title": "王品瘋美食!美味享不停~最高享10%",
@@ -295,7 +295,43 @@
         ],
         "evidence_id": "c324c4dbc7456c7c89f4d1f1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=66de9a00a8000002db55",
+          "role": "activity",
+          "status": 200,
+          "sha256": "55b40221031bc5e0a917621537e671bef56a61711a2ab1e290d32d71fd0fb754",
+          "checked_at": "2026-12-01T21:22:08.538081+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "王品瘋美食!美味享不停~最高享10%"
+          },
+          {
+            "source": 0,
+            "quote": "於王品集團指定餐廳及指定日期，使用王品瘋美食「瘋Pay」電子錢包綁定元大信用卡付款，享回饋。 (瘋點數依四捨五入計算)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

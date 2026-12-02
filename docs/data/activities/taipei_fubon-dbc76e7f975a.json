@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-dbc76e7f975a",
   "bank_id": "taipei_fubon",
   "title": "FunNow單筆滿千折百",
@@ -112,7 +112,39 @@
         ],
         "evidence_id": "34a83b332604cc29c8fbe183"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000139",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c2de76d396187cb2a517989e9600870eb13df4b6b1071bdb082b2bc98fdb0da1",
+          "checked_at": "2026-12-01T21:22:11.322241+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間悍將勇士聯名卡(含信用卡/簽帳金融卡)卡友登入FunNow網頁/app，即可領取折扣碼，惟折扣碼「FBNEW2026」限FunNow新戶領取。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

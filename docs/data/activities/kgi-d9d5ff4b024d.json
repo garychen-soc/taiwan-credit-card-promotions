@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-d9d5ff4b024d",
   "bank_id": "kgi",
   "title": "全球購物有凱基卡就行！ 海外實體店最高回饋5% - 凱基銀行 KGI Bank",
@@ -301,7 +301,43 @@
         ],
         "evidence_id": "f760ac8e4430bf9e22c87398"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/overseas-b",
+          "role": "activity",
+          "status": 200,
+          "sha256": "771f088e2d6b675a73d7b56ddb382377d186c1285fc8b3ab8a26a8c75b3df909",
+          "checked_at": "2026-12-01T21:22:29.514705+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "立即登錄：第4季海外實體最高5%回饋"
+          },
+          {
+            "source": 0,
+            "quote": "正卡人須於活動期間內完成「活動登錄」申請始符合回饋資格，若付款失敗、訂單取消、退貨，該筆交易將不列入計算。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "dbs-7c7c23f64ded",
   "bank_id": "dbs",
   "title": "東森/森森購物(旅遊商品、草莓網商品除外)信用卡優惠",
@@ -343,7 +343,43 @@
         ],
         "evidence_id": "049598f4771091829c132d8a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_04.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f7de23f12408b911d922acddab61180636db2e606b1539b027b9c47777079cf5",
+          "checked_at": "2026-12-01T21:22:27.064703+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.dbs.com.tw/personal-zh/cards/cards-offers/default.page",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "30886e23533819bd9d699a056a59d143210f614da81c9c34bbabaa5d0532e1d8",
+          "checked_at": "2026-12-01T21:22:10.444430+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "並於指定期間內完成登錄，即可享："
+          },
+          {
+            "source": 0,
+            "quote": "* 以上刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；，於12/28(一)上午11:00開始登錄。登錄名額有限，額滿即止。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

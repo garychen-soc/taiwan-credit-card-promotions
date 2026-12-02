@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-3e81d5c2c76d",
   "bank_id": "esun",
   "title": "Trip.com｜Trip.com x 玉山JCB卡專屬 最高享14%折扣",
@@ -151,6 +151,15 @@
         "start": 344,
         "end": 373,
         "quote": "※ 使用專屬折扣碼且需刷玉山JCB信用卡並以新臺幣完成付款"
+      },
+      {
+        "id": "2e7de621ef1c3a361af9c83c",
+        "field": "offer_condition",
+        "document_hash": "cf25fdf7615b1beeb6a27532f250989eb892387a06518ec2458885fba0f2ec0e",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
+        "start": 0,
+        "end": 29,
+        "quote": "【Trip.com x 玉山JCB卡專屬】最高享14%折扣"
       }
     ],
     "issues": [
@@ -167,8 +176,79 @@
           "card"
         ],
         "evidence_id": "ad1905ed664d681ee5a83268"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2e7de621ef1c3a361af9c83c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3182",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b1769a55c8d41dbc9a808c256abc59a87e17a26cb63dded27bb504e408e3707f",
+          "checked_at": "2026-12-01T21:22:26.818724+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
+          "role": "linked_page",
+          "label": "詳情請見",
+          "status": 200,
+          "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
+          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://tw.trip.com/sale/w/39538/jcbglobal.html?locale=zh-TW&curr=TWD&allianceid=7325914&sid=276643879",
+          "role": "linked_page",
+          "label": "JCB x Trip.com專屬活動網頁",
+          "status": 200,
+          "sha256": "6799c0c93061a1372b0b6088b3eacc1539e38e02a4f421c26b01b344c343a9df",
+          "checked_at": "2026-12-01T21:24:10.229006+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【Trip.com x 玉山JCB卡專屬】最高享14%折扣"
+          },
+          {
+            "source": 0,
+            "quote": "預訂日本指定飯店輸入優惠碼「 JCB14」享最高14%折扣。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "※ 本優惠不能與Trip其他優惠共同使用。活動期間每位Trip.com會員最多可使用每個優惠代碼各10次。"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間每位Trip.com會員最多可使用每個優惠代碼各10次。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

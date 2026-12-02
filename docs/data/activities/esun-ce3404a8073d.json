@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-ce3404a8073d",
   "bank_id": "esun",
   "title": "TEMPUR丹普床墊",
@@ -166,7 +166,50 @@
         ],
         "evidence_id": "ffe8ac9100b1f342812d0da9"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5013",
+          "role": "activity",
+          "status": 200,
+          "sha256": "da6064f22dda215011791a1f5d18c374707a73805056911e3b6791552528caa2",
+          "checked_at": "2026-12-01T21:22:12.853087+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "Sealy席伊麗床墊｜TEMPUR丹普床墊 刷玉山信用卡享優惠 - 玉山銀行"
+          },
+          {
+            "source": 0,
+            "quote": "持玉山信用卡至TEMPUR丹普床墊｜Sealy席伊麗床墊實體門市刷卡消費享以下優惠："
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：即日起至2026/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

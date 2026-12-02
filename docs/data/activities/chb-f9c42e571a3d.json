@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-f9c42e571a3d",
   "bank_id": "chb",
   "title": "【百貨購物】十一月寵愛卡友 指定百貨通路刷彰銀 最高享20%回饋",
@@ -56,6 +56,33 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3768",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0cd3bde0e9926449ee2d30e5304c54815f23092593548b9e50a8c21796a40504",
+          "checked_at": "2026-12-01T21:22:06.892200+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [

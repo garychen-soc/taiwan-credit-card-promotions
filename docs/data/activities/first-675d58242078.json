@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "first-675d58242078",
   "bank_id": "first",
   "title": "曼黛瑪璉廠慶嘉年華",
@@ -158,6 +158,15 @@
         "start": 156,
         "end": 165,
         "quote": "碼贈300元刷卡金"
+      },
+      {
+        "id": "d40a9820eb7a4120b0f60d9b",
+        "field": "offer_condition",
+        "document_hash": "eae7ec61c22f5e8e56ad4eba35e94968cf4e49d525671385e61261e587a6a0ad",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714327534",
+        "start": 94,
+        "end": 106,
+        "quote": "分期O利率 滿額贈刷卡金"
       }
     ],
     "issues": [
@@ -166,7 +175,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "cashback"
         ],
         "evidence_id": "105243f81e4115268399d2e6"
       },
@@ -179,7 +189,8 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "7ef83217546f5885aec0c37b"
       },
@@ -191,9 +202,16 @@
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "af967d80654209e4a365acb0"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "d40a9820eb7a4120b0f60d9b"
       }
     ]
   },

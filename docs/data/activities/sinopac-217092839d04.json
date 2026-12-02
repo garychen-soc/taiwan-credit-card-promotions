@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-217092839d04",
   "bank_id": "sinopac",
   "title": "交通優惠｜適用卡別一 永傳世界卡、永富世界卡、永豐財富無限卡、永豐世界卡、美安悠遊無限卡。",
@@ -109,7 +109,32 @@
         ],
         "evidence_id": "c747fb1ff59ac00b7e1e3ab7"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/536198523.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a28b9de9ea18eccf0508b8fc90ca5b1a9417ef179dc13895d62842b4827d423a",
+          "checked_at": "2026-12-01T21:22:14.557786+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

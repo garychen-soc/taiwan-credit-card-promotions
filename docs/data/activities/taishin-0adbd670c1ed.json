@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-0adbd670c1ed",
   "bank_id": "taishin",
   "title": "【滿額贈1萬點，POYA Pay綁定台新信用卡】",
@@ -143,7 +143,43 @@
         ],
         "evidence_id": "264c6ac7ace4253d4d51f285"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260601152112721",
+          "role": "activity",
+          "status": 200,
+          "sha256": "33cc145a0d08ff98a2b128c6457c086535ef6777cf85105aac95b72f81c13053",
+          "checked_at": "2026-12-01T21:22:22.533895+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【滿額贈1萬點，POYA Pay綁定台新信用卡】"
+          },
+          {
+            "source": 0,
+            "quote": "👉️活動內容：活動期間內於全臺寶雅實體門市/寶雅線上買，使用POYA Pay綁定台新信用卡，週二或週五消費或儲值單筆滿799元，贈寶雅點數10,000點。每季限量1,800份，正/附卡分開計算，每季每人限回饋乙次。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

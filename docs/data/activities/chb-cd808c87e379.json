@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-cd808c87e379",
   "bank_id": "chb",
   "title": "【3C/通訊】數位生活，刷彰銀卡最smart",
@@ -154,7 +154,52 @@
         ],
         "evidence_id": "33eae1d7b602113874f6651e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3381",
+          "role": "activity",
+          "status": 200,
+          "sha256": "52187cc1dec3c789641b9808dfe82f9946e8c1c276cc8347821cf3f896a743cb",
+          "checked_at": "2026-12-01T21:22:26.160387+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/CampaignLog.html",
+          "role": "linked_page",
+          "label": "登錄本活動",
+          "status": 200,
+          "sha256": "8aee921517cec6f3145d5224732e0507479844720defb3d3ae5333a063b591ea",
+          "checked_at": "2026-12-01T21:24:02.528720+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動內容：活動期間成功登錄本活動後，於順發3C、燦坤、三井3C，刷彰銀信用卡單筆消費達新臺幣3,000元(含)以上，享3期、6期分期付款0利率優惠。"
+          },
+          {
+            "source": 0,
+            "quote": "（一） 持卡人需於活動期間至彰化銀行官網之活動登錄專區登錄分期期數，限以正卡人資料登錄，正卡申請成功者，附卡亦得享有同等分期優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

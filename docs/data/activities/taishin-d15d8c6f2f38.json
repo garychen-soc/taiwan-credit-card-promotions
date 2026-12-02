@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-d15d8c6f2f38",
   "bank_id": "taishin",
   "title": "🎄聖誕/新春限定～外帶買1送5",
@@ -145,7 +145,32 @@
         ],
         "evidence_id": "a37cba9a9a7f25a54022e038"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260624155714733",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c39b69e494d779dec17372d7a8c6eb965316f48160cd2761b0957e05a106af05",
+          "checked_at": "2026-12-01T21:22:20.092749+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-91455ebc43c6",
   "bank_id": "first",
   "title": "世界卡全球頂級酒店預訂服務",
@@ -74,7 +74,59 @@
         ],
         "evidence_id": "a807b5e3bab013cc30828495"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565704292590",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:18.306542+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://specials.priceless.com/zh-tw/offers/Mastercard%C2%AE%E5%B0%88%E5%B1%ACVIP%E7%A6%AE%E9%81%87?Oid=202408130002&issuerId=&productId=",
+          "role": "linked_page",
+          "label": "Mastercard Priceless Specials活動網頁",
+          "status": 403,
+          "checked_at": "2026-12-02T02:34:15.751043+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "世界卡全球頂級酒店預訂服務",
+          "record_id": "1565704292590",
+          "category": "travel_acommodation",
+          "page": 3,
+          "status": 200,
+          "sha256": "8c7f99204d46aef4a4cb194cbc9bc95de91e8b50b8cee72589a5f93a9f9badcc"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 3,
+            "quote": "免費雙人早餐"
+          },
+          {
+            "source": 3,
+            "quote": "免費消費扣抵額度"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

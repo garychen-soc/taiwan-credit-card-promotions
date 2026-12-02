@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-5d230d29be40",
   "bank_id": "taishin",
   "title": "國賓影城 週五~週日最低7折起",
@@ -73,6 +73,15 @@
         "start": 190,
         "end": 206,
         "quote": "適用卡片：全卡友(含簽帳金融卡)"
+      },
+      {
+        "id": "976fbf9177df9456d8235834",
+        "field": "offer_condition",
+        "document_hash": "65d461f3176e3378088939cc42b891cb3baf05a4f93a326b4ffb67aac0c5fbcd",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+        "start": 231,
+        "end": 252,
+        "quote": "● 天天：小爆米花+中杯可樂優惠價140元"
       }
     ],
     "issues": [
@@ -84,8 +93,73 @@
           "card"
         ],
         "evidence_id": "b66a979f117e42b69105dbd4"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "976fbf9177df9456d8235834"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211230090605804",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2c70d34d4dfd9cb91943e126f08b6cb4f76e4e313682032db0c92c2b4b019d72",
+          "checked_at": "2026-12-01T21:22:14.037231+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkp.taishinbank.com.tw/tscccms/promotion/detail/WM_20211124164228348",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "a67d458e547535b71e57a2c6c10b29e8f5bcb24df0adab25dd841299404753d6",
+          "checked_at": "2026-12-01T21:23:59.188567+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkp.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227182744506",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "459593f01280399438f96c4287776f0bec99a2644005d2c30f8248f789f2a255",
+          "checked_at": "2026-12-01T21:24:06.035966+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227192209937",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "dab28267500436a069d4d7140f8d0ba26d6784dbf5c7a0bfaef5fcef871b6f2b",
+          "checked_at": "2026-12-01T21:24:00.931684+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "● 天天：小爆米花+中杯可樂優惠價140元"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-b6344f281650",
   "bank_id": "esun",
   "title": "繳費專屬回饋",
@@ -114,7 +114,52 @@
         ],
         "evidence_id": "2fe032a6f0cbe98d9c13eda3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d36a5cef141771f8e6a9cee8fb50f2f45d27d3f15cb4a0d65617de4138afe537",
+          "checked_at": "2026-12-01T21:22:25.084263+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://pluspay.cc/9kpxtn",
+          "role": "linked_page",
+          "label": "全盈+PAY官網活動網頁",
+          "status": 200,
+          "sha256": "06e5e8d912477ce32fd0ee629c6be6a8d2df0f1a1373d323e320fdace4b29c15",
+          "checked_at": "2026-12-01T21:23:59.188407+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【繳費專屬回饋】"
+          },
+          {
+            "source": 0,
+            "quote": "※ 每一全盈支付會員每月限贈1次，每月回饋總量上限為100份。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

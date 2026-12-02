@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "sinopac-0e06c1bae668",
   "bank_id": "sinopac",
   "title": "棒球全面應援",
@@ -301,6 +301,15 @@
         "start": 3515,
         "end": 3564,
         "quote": "交通：使用JCB卡感應支付日本指定大眾交通工具，最高享 50% 現金回饋（至2026/06/30）"
+      },
+      {
+        "id": "0d5b6c1c0fbf253bb55865f0",
+        "field": "offer_condition",
+        "document_hash": "b8e5fb2386a871a77820abf418d6e32271eddf87649f0c9ccac36fd6ea2a07bf",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/110381825.html",
+        "start": 3566,
+        "end": 3619,
+        "quote": "藥妝：於松本清、鶴羽藥妝、札幌藥妝等指定藥妝店使用JCB卡消費，最高享7%折扣（至 2026/09/30）"
       }
     ],
     "issues": [
@@ -325,7 +334,8 @@
           "threshold",
           "cap",
           "reward",
-          "registration_scope"
+          "registration_scope",
+          "cashback"
         ],
         "evidence_id": "2866f54741a8035f57424b99"
       },
@@ -349,7 +359,8 @@
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "da5a93aa43c1e2e8e6db099f"
       },
@@ -377,7 +388,8 @@
       {
         "fields": [
           "threshold",
-          "cap"
+          "cap",
+          "cashback"
         ],
         "evidence_id": "526b7035f45b727cd4338dd2"
       },
@@ -386,6 +398,12 @@
           "reward"
         ],
         "evidence_id": "45d39511459ce833ff11cf7d"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0d5b6c1c0fbf253bb55865f0"
       }
     ]
   },

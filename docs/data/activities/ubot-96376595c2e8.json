@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-96376595c2e8",
   "bank_id": "ubot",
   "title": "MyJapan+ APP",
@@ -146,7 +146,43 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/hakata/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bfb744f36e988ae98e2fdf88a46dc28a8570a2863a54c2d101b6cae91b48d922",
+          "checked_at": "2026-12-01T21:22:28.839397+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "享最高30%現金回饋！"
+          },
+          {
+            "source": 0,
+            "quote": "刷聯邦JCB博多指定商店享最高30%現金回饋！"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

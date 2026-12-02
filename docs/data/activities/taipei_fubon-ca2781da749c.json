@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-ca2781da749c",
   "bank_id": "taipei_fubon",
   "title": "太平洋旅行社",
@@ -102,7 +102,41 @@
         ],
         "evidence_id": "7762a28dd4fee83fd907069f"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000315",
+          "role": "activity",
+          "status": 200,
+          "sha256": "4e732773ab41c5688764cfaf370d03d876b40500e9e566c8c12727b4b125fece",
+          "checked_at": "2026-12-01T21:22:15.728452+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.pac-group.net/index.php?pp=bank",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "d55aedf13cfa01e1b00e7a19d438ce71fc817595c5d168e2ffc059f141396f39",
+          "checked_at": "2026-12-01T21:23:59.697131+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

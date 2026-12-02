@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-7800e5ec92cb",
   "bank_id": "ubot",
   "title": "雄獅線上旅展 注意事項",
@@ -290,7 +290,43 @@
         ],
         "evidence_id": "7a76e0d748e9e93dfdccecc0"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "cbff52fbecad8b037f64d1be8075f01b1499d0730fd86972657123e2e8ae7d9a",
+          "checked_at": "2026-12-01T21:24:10.287520+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動對象：聯邦信用卡持卡人且消費當月完成登錄者"
+          },
+          {
+            "source": 0,
+            "quote": "活動限量回饋100名，如額滿系統將提前關閉並於登錄頁面公告，登錄時間以本行系統為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

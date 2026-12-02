@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-59d7544f6f69",
   "bank_id": "scsb",
   "title": "ApplePay綁上海商銀信用卡，日韓消費最高加碼10%回饋",
@@ -255,7 +255,43 @@
         ],
         "evidence_id": "ed1333391d0936a7836d17e5"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/4604",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0e1b5dddafbb6a9b88e2c415f8ae8d1edb045fb463b60a2ca7069584e476ee61",
+          "checked_at": "2026-12-01T21:22:07.297413+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內以本行信用卡綁定Apple Pay，成功登錄活動即享【日本．韓國 Apple Pay 一般消費(註)加碼５％回饋】，每戶每月上限NT$300"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間內以本行信用卡綁定Apple Pay，成功登錄活動即享【指定交通(註) Apple Pay交易加碼５％回饋】，每戶每月上限NT$200"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-9e24fe162116",
   "bank_id": "ubot",
   "title": "消費回饋",
@@ -85,7 +85,50 @@
         ],
         "evidence_id": "59c021d798d4736459e3b7fc"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c5a931209a6cae17065af71b25f21cdf45faabcdd62123e16809ad13e2a7d3fb",
+          "checked_at": "2026-12-01T21:24:05.749870+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/2026Mcard/images/海外消費回饋加碼註冊流程.pdf",
+          "role": "attachment",
+          "label": "註冊流程",
+          "status": 200,
+          "sha256": "9a808d4fdf4dc3f9d31d055f289fe99ee47d9420538c157f0c85d88a98e7cee2",
+          "checked_at": "2026-12-01T21:24:04.453451+00:00",
+          "format": "pdf",
+          "pages": 4,
+          "ocr_pages": 4
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/4/10-115/12/31，申辦電子化帳單享下列回饋"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

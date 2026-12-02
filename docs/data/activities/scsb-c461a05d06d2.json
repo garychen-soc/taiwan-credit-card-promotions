@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-c461a05d06d2",
   "bank_id": "scsb",
   "title": "【學費刷上海】免手續費．登錄再享分期零利率！",
@@ -202,7 +202,52 @@
         ],
         "evidence_id": "886d29a748b31fceee7439ea"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/3955",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1f812700752fe5f1c694c88deb3590af52992b0f3dfea8b48d7ddb759ebad468",
+          "checked_at": "2026-12-01T21:22:14.595297+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/card18.html",
+          "role": "linked_page",
+          "label": "【小小兵分期卡注意事項 (請點我)】",
+          "status": 200,
+          "sha256": "a0329997ff4cc16423a60e716225cd1ff3a07cf44fb67406d9986f7041ac89d4",
+          "checked_at": "2026-12-01T21:24:02.668617+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "學費單筆滿NT$1,000(含)，享3~6期利率，活動免登錄(不含i繳費)，依持卡人之小小兵分期卡設定之分期門檻及期數。【小小兵分期卡注意事項 (請點我)】"
+          },
+          {
+            "source": 0,
+            "quote": "請注意：利用【i繳費】平台進行國內學費刷卡交易，需符合學費單筆NT$5,000(含)以上並完成線上登錄(小小兵回饋卡仍須登錄)始可參加3期零利率申請"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

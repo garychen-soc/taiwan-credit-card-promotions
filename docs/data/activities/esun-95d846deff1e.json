@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-95d846deff1e",
   "bank_id": "esun",
   "title": "明台產險線上投保，玉山專屬優惠開跑｜辦卡優惠 首次申辦玉山Unicard正卡 消費滿額送玉山e point 200點",
@@ -83,6 +83,15 @@
         "start": 67,
         "end": 148,
         "quote": "活動期間內透過明台產險專屬申辦連結首次申辦玉山Unicard正卡，並於核卡後30天內持該卡新增一般消費累積滿999元，不限新舊戶享「玉山e point 200點」"
+      },
+      {
+        "id": "53dba053ef5ce051a2fdc76c",
+        "field": "offer_condition",
+        "document_hash": "d2c4ffa781319ff19c9f3d2b935bfc290f85fbcf3922c685765c3c83bf7380e2",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10015",
+        "start": 0,
+        "end": 41,
+        "quote": "【辦卡優惠】首次申辦玉山Unicard正卡 消費滿額送玉山e point 200點"
       }
     ],
     "issues": [
@@ -99,8 +108,68 @@
           "threshold"
         ],
         "evidence_id": "bec113596099dbe5e8fe62e6"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "53dba053ef5ce051a2fdc76c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10015",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac6196d028574243c75d676ca94572cd35373de8cc570e6d7661d937a15de6ba",
+          "checked_at": "2026-12-01T21:22:27.426275+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://esun.co/24ZdK",
+          "role": "linked_page",
+          "label": "立即辦卡",
+          "status": 200,
+          "sha256": "c021798eac9b41a09b22f5ec0e94a80a5a42743d69f51d2251467ffcf09aaed9",
+          "checked_at": "2026-12-01T21:24:24.500811+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://www.msig-mingtai.com.tw/MobileWeb/Activity/esuncard/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "622d0b012a9368691a5ff49ea02ab63b2d94d12643866653e68ff721142c580c",
+          "checked_at": "2026-12-01T21:24:07.647784+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【辦卡優惠】首次申辦玉山Unicard正卡 消費滿額送玉山e point 200點"
+          },
+          {
+            "source": 0,
+            "quote": "限透過明台產物保險專屬申辦連結首次申辦玉山Unicard正卡，若透過其他管道申辦，恕不符合回饋資格。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

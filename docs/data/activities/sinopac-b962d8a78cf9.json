@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-b962d8a78cf9",
   "bank_id": "sinopac",
   "title": "2026H2新戶首刷活動",
@@ -150,7 +150,52 @@
         ],
         "evidence_id": "cf899e9aefd825ecbb6ad6d3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "49ab097a7ea6b301b445e305e5e08e4c25993af1fde342973ede3f1d6dbf83f6",
+          "checked_at": "2026-12-01T21:22:12.035348+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://sinopac.demall.com.tw/",
+          "role": "linked_page",
+          "label": "專屬活動網頁",
+          "status": 200,
+          "sha256": "c48729a81ee8d95e3ff417261646275d57e1686a01d874afd00c275612215d02",
+          "checked_at": "2026-12-01T21:24:18.765353+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "指定卡別：保倍卡、現金回饋Green卡、永豐55688聯名卡、永豐美麗華聯名卡、永豐東森網連通聯名卡、永豐中興大學認同卡、永豐美樂家生活卡。"
+          },
+          {
+            "source": 0,
+            "quote": "永豐銀行將於指定信用卡正卡新戶符合活動資格後之次月底前陸續發送滿額贈通知簡訊。持卡人請於收到通知簡訊之次月底前，至【永豐大咖DACARD】APP專屬活動網頁，或專屬活動網頁，輸入活動序號16碼、信用卡卡號末4碼及出生月日4碼完成兌換。每一正卡戶限兌換乙次，兌換後恕不得要求更換。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

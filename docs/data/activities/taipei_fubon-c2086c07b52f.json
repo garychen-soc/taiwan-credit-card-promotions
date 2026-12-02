@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-c2086c07b52f",
   "bank_id": "taipei_fubon",
   "title": "日本大賀藥局享15%優惠",
@@ -126,7 +126,43 @@
         ],
         "evidence_id": "1ddbcb4f90f264fb42f58b36"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000133",
+          "role": "activity",
+          "status": 200,
+          "sha256": "be7d9f0c03349e2c49ce89b0040339f3f5c17c5d3077e20f0b1ca1d661dd4439",
+          "checked_at": "2026-12-01T21:22:18.521075+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "大賀藥局九州指定門市刷富邦卡享折扣"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間至日本大賀藥局（九州地區）指定門市，結帳時出示專屬「優惠券條碼」並刷富邦信用卡或簽帳金融卡，立即享外國遊客專屬優惠折扣(僅限符合免稅顧客使用)享優惠 :"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

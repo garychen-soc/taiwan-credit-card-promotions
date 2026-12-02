@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-f8be72a62713",
   "bank_id": "chb",
   "title": "【保險/稅費】刷卡繳保費超划算 回饋分期自由選",
@@ -236,7 +236,8 @@
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "844a1a67ea2f23bc2d7299bb"
       },
@@ -258,7 +259,52 @@
         ],
         "evidence_id": "1f96eb74fdea9939f7a93ef7"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3399",
+          "role": "activity",
+          "status": 200,
+          "sha256": "42b51d022f140f775fd3eeab7e296cd080c66492fb76824752847664186202be",
+          "checked_at": "2026-12-01T21:22:08.788838+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/CampaignLog.html",
+          "role": "linked_page",
+          "label": "登錄本活動",
+          "status": 200,
+          "sha256": "8aee921517cec6f3145d5224732e0507479844720defb3d3ae5333a063b591ea",
+          "checked_at": "2026-12-01T21:24:02.528720+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "溫馨提醒：欲參加保費分期6期0利率或1.1%現金回饋(含卡片原始回饋)，請盡速至彰銀官網登錄。已於114年12月31日前登錄保費分期活動者將不會自動展延，欲參加本分期活動須重新登錄，若有變更以本行網站公告為準。"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間成功登錄本活動後，刷彰銀信用卡扣繳任一筆保費，享1.1%現金回饋(含卡片原始回饋)，或分期 6期0利率二選一。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

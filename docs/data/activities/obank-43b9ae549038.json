@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-43b9ae549038",
   "bank_id": "obank",
   "title": "王道財富無限卡 嬌蘭頂級蘭鑽尊享生日獻禮",
@@ -111,7 +111,39 @@
         ],
         "evidence_id": "4474bf87a8c178426fd021e3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2026011301 ",
+          "role": "activity",
+          "status": 301,
+          "checked_at": "2026-12-01T21:22:09.892581+00:00",
+          "error": "HTTP Error 301: Moved Permanently"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026011301",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "93bdb8919d0ac2e053859daa309a4ee2cfbac718afbab478cfc98ef4e73ba8f1",
+          "checked_at": "2026-12-01T21:22:15.613739+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

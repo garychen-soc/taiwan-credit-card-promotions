@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ctbc-27481a261add",
   "bank_id": "ctbc",
   "title": "格上租車",
@@ -163,7 +163,51 @@
         ],
         "evidence_id": "99c4909372ab29c93f8edacf"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9665c0a9a34ace3e4aa3f6d98aeb041e7762d6f4fa1dd0b20fd504564de92261",
+          "checked_at": "2026-12-01T21:22:07.319901+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html?utm_source=google_keyword&utm_medium=google_keyword&utm_campaign=25546_Linepay_Q1_2023&ctsource=google_keyword&ctchannel=google_keyword&ctid=25546_Linepay_Q1_2023&Unit=13157&Seed=8723CK001",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5a1390bb0d7bcd096f70653d885a2f70fc159939d067448b8bfb995cb5b530a3",
+          "checked_at": "2026-12-01T21:22:29.219286+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://tw.hotels.com/lp/b/terms-of-service?pos=HCOM_TW&locale=zh_TW",
+          "role": "linked_page",
+          "label": "Hotels.com 條款及細則",
+          "status": 429,
+          "checked_at": "2026-12-01T21:23:59.188079+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "持LINE Pay Visa卡於格上租車門市或官方線上租車平台，可輸入優惠碼領取租車禮包最高折抵NT650元，再享最高750點LINE POINTS(8%回饋，含一般消費1%+活動加碼7%，加碼7%每人每月限200點)"
+          },
+          {
+            "source": 0,
+            "quote": "本活動符合回饋資格之訂單，須成功刷指定信用卡付款且未退貨始可具有回饋資格，若付款失敗、訂單取消、退貨，該筆交易不得參加本活動。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

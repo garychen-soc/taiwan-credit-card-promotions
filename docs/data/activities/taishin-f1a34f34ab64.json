@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-f1a34f34ab64",
   "bank_id": "taishin",
   "title": "雄獅旅遊，指定行程享最高折1萬元",
@@ -156,6 +156,15 @@
         "quote": "活動期間：2026/1/1-12/31"
       },
       {
+        "id": "e294e9caf1008a2149db94a3",
+        "field": "offer_condition",
+        "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 472,
+        "end": 494,
+        "quote": "三、期間限定! 海島團體行程，享500元折扣"
+      },
+      {
         "id": "7783b50f70c34f7a4922596b",
         "field": "offer_condition",
         "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
@@ -165,6 +174,15 @@
         "quote": "活動期間：2026/7/1-10/31"
       },
       {
+        "id": "bd35b625fb2abd8fcc55045b",
+        "field": "offer_condition",
+        "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 611,
+        "end": 634,
+        "quote": "四、澎湖花火節限定! 兩人同行，享500元折扣"
+      },
+      {
         "id": "8639b68e0f096fed8d520cbe",
         "field": "offer_condition",
         "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
@@ -172,6 +190,15 @@
         "start": 635,
         "end": 653,
         "quote": "活動期間：2026/6/1-7/31"
+      },
+      {
+        "id": "2b99c3e6c8d85adfbc58c165",
+        "field": "offer_condition",
+        "document_hash": "72274b94eb751937a6cab44caf54d01082eb1bfdd93c972d047ee5ee84b78893",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 678,
+        "end": 701,
+        "quote": "「澎湖花火節」指定行程，兩人同行享500元折扣"
       }
     ],
     "issues": [
@@ -194,7 +221,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "discount"
         ],
         "evidence_id": "1a4469bab92f139cd2ea5a4b"
       },
@@ -212,17 +240,82 @@
       },
       {
         "fields": [
+          "discount"
+        ],
+        "evidence_id": "e294e9caf1008a2149db94a3"
+      },
+      {
+        "fields": [
           "period_scope"
         ],
         "evidence_id": "7783b50f70c34f7a4922596b"
       },
       {
         "fields": [
+          "discount"
+        ],
+        "evidence_id": "bd35b625fb2abd8fcc55045b"
+      },
+      {
+        "fields": [
           "period_scope"
         ],
         "evidence_id": "8639b68e0f096fed8d520cbe"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2b99c3e6c8d85adfbc58c165"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2a07f2e98ca619965aaac32502db1a368d9d0440a05b22eacb8f1e0ada944326",
+          "checked_at": "2026-12-01T21:22:28.837196+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "一、刷指定賓士卡享3%回饋，再折最高10,000元"
+          },
+          {
+            "source": 0,
+            "quote": "4.指定「永續旅行」行程，刷台新信用卡，並支付全額，享2%折扣"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "指定活動期間，於雄獅旅遊，訂購以下指定行程，刷指定台新信用卡，並支付全額，享優惠：\n一、刷指定賓士卡享3%回饋，再折最高10,000元"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：2026/1/1-12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

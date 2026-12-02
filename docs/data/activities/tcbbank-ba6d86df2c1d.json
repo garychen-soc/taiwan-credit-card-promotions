@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-ba6d86df2c1d",
   "bank_id": "tcbbank",
   "title": "保費代繳好康扣",
@@ -73,7 +73,40 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:21.337696+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
+          "label": "上次取得的銀行明細",
+          "sha256": "da23057ad95d34fad966b8fb48483c020a72ab9bca21908a8e14b5701e0fc4c6",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:13.320786+00:00",
+          "format": "archive"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

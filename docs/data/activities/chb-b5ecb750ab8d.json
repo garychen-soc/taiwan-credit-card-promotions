@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-b5ecb750ab8d",
   "bank_id": "chb",
   "title": "【藝文娛樂】刷Visa商旅御璽Fun心卡，追星/藝文購票最高享3%回饋！",
@@ -270,7 +270,43 @@
         ],
         "evidence_id": "2c78d93b6de3b39ef40db04a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3531",
+          "role": "activity",
+          "status": 200,
+          "sha256": "51124ebf2b3642d4b1bcf54f8b692942701241e10702668b32e40f219affb36b",
+          "checked_at": "2026-12-01T21:22:04.088415+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內，於指定購票平台『tixcraft拓元售票、寬宏售票系統、KKTIX』，刷彰銀刷Visa商旅御璽Fun心卡購票並至彰銀官網完成活動登錄，享刷卡金最高3%回饋(含卡片0.6%原始回饋)，每月每戶回饋上限200元，每月限量200名。"
+          },
+          {
+            "source": 0,
+            "quote": "1. 正卡持卡人須於活動登錄期間於彰化銀行網站 (彰銀官網--信用卡--優惠訊息/登錄--活動登錄) 成功完成登錄，以彰銀信用卡於指定通路之消費方得享有刷卡金回饋資格，且不得與其他優惠合併使用，限回饋至正卡持卡人信用帳戶。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

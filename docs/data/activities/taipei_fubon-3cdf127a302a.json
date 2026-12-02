@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-3cdf127a302a",
   "bank_id": "taipei_fubon",
   "title": "Agoda訂房最高享12%",
@@ -116,6 +116,33 @@
         "start": 1129,
         "end": 1156,
         "quote": "7.持有人須於入住時出示與線上訂房交易相同之富邦信用卡"
+      },
+      {
+        "id": "dbfa85b168ea658cdb88741f",
+        "field": "offer_condition",
+        "document_hash": "91e6a42971a2d262847c094579dba01636c55b8bd469ad71f84090629b0e7459",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000296",
+        "start": 115,
+        "end": 131,
+        "quote": "富邦JCB卡訂房最高享12%折扣"
+      },
+      {
+        "id": "5953dd8327cef7aa67c22b38",
+        "field": "offer_condition",
+        "document_hash": "91e6a42971a2d262847c094579dba01636c55b8bd469ad71f84090629b0e7459",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000296",
+        "start": 318,
+        "end": 332,
+        "quote": "萬事達卡訂房最高享12%折扣"
+      },
+      {
+        "id": "f5a7e8c8931f0921b2a23fb5",
+        "field": "offer_condition",
+        "document_hash": "91e6a42971a2d262847c094579dba01636c55b8bd469ad71f84090629b0e7459",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000296",
+        "start": 713,
+        "end": 737,
+        "quote": "富邦其他信用卡友預訂Agoda全年飯店享6%折扣"
       }
     ],
     "issues": [
@@ -147,8 +174,63 @@
           "card"
         ],
         "evidence_id": "05a09c7b8a76e9b845b9c8b5"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "dbfa85b168ea658cdb88741f"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "5953dd8327cef7aa67c22b38"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f5a7e8c8931f0921b2a23fb5"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000296",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e",
+          "checked_at": "2026-12-01T21:22:22.314377+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "富邦信用卡 - Agoda訂房最高享12%"
+          },
+          {
+            "source": 0,
+            "quote": "Agoda訂房最高享12%"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

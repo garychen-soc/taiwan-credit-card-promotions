@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-d0edeb86f5bb",
   "bank_id": "taipei_fubon",
   "title": "活動一、 指定分期單筆滿額贈600",
@@ -58,10 +58,10 @@
       "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "723c3b723a5b368b8b32bf31"
     },
     "registration_actions": [
       {
@@ -88,9 +88,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -126,11 +126,25 @@
         "start": 42,
         "end": 78,
         "quote": "單筆分5期(含)以上滿NT$25,000(含)以上，享600元刷卡金回饋"
+      },
+      {
+        "id": "723c3b723a5b368b8b32bf31",
+        "field": "spend_period",
+        "document_hash": "41aa70107ba3264e9d28cfb689244d135e101d30fb1db60380d829998ef7171f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000321",
+        "start": 0,
+        "end": 21,
+        "quote": "2026/12/01~2026/12/31"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動一、 指定分期單筆滿額贈600】",
+      "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000321",
+      "content_hash": "5e60b69b987481693b2e9e2980cc5afac26e1543a92298f1d18234797def09a9"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -139,7 +153,61 @@
         ],
         "evidence_id": "7a91fa12de5df8d8857d0f42"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [
+        "card",
+        "channel"
+      ],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000321",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5e60b69b987481693b2e9e2980cc5afac26e1543a92298f1d18234797def09a9",
+          "checked_at": "2026-12-01T21:22:11.136993+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "【活動一、 指定分期單筆滿額贈600】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/12/01~2026/12/31\n持富邦信用卡於指定3C/家電刷卡享分期0利率，單筆分期滿額且完成登錄再享限量刷卡金回饋，指定3C/家電及活動回饋內容如下，\n指定3C/家電特店\n全國電子、台灣樂金電器LG、順發3C、大同3C、三井3C、三創數位、茂訊電腦、虹優科技、捷元電腦、Panasonic國際牌、欣亞數位\n活動回饋內容"
+          }
+        ],
+        "card": [
+          {
+            "source": 0,
+            "quote": "持富邦信用卡於指定3C/家電刷卡享分期0利率，單筆分期滿額且完成登錄再享限量刷卡金回饋，指定3C/家電及活動回饋內容如下，\n指定3C/家電特店\n全國電子、台灣樂金電器LG、順發3C、大同3C、三井3C、三創數位、茂訊電腦、虹優科技、捷元電腦、Panasonic國際牌、欣亞數位\n活動回饋內容"
+          }
+        ],
+        "channel": [
+          {
+            "source": 0,
+            "quote": "持富邦信用卡於指定3C/家電刷卡享分期0利率，單筆分期滿額且完成登錄再享限量刷卡金回饋，指定3C/家電及活動回饋內容如下，\n指定3C/家電特店\n全國電子、台灣樂金電器LG、順發3C、大同3C、三井3C、三創數位、茂訊電腦、虹優科技、捷元電腦、Panasonic國際牌、欣亞數位\n活動回饋內容"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

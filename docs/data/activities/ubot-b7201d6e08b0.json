@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-b7201d6e08b0",
   "bank_id": "ubot",
   "title": "紅利換Hi點",
@@ -112,7 +112,50 @@
         ],
         "evidence_id": "646f965c6ee7a70937183678"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026HiPoint/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "72b7a596638fc2df52421111bc77e3c647770bea4148de61ee2ebcfa07fb486b",
+          "checked_at": "2026-12-01T21:22:18.932204+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/service/HiPoint/index.htm",
+          "role": "linked_page",
+          "label": "立即兌換",
+          "status": 200,
+          "sha256": "68b9c8a45fb22c3660a8a8859a500eaefc0297cc2781f655a66a736e88407ca7",
+          "checked_at": "2026-12-01T21:24:05.034484+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

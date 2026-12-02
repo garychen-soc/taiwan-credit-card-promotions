@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-0965ea3f2884",
   "bank_id": "esun",
   "title": "日本永旺九州商場 (AEON Kyushu)｜優惠達人 回饋計算公式：10%免稅＋5%折扣＋玉山Unicard日本消費享最高4.5%回饋。",
@@ -83,7 +83,54 @@
       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1019",
       "content_hash": "75473991cdedd5e0f3a4ac358731f8fe7d45c92e3c3d5af39598a0f836e41a7c"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1019",
+          "role": "activity",
+          "status": 200,
+          "sha256": "75473991cdedd5e0f3a4ac358731f8fe7d45c92e3c3d5af39598a0f836e41a7c",
+          "checked_at": "2026-12-01T21:22:14.041469+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【優惠達人】回饋計算公式：10%免稅＋5%折扣＋玉山Unicard日本消費享最高4.5%回饋。"
+          },
+          {
+            "source": 0,
+            "quote": "本活動折扣5%優惠券適用於日本永旺九州商場實體店鋪，且使用玉山卡友專屬優惠並以玉山卡結帳方享優惠，不限金額消費。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "優惠券活動期間：2026/12/1~2027/2/28。"
+          },
+          {
+            "source": 0,
+            "quote": "卡片優惠最高可享4.5%回饋為活動期間消費同享之卡片原回饋 (各卡片之原回饋活動日期，請詳各卡片之網頁)，活動排除公司卡、採購卡。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-a03eb833f7c7",
   "bank_id": "sinopac",
   "title": "2026H1新戶首刷活動",
@@ -210,7 +210,43 @@
         ],
         "evidence_id": "e2806be220a3e9bb74417aa9"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "49ab097a7ea6b301b445e305e5e08e4c25993af1fde342973ede3f1d6dbf83f6",
+          "checked_at": "2026-12-01T21:22:12.035348+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "指定卡別：保倍卡、現金回饋Green卡、永豐55688聯名卡、永豐美麗華聯名卡、永豐東森網連通聯名卡、永豐中興大學認同卡、永豐美樂家生活卡。"
+          },
+          {
+            "source": 0,
+            "quote": "三、兌換方式：指定信用卡正卡新戶將於符合資格後次月底陸續發送滿額贈通知簡訊，持卡人請於收到滿額贈通知簡訊次月底前於本行活動專屬網頁輸入活動序號16碼、信用卡號末4碼、出生月日4碼兌換贈品，每一正卡戶限選擇乙次，兌換後不可要求變更。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

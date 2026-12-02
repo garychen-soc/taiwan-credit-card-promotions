@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "hncb-41f0e0f11b3d",
   "bank_id": "hncb",
   "title": "iVideo WiFi/SIM/eSIM優惠",
@@ -141,7 +141,43 @@
         ],
         "evidence_id": "e3a84c6fd94ba5201bd6be14"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDQw93T3cnQ18DQIsDAzMAk3M_UMtwoxCPY30w_EpMDI0148iSj8O4GhApH7cCqLwGx-uH4XPCrAPCJlRkBsaGmGQ6QgAkO1qlw!!/?1dmy&urile=wcm%3apath%3a/wps/wcm/connect/hncb_v2/site_map/hncb/card/event/channel/travel",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d1457e13f83d848f25da1a4968cae3ab1a1f7c6b9e2f4c0d9abeeb95852365c8",
+          "checked_at": "2026-12-01T21:22:23.351714+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDQw93T3cnQ18DQIsDAzMAk3M_UMtwoxCPY30w_EpMDI0148iSj8O4GhApH7cCqLwGx-uH4XPCrAPCJlRkBsaGmGQ6QgAkO1qlw!!/?1dmy&urile=wcm%3apath%3a/wps/wcm/connect/hncb_v2/site_map/hncb/per_finance/service/public_item/best_offer",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "73b739ad03c89448ac78419b4dfc4b2c0376def7a9303f386378aea00bafaa33",
+          "checked_at": "2026-12-01T21:22:12.729162+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間\n115月1月1日～115年12月31日"
+          },
+          {
+            "source": 0,
+            "quote": "於活動期間使用華南信用卡租用iVideo任一WiFi分享器\n租借全館WiFi機日租以下為重要訊息9折優惠"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-fc7c601e01fd",
   "bank_id": "taishin",
   "title": "【新新券】新光三越加贈最高10%，週年慶刷台新新光三越聯名卡｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
       "content_hash": "5da13b98ab7d92f29fc24cefbe305ab8fb0c45b81b5894427326aa7c99a313e4"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260914193622109",
+          "role": "activity",
+          "status": 200,
+          "sha256": "833e4bcffa252b311d26023b10202f9b116dd342e4efd93940cc54d38722f3bd",
+          "checked_at": "2026-12-01T21:24:04.550073+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

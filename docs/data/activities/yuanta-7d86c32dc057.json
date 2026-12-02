@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-7d86c32dc057",
   "bank_id": "yuanta",
   "title": "元大卡友專享Klook優惠，您旅遊規劃的最佳夥伴!",
@@ -165,7 +165,43 @@
         ],
         "evidence_id": "dbec76e7c254784ed39b88d3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6cc876734f00000204d5",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8932c3b741cca5e1cbfaf842a8f82087c140cbca96bf89d979cb5cfd797db954",
+          "checked_at": "2026-12-01T21:22:09.067682+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "優惠碼是否適用及實際折扣金額，均以最終結帳頁面顯示為準。"
+          },
+          {
+            "source": 0,
+            "quote": "元大銀行優惠碼限量500組，數量有限，換完為止，以實際結帳時間及先後順序為準；若結帳時出現優惠碼不適用之警示，可能表示優惠碼已達使用數量上限，實際折扣金額以最終結帳頁面為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

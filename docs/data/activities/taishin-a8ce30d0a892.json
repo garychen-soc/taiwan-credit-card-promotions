@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-a8ce30d0a892",
   "bank_id": "taishin",
   "title": "【pandapro一個月免費試用及半年制3折】",
@@ -130,7 +130,43 @@
         ],
         "evidence_id": "769a8de6ce930b2ca78fc654"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260212111219281",
+          "role": "activity",
+          "status": 200,
+          "sha256": "643753314e48d9730b602349351267521ff6312c897558fab7f7c1a924254659",
+          "checked_at": "2026-12-01T21:22:11.786387+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【pandapro一個月免費試用及半年制3折】"
+          },
+          {
+            "source": 0,
+            "quote": "🎁好禮1：pandapro一個月免費試用"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

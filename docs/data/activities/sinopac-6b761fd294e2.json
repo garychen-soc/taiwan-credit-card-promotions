@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "sinopac-6b761fd294e2",
   "bank_id": "sinopac",
   "title": "線上刷卡好友推薦活動",
@@ -229,6 +229,15 @@
         "start": 1286,
         "end": 1312,
         "quote": "第四條 一般消費定義係以消費日為準，正、附卡合併計算"
+      },
+      {
+        "id": "91d88ea1deba033076231284",
+        "field": "offer_condition",
+        "document_hash": "80d904961295b0cddc77407de992a9a933b27ea2be6710270d90c23b16540513",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1017,
+        "end": 1092,
+        "quote": "推薦成功1卡，推薦人可得每卡300元刷卡金；推薦成功累積6卡，推薦人可得2,000元刷卡金(第1-5卡總推薦獎金1,500元+第6卡推薦獎金500元)"
       }
     ],
     "issues": [
@@ -306,6 +315,12 @@
           "card"
         ],
         "evidence_id": "56cf19d201cb19d435c24f84"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "91d88ea1deba033076231284"
       }
     ]
   },

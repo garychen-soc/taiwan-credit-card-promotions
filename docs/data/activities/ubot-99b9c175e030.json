@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-99b9c175e030",
   "bank_id": "ubot",
   "title": "真航空刷聯邦JCB卡",
@@ -170,7 +170,43 @@
         ],
         "evidence_id": "c37f526553c6afc6776cecdc"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/jinair/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "aebaeed76e815a01531707ca88f036efab0ad44cfacf37cd744e4348b374d034",
+          "checked_at": "2026-12-01T21:22:25.187311+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "帶著聯邦JCB卡搭乘真航空，回國托運行李可達上限20kg免費"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間透過真航空（Jin Air）官方網站或APP購買從台灣飛往韓國的直飛航班之來回機票，於台灣機場出境之報到櫃台出示聯邦JCB卡，即可享韓國返台時免費行李託運重量上限20kg之額度。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

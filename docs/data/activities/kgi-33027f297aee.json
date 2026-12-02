@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-33027f297aee",
   "bank_id": "kgi",
   "title": "遠東百貨週年慶 最高贈1,700元商品券",
@@ -202,7 +202,44 @@
         ],
         "evidence_id": "00572fff070541690fc7ac21"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/feds",
+          "role": "activity",
+          "status": 200,
+          "sha256": "74c8efaafcd2dac0f9db513b69e5e1f4ee3812dc0bb6e275e705ba8f725a6dee",
+          "checked_at": "2026-12-01T21:22:29.052880+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：週年慶預購及第一波\n全館(數位3C/MUJI除外)當日滿額送十足抵用券："
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：週年慶第二波\n全館(數位3C/MUJI除外)當日累計滿額送遠百商品券："
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-154dfbfaf8c1",
   "bank_id": "first",
   "title": "義享天地聯名卡迎賓好禮",
@@ -256,7 +256,60 @@
         ],
         "evidence_id": "ff2710a87a6ccda63b47ce5b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:20.432146+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://ccard.firstbank.com.tw/cmsweb/Act/esky9",
+          "role": "linked_page",
+          "label": "新戶好禮2選1登錄網址",
+          "status": 200,
+          "sha256": "ced2c2925b8330533ad0cbeb7e12dcdb7e1a90773c27b5a13f54e35f532b33dd",
+          "checked_at": "2026-12-02T02:34:15.751838+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "義享天地聯名卡迎賓好禮",
+          "record_id": "1565711906457",
+          "category": "chuming",
+          "page": 1,
+          "status": 200,
+          "sha256": "68304a3d582b85a509de5caead1ed5f3083bc218588477c52348bdb22e5f4bd5"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 3,
+            "quote": "實體贈品採限量提供，如贈品兌畢，則改贈送義享時尚廣場500元館內刷卡金。新戶首刷禮、舊戶數位首刷禮，每戶擇一身分限領乙份。"
+          },
+          {
+            "source": 3,
+            "quote": "申請電子帳單且完成活動消費門檻，始符合回饋資格，取消電子帳單或紙本/電子帳單併行寄送者，恕無法享有回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

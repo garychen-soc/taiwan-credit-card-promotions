@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-11f728143338",
   "bank_id": "first",
   "title": "世界卡agoda訂房最優享88折優惠",
@@ -126,7 +126,57 @@
         ],
         "evidence_id": "486f6b2a79e8c1a42bd38057"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702034231",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:14.009324+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://www.agoda.com/zh-tw/twmastercard?ds=CyafbQQ9FAqSlVuX",
+          "role": "linked_page",
+          "label": "【agoda專屬優惠連結頁面】",
+          "status": 200,
+          "sha256": "753a12b1d32ea430ebbae24e9bf80a6a6bc7f84f60814ba73cf6ad1fa5dfb3db",
+          "checked_at": "2026-12-02T02:34:15.751513+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://specials.priceless.com/zh-tw/offers/Agoda?Oid=202111040001&issuerId=201812040061&productId=201812040452",
+          "role": "linked_page",
+          "label": "Mastercard活動網頁",
+          "status": 403,
+          "checked_at": "2026-12-02T02:34:15.750353+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "世界卡agoda訂房最優享88折優惠",
+          "record_id": "1565702034231",
+          "category": "travel_acommodation",
+          "page": 3,
+          "status": 200,
+          "sha256": "062949ca00165cf820982d1e9458a3cdfc1d0bc638a63ccf61fa671f49f7d247"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

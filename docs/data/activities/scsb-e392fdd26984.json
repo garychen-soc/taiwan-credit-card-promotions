@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-e392fdd26984",
   "bank_id": "scsb",
   "title": "刷Visa，享Table Check精選餐廳用餐優惠！",
@@ -95,7 +95,32 @@
         ],
         "evidence_id": "055bec84c76421c6a9053733"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/4061",
+          "role": "activity",
+          "status": 200,
+          "sha256": "08015bbdce1d40fbe2f4f95e4af23dbb8375c14d842b0f046ad18eb43bb8c389",
+          "checked_at": "2026-12-01T21:22:19.497237+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

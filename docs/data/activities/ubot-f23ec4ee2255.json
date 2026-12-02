@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-f23ec4ee2255",
   "bank_id": "ubot",
   "title": "暢遊名古屋",
@@ -270,7 +270,54 @@
         ],
         "evidence_id": "c9fb29450643fc149021af46"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/nagoya/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6a5678754febeb9bd222191454429a549a1b210470f54e29a8f1bacc2eb8558e",
+          "checked_at": "2026-12-01T21:22:12.283419+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動① 名古屋敞篷雙層巴士事後現金回饋優惠"
+          },
+          {
+            "source": 0,
+            "quote": "在指定消費期間內，於指定購票網站或指定現場售票櫃台刷聯邦JCB卡購買名古屋敞篷雙層巴士車票，享最高30%事後現金回饋，每卡回饋上限為2,000日圓。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "在指定消費期間內，於指定購票網站或指定現場售票櫃台刷聯邦JCB卡購買名古屋敞篷雙層巴士車票，享最高30%事後現金回饋，每卡回饋上限為2,000日圓。"
+          },
+          {
+            "source": 0,
+            "quote": "指定購票網站消費期間：2026年8月1日 日本時間00:00～2026年10月24日"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

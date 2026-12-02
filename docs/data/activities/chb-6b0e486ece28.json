@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-6b0e486ece28",
   "bank_id": "chb",
   "title": "【藥妝/藥局】內外「偕」具 藥妝/藥局5%優惠隨心享",
@@ -194,7 +194,52 @@
         ],
         "evidence_id": "0c006fc56860974eba817594"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3390",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d4e030668b2cb407531cd29cf9e1a4c3c1e1eb31b6a18c7f4d6cf9cdd3e58700",
+          "checked_at": "2026-12-01T21:22:05.405321+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/CampaignLog.html",
+          "role": "linked_page",
+          "label": "登錄本活動",
+          "status": 200,
+          "sha256": "8aee921517cec6f3145d5224732e0507479844720defb3d3ae5333a063b591ea",
+          "checked_at": "2026-12-01T21:24:02.528720+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內成功完成登錄本活動後，於指定藥妝/藥局持馬偕認同卡消費享5%現金回饋(含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)。"
+          },
+          {
+            "source": 0,
+            "quote": "(一) 持卡人需於活動期間至彰化銀行官網之活動登錄專區登錄，活動期間僅需登錄一次，限以正卡人資料登錄，正卡申請成功者，附卡亦得享有同等優惠。未完成登錄者，恕無法參加本活動。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

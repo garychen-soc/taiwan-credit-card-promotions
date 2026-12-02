@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-87eaf3b92f1b",
   "bank_id": "ubot",
   "title": "綠色大眾運輸",
@@ -85,7 +85,187 @@
         ],
         "evidence_id": "b346bbba0f7a45f221f9b0f6"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/2026GreenCard/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ccb57ec04b192b432bd6db6a5f1c175b3b492ebd60fcef56c2e09ce311c2bdd0",
+          "checked_at": "2026-12-01T21:22:13.988927+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "c2c96b4c134eb45cad8f53b2319cabad78f6b493eea7fec739c8eb141ed6f0e6",
+          "checked_at": "2026-12-01T21:23:59.751720+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607delivery/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "fe262bd4fa30dfb6304a6294d471c45667033b626b6d2522bd725df794fbc42c",
+          "checked_at": "2026-12-01T21:24:06.060859+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "cbff52fbecad8b037f64d1be8075f01b1499d0730fd86972657123e2e8ae7d9a",
+          "checked_at": "2026-12-01T21:24:10.287520+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607klook/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "512e284f8289cbd89db06d87d9e0b5ed89f02cd7a1deb9fbdb223020c2298232",
+          "checked_at": "2026-12-01T21:24:01.117617+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "f90fbbe332f170e02d89dddacbd78b548df2660e799dfe0fe6a9bdbb9e693e2a",
+          "checked_at": "2026-12-01T21:24:12.794700+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity/2026Q3OPWALLET/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "e5f4d6f154139f729b82bf820ebd6eb4a8dd2a592a518c037a84e3e6c9b91025",
+          "checked_at": "2026-12-01T21:24:05.783948+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "30d99aa19a7f9fac7f99d21faec02243f0ad2bf199ee692b215c1f9a84b312db",
+          "checked_at": "2026-12-01T21:24:01.677128+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607supermarket/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "25040d97122ad9996ca8c5633ab1f01defe56c2dec1bb9e7b0ad422232382a2e",
+          "checked_at": "2026-12-01T21:23:59.943234+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607pxpayplus/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "cf4dbf1314ed58a9783262c0883ac20ec1d46faf80415c497e0d1c29d0b81355",
+          "checked_at": "2026-12-01T21:23:59.188627+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026hilife/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "ec63e391d1a46d80a9a97ddb290d492c52d6d94c7bf23baafcb7665a65881f12",
+          "checked_at": "2026-12-01T21:24:15.730352+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607storeinstallment/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "41b769af71e4f1d865f9e029a4032089950db6124abfc13556a853041edd4738",
+          "checked_at": "2026-12-01T21:24:10.901067+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2025/2025visa_offers/tripcom07/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "3fe39203143859bff2cbecbf3cc4ba93344cb6c240cd73f2681a84c8c5dd8166",
+          "checked_at": "2026-12-01T21:24:02.206274+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026agoda/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "432c3c6a420aa4c9c8fc714cb8490b5e7906f4f763512c5a06c0cc822a31c5b0",
+          "checked_at": "2026-12-01T21:24:16.579752+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202610wowfoods/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "b2985ec604e60df7b7c4fefeb7f94889952fd187d5412071efe45da8fb45b522",
+          "checked_at": "2026-12-01T21:24:05.724353+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/freeparking/index.htm",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 200,
+          "sha256": "903dbabd38cdc80086159537c4143a5bd32889b41acf8814706f3b2b5bf3a1b4",
+          "checked_at": "2026-12-01T21:24:08.512054+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/Faq/q-16/index.htm",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 200,
+          "sha256": "94735d6bf25f92672fbd890b908b679e71bb80fe24ae5b8ea83231d6871456be",
+          "checked_at": "2026-12-01T21:24:22.006543+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "(總回饋限量100萬點)"
+          },
+          {
+            "source": 0,
+            "quote": "※首趟贈50點(原贈送0.1點)，1點可折抵1元"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

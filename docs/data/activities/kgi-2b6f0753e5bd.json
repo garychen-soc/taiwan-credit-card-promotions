@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-2b6f0753e5bd",
   "bank_id": "kgi",
-  "title": "日常補給 有機養生",
+  "title": "補充每日必備營養 為健康打底",
   "source_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/nutrition",
   "registration_text": "本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠。",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "kgi-2b6f0753e5bd",
     "campaign_id": "kgi-2b6f0753e5bd",
     "bank_id": "kgi",
-    "title": "日常補給 有機養生",
+    "title": "補充每日必備營養 為健康打底",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/nutrition",
@@ -244,7 +244,37 @@
         ],
         "evidence_id": "b11a6bc93758fbc558c0ff7d"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "補充每日必備營養 為健康打底",
+      "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/nutrition",
+      "content_hash": "6ae9d7986b7a7c903350c82cb9b96fa4335e06cbc2d990e2584ef4155bf36f63"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/nutrition",
+          "role": "activity",
+          "status": 200,
+          "sha256": "df4172cc716a7a93a74e0214fd2af6684141461c03cf43affd756fbd27bc2ca2",
+          "checked_at": "2026-12-01T21:22:17.158520+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

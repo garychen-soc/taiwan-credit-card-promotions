@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-b73ef73227c5",
   "bank_id": "taishin",
   "title": "新新券10%加碼",
@@ -176,7 +176,43 @@
         ],
         "evidence_id": "25aa48ea2e74c964a0a3e299"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260814165339540",
+          "role": "activity",
+          "status": 200,
+          "sha256": "356bf731ab10975fecc4709d8b4c3dd8cdad4978b19aca86aa1a22a35ca11296",
+          "checked_at": "2026-12-01T21:22:06.046524+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "【新新券10%加碼】活動期間，使用新光三越聯名卡消費，並於Richart Life App領取優惠券，單筆消費滿5,000元贈500點台新Point(信用卡)"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：各分店第一波首12日 (*中山店不適用)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

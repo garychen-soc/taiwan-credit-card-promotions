@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-f9df4a54b8bb",
   "bank_id": "esun",
   "title": "指定卡片推薦活動",
@@ -120,7 +120,61 @@
         ],
         "evidence_id": "f34ef12abc93c822dc2dd918"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0020",
+          "role": "activity",
+          "status": 200,
+          "sha256": "192a349ab0154e7c0eee5877fb666e7ffd073ceb9ca1cbf35316215d7ce492c3",
+          "checked_at": "2026-12-01T21:22:04.908009+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/ubear/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "74edd3cccb6e8daa6631492ead833156e89706a7e3c1524c0c1fee8e63fe0007",
+          "checked_at": "2026-12-01T21:24:19.353825+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/pi-card",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "608b16df23175c267e1d882cdfbe64c9b57ea1c0a7565465c03edcb141675c09",
+          "checked_at": "2026-12-01T21:24:06.653522+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "網路門市刷玉山U Bear信用卡，最高享3%現金回饋 (活動詳情)。"
+          },
+          {
+            "source": 0,
+            "quote": "刷玉山Pi拍錢包信用卡消費，最高享3% P幣回饋(活動詳情)。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

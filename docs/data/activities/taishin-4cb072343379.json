@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "taishin-4cb072343379",
   "bank_id": "taishin",
   "title": "日本百家連鎖家電，最高享5％OFF優惠",
@@ -66,6 +66,15 @@
         "quote": "活動期間：2026/11/1-2027/3/31"
       },
       {
+        "id": "0b42ae47e50da919a0149941",
+        "field": "offer_condition",
+        "document_hash": "c23d80082156dba1860714ef7863b145b66d64b0096d869b3b271dec61ac2c78",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251107161723387",
+        "start": 47,
+        "end": 87,
+        "quote": "至下列活動指定品牌旗下免稅商店，刷台新JCB卡消費達免稅門檻，即可享5％折扣優惠"
+      },
+      {
         "id": "d02d104d32673e5c9b4be2be",
         "field": "offer_condition",
         "document_hash": "c23d80082156dba1860714ef7863b145b66d64b0096d869b3b271dec61ac2c78",
@@ -84,6 +93,12 @@
       "content_hash": "346db4c447fd2e7ce3215968c50cf422555187301a43c244c6c37c2cec99858b"
     },
     "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0b42ae47e50da919a0149941"
+      },
       {
         "fields": [
           "voucher"

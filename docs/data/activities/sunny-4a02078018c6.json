@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-4a02078018c6",
   "bank_id": "sunny",
   "title": "陽信一卡通聯名卡「呷好逗相報」",
@@ -320,7 +320,32 @@
         ],
         "evidence_id": "4cd50ad08e38d6cfbbcd7337"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115eatwell/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a93a0fe36a7b217e3b941c2da7f105bc1fa6dbcf03d8dd349249546d87ea822e",
+          "checked_at": "2026-12-01T21:22:13.032542+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

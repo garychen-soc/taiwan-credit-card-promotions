@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-3c8ee06f635a",
   "bank_id": "kgi",
   "title": "動感活力 健身運動｜立即預約 跳轉TRYOGA LINE官方帳號，預約時須註明為凱基卡友",
@@ -78,6 +78,15 @@
         "start": 211,
         "end": 238,
         "quote": "本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠"
+      },
+      {
+        "id": "48ec92d291278a2d0692bd8e",
+        "field": "offer_condition",
+        "document_hash": "8b90eec1aff45586bbb96f33f999feb333646c7c586ed9c6b75f011b3f582995",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/sport",
+        "start": 65,
+        "end": 98,
+        "quote": "刷凱基卡首購可享單堂瑜珈體驗課優惠價300元 (原價1,200元)"
       }
     ],
     "issues": [
@@ -95,8 +104,50 @@
           "registration_scope"
         ],
         "evidence_id": "e81e6665f1066b476d4eeffc"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "48ec92d291278a2d0692bd8e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/sport",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1ae5acfa592db4fed5e77b29bb8ddb06c44daf792e53d32e52e8f49858bbcb6d",
+          "checked_at": "2026-12-01T21:22:16.520035+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "刷凱基卡首購可享單堂瑜珈體驗課優惠價300元 (原價1,200元)"
+          },
+          {
+            "source": 0,
+            "quote": "本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

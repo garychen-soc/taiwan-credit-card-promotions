@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-811ccc9027d4",
   "bank_id": "taishin",
   "title": "【海外刷卡全攻略】出國旅遊前必做的6項信用卡設定",
@@ -98,7 +98,42 @@
         ],
         "evidence_id": "930bc699cff3c73b9a4b213b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241101134658243",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1e41fd6053d7dbc0896ab6dd734802114e5295275356d00d87a38d40b89394c3",
+          "checked_at": "2026-12-01T21:22:22.647609+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/files/creditcard/RL-APP-OTP-202503.pdf",
+          "role": "attachment",
+          "label": "Richart Life APP進行驗證方式說明",
+          "status": 200,
+          "sha256": "05a1ac08e386967270940e60a5a21557438d5a96c5fd5c3b8eb05d8349544b9c",
+          "checked_at": "2026-12-01T21:24:06.682843+00:00",
+          "format": "pdf",
+          "pages": 1
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

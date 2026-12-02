@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-994cc70b5d3b",
   "bank_id": "sunny",
   "title": "115年刷陽信卡 單筆消費分期",
@@ -149,7 +149,42 @@
         ],
         "evidence_id": "4043a16d32a0839afcd1e6f1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/2026installment/edm.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "75356818b68a78a470869bbd7df7d720db66c87a60c1e3e53b4ca1600bcff700",
+          "checked_at": "2026-12-01T21:22:07.176894+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.sunnybank.com.tw/activityevent/2026installment/edm.html",
+          "label": "上次取得的銀行明細",
+          "sha256": "75356818b68a78a470869bbd7df7d720db66c87a60c1e3e53b4ca1600bcff700",
+          "status": 200,
+          "checked_at": "2026-12-01T09:15:39.064630+00:00",
+          "format": "archive"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

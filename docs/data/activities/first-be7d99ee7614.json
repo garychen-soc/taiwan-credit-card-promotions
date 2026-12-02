@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-be7d99ee7614",
   "bank_id": "first",
   "title": "學費滿額贈｜活動二 於登錄當月起，計算登錄當月至",
@@ -76,7 +76,61 @@
         ],
         "evidence_id": "03d625b3b16b5ba778f8925c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:20.704118+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705282629",
+          "role": "linked_page",
+          "label": "信用卡繳學雜費免手續費，分3期0利率！申辦6、12期享優惠利率",
+          "status": 403,
+          "checked_at": "2026-12-02T02:34:15.750853+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "學費滿額贈",
+          "record_id": "1565710364750",
+          "category": "activity_other",
+          "page": 1,
+          "status": 200,
+          "sha256": "341d18f63d87385ffab0430e76856f771ca94a702a6e480032723e667791908c"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 3,
+            "quote": "【活動二】於登錄當月起，計算登錄當月至2026.12.31 持卡人單筆扣繳學費金額，符合回饋之刷卡金，於交易次次月前回饋之。"
+          },
+          {
+            "source": 3,
+            "quote": "刷卡金回饋逾期6個月未折抵刷卡消費則本行有權將刷卡金收回，刷卡金回饋不得要求兌換其他商品、折換現金或轉讓予他人。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

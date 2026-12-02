@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-5072ac504ec5",
   "bank_id": "esun",
   "title": "福容大飯店｜玉山頂級卡 享下列專屬優惠",
@@ -149,7 +149,106 @@
         ],
         "evidence_id": "ad64227a573e6cb42f098186"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3069",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e52df0c5609f5fefb8f35ffc4b7d5bc163deb7498b3e85968d085088d8cdd7d7",
+          "checked_at": "2026-12-01T21:22:04.910197+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fullon-hotels.com.tw/hl/tw/news-detail/business_trip/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "11d0dcca5149e5e66160adff3c23ef605c076e69278d5ac38b76b4bf791b8887",
+          "checked_at": "2026-12-01T21:24:09.906407+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fullon-hotels.com.tw/sk/tw/news-detail/2686/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "894ae6f6d75576db0804f80ca76ca1532a22bc05b05e7610ccdee20e64e9fa6f",
+          "checked_at": "2026-12-01T21:24:06.667434+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fullon-hotels.com.tw/a8/tw/news-detail/5061/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "a6a2a808c569c68dd86fd7fc8850519a90a12eab93db1f138717df084eb2852e",
+          "checked_at": "2026-12-01T21:24:00.032085+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fullon-hotels.com.tw/ty/tw/news-detail/397770/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "bd3e14b6f4cf46cc58b331e88a0912bc4217179d66620ef7098add8404564a8e",
+          "checked_at": "2026-12-01T21:24:08.527373+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fullon-hotels.com.tw/kh/tw/news-detail/taiwantravel/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "894cdbdf5b85ff56381b9d84d138bde1d2929543c4a09fec118acc37926f7e5f",
+          "checked_at": "2026-12-01T21:24:10.572865+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fullon-hotels.com.tw/fw/tw/news-detail/569__3/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "78a1636f4c227c9e666df6332d90fe51e1957d67ae17bc13de4cb995dafffcce",
+          "checked_at": "2026-12-01T21:24:03.759208+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.fullon-hotels.com.tw/tw/news/497/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "7a6b0c1c032314f2a4cde1a4053694b3689e8c93d8351b332decd0bbcd4df39d",
+          "checked_at": "2026-12-01T21:24:02.316712+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "玉山頂級卡預定指定房型，享下列專屬免費升等優惠~"
+          },
+          {
+            "source": 0,
+            "quote": "※ 免費升等活動詳情、活動期間及注意事項請參閱福容大飯店網頁說明。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

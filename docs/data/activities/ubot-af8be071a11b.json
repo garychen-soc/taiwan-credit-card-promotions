@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-af8be071a11b",
   "bank_id": "ubot",
   "title": "2026年聯邦飯店優惠",
@@ -193,7 +193,40 @@
         ],
         "evidence_id": "93d2ab160d26cd9305c7e53e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
+          "role": "activity",
+          "status": 200,
+          "sha256": "cc63415440f4e1c1d64976d6a599b435759a1e77d31b7d6721dc4558631d4734",
+          "checked_at": "2026-12-01T21:22:28.509757+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "即日起-115/12/31。(各飯店活動期間不同，依各飯店活動網頁公告為準)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

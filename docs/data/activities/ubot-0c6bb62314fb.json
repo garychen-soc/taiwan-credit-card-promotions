@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-0c6bb62314fb",
   "bank_id": "ubot",
   "title": "日本指定藥妝電器門市",
@@ -130,7 +130,43 @@
         ],
         "evidence_id": "1417199bda17a32f5b3d6ea5"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/drugstore/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6f33391db14617c6f9d934ceb695632be7cafce076a4d3b2300dc5c0195c7bfa",
+          "checked_at": "2026-12-01T21:22:13.835679+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "刷聯邦Visa卡滿 2 萬送 2 千現金回饋"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，報名成功後即可獲得活動專屬券碼，於日本指定的科摩思藥妝店、國民藥妝店、杉藥局、鶴羽藥妝店及愛電王電器城門市，單筆消費滿20,000日圓享2,000日圓現金回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

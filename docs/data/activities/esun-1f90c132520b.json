@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-1f90c132520b",
   "bank_id": "esun",
   "title": "日本愛電王消費享優惠｜優惠達人 回饋計算公式：",
@@ -114,7 +114,54 @@
         ],
         "evidence_id": "e8f948a33169e1221c9041d9"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3123",
+          "role": "activity",
+          "status": 200,
+          "sha256": "863f595170f77a4c0822b9f5504f5b2a0f0b67026296fbc24720909e276be42b",
+          "checked_at": "2026-12-01T21:22:21.958094+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【優惠達人】回饋計算公式："
+          },
+          {
+            "source": 0,
+            "quote": "活動期間刷玉山Unicard於日本愛電王指定門市，最高享10%免稅＋7%折扣＋玉山Unicard最高4.5%回饋！"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間刷玉山Unicard於日本愛電王指定門市，最高享10%免稅＋7%折扣＋玉山Unicard最高4.5%回饋！"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間刷玉山熊本熊卡於日本愛電王指定門市，最高享10%免稅＋7%折扣＋玉山熊本熊卡2.5%回饋！"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

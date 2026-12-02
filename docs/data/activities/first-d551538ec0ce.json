@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-d551538ec0ce",
   "bank_id": "first",
   "title": "追星(演唱會)FUN價趣樂享刷卡金!",
@@ -173,7 +173,8 @@
       {
         "fields": [
           "card",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "9f311fb78c9946518d62ee27"
       },
@@ -196,7 +197,51 @@
         ],
         "evidence_id": "0ec74205de881a8ffbcac06b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713318066",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.010346+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "追星(演唱會)FUN價趣樂享刷卡金!",
+          "record_id": "1565713318066",
+          "category": "activity_other",
+          "page": 1,
+          "status": 200,
+          "sha256": "9e5b9530fbd32f270c1d14214c7ba303cb0088e1506548f8be69b4107d75d6fc"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 2,
+            "quote": "活動期間內持第一銀行信用卡至指定購票平台消費，即享3%刷卡金回饋。(需登錄，每戶每月上限200元)"
+          },
+          {
+            "source": 2,
+            "quote": "活動期間內同時有指定購票平台及周邊指定通路消費，周邊指定通路消費同享3%刷卡金回饋! (活動分為兩季，須分別登錄，每戶每季回饋上限250元)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

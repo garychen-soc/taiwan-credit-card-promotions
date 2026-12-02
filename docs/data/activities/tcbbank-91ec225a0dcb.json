@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-91ec225a0dcb",
   "bank_id": "tcbbank",
   "title": "現金回饋卡！不分國內外、不限金額，享0.8%回饋無上限(當期消費、當期回饋、刷越多賺越多！",
@@ -56,6 +56,40 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_JCBFeedba.html",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:20.307596+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_JCBFeedba.html",
+          "label": "上次取得的銀行明細",
+          "sha256": "2fdd9fb99f5970b000ab77363fa58b1d69d3fd0ada0e0f9b0010188125192073",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:14.168623+00:00",
+          "format": "archive"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [],

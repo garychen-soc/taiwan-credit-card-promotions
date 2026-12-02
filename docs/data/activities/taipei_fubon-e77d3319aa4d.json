@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-e77d3319aa4d",
   "bank_id": "taipei_fubon",
   "title": "J卡泰國專屬伴手禮",
@@ -103,7 +103,40 @@
         ],
         "evidence_id": "86e542f3762ac3c5707d31c4"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000033",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d4b4b1d3db98cf7a1f4ac8e9b363c3a7b7748f2b5b4bcc925333b40faac446f6",
+          "checked_at": "2026-12-01T21:22:04.343294+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "J卡核卡後請至「台北富邦銀行LINE官方帳號 」綁定好友，本行將推播【泰國伴手禮兌換券】，每兌換券限領一份伴手禮，每季可收到一次票券，一年最高可兌換4次伴手禮。於該次泰國行程中，須於兌換當日(含)前一週內累積消費滿1,000泰銖(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【泰國伴手禮兌換券】免費兌換伴手禮乙份。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

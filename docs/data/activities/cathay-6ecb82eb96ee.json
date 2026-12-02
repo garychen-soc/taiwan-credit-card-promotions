@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "activity_id": "cathay-6ecb82eb96ee",
   "bank_id": "cathay",
   "title": "活動１：PChome會員 單筆刷卡滿額加碼贈 120 P幣回饋",
@@ -40,10 +40,10 @@
       "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "verification": "supported",
+      "evidence_id": "18f0b64a045ad377aa68b6f2"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -64,9 +64,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -78,22 +78,116 @@
         "start": 0,
         "end": 218,
         "quote": "【活動１：PChome會員 單筆刷卡滿額加碼贈 120 P幣回饋】 2026/12/11~2026/12/12於PChome 24h購物刷國泰世華信用卡，單筆消費(含一次付清及分期付款)滿NT$1,200(含)以上 ，成功登錄再享 120 P幣回饋！ ※本活動須於2026/12/14 15:00至12/31 23:59透過『PChome限時加碼網頁』完成登錄始符合資格，登錄名額限量1,500名，額滿即關閉，每一會員最高回饋120P幣"
+      },
+      {
+        "id": "18f0b64a045ad377aa68b6f2",
+        "field": "spend_period",
+        "document_hash": "946cef80079856d2908dd7327dc7adacb6da7fb69801eb1c6d778ff467775bbf",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_2.html",
+        "start": 34,
+        "end": 151,
+        "quote": "2026/12/11~2026/12/12於PChome 24h購物刷國泰世華信用卡，單筆消費(含一次付清及分期付款)滿NT$1,200(含)以上 ，成功登錄再享 120 P幣回饋！ ※本活動須於2026/12/14 15:00至12"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動１：PChome會員 單筆刷卡滿額加碼贈 120 P幣回饋】",
+      "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_2.model.json",
+      "content_hash": "024e5e25803551211d3c3e9ec371fcc8fe306b3c7d42545e10e6f4977a38ace9"
+    },
     "condition_clauses": [
       {
         "fields": [
           "card",
           "threshold",
           "reward",
-          "registration_scope"
+          "registration_scope",
+          "points"
         ],
         "evidence_id": "92f1d1bdbceaca96d1ecb4ce"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_2.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "dc142b85556a1b09f4f8b951d48acedf186c6515e91bd6696e8da4ceaf178362",
+          "checked_at": "2026-12-01T21:22:22.991694+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_2",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "dc142b85556a1b09f4f8b951d48acedf186c6515e91bd6696e8da4ceaf178362",
+          "checked_at": "2026-12-01T21:22:18.291175+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "024e5e25803551211d3c3e9ec371fcc8fe306b3c7d42545e10e6f4977a38ace9",
+          "checked_at": "2026-12-02T02:35:22.307970+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_2.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        },
+        {
+          "status": 200,
+          "sha256": "d67f2ab77ee93a612676c586690464ecb885b6646b89290fa0c4daa7206aac7e",
+          "checked_at": "2026-12-02T05:23:57.427016+00:00",
+          "url": "https://24h.pchome.com.tw/edm/card/register/R16639043.htm",
+          "label": "PChome登錄網頁",
+          "role": "linked_page"
+        },
+        {
+          "status": 200,
+          "sha256": "0671f8f96e03262411f1c50f07e8495ce3ce036ed3d8046e80baa999c668eb17",
+          "checked_at": "2026-12-02T05:23:57.427073+00:00",
+          "url": "https://24h.pchome.com.tw/edm/card/013.htm",
+          "label": "PChome雙12抽獎活動",
+          "role": "linked_page"
+        },
+        {
+          "status": 200,
+          "sha256": "c67c79496946e60e7b748761a8d0cda1cf253d64c9bc529389adb19cab5085ce",
+          "checked_at": "2026-12-02T05:23:57.427399+00:00",
+          "url": "https://24h.pchome.com.tw/edm/card/register/R17715048.htm",
+          "label": "PChome 活動網頁",
+          "role": "linked_page"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 3,
+            "quote": "【活動１：PChome會員 單筆刷卡滿額加碼贈 120 P幣回饋】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 3,
+            "quote": "2026/12/11~2026/12/12於PChome 24h購物刷國泰世華信用卡，單筆消費(含一次付清及分期付款)滿NT$1,200(含)以上 ，成功登錄再享 120 P幣回饋！ ※本活動須於2026/12/14 15:00至12"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

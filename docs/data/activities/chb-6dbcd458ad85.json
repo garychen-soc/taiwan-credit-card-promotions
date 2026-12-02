@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-6dbcd458ad85",
   "bank_id": "chb",
   "title": "【藥妝/藥局】康是美刷馬偕卡滿888元送COSMED抽取式衛生紙",
@@ -229,7 +229,48 @@
         ],
         "evidence_id": "19189010245753cc70aac1c1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3397",
+          "role": "activity",
+          "status": 200,
+          "sha256": "08f30c78da13d0338a9005871d8d3f8c24db624efdfbab664d8c01321d974374",
+          "checked_at": "2026-12-01T21:22:27.208746+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://creditcard.bankchb.com/MackayAffinity/index.html",
+          "role": "linked_page",
+          "label": "彰銀馬偕認同卡活動專頁說明",
+          "status": 200,
+          "sha256": "e987b4f5435e0e660a106fe3d9dca68ef200c3988fddd72d8624d0b52336fb0e",
+          "checked_at": "2026-12-01T21:24:09.645629+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "好康一：115年12月31日前，於康是美(含實體門市、康是美eShop)刷馬偕認同卡，不限金額筆筆均享5%回饋。(須登錄，含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

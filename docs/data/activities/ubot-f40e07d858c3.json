@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-f40e07d858c3",
   "bank_id": "ubot",
-  "title": "JCB綁定行動支付滿額贈",
+  "title": "聯邦銀行 | JCB綁Google Pay",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
   "registration_text": "",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "ubot-f40e07d858c3",
     "campaign_id": "ubot-f40e07d858c3",
     "bank_id": "ubot",
-    "title": "JCB綁定行動支付滿額贈",
+    "title": "聯邦銀行 | JCB綁Google Pay",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
@@ -247,7 +247,49 @@
         ],
         "evidence_id": "adbbd0cf36a33520f7a71c41"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | JCB綁Google Pay",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+      "content_hash": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/jcb_googlepay/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3233c749b154a3518d082901322ff6906cb39f03db3782a588be796f4a400a1b",
+          "checked_at": "2026-12-01T21:22:24.844982+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "\\ 享 50元 回饋 /"
+          },
+          {
+            "source": 0,
+            "quote": "※活動期間限量15,000戶，每戶回饋上限50元。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

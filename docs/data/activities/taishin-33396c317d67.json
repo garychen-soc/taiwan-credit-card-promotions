@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "taishin-33396c317d67",
   "bank_id": "taishin",
   "title": "【永續旅遊，享2%折扣】",
@@ -118,6 +118,15 @@
         "quote": "搭配台新Richart卡切換「玩旅刷」，再享最高3.3%回饋！"
       },
       {
+        "id": "d986346dccaf55886031ce58",
+        "field": "offer_condition",
+        "document_hash": "dedf669f8c4f5e942ed9ab0421ff97c6daf9401150ddb7198e14f806b723f9d3",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 0,
+        "end": 12,
+        "quote": "【永續旅遊，享2%折扣】"
+      },
+      {
         "id": "73dd917d4ad8cc54fe54c8d5",
         "field": "offer_condition",
         "document_hash": "dedf669f8c4f5e942ed9ab0421ff97c6daf9401150ddb7198e14f806b723f9d3",
@@ -133,7 +142,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "discount"
         ],
         "evidence_id": "e50b384056a3b4683485de03"
       },
@@ -154,6 +164,12 @@
           "reward"
         ],
         "evidence_id": "bf1921b9d1f451772b2b3d43"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d986346dccaf55886031ce58"
       },
       {
         "fields": [

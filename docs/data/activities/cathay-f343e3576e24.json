@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "cathay-f343e3576e24",
   "bank_id": "cathay",
   "title": "屈臣氏官方網路商店/APP 刷CUBE信用卡最高享5.3%回饋",
@@ -486,7 +486,48 @@
         ],
         "evidence_id": "da231737d063a459b0b203dc"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202607/2026-watsons-ec-cube-h2.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ec0de1e75454e074846d5ddcaa1b1477876a45a1793167adf68d140a9572f570",
+          "checked_at": "2026-12-01T21:22:23.608108+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202607/2026-watsons-ec-cube-h2",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "ec0de1e75454e074846d5ddcaa1b1477876a45a1793167adf68d140a9572f570",
+          "checked_at": "2026-12-01T21:22:18.663696+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "9c8c81c725cb1f31477338429fe85ec3c5fab9954e0d8298a14c3258b7c38ff3",
+          "checked_at": "2026-12-02T02:35:23.187508+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202607/2026-watsons-ec-cube-h2.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

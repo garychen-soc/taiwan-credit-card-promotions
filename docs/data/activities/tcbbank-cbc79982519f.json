@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-cbc79982519f",
   "bank_id": "tcbbank",
   "title": "國際機場外圍停車服務",
@@ -193,7 +193,49 @@
         ],
         "evidence_id": "3c8fba8c247d96bd59183680"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=407",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:25.950484+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=407",
+          "role": "source_document",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:27.521952+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=407",
+          "label": "銀行 API 留存海報及文字辨識",
+          "sha256": "8d9ee90fdde89edcd3b45fed78a4076a4428f468f1604b29fec2a3dc516670ec",
+          "status": 200,
+          "checked_at": "2026-11-15T03:53:08.534731+00:00",
+          "format": "archive",
+          "image_sha256": "11f720984bdcc163a7bc37e93f2a9d86a9d299b0bbb8c633d701244155e58804"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

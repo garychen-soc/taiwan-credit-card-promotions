@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-635cff86b8fc",
   "bank_id": "sinopac",
   "title": "特選家具通路單筆分期滿額 最高送1,800元刷卡金",
@@ -360,7 +360,43 @@
         ],
         "evidence_id": "abf2e1ddd9a68e90eadbc2ab"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/750916543.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "51d8775027a9c559ae4a0e791078f8a6b1161c5c7336f19ee1a4df7026f77de0",
+          "checked_at": "2026-12-01T21:22:25.078308+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※活動期間登錄限量10,000名，須於2026/12/31前完成登錄。"
+          },
+          {
+            "source": 0,
+            "quote": "參加本活動，須由正卡持卡人於指定期間透過永豐銀行網站進行線上登錄，時間以本行系統時間為準，登錄本活動時請勿同時開啟多個視窗，並請以半形英數字登錄。逾期未登錄或資料輸入錯誤者，視同放棄及未符合活動回饋資格，恕無法補登參加；符合限量回饋名單，以符合活動門檻且同時成功登錄時間先後依序擇優回饋至額滿為止，不另行公告；若多筆交易或多通路交易同時符合多重滿額門檻時，活動期間每歸戶僅限擇一擇優回饋乙次，不得跨門檻重複回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

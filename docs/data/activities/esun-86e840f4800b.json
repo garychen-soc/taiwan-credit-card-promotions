@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-86e840f4800b",
   "bank_id": "esun",
   "title": "指定商品享現折優惠",
@@ -121,7 +121,66 @@
         ],
         "evidence_id": "74025079a318be721ff7a27b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0013",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8c3d3749395ec01a8830f8fc61275e5a68ec340fa6c61969e9345f9eff67e0c1",
+          "checked_at": "2026-12-01T21:22:21.133076+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.tsannkuen.com/",
+          "role": "linked_page",
+          "label": "燦坤活動訊息網頁",
+          "status": 200,
+          "sha256": "16c2308ae41fc4d11cd68c97a9d7fb7ccac5c89ef590193aec7b966df96349e8",
+          "checked_at": "2026-12-01T21:23:59.888830+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.tk3c.com/",
+          "role": "linked_page",
+          "label": "燦坤線上購物網站",
+          "status": 200,
+          "sha256": "0b3e5bfcaf40fb347299d9dfec4c8e941e27accadba25d7eaf83e927ae173cbf",
+          "checked_at": "2026-12-01T21:24:05.290915+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/unicard/unicard-main-rewards.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "0d46483352b64c341048a838765c7e504142b0d124cb6f276bdfd73d6f671732",
+          "checked_at": "2026-12-01T21:24:01.278382+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "辦理分期交易不享卡片基本回饋，各卡基本回饋依本行各卡片活動說明為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

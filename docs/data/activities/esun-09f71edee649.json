@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-09f71edee649",
   "bank_id": "esun",
   "title": "悠遊付逢1生活繳費 筆筆最高2%悠遊付回饋金",
@@ -128,7 +128,81 @@
         ],
         "evidence_id": "bacd1074975d15cddd3f1c2d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+          "role": "activity",
+          "status": 200,
+          "sha256": "aa375649c2e8f538e66b1c9d20edf0c6a7616f745974e92137919ab0ed82c53a",
+          "checked_at": "2026-12-01T21:22:29.758102+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.easycard.com.tw/offer?cls=1506473490,&id=1789720786",
+          "role": "linked_page",
+          "label": "悠遊卡官網活動頁",
+          "status": 200,
+          "sha256": "ddd069d02935744aa629201d6f48adf01ff5c233b405374fd8c96c7dff6cc1ad",
+          "checked_at": "2026-12-01T21:24:00.430663+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.easycard.com.tw/offer?cls=1506473490,1506473503,1508721809,1508721884,&id=1747884970",
+          "role": "linked_page",
+          "label": "悠遊卡官網活動頁",
+          "status": 200,
+          "sha256": "303976b2a6461822282031c7f1ec0ee32b249e4165d8f545af6748601f38bcdc",
+          "checked_at": "2026-12-01T21:24:10.590422+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.easycard.com.tw/offer?cls=1506473503,1506473490,&id=1790061569",
+          "role": "linked_page",
+          "label": "悠遊卡官網活動頁",
+          "status": 200,
+          "sha256": "87ebee0f5fe36ab5d6794d63822c729992058c975c4f75fc5339d18b012d983c",
+          "checked_at": "2026-12-01T21:24:03.884069+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【悠遊付逢1生活繳費 筆筆最高2%悠遊付回饋金】"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間之生活繳費日，使用玉山信用卡 (不限卡別) 綁定悠遊付並繳納生活繳費項目，筆筆享最高2%悠遊付回饋金！"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：2026/10/1、10/11、10/21、10/31、11/1、11/11、11/21、12/1、12/11、12/21、12/31 (以下稱生活繳費日)，共11天。"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間之生活繳費日，使用玉山信用卡 (不限卡別) 綁定悠遊付並繳納生活繳費項目，筆筆享最高2%悠遊付回饋金！"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

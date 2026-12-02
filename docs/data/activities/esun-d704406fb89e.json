@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-d704406fb89e",
   "bank_id": "esun",
   "title": "玉山Wallet • Trip.com 週週領優惠！｜週週領玉山Wallet好物券 全家50元購物金免費兌換!",
@@ -189,7 +189,41 @@
         ],
         "evidence_id": "076dec2d773585934396ca7d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3226",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e3d0fcd63a64ce3d8592ac7c7d1b64efff173da42bcb76f5a0bc3b69475f3815",
+          "checked_at": "2026-12-01T21:22:05.234652+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/esunwallet-tripcom/index.html",
+          "role": "linked_page",
+          "label": "活動網頁",
+          "status": 200,
+          "sha256": "8237746933fa82286e3bfd5fa98d4c00b76b263b23f5358cb857e30106c7e4ff",
+          "checked_at": "2026-12-01T21:24:07.876418+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

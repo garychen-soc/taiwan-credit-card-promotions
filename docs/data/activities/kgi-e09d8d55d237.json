@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-e09d8d55d237",
   "bank_id": "kgi",
   "title": "新機到手心機要有 指定電信通路最高1,000元刷卡金 - 凱基銀行 KGI Bank",
@@ -233,7 +233,43 @@
         ],
         "evidence_id": "d84ba6e4a466b7d7bd998234"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/3c-reward",
+          "role": "activity",
+          "status": 200,
+          "sha256": "283a0754a4bc727302a472cd1390d866aec9106919096526f228d6260fbd84d5",
+          "checked_at": "2026-12-01T21:22:07.086948+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "立即登錄：9-12月指定電信最高回饋1,000元"
+          },
+          {
+            "source": 0,
+            "quote": "正卡人須於活動期間內完成「活動登錄」始符合回饋資格，正附卡消費歸戶合併計算， 且刷卡交易日須於活動期間內並於116/1/15前請款，使用Apple Pay/Google Pay/LINE Pay等行動支付及第三方支付結帳交易不納入計算，分期付款以整筆刷卡金額計算。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

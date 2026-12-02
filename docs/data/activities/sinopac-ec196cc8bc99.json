@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-ec196cc8bc99",
   "bank_id": "sinopac",
   "title": "AsiaYo平台 全球旅宿滿額折抵優惠",
@@ -126,7 +126,70 @@
         ],
         "evidence_id": "f8a6b0fb08b2ecc1f3b22df7"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac78330db030f96b1c431391dffe68b1193c0b2803bf1de827609c13d9105641",
+          "checked_at": "2026-12-01T21:22:15.572314+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.travel.com.tw/TOU/TOU0010/26EUR13LLCIWEST/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "9fb77ab6b6e75692f00adbc6d5fea942d84ffc06237138b38eec9b339eef9e9d",
+          "checked_at": "2026-12-01T21:24:23.562679+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.travel.com.tw/TOU/TOU0010/26EUS11OL/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "c7c2500d5cb562ed5851f6ec8b52b694781f4b99c8beb69b06646adf8de7f8f6",
+          "checked_at": "2026-12-01T21:24:19.836390+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kkday.com/zh-tw/affiliate/whlb/banksinopac?cid=22937",
+          "role": "linked_page",
+          "label": "立即預訂",
+          "status": 403,
+          "checked_at": "2026-12-01T21:24:09.958900+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "AsiaYo平台 全球旅宿滿額折抵優惠"
+          },
+          {
+            "source": 0,
+            "quote": "折扣碼僅限於AsiaYo 亞洲遊指定旅宿，以 AsiaYo 亞洲遊官網開放為主。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

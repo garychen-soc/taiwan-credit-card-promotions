@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-f1fa39d99a97",
   "bank_id": "ubot",
-  "title": "順發３Ｃ首刷禮",
+  "title": "聯邦銀行 | 聯邦順發3C聯名卡新戶首刷滿額享精選好禮！",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
   "registration_text": "",
   "registration_windows": [],
@@ -20,7 +20,7 @@
     "id": "ubot-f1fa39d99a97",
     "campaign_id": "ubot-f1fa39d99a97",
     "bank_id": "ubot",
-    "title": "順發３Ｃ首刷禮",
+    "title": "聯邦銀行 | 聯邦順發3C聯名卡新戶首刷滿額享精選好禮！",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
@@ -251,7 +251,55 @@
         ],
         "evidence_id": "fff3f740d78975732d5916d0"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | 聯邦順發3C聯名卡新戶首刷滿額享精選好禮！",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+      "content_hash": "ca36c0b221d47a219059f25bb221b84e3306d1a675acdaa8026c3ec848ad920e"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026sunfar/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ca36c0b221d47a219059f25bb221b84e3306d1a675acdaa8026c3ec848ad920e",
+          "checked_at": "2026-12-01T21:22:17.983470+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardDetail/cardDetail407",
+          "role": "linked_page",
+          "label": "順發聯名卡介紹",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:23:59.189027+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/dspCardOnLineApply.aspx?GID=78&IDE=A&strID=2008060014",
+          "role": "linked_page",
+          "label": "立即申請",
+          "status": 200,
+          "sha256": "e483dc3b7d2da92d41292c2fae6aa29e72f7e163e01e67b10e162e7e4eebc087",
+          "checked_at": "2026-12-01T21:24:02.209222+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

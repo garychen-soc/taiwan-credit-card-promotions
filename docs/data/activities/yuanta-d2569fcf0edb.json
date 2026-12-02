@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-d2569fcf0edb",
   "bank_id": "yuanta",
   "title": "台南晶英酒店 住宿優惠",
@@ -188,7 +188,50 @@
         ],
         "evidence_id": "ae0c792f9ed0b8e4990c57d0"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6792a0b9150000041db8",
+          "role": "activity",
+          "status": 200,
+          "sha256": "41edd4435daa3790ea7a92a67d449b7934521225dbe81cfada64293c07e5085c",
+          "checked_at": "2026-12-01T21:22:10.636465+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "二、活動內容：於台南晶英酒店「指定方式預約」，並持元大銀行\"指定信用卡\"付款享以下專案優惠價。"
+          },
+          {
+            "source": 0,
+            "quote": "3.內容：含2客早餐，周一~週四入住加碼贈送一晚Happy hour(依每房實際入住人數)。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "一、活動期間：2026/03/01~2026/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

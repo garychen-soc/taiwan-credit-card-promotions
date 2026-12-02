@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-da47bc52c072",
   "bank_id": "first",
   "title": "【FUN旅遊】",
@@ -285,7 +285,64 @@
         ],
         "evidence_id": "e96ee186628f6ecbb9ee50fa"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709773007",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:10.187830+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 504,
+          "checked_at": "2026-12-02T02:34:15.751158+00:00",
+          "error": "HTTP Error 504: Gateway Timeout"
+        },
+        {
+          "url": "https://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 200,
+          "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
+          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "【FUN旅遊】",
+          "record_id": "1565709773007",
+          "category": "travel_acommodation",
+          "page": 1,
+          "status": 200,
+          "sha256": "41d5eba734c0aad332b177aab05eddb44a61d165a32fbe03b8c65ec09919e246"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 4,
+            "quote": "活動期間至優選旅行社及航空公司消費達門檻享滿額回饋，旅行社分期再享加碼禮。各門檻擇優回饋一次，每戶每月最高回饋 8,500 元，需完成登錄。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

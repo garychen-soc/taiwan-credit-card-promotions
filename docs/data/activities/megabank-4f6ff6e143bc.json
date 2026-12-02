@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-4f6ff6e143bc",
   "bank_id": "megabank",
   "title": "(好評加碼)「利多御璽卡」刷遍世界拿利多・回饋最高6%｜最高3.1%現金回饋 活動，合併最高可享 9.1%",
@@ -258,7 +258,52 @@
         ],
         "evidence_id": "37561165721765efdde51bf1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+          "role": "activity",
+          "status": 200,
+          "sha256": "18ff483b93da67e104cca4511b54093b0932fa6abc041b50039441d703d83903",
+          "checked_at": "2026-12-01T21:24:10.007146+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026h1lidoforeign",
+          "role": "linked_page",
+          "label": "「國外消費最高3.1%回饋」活動網站說明＞＞",
+          "status": 200,
+          "sha256": "a51856f6f2260e7907b80225d253f7af02ef54eae1f44e02063707bbcd59086a",
+          "checked_at": "2026-12-01T21:24:11.538974+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "(好評加碼)「刷遍世界拿利多・回饋最高6%」活動登錄"
+          },
+          {
+            "source": 0,
+            "quote": "※於活動期間僅需登錄乙次即可符合本活動資格，毋須重複登錄!!"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-ebff6710a1d5",
   "bank_id": "ubot",
   "title": "刷聯邦Visa信用卡繳保費",
@@ -238,7 +238,52 @@
         ],
         "evidence_id": "0e2a7a6133d0dec7aeb1fe52"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026ins/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f90fbbe332f170e02d89dddacbd78b548df2660e799dfe0fe6a9bdbb9e693e2a",
+          "checked_at": "2026-12-01T21:24:12.794700+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間 選擇分期且完成登錄"
+          },
+          {
+            "source": 0,
+            "quote": "「滿額分期0利率」想分就分專案請依保費單筆消費金額登錄活動。保費6,000–11,999元請登錄「115年保費Visa卡分期活動滿6千」；保費12,000元（含）以上請登錄「115年保費Visa卡分期活動滿1萬2千」。已登錄本分期活動者，保險交易將不再提供卡片原始回饋，如欲享有卡片原始回饋或參加『一次付清加碼活動』，需取消分期活動登錄。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ctbc-6a9d790f1588",
   "bank_id": "ctbc",
   "title": "SHOPBACK平台_M2美度",
@@ -277,7 +277,48 @@
         ],
         "evidence_id": "72e28d584fb719a98ac1f6b3"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "69720dea5fe1bb70e14e570c8ad790f26bd86157534036005abb86b1f40e4ef8",
+          "checked_at": "2026-12-01T21:22:26.797530+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html?utm_source=google_keyword&utm_medium=google_keyword&utm_campaign=25546_Linepay_Q1_2023&ctsource=google_keyword&ctchannel=google_keyword&ctid=25546_Linepay_Q1_2023&Unit=13157&Seed=8723CK001",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5a1390bb0d7bcd096f70653d885a2f70fc159939d067448b8bfb995cb5b530a3",
+          "checked_at": "2026-12-01T21:22:29.219286+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.shopback.com.tw/ctbc-line-pay",
+          "role": "linked_page",
+          "label": "SHOPBACK",
+          "status": 200,
+          "sha256": "97c41a1fa9a0c7671e544057486dfdd636065a46a1e985320a2647f2c8855567",
+          "checked_at": "2026-12-01T21:24:02.204516+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "會員成功登錄後，活動期間內透過ShopBack前往本活動頁內的指定合作商家，並使用「中國信託LINE Pay Visa卡」於線上刷卡消費(不含分期)，即可享有ShopBack及中國信託雙享優惠，詳細符合條件請參閱ShopBack指定商家說明頁面。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

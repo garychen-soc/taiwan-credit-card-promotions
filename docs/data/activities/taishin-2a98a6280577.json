@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-2a98a6280577",
   "bank_id": "taishin",
   "title": "台新信用卡代扣繳生活費 申辦好輕鬆繳費好省力",
@@ -98,7 +98,32 @@
         ],
         "evidence_id": "0b6b198a43a3aad545392b18"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241218145133730",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f562985540a7becb16cd7ff10acc711489d4e408ac15823b1b3df92363f50b95",
+          "checked_at": "2026-12-01T21:22:19.381268+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

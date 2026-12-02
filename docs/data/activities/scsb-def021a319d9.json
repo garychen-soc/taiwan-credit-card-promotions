@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-def021a319d9",
   "bank_id": "scsb",
   "title": "刷上海卡搭高鐵，世界卡尊享免費升等最高2張，全卡友享優惠價加購升等",
@@ -276,7 +276,66 @@
         ],
         "evidence_id": "ee678ae67a90cd44980f8f63"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/news_081126sh3.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bced7392229479a07f218ca7e48909d0a332ac974ac0fa57411a6269204d2a12",
+          "checked_at": "2026-12-01T21:22:27.161827+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/files/card_reward/news_081126sh1_file.pdf",
+          "role": "attachment",
+          "label": "網路訂票流程",
+          "status": 200,
+          "sha256": "b74efbd0914eb50b72b363d122c5a23d55fa804cb35d9df9917f47ab396c9739",
+          "checked_at": "2026-12-01T21:24:09.242303+00:00",
+          "format": "pdf",
+          "pages": 2,
+          "ocr_pages": 2
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/files/card_reward/news_081126sh1_file2.pdf",
+          "role": "attachment",
+          "label": "手機T-EX訂票流程",
+          "status": 200,
+          "sha256": "5dcaee21fb73b562f46b7dc924a5abd197db87a51e87c62876086f6423051d2b",
+          "checked_at": "2026-12-01T21:24:15.845803+00:00",
+          "format": "pdf",
+          "pages": 3,
+          "ocr_pages": 3
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "2026年刷世界卡尊享高鐵免費升等，全卡友享優惠價升等"
+          },
+          {
+            "source": 0,
+            "quote": "商務車廂免費升等"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

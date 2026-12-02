@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-15dbf4f5b400",
   "bank_id": "taishin",
   "title": "💳️台新Richart卡切換「大筆刷」，指定百貨/Outlet享最高3.3%台新Point(信用卡)回饋！",
@@ -69,7 +69,48 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251209150854387",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3f737bc2cd692af759dcfba7b365af1d2816b7f26d1d036719e54c73c23c74e3",
+          "checked_at": "2026-12-01T21:22:16.463540+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/ab46dfa7-5d88-11f1-b50f-0050568c09e3",
+          "role": "linked_page",
+          "label": "現在就點我查看如何使用Richart Life App進行切換",
+          "status": 200,
+          "sha256": "fd27b3ecf23c3c2433ff5408d0a5827c1536c8ca6477da778f32e65be1f8e6e8",
+          "checked_at": "2026-12-01T21:24:02.324940+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "💳️台新Richart卡切換「大筆刷」，指定百貨/Outlet享最高3.3%台新Point(信用卡)回饋！"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

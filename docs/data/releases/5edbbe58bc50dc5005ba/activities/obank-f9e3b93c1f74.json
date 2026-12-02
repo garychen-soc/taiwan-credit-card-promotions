@@ -1,0 +1,155 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-02T10:42:31+08:00",
+  "activity_id": "obank-f9e3b93c1f74",
+  "bank_id": "obank",
+  "title": "藝境共鳴 王道藝文季 刷王道卡購票88折起",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "活動期間：即日起~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容： 活動期間內，持王道銀行簽帳金融卡至指定購票平台購買「財團法人台北愛樂文教基金會」、「MK音樂調研社」主辦之活動，即可享刷卡購票優惠。 活動詳情>>",
+  "terms_sections": {
+    "period": "活動期間：即日起~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人",
+    "offer": "活動內容： 活動期間內，持王道銀行簽帳金融卡至指定購票平台購買「財團法人台北愛樂文教基金會」、「MK音樂調研社」主辦之活動，即可享刷卡購票優惠。 活動詳情>>"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-f9e3b93c1f74",
+    "campaign_id": "obank-f9e3b93c1f74",
+    "bank_id": "obank",
+    "title": "藝境共鳴 王道藝文季 刷王道卡購票88折起",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+      "text_hash": "9ebada2fe41f539dd09f4b8139e895f2153819c3ba7312ebdf127f6a5e5fdab5",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026art",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "53376821d72df298c05cd5f2bfe290afaee97011d80a3db6d74f90b01def31b1",
+        "fetched_at": "2026-12-01T15:49:33.214819+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動期間：即日起~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容： 活動期間內，持王道銀行簽帳金融卡至指定購票平台購買「財團法人台北愛樂文教基金會」、「MK音樂調研社」主辦之活動，即可享刷卡購票優惠。 活動詳情>>",
+        "evidence_id": "062511a76641a45dbde52256"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "062511a76641a45dbde52256",
+        "field": "eligibility",
+        "document_hash": "9ebada2fe41f539dd09f4b8139e895f2153819c3ba7312ebdf127f6a5e5fdab5",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+        "start": 0,
+        "end": 117,
+        "quote": "活動期間：即日起~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容： 活動期間內，持王道銀行簽帳金融卡至指定購票平台購買「財團法人台北愛樂文教基金會」、「MK音樂調研社」主辦之活動，即可享刷卡購票優惠。 活動詳情>>"
+      },
+      {
+        "id": "2074b455937a4f57616e297f",
+        "field": "offer_condition",
+        "document_hash": "9ebada2fe41f539dd09f4b8139e895f2153819c3ba7312ebdf127f6a5e5fdab5",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+        "start": 0,
+        "end": 109,
+        "quote": "活動期間：即日起~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容： 活動期間內，持王道銀行簽帳金融卡至指定購票平台購買「財團法人台北愛樂文教基金會」、「MK音樂調研社」主辦之活動，即可享刷卡購票優惠"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "藝境共鳴 王道藝文季 刷王道卡購票88折起",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026art",
+      "content_hash": "53376821d72df298c05cd5f2bfe290afaee97011d80a3db6d74f90b01def31b1"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "period_scope"
+        ],
+        "evidence_id": "2074b455937a4f57616e297f"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+          "role": "activity",
+          "status": 200,
+          "sha256": "7fe5e867444ed1d1ce47757e165fd3a304e6454ac9910cf9527eddb1beee99f0",
+          "checked_at": "2026-12-01T21:22:19.785299+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026art",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "e7eb71ffb51b0adc210c5ca738852e893db9e8a106835b8407d1866449b73c73",
+          "checked_at": "2026-12-01T21:22:05.172125+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
+  },
+  "source_links": [],
+  "source_headings": [
+    "藝境共鳴 王道藝文季 刷王道卡購票88折起",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026art",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "53376821d72df298c05cd5f2bfe290afaee97011d80a3db6d74f90b01def31b1",
+    "fetched_at": "2026-12-01T15:49:33.214819+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

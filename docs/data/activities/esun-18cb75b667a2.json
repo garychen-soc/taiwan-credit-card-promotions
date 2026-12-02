@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-18cb75b667a2",
   "bank_id": "esun",
   "title": "池上牧野渡假村",
@@ -111,7 +111,39 @@
         ],
         "evidence_id": "8ac761e5c73f6182544d5a22"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3108",
+          "role": "activity",
+          "status": 200,
+          "sha256": "52952e273a3c1cffd20d972eeb6612bf3163a761cf0318a972a058a07a872537",
+          "checked_at": "2026-12-01T21:22:07.201984+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "本優惠已含稅金及服務費，並依房型人數贈送早餐。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ctbc-50bccd0501db",
   "bank_id": "ctbc",
   "title": "SHOPBACK平台_myprotein",
@@ -277,7 +277,56 @@
         ],
         "evidence_id": "3f0cfcb94d7e901a5284f604"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ed60a12d03c05709442360719d4084ef6247560d7e7c1132a4fcafc067391980",
+          "checked_at": "2026-12-01T21:22:27.663496+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html?utm_source=google_keyword&utm_medium=google_keyword&utm_campaign=25546_Linepay_Q1_2023&ctsource=google_keyword&ctchannel=google_keyword&ctid=25546_Linepay_Q1_2023&Unit=13157&Seed=8723CK001",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5a1390bb0d7bcd096f70653d885a2f70fc159939d067448b8bfb995cb5b530a3",
+          "checked_at": "2026-12-01T21:22:29.219286+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+          "role": "linked_page",
+          "label": "立即登錄",
+          "status": 202,
+          "sha256": "68371d41cb8fb7f363fb45bd136fe332fb89440ac121d27a682c748d25f3e2de",
+          "checked_at": "2026-12-01T21:24:12.776629+00:00"
+        },
+        {
+          "url": "https://www.shopback.com.tw/ctbc-line-pay",
+          "role": "linked_page",
+          "label": "SHOPBACK",
+          "status": 200,
+          "sha256": "97c41a1fa9a0c7671e544057486dfdd636065a46a1e985320a2647f2c8855567",
+          "checked_at": "2026-12-01T21:24:02.204516+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "會員成功登錄後，活動期間內透過ShopBack前往本活動頁內的指定合作商家，並使用「中國信託LINE Pay Visa卡」於線上刷卡消費(不含分期)，即可享有ShopBack及中國信託雙享優惠，詳細符合條件請參閱ShopBack指定商家說明頁面。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

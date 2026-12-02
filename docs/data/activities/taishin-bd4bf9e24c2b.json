@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-bd4bf9e24c2b",
   "bank_id": "taishin",
   "title": "燦坤送最高1,300燦坤K幣 分期刷台新信用｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
       "content_hash": "aa4149da3f6a541299609ca3f41563d9a3d53bec6afa6725b6a295c8d9553c0a"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bee24e51a1b81978be079ac92496ae2ad276d3d6725955fe95fdff7dea6f6361",
+          "checked_at": "2026-12-01T21:22:25.784690+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-23b09556a7d6",
   "bank_id": "sinopac",
   "title": "活動三｜好朋友限定!繳納指定稅款享回饋金",
@@ -240,7 +240,46 @@
         ],
         "evidence_id": "d218c2133040caf55dae56a8"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "46789da9b835c03951dfa585658720d4b01ad0f8d27f3152879c2d9d9aa942d8",
+          "checked_at": "2026-12-01T21:22:24.844244+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "【活動三｜好朋友限定!繳納指定稅款享回饋金】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "本活動限正卡持卡人於活動期間透過永豐銀行網站進行線上登錄。\n正附卡合併計算，每卡戶每月總回饋上限100元刷卡金，並於代繳成功之次次月陸續回饋(例: 7月繳納將於9月回饋、8月繳納將於10月回饋，依此類推)，將回饋至有效正卡人之信用卡帳單。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

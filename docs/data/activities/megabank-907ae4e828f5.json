@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-907ae4e828f5",
   "bank_id": "megabank",
   "title": "精選旅遊通路滿額回饋NT$2,000",
@@ -250,7 +250,43 @@
         ],
         "evidence_id": "be20d7a909352bb446aec085"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
+          "role": "activity",
+          "status": 200,
+          "sha256": "482bc85f4384dd8ad3a9917277155f0401f4ed0e3ee9d7f91722929af22b64c1",
+          "checked_at": "2026-12-01T21:22:19.765798+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "於指定旅遊通路刷兆豐信用卡且完成當月活動登錄，即享單月累積消費滿NT$10,000送NT$200刷卡金，滿NT$20,000送NT$400刷卡金；依此類推，回饋上限NT$2,000刷卡金。(每月限量500名)"
+          },
+          {
+            "source": 0,
+            "quote": "※每月23日14:00 起開放當月活動登錄，活動期間每戶限擇優回饋乙次。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

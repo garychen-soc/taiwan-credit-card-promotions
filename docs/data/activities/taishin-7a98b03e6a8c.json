@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-7a98b03e6a8c",
   "bank_id": "taishin",
   "title": "美麗新影城，點數折抵百分百",
@@ -84,7 +84,39 @@
         ],
         "evidence_id": "55f4ae2af12510ded95ce5c4"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20211227190506574",
+          "role": "activity",
+          "status": 200,
+          "sha256": "857a1b30d88b1a5dad5949a670a376593fd8ac7906170bf1c3606b3373669299",
+          "checked_at": "2026-12-01T21:22:04.198099+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "生日當月憑身分證刷台新信用卡購買電影票加點中杯可樂即可免費升級大杯可樂"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

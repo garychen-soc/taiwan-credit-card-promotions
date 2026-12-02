@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-d2b867b9bd0a",
   "bank_id": "first",
   "title": "橡木桶刷台灣Pay",
@@ -177,7 +177,51 @@
         ],
         "evidence_id": "f1cc9d6cb47fd15296cd55bc"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714536798",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:26.852584+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "橡木桶刷台灣Pay",
+          "record_id": "1565714536798",
+          "category": "activity_Taiwan_pay",
+          "page": 2,
+          "status": 200,
+          "sha256": "8f539dbb215c3cea0a6b6435be6dfc89ca679c0c692ac33d811b39393f08f56e"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 2,
+            "quote": "活動內容：用戶於活動期間至活動地點消費，出示「台灣Pay」付款條碼進行支付，單筆交易結帳金額每滿新臺幣(以下同)1,500元以上(含)送300元，滿3,000元送600元，以此類推。每金融卡/帳戶/信用卡回饋上限為900元，本活動非即時回饋，消費金額不得拆付，本活動回饋總金額上限55萬元，如達本活動回饋總金額上限，即停止回饋，並公告於土地銀行官網，不另行通知。"
+          },
+          {
+            "source": 2,
+            "quote": "本活動將依用戶交易時序核算回饋資格，且整筆交易金額不得拆刷。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

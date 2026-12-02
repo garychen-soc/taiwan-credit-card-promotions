@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-6bcb50761d31",
   "bank_id": "first",
   "title": "第一銀行 X 喜鴻假期",
@@ -87,7 +87,60 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712258835",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:07.882341+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 200,
+          "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
+          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "第一銀行 X 喜鴻假期",
+          "record_id": "1565712258835",
+          "category": "travel_acommodation",
+          "page": 3,
+          "status": 200,
+          "sha256": "66307ac426d1385fa1a9da20c68dd5c9b3f14f034de344d0eb40159146e78c50"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 3,
+            "quote": "活動期間內於喜鴻假期線下下單並刷付訂單之全額費用，立享歐洲/紐澳/中東亞非/美加團體旅遊行程第二人折6,000元 ; 國內旅遊第二人折500元之折扣優惠。了解更多"
+          },
+          {
+            "source": 3,
+            "quote": "※如欲使用優惠，請告知業務要使用第一銀行卡友優惠即可享此優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

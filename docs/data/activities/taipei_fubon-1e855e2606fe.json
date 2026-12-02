@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-1e855e2606fe",
   "bank_id": "taipei_fubon",
   "title": "日本三大交通卡最高10%",
@@ -253,7 +253,43 @@
         ],
         "evidence_id": "1ce6a6799962cb09de3633e5"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305",
+          "role": "activity",
+          "status": 200,
+          "sha256": "cfaa8f332374877dfba66069cb9eed93952fb66091e7702df01fbbd573c25492",
+          "checked_at": "2026-12-01T21:22:17.389032+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※活動需登錄，每季限量30,000名"
+          },
+          {
+            "source": 0,
+            "quote": "※此活動每季僅需登錄一次即符合當季活動資格，不需每月重覆登錄(ex.4月登錄成功，4月~6月之日本交通卡消費皆符合活動資格)各月登錄人數上限及登錄時間請詳閱下方活動注意事項說明。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

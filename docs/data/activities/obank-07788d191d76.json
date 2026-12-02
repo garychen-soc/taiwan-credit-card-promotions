@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-07788d191d76",
   "bank_id": "obank",
   "title": "王道購物節！刷Coupang酷澎享最高新台幣1,088元現金回饋",
@@ -122,7 +122,40 @@
         ],
         "evidence_id": "8e1edd476cfaeadb06a5bf12"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_8",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b420e8710791bf36e5c87395957148b84f42d0cef8f49a6ac21c57f6b2e20164",
+          "checked_at": "2026-12-01T21:22:20.478161+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_8",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "3321b393d536806561461f8eeb8337295abc4f7986278b5008661789f3f70ac4",
+          "checked_at": "2026-12-01T21:22:03.790197+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-f42e74e77816",
   "bank_id": "taishin",
   "title": "【11月限量加碼! 國外訂房享11%折扣優惠】",
@@ -89,6 +89,15 @@
         "start": 46,
         "end": 62,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "e7444e856a6b85aa846e4106",
+        "field": "offer_condition",
+        "document_hash": "32b0f76d8d7d974bbbbc52ce027e65c58cc28024a58d4e77d51581dddc7a46a5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+        "start": 0,
+        "end": 23,
+        "quote": "【11月限量加碼! 國外訂房享11%折扣優惠】"
       }
     ],
     "issues": [
@@ -100,8 +109,46 @@
           "card"
         ],
         "evidence_id": "9ad52cd209e25d45a413e174"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e7444e856a6b85aa846e4106"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260623162655993",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8f518d126ed24d4328d6dd97bd9540109ab07eff9f75d6b1e1c0460131d3071f",
+          "checked_at": "2026-12-01T21:22:25.040424+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【11月限量加碼! 國外訂房享11%折扣優惠】"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

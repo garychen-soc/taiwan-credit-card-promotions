@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-7e7cfcceb2b5",
   "bank_id": "sinopac",
   "title": "活動二｜單筆滿額享分6期0利率",
@@ -171,7 +171,57 @@
         ],
         "evidence_id": "e44735adb2dd02bc5f9502fa"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "46789da9b835c03951dfa585658720d4b01ad0f8d27f3152879c2d9d9aa942d8",
+          "checked_at": "2026-12-01T21:22:24.844244+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "【活動二｜單筆滿額享分6期0利率】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "本活動限正卡持卡人於活動期間透過永豐銀行網站進行線上登錄。\n欲參加分期0利率，需於繳納當月底前，詳閱並完成簽署「消費分期約定事項」，當月繳納單筆金額需滿3,000元以上，且於登錄當月起繳納牌照稅、房屋稅、地價稅，得享有分期優惠，僅需登錄活動，無須於網銀設定分期。"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "本活動限正卡持卡人於活動期間透過永豐銀行網站進行線上登錄。"
+          },
+          {
+            "source": 0,
+            "quote": "欲參加分期0利率，需於繳納當月底前，詳閱並完成簽署「消費分期約定事項」，當月繳納單筆金額需滿3,000元以上，且於登錄當月起繳納牌照稅、房屋稅、地價稅，得享有分期優惠，僅需登錄活動，無須於網銀設定分期。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

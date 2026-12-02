@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "sinopac-1132200b0bf6",
   "bank_id": "sinopac",
   "title": "Trip預訂機票或飯店享最高 7% 折扣優惠！",
@@ -149,6 +149,33 @@
         "start": 1054,
         "end": 1091,
         "quote": "每張訂單僅可以使用一個優惠代碼，並需刷永豐銀行信用卡以新台幣（NT$）付款"
+      },
+      {
+        "id": "d795dd49202d3d2d953b88d1",
+        "field": "offer_condition",
+        "document_hash": "ccf118dbb0efc15db511b7d3861182f7df86b0ca45b301b8716920464dd55d8d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 313,
+        "end": 332,
+        "quote": "<滿NT$10,000享 6% 折扣>"
+      },
+      {
+        "id": "b5afd1442055ed2b3d6ff7f8",
+        "field": "offer_condition",
+        "document_hash": "ccf118dbb0efc15db511b7d3861182f7df86b0ca45b301b8716920464dd55d8d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 333,
+        "end": 352,
+        "quote": "<滿NT$15,000享 7% 折扣>"
+      },
+      {
+        "id": "debc510a1ea7ba48c7d841fd",
+        "field": "offer_condition",
+        "document_hash": "ccf118dbb0efc15db511b7d3861182f7df86b0ca45b301b8716920464dd55d8d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+        "start": 911,
+        "end": 1052,
+        "quote": "訂房優惠：於飯店預訂頁面預訂飯店時，輸入指定優惠代碼「BANKSINOPAC26H」，該張訂單金額(僅房價，不含稅項及其他附加費)享5%折扣；滿NT$10,000享6%折扣；滿NT$15,000享7%折扣，折扣金額無上限，適用於全球指定飯酒店之指定預付房間，但不適用於部分飯酒店房型"
       }
     ],
     "issues": [
@@ -163,7 +190,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "c248c3e02e99e2cdbbae62d6"
       },
@@ -178,6 +206,24 @@
           "card"
         ],
         "evidence_id": "0528857befd79ab619d2c721"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d795dd49202d3d2d953b88d1"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "b5afd1442055ed2b3d6ff7f8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "debc510a1ea7ba48c7d841fd"
       }
     ]
   },

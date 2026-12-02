@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-1ed03fb1b52a",
   "bank_id": "taipei_fubon",
   "title": "長榮酒店(連鎖系列)",
@@ -217,7 +217,32 @@
         ],
         "evidence_id": "a355d757900d340d3a9293e2"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000286",
+          "role": "activity",
+          "status": 200,
+          "sha256": "46d32deefc7d326169d9fb64f476dfb073cd92d0768a7816643460f06f31935d",
+          "checked_at": "2026-12-01T21:22:27.619561+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

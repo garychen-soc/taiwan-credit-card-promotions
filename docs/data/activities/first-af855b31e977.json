@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-af855b31e977",
   "bank_id": "first",
   "title": "居家好生活-億進寢具",
@@ -301,7 +301,51 @@
         ],
         "evidence_id": "5a05e0d365e0236e58056846"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698736616",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:06.199518+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "居家好生活-億進寢具",
+          "record_id": "1565698736616",
+          "category": "home_appliance",
+          "page": 3,
+          "status": 200,
+          "sha256": "5e524be424af66fb4bd00af201db61983205f71e6290cda1443aad2e7b730822"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 2,
+            "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。"
+          },
+          {
+            "source": 2,
+            "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加，且計入【居家好生活】活動特店交易(即本活動特店：特力屋、HOLA、hoi! 好好生活、詩肯柚木、歐德、優渥、宜得利、床的世界、大成鋼隆美家居、有情門、億進寢具、席伊麗、丹普、瑪荷尼、上品寢具、睡眠王國、KIKY睡眠概念館、居家先生，每季交易金額一併計算)，每戶每季十八特店擇優回饋一次，十八特店每季最高回饋4,500元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

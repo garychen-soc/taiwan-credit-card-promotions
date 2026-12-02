@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-0599bdd81a8f",
   "bank_id": "taishin",
   "title": "【分期最優3.88%起】繳學費，刷台新信用卡｜活動期間",
@@ -92,7 +92,32 @@
         ],
         "evidence_id": "f50b2751dc2519b2181fb12b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260617134739441",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0d1cb300ced732b2fffb6913e2ea1e0de7ada5edb577e28d0fca4524cb8682bc",
+          "checked_at": "2026-12-01T21:22:19.605276+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

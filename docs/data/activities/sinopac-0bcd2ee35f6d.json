@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-0bcd2ee35f6d",
   "bank_id": "sinopac",
   "title": "【2026數位通路專屬優惠】大咖DACARD APP繳稅滿額抽萬元禮券！",
@@ -225,7 +225,53 @@
         ],
         "evidence_id": "c282660d348f70d9c34ce6af"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "46789da9b835c03951dfa585658720d4b01ad0f8d27f3152879c2d9d9aa942d8",
+          "checked_at": "2026-12-01T21:22:24.844244+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/webevents/personal_download/%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E8%92%90%E9%9B%86%E8%99%95%E7%90%86%E5%8F%8A%E5%88%A9%E7%94%A8.pdf",
+          "role": "attachment",
+          "label": "永豐銀行官網",
+          "status": 200,
+          "sha256": "bb73e45673666a9d9dbc691b79a83d265ba0abe98740e00700cc3f25242e8741",
+          "checked_at": "2026-12-01T21:24:02.834814+00:00",
+          "format": "pdf",
+          "pages": 4
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動內容：永豐信用卡卡友活動期間內於大咖DACARD APP持任一永豐信用卡成功繳納任一稅款且單筆稅款滿3,000元(自動扣繳交易除外)並登錄活動，即可抽10,000元SOGO禮券。(每戶僅限中獎乙次)"
+          },
+          {
+            "source": 0,
+            "quote": "獲獎次數：本活動任務，每戶僅限獲獎一次不得重複，永豐銀行保有審核參加者資格之權利；活動獎項皆以永豐銀行公告為準，恕不提供交換、挑選轉讓，亦不得更換領獎人。參加者須於活動期間內完成指定任務並於活動網頁完成登錄始具領獎資格。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

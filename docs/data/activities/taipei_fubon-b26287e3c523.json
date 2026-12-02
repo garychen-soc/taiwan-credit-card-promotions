@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-b26287e3c523",
   "bank_id": "taipei_fubon",
   "title": "Klook eSIM 5折",
@@ -97,7 +97,43 @@
         ],
         "evidence_id": "cab7ce7a8492b8982d8654f7"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000321",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2a720ceb6c26a3923a3537807b21d7c98c5740472d8a198a7ff0628c9fa993df",
+          "checked_at": "2026-12-01T21:22:15.340992+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "於Klook購買精選商品，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)付款，於結帳時輸入折扣碼享專屬優惠："
+          },
+          {
+            "source": 0,
+            "quote": "1. Klook eSIM 5折，折抵上限100元，折扣碼「FUBONES265」，限量200組"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

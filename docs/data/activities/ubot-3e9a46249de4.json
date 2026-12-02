@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-3e9a46249de4",
   "bank_id": "ubot",
   "title": "好友推薦",
@@ -70,7 +70,108 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5902e0ae92cefde59ba63aa6db333c717d150462f94010c468cc29ffc2b346bd",
+          "checked_at": "2026-12-01T21:22:23.268264+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "893ef5be3a30df3ba8167025d2819fc111f093496a539bef5324ceeba5a5150c",
+          "checked_at": "2026-12-01T21:24:04.927800+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/MWorldcard/images/海外消費回饋加碼註冊流程.pdf",
+          "role": "attachment",
+          "label": "註冊流程",
+          "status": 200,
+          "sha256": "7fc4db49c4ef6082d691f7880bb7901e897d81a737d0a3a5edf1efb9aaa31701",
+          "checked_at": "2026-12-01T21:24:09.750428+00:00",
+          "format": "pdf",
+          "pages": 3,
+          "ocr_pages": 3
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoneybill/index.htm",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "c2c96b4c134eb45cad8f53b2319cabad78f6b493eea7fec739c8eb141ed6f0e6",
+          "checked_at": "2026-12-01T21:23:59.751720+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity/HMM_QRcode/login.aspx?_gl=1*1d4tao8*_gcl_au*MTEyMDEwNTM4Ny4xNzY5NDIwMjQ4",
+          "role": "linked_page",
+          "label": "立即推薦",
+          "status": 200,
+          "sha256": "9137e34a3b4e893a0efd8b93da435ce957354a31666103c11a844947b3666daa",
+          "checked_at": "2026-12-01T21:23:59.464077+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardRights/Faq_q-18",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:24:09.763378+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardRights/AirPort_Vip",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:24:05.464921+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/AnnounceDescription/nofeedback",
+          "role": "linked_page",
+          "label": "一般消費定義",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:24:21.756903+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "每次申請或使用服務前一個月起往前推算三個月內，不限金額刷團費或機票，可享國際機場接或送服務。"
+          },
+          {
+            "source": 0,
+            "quote": "符合首刷禮條件者定義：核卡後30日內，一般消費累積滿額且繳交年費，即享新卡好禮，歸戶限領乙份。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

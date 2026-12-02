@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-42411976f9df",
   "bank_id": "taishin",
   "title": "全支付首綁台新卡，送全點50點｜活動二 全支付最高2%回饋",
@@ -112,7 +112,32 @@
         ],
         "evidence_id": "b2ea7588b81c19386b0ea619"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260907173036187",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6ecba077eccce14ff8e2c0b5f799cd98ad38a7ca9cead926b83505a26bfe8740",
+          "checked_at": "2026-12-01T21:22:29.369303+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-113694c6dff1",
   "bank_id": "kgi",
   "title": "旅遊出行 凱基卡友專享肯驛最高20%優惠",
@@ -121,7 +121,32 @@
         ],
         "evidence_id": "4ca94e13f0050d148be25039"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/otacanlead",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a69663db57a8e62d49df8870ab205e6f1080fc73c453a1720e2336154ec84e7c",
+          "checked_at": "2026-12-01T21:22:18.176934+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

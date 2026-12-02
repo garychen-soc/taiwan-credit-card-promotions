@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-3df4d8f22627",
   "bank_id": "esun",
   "title": "Expedia",
@@ -94,7 +94,118 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10032",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1c89e2b10c020c0a0bbe426a220c35a6f23bffefafa4bd7a5df8108fa3650729",
+          "checked_at": "2026-12-01T21:22:08.017465+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
+          "role": "linked_page",
+          "label": "詳情請見",
+          "status": 200,
+          "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
+          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.expedia.com.tw/esun",
+          "role": "linked_page",
+          "label": "專屬網頁享折扣",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:01.578467+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://www.expedia.com.tw/lp/b/twesunbankpub10hotel20260201",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:05.575683+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://www.expedia.com.tw/mastercard",
+          "role": "linked_page",
+          "label": "專屬網頁",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:01.220822+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://www.expedia.com.tw/lp/b/twmastercardroapub0hotel20260201",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:10.166434+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://www.expedia.com.tw/lp/b/pmexptw-esun-tnc?siteid=100327&langid=1028",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:15.177202+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/unicard/index.html",
+          "role": "linked_page",
+          "label": "了解玉山Unicard",
+          "status": 200,
+          "sha256": "7da958915e37d1fa42ac9b70efe9c59574377367a4a8a784e8974cee7e12ac8e",
+          "checked_at": "2026-12-01T21:24:09.114493+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.expedia.com.tw/estr",
+          "role": "linked_page",
+          "label": "專屬網頁",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:14.445981+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://www.expedia.com.tw/lp/b/twesunbankpub10hotel20250701",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:02.882977+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "Expedia 玉山Unicard訂房滿額享10%折扣無上限！再享卡片最高4.5%回饋 - 玉山銀行"
+          },
+          {
+            "source": 0,
+            "quote": "玉山Unicard訂房滿額享10%折扣無上限！再享卡片最高4.5%回饋"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

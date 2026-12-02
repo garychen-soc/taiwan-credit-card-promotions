@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-84249cb7c1ec",
   "bank_id": "taipei_fubon",
   "title": "momo悠遊卡加值回饋",
@@ -246,7 +246,43 @@
         ],
         "evidence_id": "0c7bc1df380e936dd81d20b1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+          "role": "activity",
+          "status": 200,
+          "sha256": "97ac610de30558ef0227bbf191264b517e266f6e615403f1d81b4c20de2405ee",
+          "checked_at": "2026-12-01T21:22:14.558648+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）。"
+          },
+          {
+            "source": 0,
+            "quote": "本活動需於活動期間內完成登錄即符合活動參加資格，登錄名額上限6萬名，若登錄戶數達上限，將提前關閉並於本活動頁面公告，登錄時間以本行系統為準，恕無法補登享回饋資格，登錄未成功者亦同。回饋名額依悠遊聯名卡首次自動加值交易時間排序。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

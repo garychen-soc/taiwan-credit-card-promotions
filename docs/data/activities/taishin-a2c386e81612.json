@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "taishin-a2c386e81612",
   "bank_id": "taishin",
   "title": "【訂購票券，享2%折扣】",
@@ -147,6 +147,15 @@
         "quote": "*適用2026/7/1-2027/12/31之消費，需完成指定任務，限使用實體信用卡(含線上輸入卡號)，其他型態支付工具(如LINE Pay及街口支付) 不適用，詳官網說明)"
       },
       {
+        "id": "e5d3b637409be03ada7fc9f5",
+        "field": "offer_condition",
+        "document_hash": "f4c002a3161656ba2871d2eb94101f9aca47260acf70ccc738587aa98696f45e",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615184823629",
+        "start": 0,
+        "end": 12,
+        "quote": "【訂購票券，享2%折扣】"
+      },
+      {
         "id": "449dc8ec9840542b290e495c",
         "field": "offer_condition",
         "document_hash": "f4c002a3161656ba2871d2eb94101f9aca47260acf70ccc738587aa98696f45e",
@@ -162,7 +171,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "cap"
+          "cap",
+          "discount"
         ],
         "evidence_id": "2da698539d071f43f7a9b849"
       },
@@ -183,6 +193,12 @@
           "card"
         ],
         "evidence_id": "1223af3af59ed6ba3667c0e4"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e5d3b637409be03ada7fc9f5"
       },
       {
         "fields": [

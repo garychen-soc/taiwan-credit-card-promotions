@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-5ecbc4272760",
   "bank_id": "first",
   "title": "可樂旅遊專屬優惠｜活動二 加購高鐵票享優惠",
@@ -61,7 +61,57 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:14.832519+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://ccard.firstbank.com.tw/caweb/act/index",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 200,
+          "sha256": "17e70b569f4abdd4f25bed3e3ffdc96bfc04566037f6d8f1fdf7ea9ebd3383cf",
+          "checked_at": "2026-12-02T02:34:15.751262+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "可樂旅遊專屬優惠",
+          "record_id": "1565701040616",
+          "category": "travel_acommodation",
+          "page": 2,
+          "status": 200,
+          "sha256": "5e94be82d5a1c4c1046bbe131371a6aff7850437e09ceeeb13782a73f75bce16"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 3,
+            "quote": "凡於可樂旅遊國內外機票/國內訂房/國內外團體旅遊/全球自由行指定商品之旅客，完成下單付款後，加購高鐵車票可享優惠，詳細內容請洽可樂旅遊專員為您服務。立即領取"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

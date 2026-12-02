@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-c307ce7a4fe8",
   "bank_id": "sinopac",
   "title": "高爾夫球擊球",
@@ -320,7 +320,43 @@
         ],
         "evidence_id": "d075bfdd7e8fe58f06a782ef"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/250392714.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8e22f304471239eb201dd556364cb526f3f7cfa43d72377222ab104eef261a1b",
+          "checked_at": "2026-12-01T21:22:17.457795+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "建議提早預約，如當月名額額滿，仍可享「優惠價」。"
+          },
+          {
+            "source": 0,
+            "quote": "每組限4人同行，同行可一併享「優惠價」。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

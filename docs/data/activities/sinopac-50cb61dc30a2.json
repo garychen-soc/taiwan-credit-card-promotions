@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-50cb61dc30a2",
   "bank_id": "sinopac",
   "title": "3C家電/電信通訊購物優惠",
@@ -82,11 +82,45 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "cashback"
         ],
         "evidence_id": "4ec4346be8e06d303188cbda"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/928190552.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0b505078247fb8a0f6737a5df5dfbad61a97e53742d6dfac690ac7579c736ded",
+          "checked_at": "2026-12-01T21:22:28.988225+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "各大精選3C家電/電信通訊購物刷永豐信用卡，消費滿額並完成登錄，可獲得刷卡金回饋"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-dfc053c0eccc",
   "bank_id": "taipei_fubon",
   "title": "海外消費精選優惠",
@@ -112,7 +112,43 @@
         ],
         "evidence_id": "848dff76e3cbfae95e9e6b85"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000339",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bcff87981e16178895daba0f64d85d968a5882bb8feb43ab3828e94f24c5c65e",
+          "checked_at": "2026-12-01T21:22:11.838037+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動期間到以下指定商店，刷富邦信用卡結帳同時出示優惠券(手機畫面或列印出)，享指定商品折扣優惠。"
+          },
+          {
+            "source": 0,
+            "quote": "【訂房平台 最高享12%】"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -211,6 +211,10 @@ def _registration_windows(
     normalized_text = re.sub(r"\((\d{1,2}:\d{2})\)", r"\1", normalized_text)
     normalized_text = re.sub(r"(?<=\d)\s*\([一二三四五六日天]\)\s*(?=\d{1,2}:)", " ", normalized_text)
     normalized_text = re.sub(r"(?<=\d)\s*-\s*(?=(?:20\d{2}/)?\d{1,2}/\d{1,2})", "~", normalized_text)
+    normalized_text = re.sub(r"(?<=\d)\s*起[，,]\s*~", "~", normalized_text)
+    normalized_text = normalized_text.replace("登記時間", "登錄時間")
+    normalized_text = re.sub(r"早上(?=\d{1,2}:)", "上午", normalized_text)
+    normalized_text = re.sub(r"晚間(?=(?:1[2-9]|2[0-3]):)", "", normalized_text)
     if date_column:
         normalized_text = re.sub(r"(?<![\d.])(\d{1,2})\.(\d{1,2})(?=\s*(?:上午|下午|中午|\d{1,2}:))", r"\1/\2", normalized_text)
     # First Bank uses full Gregorian dates with dots.  Only normalize the

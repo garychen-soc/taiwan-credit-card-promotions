@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "cathay-bca5d2e69ed1",
   "bank_id": "cathay",
   "title": "犀牛盾官網刷 CUBE 信用卡 指定商品享 8 折優惠",
@@ -172,7 +172,48 @@
         ],
         "evidence_id": "c8a2f8a9355fd9f0381f8bb6"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202609/rhinoshieldtw.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "01ce32dd1fb996112ee0f8aef1730904b6cb6e0b552a26dffc91fab3501c7b36",
+          "checked_at": "2026-12-01T21:22:10.005804+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202609/rhinoshieldtw",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "01ce32dd1fb996112ee0f8aef1730904b6cb6e0b552a26dffc91fab3501c7b36",
+          "checked_at": "2026-12-01T21:22:05.921663+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-01T21:22:20.244988+00:00",
+          "format": "html"
+        },
+        {
+          "status": 200,
+          "sha256": "8274db6db88ea826f7e1f34fe5cfab79f8fb0ab11201d2c370dad95e0e326aa8",
+          "checked_at": "2026-12-02T02:35:23.031736+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202609/rhinoshieldtw.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

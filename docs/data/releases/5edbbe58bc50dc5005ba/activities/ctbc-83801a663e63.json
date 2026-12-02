@@ -1,0 +1,237 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-02T10:34:59+08:00",
+  "activity_id": "ctbc-83801a663e63",
+  "bank_id": "ctbc",
+  "title": "人氣Outlet",
+  "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "人氣Outlet\n2026/10/3~2026/12/27\n週週領120元優惠券\n限綁定卡片並使用LINE Pay支付",
+  "terms_sections": {
+    "overview": "人氣Outlet\n2026/10/3~2026/12/27\n週週領120元優惠券\n限綁定卡片並使用LINE Pay支付"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ctbc-83801a663e63",
+    "campaign_id": "ctbc-83801a663e63",
+    "bank_id": "ctbc",
+    "title": "人氣Outlet",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "text_hash": "4d08f68f2a0ee2407d668393b9b4486386286d9d562c675ebee1dc7e19575527",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "12655e7e89a29fbfbb6e7becf9bcf9f61da0ba6b80a7edde053cf58897856009",
+        "fetched_at": "2026-12-01T09:09:20.845970+00:00"
+      },
+      "listing": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "12655e7e89a29fbfbb6e7becf9bcf9f61da0ba6b80a7edde053cf58897856009",
+          "fetched_at": "2026-12-01T09:09:20.845970+00:00"
+        },
+        "text": "人氣Outlet\n2026/10/3~2026/12/27\n週週領120元優惠券\n限綁定卡片並使用LINE Pay支付",
+        "card_title": "人氣Outlet",
+        "period": "2026/10/3~2026/12/27",
+        "headline": "週週領120元優惠券",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/3~2026/12/27",
+          "reward_excerpts": [
+            "週週領120元優惠券"
+          ]
+        }
+      },
+      "detail_fetched_at": "2026-12-01T17:08:24+08:00"
+    },
+    "spend_period": {
+      "start": "2026-10-03",
+      "end": "2026-12-27",
+      "verification": "supported",
+      "evidence_id": "fc61b4e5bc29c6458ff28004"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-10-03",
+      "end": "2026-12-27",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "fc61b4e5bc29c6458ff28004",
+        "field": "spend_period",
+        "document_hash": "4d08f68f2a0ee2407d668393b9b4486386286d9d562c675ebee1dc7e19575527",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 9,
+        "end": 29,
+        "quote": "2026/10/3~2026/12/27"
+      },
+      {
+        "id": "61a2ce6a474e67bab00ab9fe",
+        "field": "offer_condition",
+        "document_hash": "4d08f68f2a0ee2407d668393b9b4486386286d9d562c675ebee1dc7e19575527",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 0,
+        "end": 8,
+        "quote": "人氣Outlet"
+      },
+      {
+        "id": "446a1ad95ecb2142d4fd4785",
+        "field": "offer_condition",
+        "document_hash": "4d08f68f2a0ee2407d668393b9b4486386286d9d562c675ebee1dc7e19575527",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 41,
+        "end": 59,
+        "quote": "限綁定卡片並使用LINE Pay支付"
+      },
+      {
+        "id": "5163631c91c15a6f486143f8",
+        "field": "offer_condition",
+        "document_hash": "4d08f68f2a0ee2407d668393b9b4486386286d9d562c675ebee1dc7e19575527",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 30,
+        "end": 40,
+        "quote": "週週領120元優惠券"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "61a2ce6a474e67bab00ab9fe"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "446a1ad95ecb2142d4fd4785"
+      },
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "5163631c91c15a6f486143f8"
+      }
+    ]
+  },
+  "source_links": [
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    }
+  ],
+  "source_headings": [
+    "中國信託LINE Pay卡：脆慢活，生活百貨、影音串流類",
+    "大樹藥局活動・注意事項",
+    "杏一藥局活動・注意事項",
+    "購精彩｜閱讀生活、健康生活、品味生活",
+    "購精彩活動・注意事項",
+    "Verve活動・注意事項",
+    "FUNTE活動・注意事項",
+    "綠綠好日活動・注意事項",
+    "KKBOX活動・注意事項",
+    "Netflix活動・注意事項",
+    "Under Armour活動・注意事項",
+    "年終盛典！滿額最高享6%回饋",
+    "注意事項",
+    "STUDIO A 活動・注意事項",
+    "dyson活動・注意事項",
+    "小北百貨活動・注意事項",
+    "萬家福/樂家康活動・注意事項",
+    "DON DON DONKI 唐吉訶德活動・注意事項",
+    "IKEA活動・注意事項",
+    "宜得利家居活動・注意事項",
+    "CASETiFY活動・注意事項",
+    "CHARLES & KEITH活動・注意事項",
+    "PEDRO活動・注意事項",
+    "SHOPBACK活動・注意事項"
+  ],
+  "source_document": {
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+    "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "12655e7e89a29fbfbb6e7becf9bcf9f61da0ba6b80a7edde053cf58897856009",
+    "fetched_at": "2026-12-01T09:09:20.845970+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "12655e7e89a29fbfbb6e7becf9bcf9f61da0ba6b80a7edde053cf58897856009",
+      "fetched_at": "2026-12-01T09:09:20.845970+00:00"
+    },
+    "text": "人氣Outlet\n2026/10/3~2026/12/27\n週週領120元優惠券\n限綁定卡片並使用LINE Pay支付",
+    "card_title": "人氣Outlet",
+    "period": "2026/10/3~2026/12/27",
+    "headline": "週週領120元優惠券",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/3~2026/12/27",
+      "reward_excerpts": [
+        "週週領120元優惠券"
+      ]
+    }
+  },
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

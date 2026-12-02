@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-d3dbffa4e6b6",
   "bank_id": "esun",
   "title": "日本Visa Select｜指定百貨精品滿額回饋",
@@ -312,7 +312,44 @@
         ],
         "evidence_id": "dc572eadcb1fc9265ed72e5b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3179",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0fe687ed3f523b0613ca69fdab128fcb573862eb7a19c19490e0e509aabf8949",
+          "checked_at": "2026-12-01T21:22:24.947330+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動期間內，持玉山Visa卡於Visa Select優選回饋頁面完成註冊與報名，出示專屬券碼及上傳購物刷卡憑證，日本旅遊享全球精品名牌最高10%回饋！"
+          },
+          {
+            "source": 0,
+            "quote": "指定國際高奢品牌 (含愛馬仕 / 香奈兒 / 卡地亞 / LV等) 單筆滿100,000日圓 (未稅) 回饋10,000日圓"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-21b46976e49a",
   "bank_id": "yuanta",
   "title": "聖誕跨年慶刷元大 最高享價值1,500元滿額禮",
@@ -596,7 +596,43 @@
         ],
         "evidence_id": "062281f6abe80e5356a8a5f2"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6cf58d0d8e000000b8b0",
+          "role": "activity",
+          "status": 200,
+          "sha256": "eda87afe96b9d6db818ff867aba243b95df3573dcd1a1dd150f18aa6d9577c36",
+          "checked_at": "2026-12-01T21:22:08.123396+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "於下列各百貨檔期活動期間，刷元大銀行信用卡消費或分期達指定門檻享滿額禮(數量有限，贈完為止)。\n【台北101】"
+          },
+          {
+            "source": 0,
+            "quote": "•活動期間：2026/11/26-2027/01/03"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

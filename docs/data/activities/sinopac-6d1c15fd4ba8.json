@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-6d1c15fd4ba8",
   "bank_id": "sinopac",
   "title": "喜鴻假期 暢遊國內外，兩人成行最高折3,000元",
@@ -120,7 +120,43 @@
         ],
         "evidence_id": "7c65aebc3de86fe44747eb91"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac78330db030f96b1c431391dffe68b1193c0b2803bf1de827609c13d9105641",
+          "checked_at": "2026-12-01T21:22:15.572314+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "精選行程由旅行社提供，行程內容及折扣限制條件依喜鴻假期規範為準。"
+          },
+          {
+            "source": 0,
+            "quote": "同行者可共享優惠，可與喜鴻官網會員1%優惠併用；促銷特惠團不適用，不得與其他折扣合併使用，如：旅展優惠、企業優惠、同業優惠、優惠折扣(如:早鳥優惠、第二人折扣、LINE旅遊)等不適用。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

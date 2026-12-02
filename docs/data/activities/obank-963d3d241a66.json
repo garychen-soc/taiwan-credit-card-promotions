@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-963d3d241a66",
   "bank_id": "obank",
   "title": "街口支付App綁王道卡週日主題採買日享5%加碼街口幣回饋",
@@ -122,7 +122,40 @@
         ],
         "evidence_id": "d8c071cda1533347360c10f2"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2026082421",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5f7d6777f1ffcdd39dd0b0b12bb5a1541c24c21e1d8b671909b9bbef13e5f206",
+          "checked_at": "2026-12-01T21:22:15.728299+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026082421",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "6b8740b0ad4ce557b35f9c5506696325037bd49dcfc24eb91af325c84ea8c20b",
+          "checked_at": "2026-12-01T21:22:23.977639+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

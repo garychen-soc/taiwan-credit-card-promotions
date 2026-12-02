@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-88054727f0db",
   "bank_id": "ubot",
-  "title": "海外實體消費優惠層層加碼",
+  "title": "聯邦銀行 | 115年下半年海外最高14%回饋",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
   "registration_text": "活動暨登錄期間： 115/7/1-12/31 (活動登錄路徑：一般登錄活動專區→『115XX指定卡別海外加碼』) 註2：本活動僅適用實體信用卡及行動支付付款之面對面交易，第三方支付(如：Line Pay、全支付、街口支付/Pi行動錢包/歐付寶...等)交易恕不適用；行動支付係指Apple 活動暨登錄期間：115/7/1-12/31 指定國家海外實體店家刷聯邦指定卡別，單月一般消費滿新台幣15,000元且消費當月完成登錄，超過新台幣15,000元之金額享加碼3%回饋。 活動登錄 (活動登錄路徑：一般登錄活動專區→『115XX指定卡別海外加碼』)",
   "registration_windows": [
@@ -34,7 +34,7 @@
     "id": "ubot-88054727f0db",
     "campaign_id": "ubot-88054727f0db",
     "bank_id": "ubot",
-    "title": "海外實體消費優惠層層加碼",
+    "title": "聯邦銀行 | 115年下半年海外最高14%回饋",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
@@ -121,12 +121,142 @@
         "start": 172,
         "end": 204,
         "quote": "(每戶每月回饋上限1,000元刷卡金，每月限量回饋1,350名)"
+      },
+      {
+        "id": "b74df4a404f5b5ab25621835",
+        "field": "offer_condition",
+        "document_hash": "fd862ac8756f839394b2a54ad85be7994b0793e11de4019a43170e31c9927835",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
+        "start": 716,
+        "end": 897,
+        "quote": "註：以日本指定商戶(高島屋、BicCamera)之實體門市刷聯邦賴點卡單月累積滿新台幣2萬元為例，可拿到卡片回饋LINE POINTS 600點(1點=新台幣1元)，海外指定國家加碼回饋150元刷卡金，並參加iPASSPMONEY繳帳單活動獲得200點一卡通綠點(1點=新台幣1元)，Visa指定商戶活動獲得2,000元現金回饋，合計2,850元，回饋率約14%"
+      },
+      {
+        "id": "d5df2b764d8ba51909ab1291",
+        "field": "offer_condition",
+        "document_hash": "fd862ac8756f839394b2a54ad85be7994b0793e11de4019a43170e31c9927835",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
+        "start": 1021,
+        "end": 1031,
+        "quote": "國內保險12期0利率"
+      },
+      {
+        "id": "4e4d430efb99361e63ff309e",
+        "field": "offer_condition",
+        "document_hash": "fd862ac8756f839394b2a54ad85be7994b0793e11de4019a43170e31c9927835",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
+        "start": 1170,
+        "end": 1178,
+        "quote": "最高享88折優惠"
+      },
+      {
+        "id": "cc7029c3505c0c7fbfbb3331",
+        "field": "offer_condition",
+        "document_hash": "fd862ac8756f839394b2a54ad85be7994b0793e11de4019a43170e31c9927835",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
+        "start": 1795,
+        "end": 1861,
+        "quote": "活動期間每戶每月回饋乙次，最高贈1,000元刷卡金，將於115年消費次月底前回饋至正卡人之信用卡帳戶，實際回饋時間依本行作業時程為準"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "b74df4a404f5b5ab25621835"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "d5df2b764d8ba51909ab1291"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4e4d430efb99361e63ff309e"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "cc7029c3505c0c7fbfbb3331"
+      }
+    ],
+    "title_source": {
+      "quote": "聯邦銀行 | 115年下半年海外最高14%回饋",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
+      "content_hash": "893ef5be3a30df3ba8167025d2819fc111f093496a539bef5324ceeba5a5150c"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "893ef5be3a30df3ba8167025d2819fc111f093496a539bef5324ceeba5a5150c",
+          "checked_at": "2026-12-01T21:24:04.927800+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/service/inquiry/2026overseas/index.htm",
+          "role": "linked_page",
+          "label": "回饋名額查詢",
+          "status": 200,
+          "sha256": "c7eddb90a3a9a8c7e9e75cf9730e6fbce337c15fff32bc9e7db7f11c7c21806d",
+          "checked_at": "2026-12-01T21:24:24.175074+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+          "role": "linked_page",
+          "label": "活動登錄",
+          "status": 200,
+          "sha256": "e56f884ce97dd97cdcd146f98262f214d23288bafaa58ddc1d6b8c1be73d81e3",
+          "checked_at": "2026-12-01T21:24:08.851916+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "聯邦銀行 | 115年下半年海外最高14%回饋"
+          },
+          {
+            "source": 0,
+            "quote": "指定國家海外實體店家刷聯邦指定卡別，單月一般消費滿新台幣15,000元且消費當月完成登錄，超過新台幣15,000元之金額享加碼3%回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

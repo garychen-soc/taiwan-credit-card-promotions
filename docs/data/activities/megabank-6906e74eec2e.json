@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-6906e74eec2e",
   "bank_id": "megabank",
   "title": "網路投保好划算 滿額最高10%回饋！",
@@ -287,14 +287,16 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "462b459670891eb319bf5927"
       },
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "5106f764ed9fcb7ac97c8d95"
       },
@@ -342,7 +344,43 @@
         ],
         "evidence_id": "35f110a8517ca89f4377101f"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki",
+          "role": "activity",
+          "status": 200,
+          "sha256": "25120775fc4a2164a04a0d2e678abe982482b9e49a8f78d781f7bbdd9815e78c",
+          "checked_at": "2026-12-01T21:22:08.117554+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "📌透過下列投保連結並以兆豐信用卡繳保費滿額登錄享最高10%回饋"
+          },
+          {
+            "source": 0,
+            "quote": "(需登錄，每月限量200名，每月每戶回饋上限1,000元)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

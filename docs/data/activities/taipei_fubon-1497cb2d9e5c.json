@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-1497cb2d9e5c",
   "bank_id": "taipei_fubon",
   "title": "創作社劇團《孃孃狂言》",
@@ -73,7 +73,41 @@
         ],
         "evidence_id": "0ec7117a2d3851955633085a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000184",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f96541e00bcca21c2bd34ca579daaa4d319350b1984320dce75c0e3f9407ea5e",
+          "checked_at": "2026-12-01T21:22:22.295270+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.npac-weiwuying.org/programs/6ad7194d86975700089a4a7b?lang=zh",
+          "role": "linked_page",
+          "label": "官網",
+          "status": 200,
+          "sha256": "ef35e5fa5725b4bce69bbfa83a540be4d945fcc92a91780b57b032f9bc75cc1f",
+          "checked_at": "2026-12-01T21:24:22.591610+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

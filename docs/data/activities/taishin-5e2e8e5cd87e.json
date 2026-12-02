@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-5e2e8e5cd87e",
   "bank_id": "taishin",
   "title": "gonnaPLUS消費享飲品優惠，Richart卡享3.3%｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124184720100",
       "content_hash": "2ae094bce44e93aada2093f35e0ec462e11cd59f1642bdb0e485c00f149b98c4"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124184720100",
+          "role": "activity",
+          "status": 200,
+          "sha256": "cbf543ac703e7ae4bde28b7efa500b21fe35d5f7324791bfb6b39551ab8cb8f6",
+          "checked_at": "2026-12-01T21:22:20.521164+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

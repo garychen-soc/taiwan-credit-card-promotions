@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-23beb94cd692",
   "bank_id": "first",
   "title": "美妝通路滿額享回饋-躍獅藥局",
@@ -186,7 +186,8 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "4685e946762fa63d0c20170d"
       },
@@ -194,7 +195,8 @@
         "fields": [
           "channel",
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "8e402adae927c4bbbc2d8638"
       },
@@ -228,7 +230,51 @@
         ],
         "evidence_id": "fede6a088b3e3bb4f14832ca"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:22.850011+00:00",
+          "error": "<urlopen error [Errno 54] Connection reset by peer>"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "美妝通路滿額享回饋-躍獅藥局",
+          "record_id": "1565700776374",
+          "category": "home_appliance",
+          "page": 2,
+          "status": 200,
+          "sha256": "dfb3a54f82a9be7685c70cdb68af5d94d31b2cbc851e4eb4bbf210be949112f6"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 2,
+            "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)。"
+          },
+          {
+            "source": 2,
+            "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【美妝通路滿額享回饋】活動特店交易(即本活動特店：大樹藥局、杏一、日藥本舖、佳瑪百貨、躍獅藥局、小三美日、三友藥妝全台實體門市及雅集團指定品牌之官方購物網站(蘭蔻LANCOME/契爾氏Kiehl´s/植村秀/HR赫蓮娜/亞曼尼ARMANI BEAUTY/YSL Beauty/VALENTINO BEAUTY/TAKAMI)，每月交易金額一併計算)，每戶每月八特店擇優回饋一次，八特店每月最高回饋88元。須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

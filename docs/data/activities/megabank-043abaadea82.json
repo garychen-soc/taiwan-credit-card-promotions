@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-043abaadea82",
   "bank_id": "megabank",
   "title": "兆豐銀行悠遊聯名卡轉換記名式申請",
@@ -153,7 +153,64 @@
         ],
         "evidence_id": "155ad9aab1ba9f02a347b484"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ezcard_rename",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0cedd8eaa86f3bc1b58211d1b00de6ef0adbd9298d28b9fd403e8264b6f8516c",
+          "checked_at": "2026-12-01T21:22:29.226337+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/-/media/mega/files/bankv2/about/announcement/notice/forming-contract/digital-contract/ebanking-application-contract.pdf",
+          "role": "attachment",
+          "label": "兆豐國際商業銀行個人網路銀行/行動銀行業務服務契約約定條款",
+          "status": 200,
+          "sha256": "7cc2462a74e7532f195b8e9553fd420ba657679eecbe7ab2f6a8de411200b7fe",
+          "checked_at": "2026-12-01T21:24:00.375848+00:00",
+          "format": "pdf",
+          "pages": 5
+        },
+        {
+          "url": "https://www.megabank.com.tw/-/media/mega/files/bank/about/download/group-4/credit-card-version/contract-6/c_v20210302.pdf?la=zh-tw&hash=2F99BC122A0EF737F64E6586AB086684",
+          "role": "attachment",
+          "status": 200,
+          "sha256": "4b3632ed06b422f8318689ac298d80916b9f71997efd51505559b4cf28648c39",
+          "checked_at": "2026-12-01T21:23:59.188898+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "於本網頁成功登錄後，約7個工作日進行轉換並即生效，記名申請人所持本行悠遊聯名卡中之「無記名式悠遊聯名卡」即免費轉換為「記名式悠遊聯名卡」，原卡仍可繼續使用，無需寄回換卡。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：即日起至115/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

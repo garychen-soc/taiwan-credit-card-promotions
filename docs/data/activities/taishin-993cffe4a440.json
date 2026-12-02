@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-993cffe4a440",
   "bank_id": "taishin",
   "title": "專屬現折券",
@@ -99,7 +99,68 @@
         ],
         "evidence_id": "14c58e66eca89385c7ba65be"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bee24e51a1b81978be079ac92496ae2ad276d3d6725955fe95fdff7dea6f6361",
+          "checked_at": "2026-12-01T21:22:25.784690+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://events.tk3c.com/events_net/tk3c_creditcard/index.html?page=main",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "0bb529585c573d7e439f700b70a14f2e1bd20b1599f1cb48c5d5e565289df2c8",
+          "checked_at": "2026-12-01T21:23:59.551799+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.tsannkuen.com/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "16c2308ae41fc4d11cd68c97a9d7fb7ccac5c89ef590193aec7b966df96349e8",
+          "checked_at": "2026-12-01T21:23:59.888830+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/bc95784a-d77d-11ee-9d78-0050568c09e3",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "abd44f2f2885c496bb8df5a9294350a82e6c246a2fbe2e96a8ae66aad7fe3a50",
+          "checked_at": "2026-12-01T21:24:01.783335+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "1868ff6d659c723af52aaba6fcc51d7d6929cdbd9a1afd831b1a365966306865",
+          "checked_at": "2026-12-01T21:24:14.400255+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

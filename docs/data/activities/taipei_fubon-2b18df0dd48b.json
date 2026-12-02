@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-2b18df0dd48b",
   "bank_id": "taipei_fubon",
   "title": "雄獅旅遊運動專案優惠",
@@ -88,7 +88,40 @@
         ],
         "evidence_id": "d94bf32af9e0eca65529362a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000258",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fb77200f80ef21fec2ca4a60f8f913cd95446169b0b0be7ca82245de924bad7e",
+          "checked_at": "2026-12-01T21:22:17.985372+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "1.本專案限刷富邦信用卡於活動時間內報名且刷付本人及同行者之全額費用可依行程享最高折1,500元之優惠折扣，每卡限訂4人。須請富邦卡友刷卡前主動告知業務，優惠恕不追溯，亦不接受出團後再提折扣。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

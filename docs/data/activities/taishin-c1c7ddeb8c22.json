@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-c1c7ddeb8c22",
   "bank_id": "taishin",
   "title": "光一消費滿額贈美式咖啡，好饗刷Richart卡｜活動期間",
@@ -74,7 +74,39 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185154148",
       "content_hash": "4c835960d41462ce6158f58aee000528fb98e47a61596ae0beeeeb28e9818276"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185154148",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bef1a0e4bdb7ddf6933324fef9ef0053493c169d35fe36390214daa024d1f54d",
+          "checked_at": "2026-12-01T21:22:23.576507+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "1. 歡慶台新聖誕/新春祭🎉用餐刷台新卡，消費滿額贈美式咖啡"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

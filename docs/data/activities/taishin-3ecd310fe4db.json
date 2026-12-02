@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-3ecd310fe4db",
   "bank_id": "taishin",
   "title": "【香港行程，享500元折扣】",
@@ -107,6 +107,15 @@
         "start": 102,
         "end": 133,
         "quote": "※每卡最多折抵四人，可併用早鳥優惠，每訂單每人限享乙次折扣優惠"
+      },
+      {
+        "id": "7f02ee065ad5fa9c93770755",
+        "field": "offer_condition",
+        "document_hash": "b7885b9b51f856ec33b9582fcb5f6d3dfb571971f007fd1ac4ecaacb7e202083",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+        "start": 0,
+        "end": 14,
+        "quote": "【香港行程，享500元折扣】"
       }
     ],
     "issues": [
@@ -130,8 +139,50 @@
           "cap"
         ],
         "evidence_id": "25b3178015f7db1ef64fc0e6"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7f02ee065ad5fa9c93770755"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251222172022316",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fb27c0c03cf96b34189ba3ea74134abbb7de058724e0312f47feb970c7bdf901",
+          "checked_at": "2026-12-01T21:22:19.662733+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【香港行程，享500元折扣】"
+          },
+          {
+            "source": 0,
+            "quote": "※每卡最多折抵四人，可併用早鳥優惠，每訂單每人限享乙次折扣優惠"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

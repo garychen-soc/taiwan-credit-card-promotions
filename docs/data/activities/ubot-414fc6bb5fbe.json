@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "ubot-414fc6bb5fbe",
   "bank_id": "ubot",
   "title": "指定旅遊滿額禮",
@@ -278,6 +278,15 @@
         "start": 399,
         "end": 461,
         "quote": "本活動之刷卡消費，須於信用卡帳單明細中明確顯示本行認定之通路交易名稱；若帳單明細未顯示該通路交易名稱，則不列入本活動消費計算"
+      },
+      {
+        "id": "1bb2f47e483c74b1fa33d626",
+        "field": "offer_condition",
+        "document_hash": "72bc64876c921670c3819c9b3cdf9279103949222c2d1113f75935cb4e2ec11c",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+        "start": 103,
+        "end": 107,
+        "quote": "贈刷卡金"
       }
     ],
     "issues": [
@@ -352,6 +361,12 @@
           "channel"
         ],
         "evidence_id": "ecff9bb97ad985fc00bf9cc3"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "1bb2f47e483c74b1fa33d626"
       }
     ]
   },

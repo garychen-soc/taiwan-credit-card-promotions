@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-1652ebf69511",
   "bank_id": "scsb",
   "title": "萬事達世界商務卡，為您打造頂級酒店訂房尊榮禮遇",
@@ -65,7 +65,43 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/4024",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2546e681aa9becb24c67ec50d1b400d881f895a203127449879d957c69b8f4f5",
+          "checked_at": "2026-12-01T21:22:24.636632+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "•優惠價格"
+          },
+          {
+            "source": 0,
+            "quote": "•免費雙人早餐"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-3bb09dab65e6",
   "bank_id": "ubot",
   "title": "聯邦紅利換高鐵TGo",
@@ -127,7 +127,50 @@
         ],
         "evidence_id": "76290dfa975be9b3cf7de142"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026tgo/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ae2977928917a55fba4cedb55e2da3c0e94a525fa4cabf9861ebf6c5c229f6b7",
+          "checked_at": "2026-12-01T21:24:01.251603+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/bonus/TGo.aspx",
+          "role": "linked_page",
+          "label": "立即兌換",
+          "status": 200,
+          "sha256": "27773f91dfb399504b3ef0e323546c355c9444e4518df6d71cd2c475f1e7df24",
+          "checked_at": "2026-12-01T21:24:00.351366+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-7973445255bf",
   "bank_id": "esun",
   "title": "北投晶泉丰旅",
@@ -126,7 +126,43 @@
         ],
         "evidence_id": "10c080df4d521886b7a5220a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3090",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b960b807a3a1e0de240d9345dace050986090989874082673a2a10272e171736",
+          "checked_at": "2026-12-01T21:22:10.800128+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "休閒設施免費使用：大眾風呂｜露天泳池/水療區｜健身房/瑜珈室｜兒童天地。"
+          },
+          {
+            "source": 0,
+            "quote": "加人費用：13歲(含)以上每位加價NT$2,000｜7-12歲(含)兒童每位加價NT$1,200｜6歲(含)以下兒童免費入住，唯身高達100公分以上，則需另於餐廳現場加收兒童早餐費用(每位NT$390+10%)。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-1665ef291b73",
   "bank_id": "ubot",
   "title": "Klook",
@@ -264,7 +264,81 @@
         ],
         "evidence_id": "c03b6f3b031f00d5380640ed"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202607klook/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "512e284f8289cbd89db06d87d9e0b5ed89f02cd7a1deb9fbdb223020c2298232",
+          "checked_at": "2026-12-01T21:24:01.117617+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+          "role": "linked_page",
+          "label": "活動登錄",
+          "status": 200,
+          "sha256": "e56f884ce97dd97cdcd146f98262f214d23288bafaa58ddc1d6b8c1be73d81e3",
+          "checked_at": "2026-12-01T21:24:08.851916+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm?notice",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 200,
+          "sha256": "cbff52fbecad8b037f64d1be8075f01b1499d0730fd86972657123e2e8ae7d9a",
+          "checked_at": "2026-12-01T21:24:06.492218+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動內容：於Klook刷聯邦信用卡並使用優惠折扣碼結帳"
+          },
+          {
+            "source": 0,
+            "quote": "註1：每筆訂單限使用1組折扣碼，數量有限換完為止，依Klook實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已達使用上限，實際折扣以最終結帳頁面為準。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/7/1-12/31。"
+          },
+          {
+            "source": 0,
+            "quote": "全站商品96折優惠碼不適用於「美食品嚐」類別，每個Klook帳戶限使用1次，最高折抵金額為新台幣100元，優惠碼須於活動期間內使用完畢，逾期則優惠碼失效。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

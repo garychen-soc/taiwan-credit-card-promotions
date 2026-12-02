@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-6a0d4d5d7d0d",
   "bank_id": "obank",
   "title": "刷王道 Visa 卡，暢遊韓國、日本，度假趣！",
@@ -95,7 +95,41 @@
         ],
         "evidence_id": "554c6b1b484b5d1d00246f65"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c1a3736b1ac79757f4d71baba0585273ebca0b8bd8bbae79b8f55bbb44f9ff9e",
+          "checked_at": "2026-12-01T21:22:19.817859+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "6045764ab9b89b0aae140f9aa4f265660adf9739816ab5b4644d97b1ba35f91d",
+          "checked_at": "2026-12-01T21:22:19.642211+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

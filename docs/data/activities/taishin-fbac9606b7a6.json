@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-fbac9606b7a6",
   "bank_id": "taishin",
   "title": "KKday享現折最高16.6%，Richart卡再享3.3%｜指定商品 享最高4%折扣",
@@ -86,11 +86,48 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "discount"
         ],
         "evidence_id": "dc14350d749c65650d3670a7"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20241106092213255",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5c019c02ca04680c6d9168cc68d17670810db3b26ec656d9f7a47f01719e11de",
+          "checked_at": "2026-12-01T21:22:21.813792+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【指定商品】享最高4%折扣"
+          },
+          {
+            "source": 0,
+            "quote": "指定商品不限金額，享4%折扣(無上限)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

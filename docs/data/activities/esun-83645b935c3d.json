@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-83645b935c3d",
   "bank_id": "esun",
   "title": "【e point移轉活動】",
@@ -142,7 +142,39 @@
         ],
         "evidence_id": "6679958b7f852be32c12f9c2"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8048",
+          "role": "activity",
+          "status": 200,
+          "sha256": "26fa417021f3c0e163332b2f23711a411c1676684bc5f6fa47510f1b27640f2b",
+          "checked_at": "2026-12-01T21:22:07.899684+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "e point不得要求本行折換現金或其他非回饋項目之給付。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

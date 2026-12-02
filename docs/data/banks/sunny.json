@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "bank_id": "sunny",
   "bank_name": "陽信銀行",
   "activity_count": 36,
@@ -161,7 +161,9 @@
         "detail_checked_at": "2026-12-01T17:15:34+08:00",
         "detail_text_coverage": "ocr_reviewed",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -1098,7 +1100,7 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1194,7 +1196,9 @@
         "detail_checked_at": "2026-12-01T17:15:34+08:00",
         "detail_text_coverage": "ocr_reviewed",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -1443,8 +1447,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -1512,8 +1516,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -1578,9 +1582,9 @@
           "lottery"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
@@ -1643,10 +1647,10 @@
         "title": "listing_only",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -1709,7 +1713,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -1888,8 +1892,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1947,6 +1951,7 @@
         "detail_text_coverage": "ocr_reviewed",
         "title": "supported",
         "benefit_types": [
+          "cashback",
           "voucher"
         ],
         "review_notes": {
@@ -2066,7 +2071,9 @@
         "detail_checked_at": "2026-12-01T17:15:34+08:00",
         "detail_text_coverage": "ocr_reviewed",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
@@ -2509,7 +2516,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "reward": "目前取得的本方案條款未能確認此欄。"
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。"
         }
       },
       "detail_ref": "activities/sunny-f1dc84c172b7.json"
@@ -2569,8 +2576,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2703,8 +2710,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。"
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。"
         }
       },
       "detail_ref": "activities/sunny-428aed06c9d1.json"
@@ -2764,8 +2771,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -2830,7 +2837,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }

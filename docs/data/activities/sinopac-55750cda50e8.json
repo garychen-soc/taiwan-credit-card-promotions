@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-55750cda50e8",
   "bank_id": "sinopac",
   "title": "日本MITSUI OUTLET PARK購物，永豐信用卡卡友享專屬優惠！",
@@ -151,7 +151,39 @@
         ],
         "evidence_id": "7546b859bfa8c42098a3a3e8"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ac78330db030f96b1c431391dffe68b1193c0b2803bf1de827609c13d9105641",
+          "checked_at": "2026-12-01T21:22:15.572314+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "日本優惠內容及折扣所適用之期間與條件，依日本各MITSUI OUTLET PARK& Mitsui Shopping Park現場公告為準。不可併用其他優惠活動，詳情請詢問各店鋪人員。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

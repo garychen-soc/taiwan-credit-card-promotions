@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-4aee967d8143",
   "bank_id": "taishin",
   "title": "➡️LINE Pay享最高2.3%，Pay著刷",
@@ -96,7 +96,43 @@
         ],
         "evidence_id": "3e55cdc6fa8ce4d27fe3273a"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615104836373",
+          "role": "activity",
+          "status": 200,
+          "sha256": "7b319df95b9b0e7f80e6dea591a97fdd4930b49ca41d5bb919a5d7f0c121692f",
+          "checked_at": "2026-12-01T21:22:14.629554+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動內容：LINE Pay綁定台新Richart卡消費，並切換「Pay著刷」方案，享最高2.3%台新Point(信用卡)回饋！"
+          },
+          {
+            "source": 0,
+            "quote": "本活動限台新Richart卡持卡人參加，採正、附卡消費合併計算，每戶每月回饋上限500點台新Point(信用卡)，恕不累贈。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

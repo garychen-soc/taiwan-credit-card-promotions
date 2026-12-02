@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-bcb68e3fe9eb",
   "bank_id": "megabank",
   "title": "「利多御璽卡」國外消費最高3.1%回饋",
@@ -328,7 +328,72 @@
         ],
         "evidence_id": "01b83557a005b21d162e4746"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026h1lidoforeign",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a51856f6f2260e7907b80225d253f7af02ef54eae1f44e02063707bbcd59086a",
+          "checked_at": "2026-12-01T21:24:11.538974+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2026q4plus",
+          "role": "linked_page",
+          "label": "詳活動網站說明及登錄＞＞",
+          "status": 200,
+          "sha256": "18ff483b93da67e104cca4511b54093b0932fa6abc041b50039441d703d83903",
+          "checked_at": "2026-12-01T21:24:10.007146+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/lido10pay2026h2",
+          "role": "linked_page",
+          "label": "詳活動網站說明及登錄＞＞",
+          "status": 200,
+          "sha256": "7ebfe6a60f105df74ed7f23cb76999cce6370f79684327bed1ea98326d96d01c",
+          "checked_at": "2026-12-01T21:24:18.662224+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115年7至12月間之帳單結帳日"
+          },
+          {
+            "source": 0,
+            "quote": "【114年至115年6月間已有成功登錄國外消費加碼0.1%活動者，本活動(115年7~12月)毋須重新登錄，活動期間利多御璽卡正卡人僅需登錄乙次即可，並自登錄之月份起享有回饋資格】"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "【114年至115年6月間已有成功登錄國外消費加碼0.1%活動者，本活動(115年7~12月)毋須重新登錄，活動期間利多御璽卡正卡人僅需登錄乙次即可，並自登錄之月份起享有回饋資格】"
+          },
+          {
+            "source": 0,
+            "quote": "國外「再加碼0.1%現金回饋」活動需由正卡持卡人成功登錄，並符合以下兩項條件方可享有加碼，每期帳單回饋上限為500元，至遲於結帳月份之次月份起三個月內回饋至正卡人信用卡帳戶中："
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

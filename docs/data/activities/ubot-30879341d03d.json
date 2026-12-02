@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-30879341d03d",
   "bank_id": "ubot",
   "title": "昇恆昌免稅店",
@@ -275,6 +275,24 @@
         "start": 1476,
         "end": 1599,
         "quote": "凡於活動期間刷卡金回饋前或回饋後，信用卡正、附卡有遭強制停用/申請停用/結清銷戶/掛失不補發/逾期繳款/到期不續卡者/取消交易或其他聯邦銀行依信用卡約定條款停止持卡人使用信用卡之情形者，聯邦銀行得撤銷其回饋資格，如已回饋之刷卡金，將於次期帳單扣回"
+      },
+      {
+        "id": "a1808166964ccaf71bf4c3a7",
+        "field": "offer_condition",
+        "document_hash": "eb1394c7dec10a34d58abddd1d7c86ef79d53ca6aeccbb2c9ff149c42e8fa42a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026q4everrich/index.htm",
+        "start": 91,
+        "end": 110,
+        "quote": "昇恆昌刷聯邦卡活動期間累積滿額贈刷卡金"
+      },
+      {
+        "id": "1fcc9f21101ccc74910df240",
+        "field": "offer_condition",
+        "document_hash": "eb1394c7dec10a34d58abddd1d7c86ef79d53ca6aeccbb2c9ff149c42e8fa42a",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026q4everrich/index.htm",
+        "start": 124,
+        "end": 131,
+        "quote": "分期加贈刷卡金"
       }
     ],
     "issues": [
@@ -328,8 +346,74 @@
           "card"
         ],
         "evidence_id": "6fda5c3cc920a1dab7308a8f"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "a1808166964ccaf71bf4c3a7"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "1fcc9f21101ccc74910df240"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026q4everrich/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bb73c563d41710e5e045809f0083078c4307d992c52fb0841bdf9c9be8bbfcb8",
+          "checked_at": "2026-12-01T21:22:19.637687+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+          "role": "linked_page",
+          "label": "活動登錄",
+          "status": 200,
+          "sha256": "e56f884ce97dd97cdcd146f98262f214d23288bafaa58ddc1d6b8c1be73d81e3",
+          "checked_at": "2026-12-01T21:24:08.851916+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "昇恆昌刷聯邦卡活動期間累積滿額贈刷卡金"
+          },
+          {
+            "source": 0,
+            "quote": "回饋刷卡金"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

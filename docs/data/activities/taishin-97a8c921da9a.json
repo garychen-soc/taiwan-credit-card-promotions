@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-97a8c921da9a",
   "bank_id": "taishin",
   "title": "台新Richart卡：「假日刷」方案，節假日購票，享最高2%",
@@ -91,7 +91,43 @@
         ],
         "evidence_id": "509c8946b900e01814e34d2d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260413145834680",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3d23c5e17e39d224edfaf4a4f7070640b42d26acbdce10b1535d63aefa3977f1",
+          "checked_at": "2026-12-01T21:22:22.479696+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "刷台新Richart卡，節假日購票，切換「假日刷」方案，享最高2%台新Point(信用卡)回饋!"
+          },
+          {
+            "source": 0,
+            "quote": "此折扣不可與其他優惠方案併用。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-bddcc63acf17",
   "bank_id": "kgi",
   "title": "東森購物網 滿額最高回饋1,700元 - 凱基銀行 KGI Bank",
@@ -256,7 +256,32 @@
         ],
         "evidence_id": "c35a3682e04959e15b15d03c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/etmall-a",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2bc4ceba71f7c875d2b9a4956347793abf77b718bea939326be73c3a67607bf5",
+          "checked_at": "2026-12-01T21:22:06.859834+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

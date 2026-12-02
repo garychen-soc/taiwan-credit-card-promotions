@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-792c246b6997",
   "bank_id": "taishin",
   "title": "gonnaEAT消費享飲品優惠，Richart卡享3.3%｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124184612987",
       "content_hash": "ffe6e874185c9b077d725d4f2919b31a2b76faecdb845e65a231a05e78fe39e4"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124184612987",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ff61c39072fb022cbd78ae9f88e135c30d0e7e3fa6e5717ecc0eaddfeae7c3d5",
+          "checked_at": "2026-12-01T21:22:08.372279+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

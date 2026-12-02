@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-490460752781",
   "bank_id": "tcbbank",
   "title": "VISA帶你開啟精彩旅程",
@@ -102,7 +102,48 @@
         ],
         "evidence_id": "b1cfa903926a564effee78d4"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=785",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:09.495551+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=785",
+          "role": "source_document",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:05.404764+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=785",
+          "label": "銀行 API 留存海報及文字辨識",
+          "sha256": "30076db657fec9bf2f9b2c507d7d2c248cdd45c0be9f81a96901b34ec90c9707",
+          "status": 200,
+          "checked_at": "2026-11-15T03:52:51.646499+00:00",
+          "format": "archive",
+          "image_sha256": "6b7f4f3327e3108257c17404a89f7e8407f1f96f82b2f669d10b1c7ffdd26c7f"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-a3f92fbe8b0b",
   "bank_id": "kgi",
   "title": "Trip.com刷凱基Visa卡訂房最高享8%折扣、訂機票最高享3%折扣 - 凱基銀行 KGI Bank",
@@ -194,7 +194,43 @@
         ],
         "evidence_id": "cb574b993ea02d124ca6f140"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tripcomvisa-a",
+          "role": "activity",
+          "status": 200,
+          "sha256": "58cd93503c8442f8d6c3a17b282ef98ade67200639a49bbfdd75468bef558377",
+          "checked_at": "2026-12-01T21:22:27.277740+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/1/1~115/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：115/4/1~115/9/30"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

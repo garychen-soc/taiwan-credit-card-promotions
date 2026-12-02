@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:07:02+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-b388dad18a9d",
   "bank_id": "ubot",
   "title": "大全聯",
@@ -268,7 +268,52 @@
         ],
         "evidence_id": "4f108d548bcae92e3a325ead"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/20261030megapxmart/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "166f343130d55c239191226c4d2f9840538e0dc3bed6eb95fa20d9d136f50bf2",
+          "checked_at": "2026-12-01T21:22:03.790472+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "正、附卡交易合併計算，每戶活動期間擇優回饋一次，須於活動期間於聯邦信用卡網站完成登錄始符合活動參與資格，如額滿系統將提前關閉並於登錄頁面公告。將取符合門檻且按登錄成功時間依序回饋，登錄時間依本行為準。"
+          },
+          {
+            "source": 0,
+            "quote": "正、附卡交易合併計算，每戶活動期間擇優回饋一次，須於活動期間於聯邦信用卡網站完成登錄始符合活動參與資格，如額滿系統將提前關閉並於登錄頁面公告。將取符合門檻且按登錄成功時間依序回饋，登錄時間依本行為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

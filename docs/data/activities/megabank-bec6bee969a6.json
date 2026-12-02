@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "megabank-bec6bee969a6",
   "bank_id": "megabank",
   "title": "Mega One海外消費最高4%",
@@ -160,7 +160,52 @@
         ],
         "evidence_id": "8d0b426a7dd70d672c3c6308"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/2025megaonebuy",
+          "role": "activity",
+          "status": 200,
+          "sha256": "206d346fcd71b8c98ad1fd511cf2c02a21fedb1c8811cffc7a31b12767329c46",
+          "checked_at": "2026-12-01T21:22:22.964703+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview?Keywords=&Tag=Tag&creaditcard=all&discount=all&type=all&area=all",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "be59f19fce77864512c3ae887df7fb55e8a477bf7ae113519f5cc64e9ff902b6",
+          "checked_at": "2026-12-01T21:22:08.145636+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4ftc",
+          "role": "linked_page",
+          "label": "＜優惠自由選活動詳情及登錄＞",
+          "status": 200,
+          "sha256": "455ebc15a4fc6a73fb0be96c3b61b0ec34d1944025df43d68f795d39036799bd",
+          "checked_at": "2026-12-01T21:24:16.680445+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※除[優惠自由選](需逐月登錄)適用115/10/1起至10/31之消費外，其餘均適用115/7/1起至12/31之消費。"
+          },
+          {
+            "source": 0,
+            "quote": "國外消費3%回饋包含原卡片權益1.5%回饋、申辦電子帳單(不含行動帳單且需取消紙本帳單成功)加碼1.38%回饋及帳單自動扣繳加碼0.12%回饋(需登錄並使用電子帳單，每戶每月回饋上限NT$500)，若未申辦電子帳單及登錄僅得享有1.5%回饋。活動期間內帳單自動扣繳加碼只須登錄一次，完成網頁登錄當月至115/12/31享本活動加碼資格，已完成114年活動登錄者，無需重新登錄，即享本活動資格。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

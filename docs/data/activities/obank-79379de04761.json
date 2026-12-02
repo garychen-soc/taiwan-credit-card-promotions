@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-79379de04761",
   "bank_id": "obank",
   "title": "你的 iPhone 就是你的王道銀行簽帳金融卡",
@@ -55,6 +55,33 @@
       "incomplete_terms_text",
       "offer_conditions_unconfirmed"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-compaign",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6a803a195ae932c388509d5912aa280141a14cd4e3f33dfb75d7b41a08351602",
+          "checked_at": "2026-12-01T21:22:28.825021+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [

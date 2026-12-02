@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-ac67c329c61c",
   "bank_id": "taipei_fubon",
   "title": "2027搶先跟富邦飛",
@@ -127,7 +127,43 @@
         ],
         "evidence_id": "45fed56d8315d57c33a036f4"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000335",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c35cf4e69239e52f624cb9e6f7bb386b45d731fcc141989ac8f089f2f050cd51",
+          "checked_at": "2026-12-01T21:22:07.064771+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "🎉富邦信用卡專屬折扣碼"
+          },
+          {
+            "source": 0,
+            "quote": "<折扣碼> :"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

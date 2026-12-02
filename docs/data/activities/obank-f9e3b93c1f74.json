@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-f9e3b93c1f74",
   "bank_id": "obank",
   "title": "藝境共鳴 王道藝文季 刷王道卡購票88折起",
@@ -94,7 +94,41 @@
         ],
         "evidence_id": "2074b455937a4f57616e297f"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2026art",
+          "role": "activity",
+          "status": 200,
+          "sha256": "7fe5e867444ed1d1ce47757e165fd3a304e6454ac9910cf9527eddb1beee99f0",
+          "checked_at": "2026-12-01T21:22:19.785299+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2026art",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "e7eb71ffb51b0adc210c5ca738852e893db9e8a106835b8407d1866449b73c73",
+          "checked_at": "2026-12-01T21:22:05.172125+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

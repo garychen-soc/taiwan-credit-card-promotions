@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-6d375a15b624",
   "bank_id": "first",
   "title": "全國電子12月加碼禮",
@@ -166,7 +166,55 @@
         ],
         "evidence_id": "c8be3f23079049cd848633f1"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:28.598646+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696258085",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 403,
+          "checked_at": "2026-12-02T02:34:15.751759+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "全國電子12月加碼禮",
+          "record_id": "1565709817846",
+          "category": "three_c_comm",
+          "page": 1,
+          "status": 200,
+          "sha256": "0c312f3081a1694a03b2a08ebcba0c3fc99355f46474c284f9370b28c2db117d"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 3,
+            "quote": "活動期間於全國電子實體門市刷卡消費：\n單筆分期滿33,000元，贈500元全國電子點數，限量150份；"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

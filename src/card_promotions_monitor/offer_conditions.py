@@ -14,13 +14,13 @@ from .semantics import issuer_cash_tiers, reward_claims, reward_unit
 FIELD_PATTERNS = {
     "card": re.compile(r"活動卡別|排除卡別|指定卡片|指定卡別|全卡友|信用卡正卡持卡人|限正卡|正、附卡|適用卡別|指定卡別|活動對象|適用對象|(?:持|刷|限以|使用|綁定|限)[^。；]{0,22}(?:信用卡|聯名卡|金融卡|Visa卡|御璽卡|世界卡|CUBE卡|J卡)"),
     "channel": re.compile(r"適用通路|指定[^。；]{0,8}通路[：:]|指定商店[：:]|指定(?:網站|門市|平台)|(?:持|刷)[^。；]{0,18}卡於[^。；]{2,25}(?:全站|消費)|合作商店網站|官方線上商城|活動通路|活動地點|適用門市|(?:於|限|至)[^。；]{1,35}(?:門市|實體店|官網|商城|網路商店|通路|APP消費)|(?:限以|使用|綁定)(?:LINE Pay(?!\s*(?:Visa|卡))|Apple Pay)"),
-    "threshold": re.compile(r"消費門檻\s+[\d,]+|不限金額|(?:單筆|累積|累計|單日|消費|分期|交易|刷卡|保費).{0,18}(?:滿|達|每)[新臺台幣NT$\s]*[\d,]+|(?:^|[•：:，])滿[新臺台幣NT$\s]*[\d,]+(?:萬)?元"),
-    "cap": re.compile(r"回饋上限\s*\(元\)\s*[\d,]+|(?:每(?:人|戶|卡|期|月|季|筆|會員)|回饋|加碼|贈點|點數).{0,22}(?:上限|最高回饋|最多可得).{0,15}[\d,]+|回饋無上限|每(?:卡|人|戶|月|桌|筆|季)[^。；]{0,15}(?:限贈|限領|限享|最多)[一二三四五乙\d]|上限[新台臺幣NT＄$\s]*[\d,]+|(?:每戶|每卡|每人).{0,14}限(?:回饋|領取|獲贈)[一二三四五乙\d]"),
+    "threshold": re.compile(r"單筆交易結帳金額.{0,10}滿新臺幣.{0,8}[\d,]+元|消費門檻\s+[\d,]+|不限金額|(?:單筆|累積|累計|單日|消費|分期|交易|刷卡|保費).{0,18}(?:滿|達|每)[新臺台幣NT$\s]*[\d,]+|(?:^|[•：:，])滿[新臺台幣NT$\s]*[\d,]+(?:萬)?元"),
+    "cap": re.compile(r"每(?:用戶|會員|戶|人|卡)限回饋[一二三四五乙\d]+次|回饋上限\s*\(元\)\s*[\d,]+|(?:每(?:人|戶|卡|期|月|季|筆|會員)|回饋|加碼|贈點|點數).{0,22}(?:上限|最高回饋|最多可得).{0,15}[\d,]+|回饋無上限|每(?:卡|人|戶|月|桌|筆|季)[^。；]{0,15}(?:限贈|限領|限享|最多)[一二三四五乙\d]|上限[新台臺幣NT＄$\s]*[\d,]+|(?:每戶|每卡|每人).{0,14}限(?:回饋|領取|獲贈)[一二三四五乙\d]"),
     "discount": re.compile(r"(?:享|打|優惠價|平日|假日|折扣)[^。；]{0,10}\d(?:\.\d+)?折|(?:現折|折扣碼).{0,10}\d+[%％]"),
 }
 NON_BENEFIT = re.compile(r"例如|舉例|試算|範例|假設|抽獎|抽出|有機會|中獎|抽[中送]|利率|保額|旅平險|違約|手續費|最低應繳|折抵上限|團費.{0,8}以上")
 STOP = re.compile(r"優惠總覽與更多服務|你可能也喜歡|推薦其他活動|其他推薦活動|謹慎理財|循環信用利率")
-REWARD = re.compile(r"(?:贈(?:環保綠點|紅利點數)\s*[\d,]+點|[\d,.]+\s*(?:[%％]\s*)?(?:全點|mo幣|mo點|P幣|蝦幣)(?:回饋)?|刷卡金\s*(?:NT\$)?\s*[\d,]+|(?:NT\$)?\s*[\d,]+\s*(?:元)?\s*刷卡金)|(?:回饋|刷卡金|LINE POINTS|紅利點|現金回饋).{0,12}\d[\d,.]*(?:[%％]|元|點)|\d[\d,.]*\s*(?:[%％]|元|點)\s*(?:現金|刷卡金|回饋|LINE POINTS|OPENPOINT|小樹點)|(?:贈|送|享)\s*(?:新臺幣|NT\$)?[\d,]+(?:元刷卡金|點(?:玉山e point|小樹點)?)" , re.I)
+REWARD = re.compile(r"(?:(?:贈|享)(?:環保綠點|紅利點數|寶雅會員點數|粉獅幣)\s*[\d,]+點|[\d,.]+\s*(?:[%％]\s*)?(?:全點|mo幣|mo點|P幣|蝦幣)(?:回饋)?|刷卡金\s*(?:NT\$)?\s*[\d,]+|(?:NT\$)?\s*[\d,]+\s*(?:元)?\s*刷卡金)|(?:回饋|刷卡金|LINE POINTS|紅利點|現金回饋).{0,12}\d[\d,.]*(?:[%％]|元|點)|\d[\d,.]*\s*(?:[%％]|元|點)\s*(?:現金|刷卡金|回饋|LINE POINTS|OPENPOINT|小樹點)|(?:贈|送|享)\s*(?:新臺幣|NT\$)?[\d,]+(?:元刷卡金|點(?:玉山e point|小樹點)?)" , re.I)
 
 
 def bind_ctbc(rows):
@@ -344,6 +344,14 @@ def match_source_title(item):
     document = item.get("source_document", {})
     if document.get("content_hash") and document.get("url") == urldefrag(item["source_url"])[0]:
         key = heading_key(child)
+        if item.get("parent_activity_id") and fields["scope"] == "supported" and len(key) >= 6:
+            # A split offer may begin with the shared dates before its numbered heading.
+            local_lines = item["terms_raw"].splitlines()[:4]
+            from .documents import read_captured
+            label = next((line for line in local_lines if heading_key(line) == key), "")
+            if label and heading_key(label) in heading_key(parse_page(read_captured(document), document["url"]).text):
+                confirm(label, document)
+                return
         if len(key) >= 4 and (heading_key(first) == key or (first.startswith(("【", "〖")) and heading_key(re.split("[】〗]",first,1)[0]) == key)):
             confirm(first, document)
             return
@@ -393,6 +401,8 @@ def classify_source_terms(item):
     clauses = offer.setdefault("condition_clauses", [])
     reviewed_kind = v.get("benefit_kind")
     kinds = {reviewed_kind} if reviewed_kind in NONCASH else set()
+    if reviewed_kind in {"cash", "points"} and not blocked:
+        kinds.add("cashback" if reviewed_kind == "cash" else "points")
     if not blocked and item["source_extraction"].get("method") != "unresolved_scope":
         existing = {r["evidence_id"]:r for r in clauses}
         for line in dict.fromkeys(condition_lines(item, include_other_benefits=True)):
@@ -405,14 +415,21 @@ def classify_source_terms(item):
                 labels.append("period_scope")
             if v["registration"] != "supported" and TIMING.search(line) and (DATE_CLUE.search(line) or "免登錄" in line):
                 labels.append("registration_scope")
-            if "discount" not in labels and not NEGATIVE.search(line) and re.search(r"(?:享|最高|指定房型|第二件|優惠價).{0,10}\d(?:\.\d+)?折|(?:現折|結帳折抵|輸入折扣碼).{0,12}[\d,]+元|買[一1]送[一1]",line):
+            if "discount" not in labels and not NEGATIVE.search(line) and re.search(r"(?:享|現省|立減|現折|可享)(?:房價|票價)?[新臺台幣NT＄$\s]*[\d,.]+(?:[%％]|元)(?:\s*/\s*間)?\s*折扣|(?:享|最高|指定房型|第二件|優惠價).{0,10}\d(?:\.\d+)?折|(?:現折|結帳折抵|輸入折扣碼).{0,12}[\d,]+元|買[一1]送[一1]",line):
                 labels.append("discount")
+            if v["scope"] == "supported" and not NEGATIVE.search(line) and not re.search(r"抽獎|中獎|抽出|不得|不予|不提供|恕不|不可|取消", line):
+                if re.search(r"(?:可獲得|即享|即可享|享限量|可享|可得|享有|贈送|獲贈|加贈|贈)(?:最高|額外)?(?:[\d,.]+(?:[%％]|元|點))?(?:刷卡金|現金回饋)", line):
+                    labels.append("cashback")
+                if re.search(r"(?:專案價|優惠價|卡友價)[新臺台幣NT＄$：:\s]*[\d,]+元", line):
+                    labels.append("special_price")
+                if re.search(r"(?:贈|送|可獲得|享限量|回饋)(?:最高)?[\s\d,.]*(?:點)?(?:粉獅幣|燦坤K幣|P幣|蝦幣|LINE POINTS|玉山e point)|可享寶雅會員點數[\d,]+點", line, re.I):
+                    labels.append("points")
             if not labels:
                 continue
             proof = evidence(item["terms_raw"],line,"offer_condition",item["source_url"])
             if not proof:
                 continue
-            kinds.update(k for k in labels if k in NONCASH)
+            kinds.update(k for k in labels if k in NONCASH or k in {"cashback", "points", "special_price"})
             if proof["id"] in existing:
                 record = existing[proof["id"]]
                 record["fields"] = list(dict.fromkeys([*record["fields"], *labels]))

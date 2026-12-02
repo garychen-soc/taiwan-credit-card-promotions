@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-77945dee3fdd",
   "bank_id": "taishin",
   "title": "【全球訂房，享5%折扣】",
@@ -64,12 +64,79 @@
         "start": 13,
         "end": 36,
         "quote": "活動期間：2026/7/1-2027/3/31"
+      },
+      {
+        "id": "3c4bdb305b08f8f5aa5d6d55",
+        "field": "offer_condition",
+        "document_hash": "5e41c523c3fbcb033fc317585d7330dc3a032ebe9f6e01352d4f466d512be9b6",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615184823629",
+        "start": 0,
+        "end": 12,
+        "quote": "【全球訂房，享5%折扣】"
+      },
+      {
+        "id": "e2dcae69ad053c949295b0cf",
+        "field": "offer_condition",
+        "document_hash": "5e41c523c3fbcb033fc317585d7330dc3a032ebe9f6e01352d4f466d512be9b6",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615184823629",
+        "start": 74,
+        "end": 111,
+        "quote": "並刷台新Richart卡支付全額，享5%折扣(單筆訂單上限折1,000元)"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "3c4bdb305b08f8f5aa5d6d55"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "e2dcae69ad053c949295b0cf"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260615184823629",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8bd32eae65f27ba41b11b99796ced3f669850a22e94f8000207edf02b70220a6",
+          "checked_at": "2026-12-01T21:22:21.299052+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【全球訂房，享5%折扣】"
+          },
+          {
+            "source": 0,
+            "quote": "並刷台新Richart卡支付全額，享5%折扣(單筆訂單上限折1,000元)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

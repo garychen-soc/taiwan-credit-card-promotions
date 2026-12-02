@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-2d182c1c06ea",
   "bank_id": "esun",
   "title": "高鐵聯票",
@@ -182,7 +182,47 @@
         ],
         "evidence_id": "e09ef5e7983a720808dbbaf5"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3239",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8aef69dff67f9ce708516c621714eeb9c52e3935587dcade2a72d24247e2ae73",
+          "checked_at": "2026-12-01T21:22:06.290127+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://activity.eztravel.com.tw/activity/thsr/",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 403,
+          "checked_at": "2026-12-01T21:24:05.272386+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 0,
+            "quote": "易遊網｜高鐵聯票 單筆滿額領券現折180 - 玉山銀行"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-c5524c56729d",
   "bank_id": "sinopac",
   "title": "活動Q&A",
@@ -111,7 +111,43 @@
         ],
         "evidence_id": "6a303755b2bc00124106a649"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/946930985.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "12d40233f55d16b9c19a7477ce47ec6700fa901a0704591eb5ee63d7d2eba9d8",
+          "checked_at": "2026-12-01T21:22:04.625008+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "不限金額任刷 1 筆： 活動期間隨便刷一筆消費（不限金額）。"
+          },
+          {
+            "source": 0,
+            "quote": "Q3：活動期間是什麼時候？可以重複參加嗎？"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

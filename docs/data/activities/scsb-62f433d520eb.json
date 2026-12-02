@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-62f433d520eb",
   "bank_id": "scsb",
   "title": "持Teresa卡當月一般消費滿額，享指定餐廳滿兩千送200",
@@ -315,7 +315,52 @@
         ],
         "evidence_id": "44c555b5cc545948b823c81d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/5422",
+          "role": "activity",
+          "status": 200,
+          "sha256": "fffe1589016f1e3596b64042a10f750cac72479f1c21f0b79540d4037ebc2577",
+          "checked_at": "2026-12-01T21:22:11.581098+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/card18.html",
+          "role": "linked_page",
+          "label": "TeresaCard回饋注意事項",
+          "status": 200,
+          "sha256": "a0329997ff4cc16423a60e716225cd1ff3a07cf44fb67406d9986f7041ac89d4",
+          "checked_at": "2026-12-01T21:24:02.668617+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "TeresaCard正卡當月登錄並累積一般消費達活動門檻，享指定餐廳消費單筆滿NT$2,000送NT$200 (加計原卡友指定通路現金回饋3.8%)"
+          },
+          {
+            "source": 0,
+            "quote": "於活動期間內，持TeresaCard正卡於當月完成活動登錄並累積一般消費達NT$3,888，其中含國內餐廳或日本地區實體餐廳消費(註一)單筆滿NT$2,000(含)，即享NT$200回饋金，每戶每月限回饋乙次。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

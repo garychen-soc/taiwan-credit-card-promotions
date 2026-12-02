@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-a489359c90ea",
   "bank_id": "scsb",
   "title": "【綁定全支付】 首綁滿額送50全點，筆筆消費最高5%全點回饋｜活動二 分別計算回饋，若同時符合可同享回饋，",
@@ -59,7 +59,56 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+          "role": "activity",
+          "status": 200,
+          "sha256": "88f1be43168efc7d5be430d0d856be8e8d6d27baf92e2372fed82f9847a100f1",
+          "checked_at": "2026-12-01T21:22:18.866978+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.pxpayplus.com/notice)",
+          "role": "linked_page",
+          "label": "全支付其他注意事項",
+          "status": 200,
+          "sha256": "693fa9e7ed6db695400d1d1e4e4754853490fc872c0578cc967f6219c3ec3d4b",
+          "checked_at": "2026-12-01T21:24:12.791891+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【活動二】分別計算回饋，若同時符合可同享回饋，活動期間內兩活動將各自入點回饋，因活動回饋皆屬限量，如欲參加請儘早消費，如因時間差、消費者手機問題、消費者操作問題，或其他非可歸責於本行、全支付因素，導致無法於活動期間限量名額額滿前完成付款，恕不得要求補發活動回饋，回饋資格及認定依全支付之資訊系統紀錄認定為準。實際贈點狀況，以交易完成當下，各活動實際贈送情形為準；單筆消費金額之計算、交易時間之認定、活動額滿時間、全點使用期限及其他使用規範，依全支付公告為準。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "【活動二】分別計算回饋，若同時符合可同享回饋，活動期間內兩活動將各自入點回饋，因活動回饋皆屬限量，如欲參加請儘早消費，如因時間差、消費者手機問題、消費者操作問題，或其他非可歸責於本行、全支付因素，導致無法於活動期間限量名額額滿前完成付款，恕不得要求補發活動回饋，回饋資格及認定依全支付之資訊系統紀錄認定為準。實際贈點狀況，以交易完成當下，各活動實際贈送情形為準；單筆消費金額之計算、交易時間之認定、活動額滿時間、全點使用期限及其他使用規範，依全支付公告為準。\n6.本行及全支付保留本活動之修改、終止、變更、取消或暫停之權利。本活動詳細內容及注意事項，詳參本行網站最新公告(https://www.scsb.com.tw/content/FrontPage)及全支付其他注意事項(https://www.pxpayplus.com/notice) 。如有未盡事宜，悉依本行信用卡約定條款及全支付相關規定辦理。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

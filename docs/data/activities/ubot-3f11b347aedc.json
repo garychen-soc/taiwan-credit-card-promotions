@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-3f11b347aedc",
   "bank_id": "ubot",
   "title": "MaiCoin註冊禮-注意事項",
@@ -94,7 +94,50 @@
         ],
         "evidence_id": "61e7b1372402704a16bcc599"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/2026MaiCoinCard/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b95083f207dbb628b043c4070226b58cde36fb07697f46f78dd659767786ba0f",
+          "checked_at": "2026-12-01T21:22:24.068957+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動期間 115/4/22 ~ 115/7/31，前 1,000 名符合活動資格之聯名卡卡友可享市值新台幣 250 元之 MAX Token。符合資格名額的順序認定以通過 MaiCoin 平台等級二 / Level 2 驗證之時間為準。"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間 115/4/22 ~ 116/4/30，透過聯邦 MaiCoin 聯名卡專屬指定連結 註冊MaiCoin 平台，或於 MaiCoin 平台之註冊頁面填入合作推薦碼「ubcard」，完成註冊流程並通過等級二 / Level 2 驗證即可獲得新戶禮：等值新台幣 200 元之 MAX Token。"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間 115/4/22 ~ 115/7/31，前 1,000 名符合活動資格之聯名卡卡友可享市值新台幣 250 元之 MAX Token。符合資格名額的順序認定以通過 MaiCoin 平台等級二 / Level 2 驗證之時間為準。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-ae87a397fae6",
   "bank_id": "taishin",
   "title": "高鐵假期享10%折扣",
@@ -73,6 +73,15 @@
         "start": 31,
         "end": 85,
         "quote": "於可樂旅遊線上訂購「高鐵假期系列商品」，輸入優惠代碼【TSB2026】，並刷台新信用卡支付全額，享10%折扣"
+      },
+      {
+        "id": "2677ebcf52094b4ee2e61917",
+        "field": "offer_condition",
+        "document_hash": "ed26919b2ed4d5e1c484622b9b93545594a9dfbedeaa52f668f0f92404ccb358",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+        "start": 0,
+        "end": 10,
+        "quote": "高鐵假期享10%折扣"
       }
     ],
     "issues": [
@@ -81,11 +90,54 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "discount"
         ],
         "evidence_id": "f4bc0ac00c603e37957c4e57"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2677ebcf52094b4ee2e61917"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251211184804052",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9ac35a2c63b3052bdcf0f2cfffcab3a44c60131593f8fba238150fb5edf17bfc",
+          "checked_at": "2026-12-01T21:22:13.496913+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "高鐵假期享10%折扣"
+          },
+          {
+            "source": 0,
+            "quote": "於可樂旅遊線上訂購「高鐵假期系列商品」，輸入優惠代碼【TSB2026】，並刷台新信用卡支付全額，享10%折扣"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

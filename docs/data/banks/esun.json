@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T13:24:51+08:00",
   "bank_id": "esun",
   "bank_name": "玉山銀行",
   "activity_count": 299,
@@ -73,7 +73,9 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {}
       },
       "detail_ref": "activities/esun-9f89f84fef3d.json"
@@ -313,7 +315,9 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {}
       },
       "detail_ref": "activities/esun-d255ba0c6e68.json"
@@ -619,7 +623,7 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -934,8 +938,8 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1008,9 +1012,11 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
-          "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1047,7 +1053,16 @@
       "reward_tiers": [],
       "registration_url": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/identify?PRJCD=ALLACTIV#b",
       "registration_url_kind": "bank_portal",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-12-25T10:00:00+08:00",
+          "end": "2026-12-31T23:59:00+08:00",
+          "label": "活動登錄期間",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
       "max_reward_percent": 8.0,
       "max_reward_amount_twd": 300,
@@ -1067,7 +1082,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -1078,19 +1093,19 @@
         "reward": "supported",
         "reward_rate_unit": "points",
         "point_value_confirmed": true,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
-          "offer_conditions_unconfirmed",
-          "registration_time_unknown"
+          "offer_conditions_unconfirmed"
         ],
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "依明細所列登錄條件，尚未確認完整開放時段。"
-        }
+        "benefit_types": [
+          "cashback",
+          "points"
+        ],
+        "review_notes": {}
       },
       "detail_ref": "activities/esun-5b29222505ff.json"
     },
@@ -1224,7 +1239,7 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1604,9 +1619,9 @@
       "registration_timing_contracts": [
         "unknown"
       ],
-      "max_reward_percent": null,
+      "max_reward_percent": 6,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "活動內容：使用玉山U Bear信用卡、玉山icash聯名卡綁定icash Pay至「7-ELEVEN實體門市」消費，登錄享6% OPENPOINT點數。(每歸戶每月上限200點)。",
       "featured": true,
       "tags": [
         "玉山信用卡綁定icash Pay",
@@ -1629,17 +1644,18 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": "points",
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "supported",
         "issues": [],
         "detail_checked_at": "2026-12-01T09:10:12.277542+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1712,9 +1728,9 @@
       "registration_timing_contracts": [
         "unknown"
       ],
-      "max_reward_percent": null,
+      "max_reward_percent": 5,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "活動內容：指定活動日使用玉山信用卡綁定icash Pay於萬家福、樂家康、萬家福線上購物 (含家速配)、Mia C'bon消費不限金額，享5% OPENPOINT點數回饋。",
       "featured": true,
       "tags": [
         "玉山信用卡綁定icash Pay",
@@ -1737,18 +1753,18 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": "points",
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "supported",
         "issues": [],
         "detail_checked_at": "2026-12-01T09:10:12.277542+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
-        "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。"
-        }
+        "benefit_types": [
+          "points"
+        ],
+        "review_notes": {}
       },
       "detail_ref": "activities/esun-bb24823aba3c.json"
     },
@@ -1826,7 +1842,7 @@
           "gift"
         ],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -1990,7 +2006,7 @@
         "title": "listing_only",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。"
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。"
         }
       },
       "detail_ref": "activities/esun-5908090db5e8.json"
@@ -2091,7 +2107,7 @@
           "voucher"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。"
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。"
         }
       },
       "detail_ref": "activities/esun-5785cd191083.json"
@@ -2319,7 +2335,8 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
-          "discount"
+          "discount",
+          "points"
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
@@ -2403,7 +2420,7 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "registration": "已找到名額或登錄資格條款，仍須能對應本方案的登錄時段。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2481,7 +2498,7 @@
           "installment"
         ],
         "review_notes": {
-          "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2593,9 +2610,11 @@
         "detail_checked_at": "2026-12-01T09:10:01.750228+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
-          "reward": "目前取得的本方案條款未能確認此欄。"
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
       "detail_ref": "activities/esun-8a3c0bf8d91d.json"
@@ -2666,9 +2685,9 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "未找到可明確對應本方案的完整消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2742,10 +2761,10 @@
         "title": "listing_only",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -2820,8 +2839,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。"
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。"
         }
       },
       "detail_ref": "activities/esun-ddaabf779365.json"
@@ -2899,7 +2918,7 @@
         ],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "來源按檔期、門市或指定日期限制消費，不能合併為連續期間。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -3630,7 +3649,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -3705,7 +3724,7 @@
           "voucher"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
@@ -3997,7 +4016,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4149,7 +4168,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4769,7 +4788,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4929,7 +4948,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5242,10 +5261,12 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5321,7 +5342,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5397,7 +5418,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5478,7 +5499,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -5788,7 +5809,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6919,10 +6940,12 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7151,7 +7174,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7303,9 +7326,9 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7453,7 +7476,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7674,7 +7697,7 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -7899,7 +7922,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8048,10 +8071,12 @@
         "detail_checked_at": "2026-12-01T09:09:58.393267+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -8917,7 +8942,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -9307,7 +9332,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -10010,7 +10035,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -10247,7 +10272,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -10878,10 +10903,12 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -11121,7 +11148,7 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11689,7 +11716,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -11769,7 +11796,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -12227,10 +12254,12 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -12537,7 +12566,9 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。"
         }
@@ -12700,7 +12731,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -12937,7 +12968,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -13078,7 +13109,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -13232,7 +13263,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -13701,10 +13732,12 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -13780,7 +13813,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -14000,7 +14033,9 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
@@ -14227,7 +14262,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -14523,10 +14558,12 @@
         "detail_checked_at": "2026-12-01T09:10:12.277542+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。"
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
       "detail_ref": "activities/esun-c053370d3cf5.json"
@@ -14672,7 +14709,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -14977,7 +15014,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -15513,7 +15550,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -15590,7 +15627,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -15668,7 +15705,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -15748,7 +15785,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -16211,7 +16248,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -18101,7 +18138,7 @@
           "discount"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
@@ -18584,7 +18621,7 @@
         "reward_condition_excerpt": true,
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -18656,10 +18693,12 @@
         "detail_checked_at": "2026-12-01T09:09:58.393267+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -18818,7 +18857,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -19913,7 +19952,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -20450,10 +20489,12 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "special_price"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -20528,7 +20569,9 @@
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
@@ -20605,7 +20648,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -20677,8 +20720,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -20751,7 +20794,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -20822,8 +20865,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -20898,7 +20941,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
@@ -21051,9 +21094,9 @@
           "gift"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -21121,11 +21164,13 @@
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -21205,7 +21250,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -21284,7 +21329,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -21345,12 +21390,11 @@
         ],
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "spend_period": "消費期間尚未確認，請核對官方方案。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
@@ -21429,8 +21473,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -21506,8 +21550,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -21583,7 +21627,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -21649,15 +21693,14 @@
         ],
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "本次來源僅能核對清單或部分條款。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "本次來源僅能核對清單或部分條款。"
         }
       },
@@ -21721,16 +21764,15 @@
         ],
         "detail_checked_at": "2026-12-01T17:08:24+08:00",
         "detail_text_coverage": "unknown",
-        "title": "listing_only",
+        "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [
           "lottery"
         ],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -21804,8 +21846,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -21881,7 +21923,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -21957,8 +21999,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -22034,8 +22076,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -22112,7 +22154,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -22189,7 +22231,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。"
         }
       },
@@ -22260,8 +22302,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "來源按檔期、門市或指定日期限制消費，不能合併為連續期間。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -22334,7 +22376,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -22410,8 +22452,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -22481,10 +22523,10 @@
         "title": "listing_only",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -22562,8 +22604,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -22636,11 +22678,12 @@
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "title": "supported",
         "benefit_types": [
-          "lottery"
+          "lottery",
+          "points"
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -22704,9 +22747,9 @@
         "title": "listing_only",
         "benefit_types": [],
         "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -22782,8 +22825,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -22852,7 +22895,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -22932,8 +22975,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -23013,7 +23056,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
+          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
           "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -23090,8 +23133,8 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "目前取得的本方案條款未能確認此欄。",
+          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },

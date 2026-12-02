@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-c0dd7f1ff4d0",
   "bank_id": "sinopac",
   "title": "交通優惠｜適用卡別二 美安聯名卡(不含美安悠遊無限卡，公司卡恕無法適用)。",
@@ -418,7 +418,52 @@
         ],
         "evidence_id": "3b6244d9b7384bf0f7a772bf"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/536198523.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "a28b9de9ea18eccf0508b8fc90ca5b1a9417ef179dc13895d62842b4827d423a",
+          "checked_at": "2026-12-01T21:22:14.557786+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/webevents/2001_vip/index.html",
+          "role": "linked_page",
+          "label": "永豐尊榮理財活動網頁",
+          "status": 200,
+          "sha256": "3513d107c4b755ed8d2f59f482d2144807b94a12b295c40a82cbd84d87236da7",
+          "checked_at": "2026-12-01T21:23:59.477251+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動內容：適用卡別於「前月帳單」新增一般消費金額達檻，當月該卡別享有特選停車場免費停車次數如下表，限於當月使用完畢，一般消費金額累積及免費停車次數均為同卡別之正附卡合計。"
+          },
+          {
+            "source": 0,
+            "quote": "※符合免費停車資格者，永豐銀行將寄發符合通知簡訊予正卡持卡人，僅限接獲永豐銀行簡訊通知之貴賓適用。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

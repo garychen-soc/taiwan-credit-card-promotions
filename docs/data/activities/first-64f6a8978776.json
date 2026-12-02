@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-64f6a8978776",
   "bank_id": "first",
   "title": "理想旅遊 X 璽寶遊輪",
@@ -103,7 +103,67 @@
         ],
         "evidence_id": "a103ff73c849a6a9c7b9f19e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711700601",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:23.564020+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.perfect.com.tw/RWEB/GO/L_MGRUP.asp?MGRUP_CD=CUR11-2021A",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "1c57c8a1beb8c920eb064e1b8712cd835ee226e7848854c0b7303bb6a451af09",
+          "checked_at": "2026-12-02T02:34:15.751696+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.perfect.com.tw/RWEB/GO/L_MGRUP.asp?MGRUP_CD=26SBN01",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "61d7737ad350d224dee9a8b94f5e23efaa32bc3fcb071010919407e05fee5e64",
+          "checked_at": "2026-12-02T02:34:15.751877+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 200,
+          "sha256": "053f5b600b61eb1dcd42cb5c53f22e43e164b2767e4a3941415e4ea7145241a0",
+          "checked_at": "2026-12-02T02:34:15.750963+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "理想旅遊 X 璽寶遊輪",
+          "record_id": "1565711700601",
+          "category": "travel_acommodation",
+          "page": 2,
+          "status": 200,
+          "sha256": "ceb6f787301c1e41cb37ca52f1694ab48a1ff81cec315e8fdcdd10b618ead117"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

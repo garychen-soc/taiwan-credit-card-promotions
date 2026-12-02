@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-0f999f15ca15",
   "bank_id": "first",
   "title": "寵物通路滿額享回饋",
@@ -210,7 +210,8 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "4f54d2e8abe44ec544bbef4b"
       },
@@ -224,7 +225,8 @@
         "fields": [
           "channel",
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "21cad5df60c5ea3faf16b2f5"
       },
@@ -259,7 +261,51 @@
         ],
         "evidence_id": "4c67a440beda0e023f44bf04"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710429696",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:04.840403+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "寵物通路滿額享回饋",
+          "record_id": "1565710429696",
+          "category": "home_appliance",
+          "page": 1,
+          "status": 200,
+          "sha256": "879fda3c23fefd28bda26ac08e6f15e8a8f48b931c9e57906bcc8f89a52b13da"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 2,
+            "quote": "(需每季登錄，每季限量1,250份，每戶每月可兌換1次)"
+          },
+          {
+            "source": 2,
+            "quote": "活動以消費日為準，交易金額係正附卡合併計算，限正卡持卡人登錄參加。且計入【寵物通路滿額享回饋】活動特店交易(即本活動特店：寵物公園、東森寵物雲、魚中魚寵物水族館、萬達寵物、熊寶貝寵物用品、好狗運、愛貓園、金吉利寵物精品、中圓寵物家族、藍世界水族寵物、毛孩市集、好物快寵、台灣寵物世界、貓侍、寵物好事、汪喵星球)，每月交易金額一併計算。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

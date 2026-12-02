@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-5621bfe1a654",
   "bank_id": "taishin",
   "title": "海外/航空、旅行社消費分期享3.88%起優惠利率",
@@ -205,7 +205,39 @@
         ],
         "evidence_id": "ac2ef5b8b2a91673bcb3909e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562",
+          "role": "activity",
+          "status": 200,
+          "sha256": "80553087bc7f34c7649013700ebb6ad8731c5f9a556173be950bdb8574cb80db",
+          "checked_at": "2026-12-01T21:22:28.166682+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "👉【3千元分3期 總利息最低18元】：活動期間登錄本活動「分３期享3.88%利率」後，以「海外/航旅單筆消費NT3,000元」試算，分３期之總利息為NT18元"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-0a9d73c92c25",
   "bank_id": "tcbbank",
   "title": "MySense悠遊御璽卡優惠！",
@@ -56,6 +56,40 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_MySense_01.html",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.345006+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_MySense_01.html",
+          "label": "上次取得的銀行明細",
+          "sha256": "30d36ecb60f7cf48f6855435b1f4d2e5d7d421f055451e4b64f94340a9ee5e27",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:15.063414+00:00",
+          "format": "archive"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [],

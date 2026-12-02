@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-8d1f1838472e",
   "bank_id": "yuanta",
   "title": "元大悠遊聯名卡自動加值享20%",
@@ -276,7 +276,52 @@
         ],
         "evidence_id": "b29ddd57858b333076aab91b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c94df1ef34274afe330401582fb7114743b98c20cf64b5ee4bc7d5cab1b43c6e",
+          "checked_at": "2026-12-01T21:22:16.053812+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.easycard.com.tw/offer??cls=1506473503,1506473490,1508721809,&id=1787728059",
+          "role": "linked_page",
+          "label": "網頁",
+          "status": 200,
+          "sha256": "2acdff54a73b569f8e9f5e4ec972416c64e92ed945208c786db105076e971673",
+          "checked_at": "2026-12-01T21:24:02.199086+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間內申辦元大銀行悠遊聯名卡，並於指定時間內完成登錄，自動加值享10%刷卡金回饋，每戶回饋上限100元(需登錄，每人限領1次，限量5,000名)"
+          },
+          {
+            "source": 0,
+            "quote": "2)持卡人需於活動期間內申辦指定信用卡，並於2026年12月31日 23:59前至登錄網址完成登錄（尚未核卡前亦可登錄），登錄後始符合回饋資格，活動期間僅須登錄一次。若未於登錄截止時間內完成登錄（包括但不限於任何因電腦、網路、電話、技術問題等事由）或資料輸入錯誤者（最終登錄資料以元大銀行系統留存紀錄為準），即視為自動放棄參加活動資格，恕無法補登錄或要求延期，亦不得額外要求以其他方式獲得回饋或主張任何權益。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

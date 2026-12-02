@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:08:20+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-c741c8f3fc5d",
   "bank_id": "esun",
   "title": "鳳凰旅遊 【獨家】西班牙、荷蘭指定行程現折2,000元",
@@ -281,7 +281,61 @@
         ],
         "evidence_id": "dbc4d65b0db657ada27457ba"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3276",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8aecf3331f812d5dc015f0125d04132cb4d2f557a2f69cc043acbafbd47d9d5f",
+          "checked_at": "2026-12-01T21:22:29.004883+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/unicard/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "7da958915e37d1fa42ac9b70efe9c59574377367a4a8a784e8974cee7e12ac8e",
+          "checked_at": "2026-12-01T21:24:09.114493+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/travel-campaign/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "6d86fdfa46479df0443c436845181746b7137a04a121dd1acccd872e8a6dc2b9",
+          "checked_at": "2026-12-01T21:24:10.555364+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：2026/1/1~2026/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "※ 本優惠須持玉山信用卡於活動期間訂購指定團體行程 (不限出團日期)，限持卡人本人刷卡方可享有卡友優惠減2000，同行者限一人可同享此優惠。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

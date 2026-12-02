@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-72c85d05acf9",
   "bank_id": "taipei_fubon",
   "title": "第四季淘寶活動｜活動二 單筆消費滿15,000元，享1,500元刷卡金(限量50名)。",
@@ -56,10 +56,10 @@
       "detail_fetched_at": "2026-12-01T17:08:24+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "ecee7d3bd91b73542a55f75e"
     },
     "registration_actions": [
       {
@@ -86,9 +86,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -138,11 +138,25 @@
         "start": 22,
         "end": 57,
         "quote": "【活動二】單筆消費滿15,000元，享1,500元刷卡金(限量50名)"
+      },
+      {
+        "id": "ecee7d3bd91b73542a55f75e",
+        "field": "spend_period",
+        "document_hash": "b5823c4c7f3c75fbb022e186a95bfa6d8097c0c10cedde0033236a8e95bfdf10",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000308",
+        "start": 0,
+        "end": 21,
+        "quote": "2026/10/01~2026/12/31"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
+    "title_source": {
+      "quote": "【活動二】單筆消費滿15,000元，享1,500元刷卡金(限量50名)。",
+      "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000308",
+      "content_hash": "f7ec544538d3d1cd1b5d5ffd79ad70c683af652b0a7f073d804849068bf50cc4"
+    },
     "condition_clauses": [
       {
         "fields": [
@@ -151,7 +165,55 @@
         ],
         "evidence_id": "e78a6aba731ebdbd5a00f599"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [
+        "card",
+        "channel"
+      ],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000308",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f7ec544538d3d1cd1b5d5ffd79ad70c683af652b0a7f073d804849068bf50cc4",
+          "checked_at": "2026-12-01T21:22:19.150294+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/10/01~2026/12/31\n活動指定期間內，於淘寶刷富邦信用卡，滿額享最高15%刷卡金回饋。"
+          }
+        ],
+        "card": [
+          {
+            "source": 0,
+            "quote": "活動指定期間內，於淘寶刷富邦信用卡，滿額享最高15%刷卡金回饋。"
+          }
+        ],
+        "channel": [
+          {
+            "source": 0,
+            "quote": "活動指定期間內，於淘寶刷富邦信用卡，滿額享最高15%刷卡金回饋。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

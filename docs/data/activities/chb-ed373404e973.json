@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "chb-ed373404e973",
   "bank_id": "chb",
   "title": "【百貨購物】百貨檔期刷彰銀卡最優惠 當日最高享54,000元回饋",
@@ -126,7 +126,32 @@
         ],
         "evidence_id": "5ec88dd0a490ef3b74dfb994"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3750",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c62fd9b503da7422cbe456ea371902fc6fa9a8c3ec0d799c592641ce33a8f2fd",
+          "checked_at": "2026-12-01T21:22:06.482454+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "b139f64e7e10a63736c8021a963aec2ff35751f307a93dcdb67a14efee482c71",
+          "checked_at": "2026-12-01T21:22:14.235912+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

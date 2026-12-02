@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-43bf16de4fd3",
   "bank_id": "first",
   "title": "計算碳足跡",
@@ -80,7 +80,41 @@
         ],
         "evidence_id": "b8184b7cb6ee1adcaa328898"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698601420",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:24.267529+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "計算碳足跡",
+          "record_id": "1565698601420",
+          "category": "activity_other",
+          "page": 1,
+          "status": 200,
+          "sha256": "2cc58c6ffe2514b86e55a8e65aee1b64d86bf61ded470cd9887f6c29f5fbde8a"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "scsb-33009a3e671f",
   "bank_id": "scsb",
   "title": "【綁定全支付】 首綁滿額送50全點，筆筆消費最高5%全點回饋｜活動一 首綁滿額就送50全點：於",
@@ -100,7 +100,49 @@
         ],
         "evidence_id": "d468a537c941f8af4ae25b68"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotPage/4667",
+          "role": "activity",
+          "status": 200,
+          "sha256": "88f1be43168efc7d5be430d0d856be8e8d6d27baf92e2372fed82f9847a100f1",
+          "checked_at": "2026-12-01T21:22:18.866978+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.scsb.com.tw/content/card/hotList",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "32dfc72252ab59d11ceb8580c6106081559e76738d4f7af6d655bcdd23d44850",
+          "checked_at": "2026-12-01T21:22:26.217090+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=98",
+          "role": "linked_page",
+          "label": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=98",
+          "status": 200,
+          "sha256": "a7cbcd8d7bf7eebcdd66071931ea4240b08f490a9f586bc280944d35c13e9b9c",
+          "checked_at": "2026-12-01T21:24:00.536998+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "【活動一】首綁滿額就送50全點：於活動期間內，首次以本行信用卡綁定全支付，並於首次綁定全支付所有適用通路完成一筆NT$299元(含)以上之交易始符合回饋資格。若於活動開始前即綁定過任一本行信用卡，即無法參與本活動；相關活動規範請參考：全支付首綁活動網頁為準(https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=98)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

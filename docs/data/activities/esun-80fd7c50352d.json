@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-80fd7c50352d",
   "bank_id": "esun",
   "title": "Hotels.com",
@@ -211,7 +211,148 @@
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3014",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3e11eee68c67e19b6a0649d127c932af3406fd2be11b2d43e2ee32c4f19a84ce",
+          "checked_at": "2026-12-01T21:22:15.151027+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/epoint/index.html",
+          "role": "linked_page",
+          "label": "詳情請見",
+          "status": 200,
+          "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
+          "checked_at": "2026-12-01T21:24:02.199637+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://tw.hotels.com/esun",
+          "role": "linked_page",
+          "label": "專屬網頁享折扣",
+          "status": 429,
+          "checked_at": "2026-12-01T21:23:59.188153+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/lp/b/couponsTermsAndConditions?campaignId=62178",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:00.601996+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/jcbtaiwan",
+          "role": "linked_page",
+          "label": "專屬網頁",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:18.696793+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/lp/b/jcbtwcoupon_tnc",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:00.033230+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/mastercard",
+          "role": "linked_page",
+          "label": "專屬網頁",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:09.967452+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/lp/b/twmastercardroapub10hotel20250615",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:09.557633+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/lp/b/couponsTermsAndConditions?campaignId=56753",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:01.117047+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/lp/b/couponsTermsAndConditions?campaignId=56761",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:13.716652+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/unicard/index.html",
+          "role": "linked_page",
+          "label": "了解玉山Unicard",
+          "status": 200,
+          "sha256": "7da958915e37d1fa42ac9b70efe9c59574377367a4a8a784e8974cee7e12ac8e",
+          "checked_at": "2026-12-01T21:24:09.114493+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://tw.hotels.com/estr",
+          "role": "linked_page",
+          "label": "專屬網頁",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:15.741573+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://tw.hotels.com/lp/b/twesunbankpub10hotel20250701",
+          "role": "linked_page",
+          "label": "注意事項",
+          "status": 429,
+          "checked_at": "2026-12-01T21:24:09.235237+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "Hotels.com 玉山Unicard訂房滿額享10%折扣無上限！再享卡片最高4.5%回饋 - 玉山銀行"
+          },
+          {
+            "source": 0,
+            "quote": "玉山Unicard訂房滿額享10%折扣無上限！再享卡片最高4.5%回饋"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動1與活動2的總優惠上限金額為新臺幣7,000,000元。若活動期間達到優惠總金額上限，本活動將於達總回饋上限金額之時間點提早結束並於JCB官網、Hotels.com指定網站頁公告，Hotels.com將依信用卡交易之時間順序為準判定符合資格之持卡人，已達上限之事項不另個別通知持卡人，持卡人不得以未獲知本活動回饋額滿訊息為理由要求補贈回饋，請視最新情況評估參與。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

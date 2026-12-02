@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-32fc1c47b490",
   "bank_id": "esun",
   "title": "精誠喜客券商城",
@@ -75,7 +75,50 @@
       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2010",
       "content_hash": "3ca1f7873a4ef8a1eea08caf3ecb7e0bc27144d29f1331e5e8ee1ca0de751e2b"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2010",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3ca1f7873a4ef8a1eea08caf3ecb7e0bc27144d29f1331e5e8ee1ca0de751e2b",
+          "checked_at": "2026-12-01T21:22:19.963387+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/1070425wallet/faq.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "1b54c3cdbab00c8b385ea4be489e64b2962868cca95f55850a1bd7165c184964",
+          "checked_at": "2026-12-01T21:24:10.581424+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/1070425wallet/index.html",
+          "role": "linked_page",
+          "label": "下載玉山Wallet",
+          "status": 200,
+          "sha256": "32b5cb10d936ec312a3886600f872d8c4ba8210d84d1d6199190283f544527b6",
+          "checked_at": "2026-12-01T21:24:01.321477+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

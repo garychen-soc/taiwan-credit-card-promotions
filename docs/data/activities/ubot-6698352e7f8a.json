@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:34:59+08:00",
   "activity_id": "ubot-6698352e7f8a",
   "bank_id": "ubot",
   "title": "指定旅遊滿額禮",
@@ -270,6 +270,15 @@
         "start": 338,
         "end": 407,
         "quote": "正、附卡合併計算，所有指定旅遊通路消費共同累積，每戶每月擇優回饋乙次，最高回饋9,500元刷卡金，將於消費次月底前回饋至正卡人之信用卡帳戶"
+      },
+      {
+        "id": "f9280d3090096a44720359ce",
+        "field": "offer_condition",
+        "document_hash": "5378bba121e0b96ba3b768b9aa5f9051b39f75d857e1f4787b387d8a54c47280",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ubcanlead/index.htm",
+        "start": 117,
+        "end": 121,
+        "quote": "贈刷卡金"
       }
     ],
     "issues": [
@@ -337,6 +346,12 @@
           "reward"
         ],
         "evidence_id": "7c9cdd630a2669c7de9608af"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "f9280d3090096a44720359ce"
       }
     ]
   },

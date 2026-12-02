@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-e3cba687e734",
   "bank_id": "taishin",
   "title": "【推薦好友申辦台新卡】達檻最高加碼送iPhone 17｜活動期間",
@@ -74,7 +74,32 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260916152419066",
       "content_hash": "e09cb8b680bd5d58e435c35ded974a13afb8f7e8ba7c9811bfbbdda157ea642b"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260916152419066",
+          "role": "activity",
+          "status": 200,
+          "sha256": "d61d26de75def5fe5134c56f265c9b37b368b1f3a7e9fe00f5a379500b57b34a",
+          "checked_at": "2026-12-01T21:22:04.560402+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

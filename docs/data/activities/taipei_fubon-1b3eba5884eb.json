@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-1b3eba5884eb",
   "bank_id": "taipei_fubon",
   "title": "《維也納美泉宮管弦樂團》",
@@ -73,7 +73,32 @@
         ],
         "evidence_id": "95b7f9834dcce8de0db2305d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000162",
+          "role": "activity",
+          "status": 200,
+          "sha256": "ee4d9fd4b945e8cfdb8ed55d9536910f7b2f06e26dc5349a1d832e560f72a371",
+          "checked_at": "2026-12-01T21:22:10.627504+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

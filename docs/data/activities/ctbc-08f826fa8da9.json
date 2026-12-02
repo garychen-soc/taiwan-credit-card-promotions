@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ctbc-08f826fa8da9",
   "bank_id": "ctbc",
   "title": "不限國別國外實體店",
@@ -274,7 +274,43 @@
         ],
         "evidence_id": "0a2502493318f603317b6dc8"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9665c0a9a34ace3e4aa3f6d98aeb041e7762d6f4fa1dd0b20fd504564de92261",
+          "checked_at": "2026-12-01T21:22:07.319901+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html?utm_source=google_keyword&utm_medium=google_keyword&utm_campaign=25546_Linepay_Q1_2023&ctsource=google_keyword&ctchannel=google_keyword&ctid=25546_Linepay_Q1_2023&Unit=13157&Seed=8723CK001",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5a1390bb0d7bcd096f70653d885a2f70fc159939d067448b8bfb995cb5b530a3",
+          "checked_at": "2026-12-01T21:22:29.219286+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "限信用卡且限量需登錄(每週二開放3,000名)"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間2026/10/1~2026/12/31，持卡人需於中國信託活動登錄平台完成活動登錄，每週二開放3,000名登錄名額。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-e1888dca0ca3",
   "bank_id": "taishin",
   "title": "【消費2客套餐，享獨家贈菜】",
@@ -116,7 +116,32 @@
         ],
         "evidence_id": "75c90df57a256c20c5e907fd"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261103095333055",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b382c8fcda8628f231dac232d750817429f19d88d08483d14dbd38d0e66b03e2",
+          "checked_at": "2026-12-01T21:22:26.355609+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

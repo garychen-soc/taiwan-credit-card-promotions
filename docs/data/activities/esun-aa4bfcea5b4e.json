@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-aa4bfcea5b4e",
   "bank_id": "esun",
   "title": "玉山漢神巨蛋聯名卡滿額活動",
@@ -94,7 +94,61 @@
         ],
         "evidence_id": "754aeb8c7b1626467c2faddc"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1034",
+          "role": "activity",
+          "status": 200,
+          "sha256": "f71be399883107e74927ed9c38cf533e6e62a1982dadd3f1cf011a7e0485396b",
+          "checked_at": "2026-12-01T21:22:21.906730+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://event.esunbank.com.tw/credit/notice/index.html",
+          "role": "linked_page",
+          "label": "官網公告",
+          "status": 200,
+          "sha256": "488fb0e6eb7e32f7ba888cfac5617c42c50a16cdf058ce403c6c6545e6e443b2",
+          "checked_at": "2026-12-01T21:24:08.933194+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/hs-card",
+          "role": "linked_page",
+          "label": "漢神巨蛋聯名卡活動網頁",
+          "status": 200,
+          "sha256": "c375b7433e7486c217beed451e652ec53bfeeeaea5bc0c4d648b051d1e159963",
+          "checked_at": "2026-12-01T21:24:06.218316+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動期間登錄且刷玉山漢神巨蛋聯名卡(Mastercard、JCB)不限通路累積一般消費滿35,000元(含)以上，贈「熊本熊20吋行李箱1個」。"
+          },
+          {
+            "source": 0,
+            "quote": "需於活動期間內至本行官網活動網頁登錄成功始符合參加活動資格，逾期恕無法補登及享有回饋資格(登錄時間以本行系統時間為準)。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

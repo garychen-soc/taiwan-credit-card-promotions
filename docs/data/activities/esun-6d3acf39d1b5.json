@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-6d3acf39d1b5",
   "bank_id": "esun",
   "title": "遠通電收 / uTagGo APP 會員專屬活動",
@@ -90,7 +90,50 @@
         ],
         "evidence_id": "e1655de57b8c24f364fb4a9b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8108",
+          "role": "activity",
+          "status": 200,
+          "sha256": "107cf6e0f277bc75ace636e8209b1803e26bde92c883e20487c2c8aa23f21168",
+          "checked_at": "2026-12-01T21:22:08.137760+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "遠通電收 / uTagGo APP 會員專屬活動 玉山信用卡綁定eTag自動儲值及eTag智慧停車扣繳服務享 eTag POINTS 回饋！ - 玉山銀行"
+          },
+          {
+            "source": 0,
+            "quote": "玉山信用卡綁定eTag自動儲值及eTag智慧停車扣繳服務享 eTag POINTS 回饋！"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間至2026/12/31，參與回饋活動者，需為遠通電收 / uTagGo APP 有效會員、且已同時申辦eTag自動儲值及eTag智慧停車之扣繳服務，始符合回饋資格。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

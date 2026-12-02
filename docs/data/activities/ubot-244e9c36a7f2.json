@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-244e9c36a7f2",
   "bank_id": "ubot",
-  "title": "2026年聯邦卡做公益",
+  "title": "聯邦銀行－2026聯邦卡做公益",
   "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
   "registration_text": "",
   "registration_windows": [],
@@ -19,7 +19,7 @@
     "id": "ubot-244e9c36a7f2",
     "campaign_id": "ubot-244e9c36a7f2",
     "bank_id": "ubot",
-    "title": "2026年聯邦卡做公益",
+    "title": "聯邦銀行－2026聯邦卡做公益",
     "product_kind": "credit_card",
     "source": {
       "url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
@@ -135,7 +135,37 @@
         ],
         "evidence_id": "be45d5edcde9c7bdf1bcf21b"
       }
-    ]
+    ],
+    "title_source": {
+      "quote": "聯邦銀行－2026聯邦卡做公益",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
+      "content_hash": "59b1f0d67845f97f5657f7f5047dff3f46aecadedc664a21a366ad17cdca2905"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/2026donation/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "59b1f0d67845f97f5657f7f5047dff3f46aecadedc664a21a366ad17cdca2905",
+          "checked_at": "2026-12-01T21:22:08.137964+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

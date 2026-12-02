@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "yuanta-8f6a9b7f47a5",
   "bank_id": "yuanta",
   "title": "日本BicCamera 最高享17%優惠",
@@ -121,7 +121,43 @@
         ],
         "evidence_id": "a5ed05855541be804bcb781f"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=50cd6ed0da0000032abe",
+          "role": "activity",
+          "status": 200,
+          "sha256": "1494e33d519b261b180b5d5426a1568e3032915a4f37fdf37a0715b0f248f328",
+          "checked_at": "2026-12-01T21:22:12.928345+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "275ceadc7dfb1d60051981f63df62c9dbb0682208e9fc9c4a68a94899c556613",
+          "checked_at": "2026-12-01T21:22:06.976328+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "日本BicCamera 最高享17%優惠"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間至日本 BicCamera 消費，出示電子條碼優惠券供門市結帳人員現場掃描，即可享 免稅最高10% ＋ 指定商品最高7% OFF 購物優惠！"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

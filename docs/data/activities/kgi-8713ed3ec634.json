@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-8713ed3ec634",
   "bank_id": "kgi",
   "title": "指定影音/外送/搭用車/遊戲平台滿額最高回饋300元刷卡金 - 凱基銀行 KGI Bank",
@@ -230,7 +230,43 @@
         ],
         "evidence_id": "c0b33caa86d8ec215582828d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment-a",
+          "role": "activity",
+          "status": 200,
+          "sha256": "59904139b8b3828b43eca6c872bd4e2f8e7b49d55dea176a2f4f197e4eb0c5c0",
+          "checked_at": "2026-12-01T21:22:15.130095+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "需登錄，每戶活動期間回饋上限300元"
+          },
+          {
+            "source": 0,
+            "quote": "本活動需正卡人於活動期間內完成登錄，並於活動指定平台每月平均刷卡消費滿3,000元（即活動期間內累積滿9,000元以上）始符合2%刷卡金回饋資格，每戶回饋上限300元，正附卡消費歸戶合併計算，回饋金額以累積金額加總計算，小數點以下採四捨五入，使用行動支付及第三方支付結帳交易不列入計算，交易日須於活動期間內，且於116/1/15前入帳。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

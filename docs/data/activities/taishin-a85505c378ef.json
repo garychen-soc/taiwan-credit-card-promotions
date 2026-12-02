@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-a85505c378ef",
   "bank_id": "taishin",
   "title": "RÒU BY T-HAM消費贈餐點，Richart卡3.3%｜活動期間",
@@ -74,7 +74,39 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185330167",
       "content_hash": "aecee607463d0f982b7de0efde6faaa6ebc641bd44caaa3e98f5bc4f3edade64"
     },
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124185330167",
+          "role": "activity",
+          "status": 200,
+          "sha256": "0fc82786b78b81ac032400f9f7d714548d65585d4359c1c5710023224e5d97eb",
+          "checked_at": "2026-12-01T21:22:18.599141+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "台新卡友享🍽️消費滿額贈指定餐點"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

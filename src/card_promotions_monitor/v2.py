@@ -1069,6 +1069,7 @@ def compile_public_catalog(activities, health):
                 validate_offer(item)
                 result.append(item)
     field_checks = json.loads((Path(__file__).resolve().parents[2] / "config/reviewed_field_values.json").read_text())
+    audit = json.loads((Path(__file__).resolve().parents[2] / "config/issuer_field_audit.json").read_text())
     from .offer_conditions import campaign_revisions
     for index, item in enumerate(result):
         revision_spec = campaign_revisions().get(item["id"], {})
@@ -1078,11 +1079,97 @@ def compile_public_catalog(activities, health):
                 item = result[index] = revision
         apply_public_evidence(item, field_checks.get(item["id"]))
         match_source_title(item)
+        reviewed = audit.get(item["id"])
+        if reviewed and reviewed["url"] == item["source_url"] and reviewed["raw_sha256"] == digest(item["terms_raw"]):
+            model_heading = reviewed.get("model_heading")
+            if model_heading and item["terms_raw"].startswith(model_heading["quote"]):
+                item["title"] = item["offer_v2"]["title"] = model_heading["quote"].strip("【】")
+                item["verification"]["title"] = "supported"
+                item["offer_v2"]["title_source"] = model_heading
         enrich_conditions(item)
         from .offer_conditions import classify_source_terms
+        reviewed = audit.get(item["id"])
+        if reviewed and reviewed["url"] == item["source_url"] and reviewed["raw_sha256"] == digest(item["terms_raw"]):
+            registration = reviewed.get("confirmed_registration")
+            if registration and item["official_status"] not in {"ended_by_official", "cancelled", "registration_closed"}:
+                bind_reviewed_registration(item, registration)
+            point_rate = reviewed.get("confirmed_point_rate")
+            if point_rate and point_rate["quote"] in scoped_derivation_text(item["terms_raw"], item["title"]):
+                quote = point_rate["quote"]
+                proof = evidence(item["terms_raw"], quote, "reward", item["source_url"])
+                rate = point_rate["percent"]
+                offer = item["offer_v2"]
+                offer["evidence"].append(proof)
+                offer["reward_rules"] = [{"kind":"percent", "unit":"percent", "value":rate,
+                                          "conditions":quote, "evidence_id":proof["id"]}]
+                offer.setdefault("condition_clauses", []).append({"fields":["reward"], "evidence_id":proof["id"]})
+                item.update(max_reward_percent=rate, reward_label=quote)
+                item["verification"].update(reward="supported", reward_rate_unit="points")
+            heading = reviewed.get("confirmed_title")
+            if heading and heading["content_hash"] == item.get("source_document", {}).get("content_hash"):
+                item["title"] = item["offer_v2"]["title"] = heading["quote"]
+                item["offer_v2"]["title_source"] = heading
+                item["verification"]["title"] = "supported"
+            quote = reviewed.get("confirmed_spending_quote")
+            if quote and quote in scoped_derivation_text(item["terms_raw"], item["title"]):
+                from .extractors import _parse_period
+                dates = _parse_period(quote, int(quote[:4]))
+                if not dates or not dates[1]:
+                    raise ValueError("Invalid reviewed purchase period for " + item["id"])
+                start, end = (day.isoformat() for day in dates)
+                proof = evidence(item["terms_raw"], quote, "spend_period", item["source_url"])
+                offer, fields = item["offer_v2"], item["verification"]
+                fields.update(spend_period="supported", period_kind="spending")
+                for key in ("period_note", "spend_period_reason"):
+                    fields.pop(key, None)
+                fields["issues"] = offer["issues"] = [issue for issue in fields["issues"] if issue != "spend_period_unknown"]
+                item.update(start_date=start, end_date=end, activity_periods=[{"start":start,"end":end,"label":"消費期間"}])
+                offer["evidence"].append(proof)
+                offer["spend_period"].update(start=start,end=end,verification="supported", evidence_id=proof["id"])
+                offer["offer_period"].update(start=start,end=end,verification="supported",kind="spending")
+            item["offer_v2"]["issuer_review"] = {
+                "confirmed_fields": reviewed.get("confirmed_external_fields", []),
+                **{key: reviewed[key] for key in ("requested", "sources", "observations")}
+            }
         classify_source_terms(item)
+        if item["offer_v2"].get("issuer_review"):
+            fields = item["verification"]
+            for key, reason in reviewed["missing_evidence"].items():
+                if fields.get(key) in ("listing_only", "unknown") and not (key == "reward" and fields.get("benefit_types")):
+                    fields["review_notes"][key] = reason
         validate_offer(item)
     return result
+
+
+def bind_reviewed_registration(item, reviewed):
+    from .extractors import _registration_windows
+
+    raw, current = item["terms_raw"], item["offer_v2"]
+    quote, target = reviewed["quote"], reviewed["target"]
+    if quote not in scoped_derivation_text(raw, item["title"]):
+        return
+    year = re.search(r"20\d{2}/", quote)
+    parsed = _registration_windows(quote, int(year.group()[:4])) if year else []
+    if len(parsed) != 1 or not parsed[0].end:
+        raise ValueError("Invalid reviewed registration range for " + item["id"])
+    window = parsed[0]
+    proof = evidence(raw, quote, "registration", item["source_url"])
+    destination = evidence(raw, quote, "registration_destination", item["source_url"])
+    destination["target_url"] = target
+    current["evidence"] = [p for p in current["evidence"] if p["field"] not in {"registration", "registration_destination"}]
+    current["evidence"].extend([proof, destination])
+    window.kind = "open"
+    window.verification = "supported"
+    window.evidence_id = proof["id"]
+    window.source_text = quote
+    window.action_id = digest(f"{item['id']}|open|{window.start[:10]}|0")[:24]
+    item.update(registration_required=True, registration_windows=[window.to_dict()],
+                registration_url=target, registration_url_kind="merchant", registration_text=quote)
+    current["registration_actions"] = [{"id":window.action_id, "offer_id":item["id"], "kind":"open",
+                                        "opens_at":window.start, "closes_at":window.end, "precision":window.precision,
+                                        "verification":"supported", "timezone":"Asia/Taipei", "evidence_id":proof["id"],
+                                        "calendar_uid":window.action_id+"@card-promotion-radar"}]
+    item["verification"].update(registration="supported", registration_requirement="required")
 
 
 def apply_public_evidence(item, check=None):

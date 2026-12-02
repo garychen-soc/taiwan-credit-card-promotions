@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-9a46aaef233d",
   "bank_id": "sunny",
   "title": "115年陽信JCB晶緻卡 日韓泰3%無上限",
@@ -435,7 +435,33 @@
         ],
         "evidence_id": "0c465bc32d4a23940168e45b"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "792c0dc0deaee6e4c8eb7a721572604c3e3b31e3adc5a54e4d8d73595c4c7fe6",
+          "checked_at": "2026-12-01T21:22:25.894767+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

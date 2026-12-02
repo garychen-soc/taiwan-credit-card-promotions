@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-90b464aa8433",
   "bank_id": "taishin",
   "title": "【12月滿額贈活動】",
@@ -64,13 +64,106 @@
         "start": 11,
         "end": 31,
         "quote": "活動期間：2026/12/1~12/31"
+      },
+      {
+        "id": "d0bf99801cf2474c76c6d723",
+        "field": "offer_condition",
+        "document_hash": "1638c34b12456f63282258a049504cae822b9829bc3c2da88cedbebd70de3bb5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+        "start": 32,
+        "end": 63,
+        "quote": "《燦坤聯名卡》單筆分期滿額，送最高1,300燦坤K幣(需登錄)"
+      },
+      {
+        "id": "ff77cef4664b74255b4c6cf3",
+        "field": "offer_condition",
+        "document_hash": "1638c34b12456f63282258a049504cae822b9829bc3c2da88cedbebd70de3bb5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+        "start": 64,
+        "end": 87,
+        "quote": "⚫滿30,000元送600燦坤K幣，限量70名"
+      },
+      {
+        "id": "2df5e788e101bddfd0fa3a96",
+        "field": "offer_condition",
+        "document_hash": "1638c34b12456f63282258a049504cae822b9829bc3c2da88cedbebd70de3bb5",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+        "start": 88,
+        "end": 113,
+        "quote": "⚫滿60,000元送1,300燦坤K幣，限量30名"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "registration_time_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "d0bf99801cf2474c76c6d723"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "ff77cef4664b74255b4c6cf3"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "2df5e788e101bddfd0fa3a96"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261119151857743",
+          "role": "activity",
+          "status": 200,
+          "sha256": "bee24e51a1b81978be079ac92496ae2ad276d3d6725955fe95fdff7dea6f6361",
+          "checked_at": "2026-12-01T21:22:25.784690+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "【12月滿額贈活動】"
+          },
+          {
+            "source": 0,
+            "quote": "《燦坤聯名卡》單筆分期滿額，送最高1,300燦坤K幣(需登錄)"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "《燦坤聯名卡》單筆分期滿額，送最高1,300燦坤K幣(需登錄)"
+          },
+          {
+            "source": 0,
+            "quote": "※符合各活動門檻之消費，將以「登錄先後排序」至額滿為止，額滿不另行通知。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

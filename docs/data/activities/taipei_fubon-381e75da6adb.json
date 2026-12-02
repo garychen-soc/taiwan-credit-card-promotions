@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-381e75da6adb",
   "bank_id": "taipei_fubon",
   "title": "日韓泰旅遊最高6%回饋",
@@ -282,7 +282,43 @@
         ],
         "evidence_id": "57fde04e6bc262b3b0f619c5"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307",
+          "role": "activity",
+          "status": 200,
+          "sha256": "377ce4a55bfcf6df0aee4c9a7e5dfcc523c59928919264dafd80e292a3bfd73e",
+          "checked_at": "2026-12-01T21:22:27.966440+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "※活動需登錄，每季上限60,000名。"
+          },
+          {
+            "source": 0,
+            "quote": "※日韓泰加碼活動僅需登錄一次即符合當季活動資格，不需每月重覆登錄(ex.1月登錄成功，1月~3月之日韓泰實體消費皆符合活動資格)各月登錄人數上限及登錄時間請詳閱下方活動注意事項說明。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

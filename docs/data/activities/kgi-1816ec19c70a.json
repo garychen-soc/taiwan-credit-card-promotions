@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-1816ec19c70a",
   "bank_id": "kgi",
   "title": "蝦皮購物 滿額最高回饋1,700元 - 凱基銀行 KGI Bank",
@@ -295,7 +295,32 @@
         ],
         "evidence_id": "ecc42115d09d9b76b4adec5e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shopee-a",
+          "role": "activity",
+          "status": 200,
+          "sha256": "7c195e92067cf7e7752d8c792d47dcfc053954eb78bad9a43f17f60aae7a7044",
+          "checked_at": "2026-12-01T21:22:09.901540+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [
     {

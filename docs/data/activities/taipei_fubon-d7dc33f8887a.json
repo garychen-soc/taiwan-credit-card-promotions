@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-d7dc33f8887a",
   "bank_id": "taipei_fubon",
   "title": "J卡KLOOK優惠",
@@ -177,7 +177,43 @@
         ],
         "evidence_id": "7986393f23d011dfe911c537"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+          "role": "activity",
+          "status": 200,
+          "sha256": "de6009f0ecab76d0eb7437ae1b14abcf6322a2f98ded3ddbd34b8f208c5ac73b",
+          "checked_at": "2026-12-01T21:22:20.432406+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動內容:於活動期間持富邦J卡至KLOOK購買指定商品並輸入指定優惠碼，即可享優惠，活動如下:\n優惠一: 韓國鐵路最高享75折優惠，每月限量200組，每戶每月折抵上限200元"
+          },
+          {
+            "source": 0,
+            "quote": "優惠四: 指定日韓一日遊商品享9折優惠，活動期間限量1,440組，每人限用乙次折抵上限200元。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "tcbbank-98d35f17026e",
   "bank_id": "tcbbank",
   "title": "0利分期",
@@ -57,7 +57,41 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": []
+    "condition_clauses": [],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:22.166073+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
+          "label": "上次取得的銀行明細",
+          "sha256": "aaa1a2aa0c3ae31655bbc5ab5c6138099fa70fdaa1a910201ee53f01ce3bc0cc",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:14.255796+00:00",
+          "format": "archive"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

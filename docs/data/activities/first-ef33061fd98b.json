@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-ef33061fd98b",
   "bank_id": "first",
   "title": "中油直營站",
@@ -230,7 +230,58 @@
         ],
         "evidence_id": "a15e980424ffac8202d90778"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.988621+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565708116959&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+          "role": "source_document",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:06.159071+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "中油直營站",
+          "record_id": "1565708116959",
+          "category": "travel_acommodation",
+          "page": 3,
+          "status": 200,
+          "sha256": "c6a0a122cc43c62023e64b4094aaaa5220bd71c03aa0eae239774917532d2618"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 3,
+            "quote": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋。每月限量1,250名，每戶每月回饋上限100元，須完成登錄。"
+          },
+          {
+            "source": 3,
+            "quote": "※限量名額(採每月登錄，無須先完成消費即可登錄)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-5195eef5cc3b",
   "bank_id": "taishin",
   "title": "Hotels.com專屬訂房網，享最高現折8%",
@@ -379,7 +379,48 @@
         ],
         "evidence_id": "4af8d14d9213031aa3ba1153"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217155042917",
+          "role": "activity",
+          "status": 200,
+          "sha256": "746cdcc4e4813e31c04f22791ac5c0df9ff5deee503b7df1900395a4d3d67e2b",
+          "checked_at": "2026-12-01T21:22:25.901130+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html",
+          "role": "linked_page",
+          "label": "活動詳情",
+          "status": 200,
+          "sha256": "1868ff6d659c723af52aaba6fcc51d7d6929cdbd9a1afd831b1a365966306865",
+          "checked_at": "2026-12-01T21:24:14.400255+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間\n2026-01-01~2026-12-31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

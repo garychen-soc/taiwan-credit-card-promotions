@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-1127de450512",
   "bank_id": "sunny",
   "title": "陽信一卡通聯名卡、逢甲人認同卡 暢遊中國精彩、細品香港好味",
@@ -211,7 +211,32 @@
         ],
         "evidence_id": "bef0f4b0760b3e1fc37793a8"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/Mastercard2026/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2a2bf195137367ffe43bd9977e5102f9abe0d5fb94264ef40d855531e9f94432",
+          "checked_at": "2026-12-01T21:22:09.751001+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

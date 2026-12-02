@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-f40c5881ffe4",
   "bank_id": "taishin",
   "title": "LINE Pay捐款最高2.3%，Pay著刷Richart卡",
@@ -86,7 +86,43 @@
         ],
         "evidence_id": "d438dca74840cf715160d7aa"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251217174648243",
+          "role": "activity",
+          "status": 200,
+          "sha256": "030a287b38b9104acdcbe4cae0baedb140fcea4b88e9aa84bf700ede7f519d2a",
+          "checked_at": "2026-12-01T21:22:18.840305+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "LINE Pay捐款綁台新Richart卡，切換「Pay著刷」，享最高2.3%台新Point(信用卡)回饋。"
+          },
+          {
+            "source": 0,
+            "quote": "本活動捐款滿額禮由羅慧夫顱顏基金會提供，如遇兌罄，羅慧夫顱顏基金會有權以等值贈品替代，恕不另行通知。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

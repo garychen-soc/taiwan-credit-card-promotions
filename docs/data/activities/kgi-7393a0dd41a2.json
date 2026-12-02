@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "kgi-7393a0dd41a2",
   "bank_id": "kgi",
   "title": "凱基萬事達卡在手 讓每一次的假期都完美升級",
@@ -133,7 +133,43 @@
         ],
         "evidence_id": "5a6e58f482e59d70bae9e726"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/mctravel",
+          "role": "activity",
+          "status": 200,
+          "sha256": "e2ebf02cbcbfb47de90cb27b8d5b5c14f44c667a76a70f18e3905a3df71a2509",
+          "checked_at": "2026-12-01T21:22:12.568088+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5f01f9d00068a2450db5934067ed0483d0ec9b53dfc6f8fba354d98c155afa3d",
+          "checked_at": "2026-12-01T21:22:06.037481+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間：115/1/1~115/12/31"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：115/1/1~115/12/31"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

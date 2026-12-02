@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ubot-088d1ebf2b26",
   "bank_id": "ubot",
   "title": "12.12狂歡生日慶",
@@ -402,7 +402,8 @@
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "264173ec05afec9d3d62749c"
       },
@@ -422,7 +423,8 @@
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "b3caf3d7b1aeafc3bf9e063c"
       },
@@ -456,7 +458,52 @@
         ],
         "evidence_id": "515a65bdfd95636de82a7410"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/20261201shopee/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "79a58c3efebe086de588ce88ffab665cf9b4f134a63688d266ae890f122a98cc",
+          "checked_at": "2026-12-01T21:22:04.484534+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-01T21:22:19.246613+00:00",
+          "format": "no_readable_text"
+        },
+        {
+          "url": "https://smartub.ubot.com.tw/Webhook/?eservice=ecard",
+          "role": "linked_page",
+          "label": "智能好邦手",
+          "status": 200,
+          "sha256": "d1c793f4cdfca80aeef21bc7d4ce097a3c86eaad1bb9151c133a49c8d2911005",
+          "checked_at": "2026-12-01T21:24:02.626878+00:00",
+          "format": "no_readable_text"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "活動對象：聯邦銀行信用卡持卡人且於指定期間完成登錄者"
+          },
+          {
+            "source": 0,
+            "quote": "登錄開放期間"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [

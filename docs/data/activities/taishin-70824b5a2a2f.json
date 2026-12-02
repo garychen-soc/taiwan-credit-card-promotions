@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taishin-70824b5a2a2f",
   "bank_id": "taishin",
   "title": "吳念真國民戲劇《人間條件三》台北上午零時：台新信用卡購票9折｜活動期間",
@@ -114,7 +114,43 @@
         ],
         "evidence_id": "8548ca78ae6ecea30f66736d"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260827085916289",
+          "role": "activity",
+          "status": 200,
+          "sha256": "286058a8639a0a4ec346dd106b147fe44bbab886c1c574de49fb633d3b751ed2",
+          "checked_at": "2026-12-01T21:22:26.434128+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "7ce80aa07695b179b1b87f304414f4eff31b8a5aebbece84d317cabd764fe4f4",
+          "checked_at": "2026-12-01T21:22:13.066500+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "活動期間\n2026-09-01~2027-01-24"
+          },
+          {
+            "source": 0,
+            "quote": "活動期間：2026/10/09(五) - 2027/01/24(日)"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

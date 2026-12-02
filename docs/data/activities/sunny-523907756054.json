@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sunny-523907756054",
   "bank_id": "sunny",
   "title": "台灣行動支付優惠｜登錄滿額與感應購物為不同方案",
@@ -317,7 +317,34 @@
         ],
         "evidence_id": "c9cb69d978e0af5491d3c795"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/2026Q1mobilepay/web.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "5f6626a8abbf7481f8530523cd32ba2a9ac14492c1479b3e257ab64c6edc0d5a",
+          "checked_at": "2026-12-01T21:22:07.019442+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8139aa0e8f325e2510c884da57c6a7a6dd8230637ffbc143723f28616700e0bb",
+          "checked_at": "2026-12-01T21:22:27.602936+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [],

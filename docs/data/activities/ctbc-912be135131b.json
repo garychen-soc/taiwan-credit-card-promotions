@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "ctbc-912be135131b",
   "bank_id": "ctbc",
   "title": "KKBOX",
@@ -115,6 +115,15 @@
         "start": 310,
         "end": 369,
         "quote": "本優惠活動限台灣區用戶購買，方案可購買期間為2026/01/02-2026/12/31，請至KKBOX官網付費中心購買"
+      },
+      {
+        "id": "a7c0584c696bd8ad02c5bc1c",
+        "field": "offer_condition",
+        "document_hash": "f658a9c9ec10c93c93c8ecebeefceda6aa649495125e777aa63aa3f71432cf41",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_kkbox",
+        "start": 69,
+        "end": 191,
+        "quote": "持中國信託LINE Pay卡(不限實體卡消費，含以LINE Pay、行動支付及第三方支付等綁定消費) 於KKBOX訂閱「中信LINE Pay卡友優惠—個人方案365天」享優惠價NT $1,440元(原價1,800元，8折優惠)，立享360元回饋"
       }
     ],
     "issues": [],
@@ -130,8 +139,59 @@
           "channel"
         ],
         "evidence_id": "c23ecaddc08c9bee010f44ac"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "a7c0584c696bd8ad02c5bc1c"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "67472074ed750f5736295563bfe7fa6b9275330d4c8458a961cdbe1d7c97b806",
+          "checked_at": "2026-12-01T21:22:26.571313+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html?utm_source=google_keyword&utm_medium=google_keyword&utm_campaign=25546_Linepay_Q1_2023&ctsource=google_keyword&ctchannel=google_keyword&ctid=25546_Linepay_Q1_2023&Unit=13157&Seed=8723CK001",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "5a1390bb0d7bcd096f70653d885a2f70fc159939d067448b8bfb995cb5b530a3",
+          "checked_at": "2026-12-01T21:22:29.219286+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
+          "role": "linked_page",
+          "label": "中國信託LINE Pay卡行銷加碼回饋",
+          "status": 200,
+          "sha256": "c6dd50a0cd734e7ff6369793c5a03dcf5afdd1aa4c1185e8e7c92dc29e70ac46",
+          "checked_at": "2026-12-01T21:24:06.261970+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "持中國信託LINE Pay卡(不限實體卡消費，含以LINE Pay、行動支付及第三方支付等綁定消費) 於KKBOX訂閱「中信LINE Pay卡友優惠—個人方案365天」享優惠價NT $1,440元(原價1,800元，8折優惠)，立享360元回饋。"
+          },
+          {
+            "source": 0,
+            "quote": "LINE POINTS 5%(含國內外一般消費1%基本回饋)點數，以單筆消費結帳金額計算，若使用LINE POINTS點數折抵，本活動回饋點數以LINE POINTS折抵後的金額計算，如有付款失敗、訂單退貨則該筆交易不得參加本活動。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [],

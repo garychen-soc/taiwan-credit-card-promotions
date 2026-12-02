@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:23:28+08:00",
   "activity_id": "tcbbank-b796a8fd19f9",
   "bank_id": "tcbbank",
   "title": "新光影城2D全票票價天天享66折優惠",
@@ -56,6 +56,48 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=1071228_7news.html&newstype=1",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:10.699465+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=1071228_7news.html&newstype=1",
+          "label": "上次取得的銀行明細",
+          "sha256": "fe58e45048552d179a9ee942a12ce089a4f2c337db6c458f57209738560893f7",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:14.042112+00:00",
+          "format": "archive"
+        },
+        {
+          "status": null,
+          "error": "[Errno 54] Connection reset by peer",
+          "checked_at": "2026-12-02T05:23:00.753930+00:00",
+          "role": "attachment",
+          "url": "https://www.tcbbank.com.tw/images/Pnews/114/Cinema.png?v1.6.107",
+          "label": "銀行明細內嵌附件"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "first-188866c1ef6d",
   "bank_id": "first",
   "title": "北捷感應 輕鬆回饋",
@@ -197,7 +197,66 @@
         ],
         "evidence_id": "137f830a177a6ce752189936"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+          "role": "activity",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.140117+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565712046784&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+          "role": "source_document",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:16.582370+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "role": "issuer_listing",
+          "status": 403,
+          "checked_at": "2026-12-01T21:22:15.110963+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "role": "linked_page",
+          "label": "登錄",
+          "status": 504,
+          "checked_at": "2026-12-02T02:34:15.751158+00:00",
+          "error": "HTTP Error 504: Gateway Timeout"
+        },
+        {
+          "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+          "role": "issuer_api",
+          "label": "北捷感應 輕鬆回饋",
+          "record_id": "1565712046784",
+          "category": "travel_acommodation",
+          "page": 1,
+          "status": 200,
+          "sha256": "7d8f4f1f22f639e5e36e24d774ced0a6de42fd91f76fa001ead2a903d619d555"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 4,
+            "quote": "於活動期間持一銀卡(含綁定國際支付)感應乘車登錄享5%回饋；活動期間每戶最高回饋50元，限量15,000名。"
+          },
+          {
+            "source": 4,
+            "quote": "參加本活動之持卡人於活動期間僅需登錄一次，完成登錄後始享有回饋資格（活動期間每戶回饋上限50元，限量15,000名，登錄關閉即表示名額已滿）；逾期未登錄或活動名額額滿致無法完成登錄者，恕無法補登參加。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

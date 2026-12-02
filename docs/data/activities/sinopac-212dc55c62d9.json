@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "sinopac-212dc55c62d9",
   "bank_id": "sinopac",
   "title": "【優惠二】 薪轉客戶刷永豐信用卡消費滿額，獨享「8,888元刷卡金」抽獎",
@@ -151,7 +151,43 @@
         ],
         "evidence_id": "8b10205e4a2c87c6f74cd0a9"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "registration"
+      ],
+      "sources": [
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "49ab097a7ea6b301b445e305e5e08e4c25993af1fde342973ede3f1d6dbf83f6",
+          "checked_at": "2026-12-01T21:22:12.035348+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "cf63bb1f6245844f0ce8bf85ee8bb3f2328988a1d2db5876ec938d886003954f",
+          "checked_at": "2026-12-01T21:22:13.078962+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "registration": [
+          {
+            "source": 0,
+            "quote": "三、活動內容：永豐薪轉客戶於活動期間完成登錄，且以永豐信用卡正卡一般消費每累計滿888元，即可獲一次「8,888元刷卡金」抽獎機會，消費越多中獎機會越多。(每季抽出6名，年度共計抽出24名獲獎人)。"
+          },
+          {
+            "source": 0,
+            "quote": "本活動須由本行信用卡正卡持卡人，於活動期間透過永豐銀行網站進行線上登錄，活動期間僅須登錄乙次即活動抽獎資格，無須重複登錄。惟須於每季活動期間內完成登錄，始可享該季抽獎資格，(例如:第1季抽獎活動須於2026/3/31當日23:59分前完成登錄，若於2026/4/10完成登錄僅能參加第二季以後之抽獎活動)，逾期未登錄或資料輸入錯誤者，視同放棄及未符合本活動抽獎資格，恕無法補登參加。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

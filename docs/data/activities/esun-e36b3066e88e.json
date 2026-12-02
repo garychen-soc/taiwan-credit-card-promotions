@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "esun-e36b3066e88e",
   "bank_id": "esun",
   "title": "eSIM4Travel",
@@ -97,7 +97,39 @@
         ],
         "evidence_id": "2228622f4885c6e505ff0e2e"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0021",
+          "role": "activity",
+          "status": 200,
+          "sha256": "810a74aa6f47c1e79ecb9f8e80336b7ffa99246a0cb097981054ac48f3865882",
+          "checked_at": "2026-12-01T21:22:05.591598+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "d9380025c4900dc2ed04ad80f5d0fe242260c7d91cb368e9676c62814521da99",
+          "checked_at": "2026-12-01T21:22:10.877254+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "本活動優惠內容限於專屬網址刷卡付費方能使用，專屬網頁顯示之金額為已折扣金額。"
+          }
+        ]
+      }
+    }
   },
   "source_links": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T13:23:28+08:00",
   "activity_id": "tcbbank-f3e305166001",
   "bank_id": "tcbbank",
   "title": "愛買天天銀行日",
@@ -56,6 +56,48 @@
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=111/0101_9news.html&newstype=1",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:20.998194+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-01T21:22:14.599598+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=111/0101_9news.html&newstype=1",
+          "label": "上次取得的銀行明細",
+          "sha256": "183800f01dedf51a5e5c1b297c08d8acd6d04e5450c47968686b49a7d32dae2f",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:14.164284+00:00",
+          "format": "archive"
+        },
+        {
+          "status": null,
+          "error": "[Errno 54] Connection reset by peer",
+          "checked_at": "2026-12-02T05:23:00.754009+00:00",
+          "role": "attachment",
+          "url": "https://www.tcbbank.com.tw/images/Pnews/114/amart.png?v1.6.107",
+          "label": "銀行明細內嵌附件"
+        }
+      ],
+      "observations": {}
+    },
     "condition_clauses": []
   },
   "source_links": [],

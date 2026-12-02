@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "obank-64155bf991cc",
   "bank_id": "obank",
   "title": "王道卡綁Samsung Wallet任刷爽拿新台幣100元現金回饋",
@@ -117,7 +117,40 @@
         ],
         "evidence_id": "7201f6da993533455a2d6824"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_14",
+          "role": "activity",
+          "status": 200,
+          "sha256": "7da00def9200cdf4c5b8af2b666bca265463b392add8861c91ca5c8c02eb5ed2",
+          "checked_at": "2026-12-01T21:22:21.614628+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20261231_14",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "2fc34273a70789d58e7f2fed3edfc4c45750d6ba28ad0cbb55927aadf0329b5c",
+          "checked_at": "2026-12-01T21:22:15.252467+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {}
+    }
   },
   "source_links": [],
   "source_headings": [

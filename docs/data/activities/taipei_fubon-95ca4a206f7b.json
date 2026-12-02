@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-02T05:06:24+08:00",
+  "generated_at": "2026-12-02T10:42:31+08:00",
   "activity_id": "taipei_fubon-95ca4a206f7b",
   "bank_id": "taipei_fubon",
   "title": "DRUGELEVEN藥妝",
@@ -112,7 +112,43 @@
         ],
         "evidence_id": "9a2c5d6fb7ffbe8dc4003d34"
       }
-    ]
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000132",
+          "role": "activity",
+          "status": 200,
+          "sha256": "2b9c33727ddf772d3cf0ed6c518799df953b849d9e811de4cec9f8ddd0a7097d",
+          "checked_at": "2026-12-01T21:22:19.914418+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {
+        "reward": [
+          {
+            "source": 0,
+            "quote": "活動期間至日本DRUGELEVEN藥局九州及沖繩地區門市，結帳時出示專屬「優惠券條碼」並刷富邦信用卡或簽帳金融卡，立即享外國遊客專屬優惠折扣(僅限符合免稅顧客使用)享最高8%及退稅優惠 :"
+          },
+          {
+            "source": 0,
+            "quote": "一、現場單筆消費滿額最高立折8%："
+          }
+        ]
+      }
+    }
   },
   "source_links": [],
   "source_headings": [
