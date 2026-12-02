@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-cb0fcc114ad0",
   "bank_id": "taipei_fubon",
   "title": "肯驛 叫⾞吧8 折起",
@@ -106,6 +106,15 @@
         "start": 283,
         "end": 309,
         "quote": "購買⾏李運送輸入 【TFBC26LU】享300元折扣"
+      },
+      {
+        "id": "bc0598dc2dcdcac7544e3f84",
+        "field": "offer_condition",
+        "document_hash": "31b173ce47ea6df62189cba4055e383c20146e17b3ee7dba08ee851cd7346d48",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000281",
+        "start": 92,
+        "end": 113,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -148,6 +157,12 @@
           "discount"
         ],
         "evidence_id": "392c069c58f62b0c0cac4d2f"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "bc0598dc2dcdcac7544e3f84"
       }
     ],
     "issuer_review": {
@@ -198,7 +213,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "68c3da45a337043860b660c8056375fd13e58f8c52c51e6641ae267f3c3311ad"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "ubot-17cb4e028177",
   "bank_id": "ubot",
   "title": "太平洋旅行社",
@@ -132,7 +132,8 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "discount"
         ],
         "evidence_id": "c98f3cc7ad0cc8e4c5bb3b25"
       },
@@ -176,7 +177,21 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "太平洋旅行社刷聯邦信用卡支付訂單全額費用，持卡人本人及同行親友可享日本旅遊行程團費每人 NT$1,000 元折扣、歐美旅遊行程團費每人 NT$2,000 元折扣",
+          "source": 0,
+          "source_sha256": "93293ddd111bd78b2564f15e52a6a9b03d86616cd85fe4c67779a9d7413b6163",
+          "value": "discount"
+        },
+        {
+          "field": "card",
+          "quote": "太平洋旅行社刷聯邦信用卡支付訂單全額費用，持卡人本人及同行親友可享日本旅遊行程團費每人 NT$1,000 元折扣、歐美旅遊行程團費每人 NT$2,000 元折扣",
+          "source": 0,
+          "source_sha256": "93293ddd111bd78b2564f15e52a6a9b03d86616cd85fe4c67779a9d7413b6163"
+        }
+      ]
     }
   },
   "source_links": [],

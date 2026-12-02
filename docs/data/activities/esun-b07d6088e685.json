@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-b07d6088e685",
   "bank_id": "esun",
   "title": "新竹國賓大飯店",
@@ -78,7 +78,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "special_price"
         ],
         "evidence_id": "7d998cfa82232bd1bddd88c1"
       }
@@ -116,7 +117,21 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "刷玉山信用卡或簽帳金融卡平日入住豪華客房一大床 (含1-2客成人早餐)，享優惠價每房4,500元；入住尊榮家庭房二中床 (含4客成人早餐)，享優惠價每房6,500元",
+          "source": 0,
+          "source_sha256": "67599640dd59a9836373e21620e979f682640e8f23847aaf6d8c7019954500df",
+          "value": "special_price"
+        },
+        {
+          "field": "card",
+          "quote": "刷玉山信用卡或簽帳金融卡平日入住豪華客房一大床 (含1-2客成人早餐)，享優惠價每房4,500元；入住尊榮家庭房二中床 (含4客成人早餐)，享優惠價每房6,500元",
+          "source": 0,
+          "source_sha256": "67599640dd59a9836373e21620e979f682640e8f23847aaf6d8c7019954500df"
+        }
+      ]
     }
   },
   "source_links": [

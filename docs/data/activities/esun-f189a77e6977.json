@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-f189a77e6977",
   "bank_id": "esun",
   "title": "福容大飯店｜玉山公務人員國民旅遊卡 享下列專屬優惠",
@@ -108,6 +108,15 @@
         "start": 510,
         "end": 605,
         "quote": "本專案限週日至週五入住，週六、連續假期與國定假日等加價及不適用日期依各分店官網公告為準；惟淡水漁碼店為例外，本專案週一至週日皆可使用，其連續假期及國定假日之相關規定，同樣依分店官網公告為準。"
+      },
+      {
+        "id": "5bc5526572f8a763630e2070",
+        "field": "offer_condition",
+        "document_hash": "abda0d7aa3c9ef46c795e775b6d1ad755034584ebfa9712d132dc7ea453876f1",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3069",
+        "start": 121,
+        "end": 150,
+        "quote": "週日至週五，豪華雙床-優惠價每晚3,088元起>>活動詳情"
       }
     ],
     "issues": [
@@ -118,7 +127,14 @@
       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3069",
       "content_hash": "e52df0c5609f5fefb8f35ffc4b7d5bc163deb7498b3e85968d085088d8cdd7d7"
     },
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "5bc5526572f8a763630e2070"
+      }
+    ],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -237,7 +253,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "週日至週五，豪華雙床-優惠價每晚3,088元起>>活動詳情",
+          "source": 0,
+          "source_sha256": "e52df0c5609f5fefb8f35ffc4b7d5bc163deb7498b3e85968d085088d8cdd7d7",
+          "value": "special_price"
+        }
+      ]
     }
   },
   "source_links": [

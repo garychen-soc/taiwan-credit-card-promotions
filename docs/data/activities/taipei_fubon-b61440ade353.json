@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-b61440ade353",
   "bank_id": "taipei_fubon",
   "title": "指定購車/保修分期最高送1,000元",
@@ -136,6 +136,15 @@
         "start": 442,
         "end": 488,
         "quote": "※另Honda汽車活動採每月開放登錄(10-11月)，活動期間僅需登錄一次，不需每月重覆登錄"
+      },
+      {
+        "id": "b4903a3296001abe278b96b8",
+        "field": "offer_condition",
+        "document_hash": "2fd23b15473b28a67220f732ee9e74a385ebf9ec356ff813476b5383c76d897e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312",
+        "start": 19,
+        "end": 40,
+        "quote": "2026/10/01~2026/12/31"
       }
     ],
     "issues": [
@@ -190,6 +199,12 @@
           "registration_scope"
         ],
         "evidence_id": "116eabb299413744f3f0f3eb"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "b4903a3296001abe278b96b8"
       }
     ],
     "issuer_review": {
@@ -267,6 +282,12 @@
         {
           "field": "channel",
           "quote": "指定通路：toyota、Honda、九和(福特)汽車、現代汽車、",
+          "source": 0,
+          "source_sha256": "0cdab674086b4611a6c3b231cd2d80dab90a0ef0f727916048bc0608ca7648d7"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/10/01~2026/12/31",
           "source": 0,
           "source_sha256": "0cdab674086b4611a6c3b231cd2d80dab90a0ef0f727916048bc0608ca7648d7"
         }

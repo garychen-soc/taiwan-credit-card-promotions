@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-cf4ad07b807c",
   "bank_id": "esun",
   "title": "悠遊付週五會員日 筆筆最高2%悠遊付回饋金",
@@ -92,6 +92,15 @@
         "start": 157,
         "end": 214,
         "quote": "※ 悠遊付綁定本人持有的信用卡或銀行帳戶，當月付款＋轉帳 (出) 會有30萬的上限，繳稅費金額亦合計於此金額上限內"
+      },
+      {
+        "id": "95842063d2c1bf33cd808aea",
+        "field": "offer_condition",
+        "document_hash": "e5368ef7365a94a0f21df1ab2566c6841987365970deb80aab5f5d98b582866f",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 0,
+        "end": 23,
+        "quote": "【悠遊付週五會員日 筆筆最高2%悠遊付回饋金】"
       }
     ],
     "issues": [
@@ -120,6 +129,12 @@
           "card"
         ],
         "evidence_id": "9c76ed35c4052c52f9a5b5aa"
+      },
+      {
+        "fields": [
+          "wallet_credit"
+        ],
+        "evidence_id": "95842063d2c1bf33cd808aea"
       }
     ],
     "issuer_review": {
@@ -213,7 +228,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "【悠遊付週五會員日 筆筆最高2%悠遊付回饋金】",
+          "source": 0,
+          "source_sha256": "aa375649c2e8f538e66b1c9d20edf0c6a7616f745974e92137919ab0ed82c53a",
+          "value": "wallet_credit"
+        }
+      ]
     }
   },
   "source_links": [

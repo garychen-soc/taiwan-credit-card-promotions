@@ -1,0 +1,155 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-03T07:17:54+08:00",
+  "activity_id": "first-8a17ef453b72",
+  "bank_id": "first",
+  "title": "金色三麥",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "金色三麥\n活動期間：2026.7.1～2026.12.31\n滿額現折250元\n於金色三麥單筆消費滿3,000元，享現折250元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵250元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+  "terms_sections": {
+    "period": "活動期間：2026.7.1～2026.12.31\n滿額現折250元\n於金色三麥單筆消費滿3,000元，享現折250元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵250元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+    "overview": "金色三麥"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-8a17ef453b72",
+    "campaign_id": "first-8a17ef453b72",
+    "bank_id": "first",
+    "title": "金色三麥",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+      "text_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "12dbc80dae2f93493ebf4b0c"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "85b5d2696efe32368f863920"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。",
+        "evidence_id": "7e37c57b4ccfe4c97191af86"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "12dbc80dae2f93493ebf4b0c",
+        "field": "spend_period",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 5,
+        "end": 29,
+        "quote": "活動期間：2026.7.1～2026.12.31"
+      },
+      {
+        "id": "85b5d2696efe32368f863920",
+        "field": "eligibility",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 162,
+        "end": 187,
+        "quote": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "7e37c57b4ccfe4c97191af86",
+        "field": "eligibility",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 188,
+        "end": 237,
+        "quote": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。"
+      },
+      {
+        "id": "1737c94879f4610eacbc91b8",
+        "field": "reward_condition",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 39,
+        "end": 64,
+        "quote": "於金色三麥單筆消費滿3,000元，享現折250元！"
+      },
+      {
+        "id": "f76db745fd0fbb9a8a49d5b9",
+        "field": "offer_condition",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 39,
+        "end": 64,
+        "quote": "於金色三麥單筆消費滿3,000元，享現折250元！"
+      },
+      {
+        "id": "44da29d2b0595e99fb46c747",
+        "field": "offer_condition",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 65,
+        "end": 102,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "39dd2fabecd25507c918f4a6",
+        "field": "offer_condition",
+        "document_hash": "5a39a3390f6a2be974a0fea8921f2d5f192d108192c7959ff478d042a032e1a6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710370273",
+        "start": 30,
+        "end": 38,
+        "quote": "滿額現折250元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "f76db745fd0fbb9a8a49d5b9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "44da29d2b0595e99fb46c747"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "39dd2fabecd25507c918f4a6"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

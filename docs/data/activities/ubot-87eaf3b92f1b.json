@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "ubot-87eaf3b92f1b",
   "bank_id": "ubot",
   "title": "綠色大眾運輸",
@@ -82,6 +82,15 @@
         "start": 632,
         "end": 718,
         "quote": "【一卡通綠點50倍送】：使用聯邦綠卡一卡通票證功能，支付全台大眾運輸消費，享一卡通綠點50倍送。(每趟贈5點，原贈送0.1點。每卡每月上限100點/總回饋限量400萬點)。"
+      },
+      {
+        "id": "56b6c901f05e90268057520b",
+        "field": "offer_condition",
+        "document_hash": "2d812887f28e574990c136c1939554126a6f8092250de7d4077fe22f7f96f340",
+        "url": "https://activity.ubot.com.tw/2026GreenCard/index.htm",
+        "start": 95,
+        "end": 119,
+        "quote": "※首趟贈50點(原贈送0.1點)，1點可折抵1元"
       }
     ],
     "issues": [
@@ -99,6 +108,12 @@
           "cap"
         ],
         "evidence_id": "3c3d495cd441233ba17e4a3c"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "56b6c901f05e90268057520b"
       }
     ],
     "issuer_review": {
@@ -303,6 +318,13 @@
           "quote": "【一卡通綠點50倍送】：使用聯邦綠卡一卡通票證功能，支付全台大眾運輸消費，享一卡通綠點50倍送。(每趟贈5點，原贈送0.1點。每卡每月上限100點/總回饋限量400萬點)。",
           "source": 0,
           "source_sha256": "ccb57ec04b192b432bd6db6a5f1c175b3b492ebd60fcef56c2e09ce311c2bdd0"
+        },
+        {
+          "field": "benefit",
+          "quote": "※首趟贈50點(原贈送0.1點)，1點可折抵1元",
+          "source": 0,
+          "source_sha256": "ccb57ec04b192b432bd6db6a5f1c175b3b492ebd60fcef56c2e09ce311c2bdd0",
+          "value": "points"
         }
       ]
     }

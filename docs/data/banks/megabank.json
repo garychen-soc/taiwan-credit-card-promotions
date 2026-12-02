@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:25:29+08:00",
+  "generated_at": "2026-12-03T07:21:52+08:00",
   "bank_id": "megabank",
   "bank_name": "兆豐銀行",
   "activity_count": 28,
@@ -1114,7 +1114,32 @@
       "reward_tiers": [],
       "registration_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4travel",
       "registration_url_kind": "unknown",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-10-16T14:00:00+08:00",
+          "end": null,
+          "label": "登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-11-16T14:00:00+08:00",
+          "end": null,
+          "label": "登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-12-16T14:00:00+08:00",
+          "end": null,
+          "label": "登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
       "max_reward_amount_twd": 5000,
@@ -1142,7 +1167,7 @@
         "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
@@ -1151,7 +1176,6 @@
         "title": "supported",
         "benefit_types": [],
         "review_notes": {
-          "registration": "※每月16日14:00 起開放當月活動登錄，活動期間每戶限擇優回饋乙次。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1186,7 +1210,32 @@
       "reward_tiers": [],
       "registration_url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115q4trip",
       "registration_url_kind": "unknown",
-      "registration_windows": [],
+      "registration_windows": [
+        {
+          "start": "2026-10-23T14:00:00+08:00",
+          "end": null,
+          "label": "登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-11-23T14:00:00+08:00",
+          "end": null,
+          "label": "登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-12-23T14:00:00+08:00",
+          "end": null,
+          "label": "登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
       "registration_timing_contracts": [],
       "max_reward_percent": null,
       "max_reward_amount_twd": 2000,
@@ -1216,7 +1265,7 @@
         "reward": "supported",
         "reward_rate_unit": "cash_equivalent",
         "point_value_confirmed": false,
-        "registration": "unknown",
+        "registration": "supported",
         "issues": [
           "offer_conditions_unconfirmed"
         ],
@@ -1224,9 +1273,7 @@
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
-        "review_notes": {
-          "registration": "※每月23日14:00 起開放當月活動登錄，活動期間每戶限擇優回饋乙次。"
-        }
+        "review_notes": {}
       },
       "detail_ref": "activities/megabank-907ae4e828f5.json"
     },

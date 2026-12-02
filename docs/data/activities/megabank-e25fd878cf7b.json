@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "megabank-e25fd878cf7b",
   "bank_id": "megabank",
   "title": "生日刷兆豐卡享好利！消費享最高10%回饋",
@@ -332,7 +332,20 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "本活動回饋需完成登錄（登錄與消費完成順序不影響回饋資格），本行分別於每月第一個銀行營業日上午10:30開放登錄，限正卡持卡人登錄，恕不受理人工登錄",
+          "source": 2,
+          "source_sha256": "e18e088a55dbc75c3140689e01023de289f7de5dd71fca25831603d8723635dc"
+        },
+        {
+          "field": "card",
+          "quote": "本活動僅限「以兆豐信用卡綁定台灣Pay」或「指定通路」之新增消費，限於正卡持卡人生日當月，且於該月份活動期間內完成者始可計入；除另有約定外，新增消費係指「一般消費」，排除項目以本行「一般消費定義」網站公告為準",
+          "source": 2,
+          "source_sha256": "e18e088a55dbc75c3140689e01023de289f7de5dd71fca25831603d8723635dc"
+        }
+      ]
     }
   },
   "source_links": [

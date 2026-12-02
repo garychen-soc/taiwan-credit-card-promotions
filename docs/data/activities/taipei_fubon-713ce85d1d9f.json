@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-713ce85d1d9f",
   "bank_id": "taipei_fubon",
   "title": "傑仕堡有氧酒店",
@@ -69,6 +69,15 @@
         "start": 155,
         "end": 207,
         "quote": "1.優惠活動需刷台北富邦銀行信用卡支付全額款項，不得與其他優惠活動同時合併使用，亦不得要求折抵現金或退款"
+      },
+      {
+        "id": "74593b93aee0e7ba32b9548e",
+        "field": "offer_condition",
+        "document_hash": "d9fe46880480343af7b577dc68f1a5d1d9d6b29a0b3573216605129eecb6018c",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000039",
+        "start": 75,
+        "end": 96,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -87,6 +96,12 @@
           "card"
         ],
         "evidence_id": "20da400ba4e758f2538f5cbd"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "74593b93aee0e7ba32b9548e"
       }
     ],
     "issuer_review": {
@@ -123,7 +138,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "4875ef00beb47acebc266c020ca00f0356a16adb34051ceede7758544f10e363"
+        }
+      ]
     }
   },
   "source_links": [],

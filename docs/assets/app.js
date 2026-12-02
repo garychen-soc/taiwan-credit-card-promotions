@@ -356,7 +356,7 @@
     return `${start}－${shortDateFmt.format(parseDate(activity.end_date, true))}`;
   }
 
-  const benefitNames = {upgrade:"升等優惠", waiver:"免手續費", special_price:"卡友專案價", cashback:"刷卡金／現金回饋", points:"點數／平台幣", discount:"商家折扣", gift:"贈品", lottery:"抽獎", installment:"分期優惠", voucher:"優惠券／禮券"};
+  const benefitNames = {wallet_credit:"支付帳戶回饋金",upgrade:"升等優惠", waiver:"免手續費", special_price:"卡友專案價", cashback:"刷卡金／現金回饋", points:"點數／平台幣", discount:"商家折扣", gift:"贈品", lottery:"抽獎", installment:"分期優惠", voucher:"優惠券／禮券"};
 
   function rewardLabel(activity) {
     if (activity.verification?.version === 2 && activity.verification.reward !== "supported") {
@@ -501,7 +501,7 @@
         }
         const clauses = detail.offer_v2?.condition_clauses || [];
         const proofs = new Map((detail.offer_v2?.evidence || []).map(p => [p.id, p.quote]));
-        const fieldNames = {merchant_rates:"商家與銀行回饋明細",registration_rule:"登錄規則",card:"適用卡別", channel:"適用通路", threshold:"消費門檻", reward:"回饋數值", cap:"每戶或每期上限", discount:"商家折扣", period_scope:"分項日期", registration_scope:"登錄條件", ...benefitNames};
+        const fieldNames = {campaign_period:"官方優惠期間",merchant_rates:"商家與銀行回饋明細",registration_rule:"登錄規則",card:"適用卡別", channel:"適用通路", threshold:"消費門檻", reward:"回饋數值", cap:"每戶或每期上限", discount:"商家折扣", period_scope:"分項日期", registration_scope:"登錄條件", ...benefitNames};
         const sections = detail.source_extraction?.method === "reviewed_revision" ? detail.source_extraction.sections : [];
         if (sections.length) {
           for (const text of sections) {

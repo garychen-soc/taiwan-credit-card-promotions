@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-b35c699fed06",
   "bank_id": "taipei_fubon",
   "title": "好市多線上購物限時滿額現折",
@@ -77,6 +77,15 @@
         "start": 352,
         "end": 409,
         "quote": "📢更多活動詳情可至Costco官網查詢：https://www.costco.com.tw/cybermonday"
+      },
+      {
+        "id": "9aa54312ab4ce505d18296be",
+        "field": "offer_condition",
+        "document_hash": "b3f846350efffbbbd8cba6ba542233ffd0ad58bdf6e23c5f5eff5b9a46578f73",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000023",
+        "start": 100,
+        "end": 121,
+        "quote": "2026/11/30~2026/12/06"
       }
     ],
     "issues": [
@@ -96,6 +105,12 @@
           "channel"
         ],
         "evidence_id": "61e8fec9256c55929269763c"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "9aa54312ab4ce505d18296be"
       }
     ],
     "issuer_review": {
@@ -132,7 +147,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/11/30~2026/12/06",
+          "source": 0,
+          "source_sha256": "a9448426772caa1a3cef02c83da4afba59ec92bde3c7df2f6b8f0ada4e51bc4a"
+        }
+      ]
     }
   },
   "source_links": [],

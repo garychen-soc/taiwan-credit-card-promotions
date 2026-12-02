@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "sinopac-3106dbfa0648",
   "bank_id": "sinopac",
   "title": "月月超級Pay",
@@ -52,7 +52,15 @@
       "evidence_id": "2b4629db21680b5f688ea052"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "unit": "TWD",
+        "value": 200,
+        "conditions": "活動內容：使用指定支付刷永豐信用卡，登錄後單滿7,000元(含)以上，最高享「200元刷卡金」",
+        "evidence_id": "69ed47e2887798e1703907b9"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -102,6 +110,15 @@
         "start": 128,
         "end": 185,
         "quote": "※排除卡別：DAWAY卡、永豐SPORT卡、幣倍卡、永豐八通卡、公司卡、配銷卡、承銷卡、Debit卡等不適用本活動"
+      },
+      {
+        "id": "69ed47e2887798e1703907b9",
+        "field": "reward",
+        "document_hash": "617618b655e775e6bf6169201487a378162f6583da703e830590f905e2a63eb7",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/310482674.html",
+        "start": 29,
+        "end": 76,
+        "quote": "活動內容：使用指定支付刷永豐信用卡，登錄後單滿7,000元(含)以上，最高享「200元刷卡金」"
       }
     ],
     "issues": [
@@ -115,7 +132,10 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "reward",
+          "cashback",
+          "threshold"
         ],
         "evidence_id": "0004758e83eed902892c1198"
       },
@@ -175,7 +195,27 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "活動內容：使用指定支付刷永豐信用卡，登錄後單滿7,000元(含)以上，最高享「200元刷卡金」",
+          "source": 2,
+          "source_sha256": "0f00ceb8afa45006da6cc59ddb995418f72f0324878f89dd9154d1d7aa456802",
+          "value": "cashback"
+        },
+        {
+          "field": "threshold",
+          "quote": "活動內容：使用指定支付刷永豐信用卡，登錄後單滿7,000元(含)以上，最高享「200元刷卡金」",
+          "source": 2,
+          "source_sha256": "0f00ceb8afa45006da6cc59ddb995418f72f0324878f89dd9154d1d7aa456802"
+        },
+        {
+          "field": "card",
+          "quote": "活動內容：使用指定支付刷永豐信用卡，登錄後單滿7,000元(含)以上，最高享「200元刷卡金」",
+          "source": 2,
+          "source_sha256": "0f00ceb8afa45006da6cc59ddb995418f72f0324878f89dd9154d1d7aa456802"
+        }
+      ]
     }
   },
   "source_links": [

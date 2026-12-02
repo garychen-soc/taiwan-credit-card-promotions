@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-0de6a8047d49",
   "bank_id": "taipei_fubon",
   "title": "日本三越伊勢丹百貨",
@@ -237,7 +237,8 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "cashback"
         ],
         "evidence_id": "a992e0ae59cf069f13198726"
       },
@@ -323,7 +324,21 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "✓消費滿20萬日圓以上享1萬日圓現金回饋",
+          "source": 0,
+          "source_sha256": "d8afc480744e8da42653d9b696bca218906cb7ae2a90ced2ca78f753f85748b4",
+          "value": "cashback"
+        },
+        {
+          "field": "threshold",
+          "quote": "✓消費滿20萬日圓以上享1萬日圓現金回饋",
+          "source": 0,
+          "source_sha256": "d8afc480744e8da42653d9b696bca218906cb7ae2a90ced2ca78f753f85748b4"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taishin-42b1d18004c7",
   "bank_id": "taishin",
   "title": "【消費享指定飲品優惠】",
@@ -98,6 +98,15 @@
         "start": 54,
         "end": 88,
         "quote": "於全臺【gonnaPLUS】餐廳用餐，刷台新信用卡/簽帳金融卡消費，"
+      },
+      {
+        "id": "43ba9b2567bca48100c87824",
+        "field": "offer_condition",
+        "document_hash": "c157fe32dc8abd69fe5714b7eca004805833c03c6e13057ccfe8a306854d752a",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124184720100",
+        "start": 115,
+        "end": 161,
+        "quote": "＊美式咖啡售價150元，第2杯半價等同折抵75元；拿鐵售價180元，第2杯半價等同折抵90元"
       }
     ],
     "issues": [
@@ -115,6 +124,12 @@
           "card"
         ],
         "evidence_id": "c55a2514d8a02ce29261d064"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "43ba9b2567bca48100c87824"
       }
     ],
     "issuer_review": {
@@ -165,6 +180,13 @@
           "quote": "適用卡別：台新信用卡/簽帳金融卡",
           "source": 2,
           "source_sha256": "03b864e2cf47039a8c91ec47c8a4539241c039cbe9114f4f89b32978afbe20ea"
+        },
+        {
+          "field": "benefit",
+          "quote": "＊美式咖啡售價150元，第2杯半價等同折抵75元；拿鐵售價180元，第2杯半價等同折抵90元",
+          "source": 2,
+          "source_sha256": "03b864e2cf47039a8c91ec47c8a4539241c039cbe9114f4f89b32978afbe20ea",
+          "value": "discount"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "sinopac-212dc55c62d9",
   "bank_id": "sinopac",
   "title": "【優惠二】 薪轉客戶刷永豐信用卡消費滿額，獨享「8,888元刷卡金」抽獎",
@@ -138,7 +138,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "lottery"
+          "lottery",
+          "card"
         ],
         "evidence_id": "2823745429fd42269e925c7d"
       },
@@ -224,6 +225,12 @@
         {
           "field": "card",
           "quote": "二、活動對象：抽獎資格限永豐薪轉客戶且為本行信用卡正卡持卡人。",
+          "source": 2,
+          "source_sha256": "618a6970997e7e41b4ed10b9b7a0ed58238809ad056a3e042edfcc97bdecc7c9"
+        },
+        {
+          "field": "card",
+          "quote": "二、活動對象：抽獎資格限永豐薪轉客戶且為本行信用卡正卡持卡人",
           "source": 2,
           "source_sha256": "618a6970997e7e41b4ed10b9b7a0ed58238809ad056a3e042edfcc97bdecc7c9"
         }

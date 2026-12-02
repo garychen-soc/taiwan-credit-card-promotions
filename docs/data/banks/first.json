@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:25:29+08:00",
+  "generated_at": "2026-12-03T07:21:52+08:00",
   "bank_id": "first",
   "bank_name": "第一銀行",
   "activity_count": 162,
@@ -5212,9 +5212,11 @@
         "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -6428,10 +6430,12 @@
         "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7006,6 +7010,152 @@
         }
       },
       "detail_ref": "activities/first-bb5546f53798.json"
+    },
+    {
+      "id": "first-d7b64c29de53",
+      "bank_id": "first",
+      "bank_name": "第一銀行",
+      "title": "【活動一】高鐵假期卡友限定9折",
+      "merchant": "可樂旅遊專屬優惠",
+      "categories": [
+        "旅遊交通",
+        "行動支付",
+        "加油交通"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
+      "registration_required": false,
+      "parent_activity_id": "first-ab1f9d39e731",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "可樂旅遊專屬優惠",
+        "第一銀行",
+        "travel_acommodation",
+        "旅遊交通",
+        "行動支付",
+        "加油交通"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/first-d7b64c29de53.json"
+    },
+    {
+      "id": "first-5ecbc4272760",
+      "bank_id": "first",
+      "bank_name": "第一銀行",
+      "title": "【活動二】加購高鐵票享優惠",
+      "merchant": "可樂旅遊專屬優惠",
+      "categories": [
+        "旅遊交通",
+        "行動支付",
+        "加油交通"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
+      "registration_required": false,
+      "parent_activity_id": "first-ab1f9d39e731",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "可樂旅遊專屬優惠",
+        "第一銀行",
+        "travel_acommodation",
+        "旅遊交通",
+        "行動支付",
+        "加油交通"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/first-5ecbc4272760.json"
     },
     {
       "id": "first-f5c75615f8d2",
@@ -7645,152 +7795,6 @@
         }
       },
       "detail_ref": "activities/first-5ace92cac3fc.json"
-    },
-    {
-      "id": "first-d7b64c29de53",
-      "bank_id": "first",
-      "bank_name": "第一銀行",
-      "title": "可樂旅遊專屬優惠｜活動一 高鐵假期卡友限定9折",
-      "merchant": "可樂旅遊專屬優惠",
-      "categories": [
-        "旅遊交通",
-        "行動支付",
-        "加油交通"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
-      "registration_required": false,
-      "parent_activity_id": "first-ab1f9d39e731",
-      "activity_periods": [
-        {
-          "start": "2026-01-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "可樂旅遊專屬優惠",
-        "第一銀行",
-        "travel_acommodation",
-        "旅遊交通",
-        "行動支付",
-        "加油交通"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/first-d7b64c29de53.json"
-    },
-    {
-      "id": "first-5ecbc4272760",
-      "bank_id": "first",
-      "bank_name": "第一銀行",
-      "title": "可樂旅遊專屬優惠｜活動二 加購高鐵票享優惠",
-      "merchant": "可樂旅遊專屬優惠",
-      "categories": [
-        "旅遊交通",
-        "行動支付",
-        "加油交通"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
-      "registration_required": false,
-      "parent_activity_id": "first-ab1f9d39e731",
-      "activity_periods": [
-        {
-          "start": "2026-01-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "可樂旅遊專屬優惠",
-        "第一銀行",
-        "travel_acommodation",
-        "旅遊交通",
-        "行動支付",
-        "加油交通"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/first-5ecbc4272760.json"
     },
     {
       "id": "first-87c586710de8",

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-d551538ec0ce",
   "bank_id": "first",
   "title": "追星(演唱會)FUN價趣樂享刷卡金!",
@@ -252,6 +252,22 @@
           "page": "1",
           "status": 200,
           "sha256": "07c66772fa08e0b68a7446c18d570839bf3d5b83b85efcb555756efed2953cd5"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713318066",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.931449+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -276,6 +292,12 @@
         {
           "field": "cap",
           "quote": "活動期間內同時有指定購票平台及周邊指定通路消費，周邊指定通路消費同享3%刷卡金回饋! (活動分為兩季，須分別登錄，每戶每季回饋上限250元)",
+          "source": 3,
+          "source_sha256": "07c66772fa08e0b68a7446c18d570839bf3d5b83b85efcb555756efed2953cd5"
+        },
+        {
+          "field": "cap",
+          "quote": "(需登錄，每戶每月上限200元)",
           "source": 3,
           "source_sha256": "07c66772fa08e0b68a7446c18d570839bf3d5b83b85efcb555756efed2953cd5"
         }

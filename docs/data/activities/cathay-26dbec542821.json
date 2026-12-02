@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "cathay-26dbec542821",
   "bank_id": "cathay",
   "title": "台塑生醫 刷卡優惠 (11/1~12/31)",
@@ -38,10 +38,10 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-11-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "2166c53409c8037c979335a3"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -62,9 +62,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-11-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -154,6 +154,24 @@
         "start": 822,
         "end": 1070,
         "quote": "限直接使用CUBE信用卡刷卡或使用該卡加入Apple Pay/Samsung Pay/Google Pay/Garmin Pay/台塑石油Pay支付，皆不含透過綠界支付平台、藍新支付平台、91App或其它第三方支付平台之交易，亦不含透過綁定其他型態支付工具之消費(如：LINE Pay、街口支付、全盈+PAY、全支付、Pi錢包、橘子支付、歐付寶、icash pay、OPEN錢包、My FamiPay、悠遊付、ezPay、GOMAJI Pay、friday wallet、PayPal、支付寶等)"
+      },
+      {
+        "id": "2166c53409c8037c979335a3",
+        "field": "spend_period",
+        "document_hash": "ccca489e291b737286fc3455fba9c5ed4cdde69596abd69b3e9852f7073e5e24",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202611/fbshop_202611.html",
+        "start": 80,
+        "end": 101,
+        "quote": "2026/11/01~2026/12/31"
+      },
+      {
+        "id": "d13abaecf445226670e1c829",
+        "field": "offer_condition",
+        "document_hash": "ccca489e291b737286fc3455fba9c5ed4cdde69596abd69b3e9852f7073e5e24",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202611/fbshop_202611.html",
+        "start": 553,
+        "end": 635,
+        "quote": "「台塑家」權益方案適用期間：2026/6/1-2026/12/31，CUBE信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人（下稱「正卡人」）設定為準"
       }
     ],
     "issues": [
@@ -212,6 +230,12 @@
           "card"
         ],
         "evidence_id": "a47bca3a2d646434f13be918"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d13abaecf445226670e1c829"
       }
     ],
     "issuer_review": {
@@ -265,8 +289,22 @@
           "format": "html"
         }
       ],
-      "observations": {},
-      "field_clauses": []
+      "observations": {
+        "spend_period": [
+          {
+            "source": 4,
+            "quote": "2026/11/01~2026/12/31"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "「台塑家」權益方案適用期間：2026/6/1-2026/12/31，CUBE信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人（下稱「正卡人」）設定為準",
+          "source": 4,
+          "source_sha256": "b017a0f93fa992d81a2d2b143e51fd82cc83b7331fc78e841a635c789a5f49ea"
+        }
+      ]
     }
   },
   "source_links": [],

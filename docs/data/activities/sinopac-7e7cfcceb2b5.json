@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "sinopac-7e7cfcceb2b5",
   "bank_id": "sinopac",
   "title": "【活動二｜單筆滿額享分6期0利率】",
@@ -176,7 +176,8 @@
       },
       {
         "fields": [
-          "installment"
+          "installment",
+          "threshold"
         ],
         "evidence_id": "e44735adb2dd02bc5f9502fa"
       },
@@ -279,6 +280,18 @@
         {
           "field": "period_scope",
           "quote": "欲參加分期0利率，需於繳納當月底前，詳閱並完成簽署「消費分期約定事項」，當月繳納單筆金額需滿3,000元以上，且於登錄當月起繳納牌照稅、房屋稅、地價稅，得享有分期優惠，僅需登錄活動，無須於網銀設定分期。",
+          "source": 2,
+          "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
+        },
+        {
+          "field": "card",
+          "quote": "本活動限正卡持卡人於活動期間透過永豐銀行網站進行線上登錄",
+          "source": 2,
+          "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
+        },
+        {
+          "field": "threshold",
+          "quote": "欲參加分期0利率，需於繳納當月底前，詳閱並完成簽署「消費分期約定事項」，當月繳納單筆金額需滿3,000元以上，且於登錄當月起繳納牌照稅、房屋稅、地價稅，得享有分期優惠，僅需登錄活動，無須於網銀設定分期",
           "source": 2,
           "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
         }

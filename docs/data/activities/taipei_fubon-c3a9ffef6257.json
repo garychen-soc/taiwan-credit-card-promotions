@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-c3a9ffef6257",
   "bank_id": "taipei_fubon",
   "title": "新戶分期享前3期免息",
@@ -153,6 +153,15 @@
         "start": 115,
         "end": 171,
         "quote": "新戶申辦富邦信用卡正卡，且於活動期間成功申辦信用卡單筆分期或帳單分期12期(含)以上，即享該筆分期金額前3期免息"
+      },
+      {
+        "id": "11697785be784c7f659dca66",
+        "field": "offer_condition",
+        "document_hash": "c60264cfb8320b8558a1e1b966865bb06d96fa2dba301839f592bbcccd2f27d2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000235",
+        "start": 93,
+        "end": 114,
+        "quote": "2026/07/01~2026/12/31"
       }
     ],
     "issues": [
@@ -206,6 +215,12 @@
           "installment"
         ],
         "evidence_id": "2d13fe1d796ce370e0d6f0ca"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "11697785be784c7f659dca66"
       }
     ],
     "issuer_review": {
@@ -271,7 +286,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/07/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "01a308fb8ab15d67336b9ddcad86f892915ef1debccfe8ca6e64cd8ba6515662"
+        }
+      ]
     }
   },
   "source_links": [],

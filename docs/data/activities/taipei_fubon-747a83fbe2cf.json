@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-747a83fbe2cf",
   "bank_id": "taipei_fubon",
   "title": "悍勇卡首刷滿額贈聯名保溫杯",
@@ -178,6 +178,15 @@
         "start": 490,
         "end": 566,
         "quote": "(2)登錄方式：下載Fubon+台北富邦行動銀行註冊/登錄會員後，點選【優惠】>>【活動登錄】勾選活動「首次申辦悍勇卡消費滿額送聯名保溫杯」即可完成登錄"
+      },
+      {
+        "id": "735f4c06814e15b0b43501a0",
+        "field": "offer_condition",
+        "document_hash": "a3fe23221b08e9aeb6475603e91048bf2ca8b6265b9cae8ac7255c7489556094",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000294",
+        "start": 97,
+        "end": 118,
+        "quote": "2026/08/01~2026/12/31"
       }
     ],
     "issues": [
@@ -245,6 +254,12 @@
           "gift"
         ],
         "evidence_id": "60e063686342de646f19128b"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "735f4c06814e15b0b43501a0"
       }
     ],
     "issuer_review": {
@@ -306,7 +321,32 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/08/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "afabcfeec3469782fc1aec897ca94ed7c8f5188e9ac663a5accd1a6a73a5609c"
+        },
+        {
+          "field": "threshold",
+          "quote": "新戶任務(自申辦日起前6個月未持有任一張富邦信用卡正卡者)：核卡後30天內累積一般消費滿3,000元，並完成活動登錄",
+          "source": 0,
+          "source_sha256": "afabcfeec3469782fc1aec897ca94ed7c8f5188e9ac663a5accd1a6a73a5609c"
+        },
+        {
+          "field": "threshold",
+          "quote": "新卡任務(自申辦日前未曾持有悍將勇士聯名卡正卡者)：核卡後60天內累積消費滿10,000元，並完成活動登錄",
+          "source": 0,
+          "source_sha256": "afabcfeec3469782fc1aec897ca94ed7c8f5188e9ac663a5accd1a6a73a5609c"
+        },
+        {
+          "field": "card",
+          "quote": "新卡任務(自申辦日前未曾持有悍將勇士聯名卡正卡者)：核卡後60天內累積消費滿10,000元，並完成活動登錄",
+          "source": 0,
+          "source_sha256": "afabcfeec3469782fc1aec897ca94ed7c8f5188e9ac663a5accd1a6a73a5609c"
+        }
+      ]
     }
   },
   "source_links": [],

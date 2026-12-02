@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "ubot-fc3a327c3bc8",
   "bank_id": "ubot",
   "title": "食在日系",
@@ -433,6 +433,15 @@
         "start": 445,
         "end": 503,
         "quote": "本活動僅適用於直接使用實體JCB晶緻等級以上信用卡或簽帳卡結帳之消費； 行動支付、電子支付或第三方支付恕不適用本活動"
+      },
+      {
+        "id": "6ef317005de68405897b1bec",
+        "field": "offer_condition",
+        "document_hash": "267fed063ab239c421d43237a4948f371e7eafd0d1fb3462c96dccc177b54dac",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026jcb/japanesefood/index.htm",
+        "start": 86,
+        "end": 175,
+        "quote": "活動期間以聯邦JCB晶緻卡至JCB活動網頁登錄並取得『食在日系優惠序號』後，於序號有效期間內至指定日系美饌消費，並使用登錄之卡號相同的聯邦JCB晶緻卡實體卡結帳，享50元現折優惠"
       }
     ],
     "issues": [
@@ -450,6 +459,12 @@
           "card"
         ],
         "evidence_id": "53abd58b5d6a8ee00ed0f4e8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6ef317005de68405897b1bec"
       }
     ],
     "issuer_review": {
@@ -485,7 +500,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "活動期間以聯邦JCB晶緻卡至JCB活動網頁登錄並取得『食在日系優惠序號』後，於序號有效期間內至指定日系美饌消費，並使用登錄之卡號相同的聯邦JCB晶緻卡實體卡結帳，享50元現折優惠",
+          "source": 0,
+          "source_sha256": "41e2ee30e205fa4632749c1c589f86105df2a91bd6a7655ff874a82f0a125e56",
+          "value": "discount"
+        }
+      ]
     }
   },
   "source_links": [],

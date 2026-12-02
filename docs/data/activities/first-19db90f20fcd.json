@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-19db90f20fcd",
   "bank_id": "first",
   "title": "美妝通路滿額享回饋-三友藥妝",
@@ -285,6 +285,22 @@
           "page": "2",
           "status": 200,
           "sha256": "1a68f99b2ac21a7e205b7ddb2788d82ac96f28711fc66bdb1ffa68a9a3367f73"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700910773",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.545738+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -315,6 +331,12 @@
         {
           "field": "threshold",
           "quote": "於三友藥妝全台實體門市刷卡單筆滿1,000元贈88元刷卡金",
+          "source": 3,
+          "source_sha256": "1a68f99b2ac21a7e205b7ddb2788d82ac96f28711fc66bdb1ffa68a9a3367f73"
+        },
+        {
+          "field": "card",
+          "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加",
           "source": 3,
           "source_sha256": "1a68f99b2ac21a7e205b7ddb2788d82ac96f28711fc66bdb1ffa68a9a3367f73"
         }

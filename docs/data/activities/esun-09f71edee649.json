@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-09f71edee649",
   "bank_id": "esun",
   "title": "悠遊付逢1生活繳費 筆筆最高2%悠遊付回饋金",
@@ -92,6 +92,15 @@
         "start": 25,
         "end": 113,
         "quote": "活動期間：2026/10/1、10/11、10/21、10/31、11/1、11/11、11/21、12/1、12/11、12/21、12/31 (以下稱生活繳費日)，共11天"
+      },
+      {
+        "id": "bfb97f43e3740960d2c74796",
+        "field": "offer_condition",
+        "document_hash": "21558f8104c05022b4bbca56a6aaa4ea1fe909da9a7d9bc834f3f2196f046c74",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8029",
+        "start": 0,
+        "end": 24,
+        "quote": "【悠遊付逢1生活繳費 筆筆最高2%悠遊付回饋金】"
       }
     ],
     "issues": [
@@ -127,6 +136,12 @@
           "period_scope"
         ],
         "evidence_id": "bacd1074975d15cddd3f1c2d"
+      },
+      {
+        "fields": [
+          "wallet_credit"
+        ],
+        "evidence_id": "bfb97f43e3740960d2c74796"
       }
     ],
     "issuer_review": {
@@ -231,7 +246,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "【悠遊付逢1生活繳費 筆筆最高2%悠遊付回饋金】",
+          "source": 0,
+          "source_sha256": "aa375649c2e8f538e66b1c9d20edf0c6a7616f745974e92137919ab0ed82c53a",
+          "value": "wallet_credit"
+        }
+      ]
     }
   },
   "source_links": [

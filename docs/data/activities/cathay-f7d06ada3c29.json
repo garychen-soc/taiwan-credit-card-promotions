@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "cathay-f7d06ada3c29",
   "bank_id": "cathay",
   "title": "活動１：PChome會員刷卡滿額加碼享最高1% P幣回饋",
@@ -40,10 +40,10 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "3a03daed2523b3cec219231a"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -57,9 +57,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -71,6 +71,15 @@
         "start": 0,
         "end": 209,
         "quote": "【活動１：PChome會員刷卡滿額加碼享最高1% P幣回饋】 2026/12/1~2026/12/31 PChome會員於PChome 24h購物刷國泰世華信用卡，累積消費(含一次付清及分期付款)滿NT$150,000(含)以上 ，成功登錄再享1,500 P幣！ ※本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格，登錄名額限量500名，額滿即關閉"
+      },
+      {
+        "id": "3a03daed2523b3cec219231a",
+        "field": "spend_period",
+        "document_hash": "960a54b230db40df9c490368a6d4621b1a0f97a649e2fc265e1b63880a7aa935",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_1.html",
+        "start": 31,
+        "end": 51,
+        "quote": "2026/12/1~2026/12/31"
       }
     ],
     "issues": [
@@ -175,6 +184,12 @@
           {
             "source": 3,
             "quote": "【活動１：PChome會員刷卡滿額加碼享最高1% P幣回饋】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 7,
+            "quote": "2026/12/1~2026/12/31"
           }
         ]
       },

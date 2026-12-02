@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-e7d892be374e",
   "bank_id": "taipei_fubon",
   "title": "KKday",
@@ -144,6 +144,15 @@
         "start": 645,
         "end": 806,
         "quote": "1.每次結帳僅限使用一個折扣碼，實際可折抵商品與金額以結帳頁面顯示為準。折扣碼須於結帳時使用，請務必注意確認折抵金額正確再進行付款，若於結帳流程中未成功使用折扣碼，不得於交易完成後要求折抵或另行要求以任何其他方式提供此優惠。此折扣碼僅限 KKday台灣會員使用。折扣碼不得轉售、轉讓。行程一旦兌換完畢後，不得更改出發時間。"
+      },
+      {
+        "id": "01d0f832276eeee4acfe0292",
+        "field": "offer_condition",
+        "document_hash": "df2a29e5fddb6dac9a2989dd3777936fb6ad2d7c17b58bb2229a50b1aa0b1562",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000138",
+        "start": 77,
+        "end": 98,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -191,6 +200,12 @@
           "period_scope"
         ],
         "evidence_id": "671d67b64046b827c74eaa3a"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "01d0f832276eeee4acfe0292"
       }
     ],
     "issuer_review": {
@@ -233,6 +248,14 @@
           "status": 403,
           "checked_at": "2026-12-02T10:16:57.110551+00:00",
           "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "role": "linked_page",
+          "label": "【KKdayｘ台北富邦銀行專屬合作網頁】",
+          "url": "https://www.kkday.com/zh-tw/affiliate/whlb/fubonbankall?cid=20945",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.808359+00:00"
         }
       ],
       "observations": {
@@ -258,6 +281,12 @@
         {
           "field": "period_scope",
           "quote": "1.每次結帳僅限使用一個折扣碼，實際可折抵商品與金額以結帳頁面顯示為準。折扣碼須於結帳時使用，請務必注意確認折抵金額正確再進行付款，若於結帳流程中未成功使用折扣碼，不得於交易完成後要求折抵或另行要求以任何其他方式提供此優惠。此折扣碼僅限 KKday台灣會員使用。折扣碼不得轉售、轉讓。行程一旦兌換完畢後，不得更改出發時間。",
+          "source": 0,
+          "source_sha256": "de5d458571fec06182c2af63edc99d0b7b973d39864d67e5a489996ce74b8a7e"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
           "source": 0,
           "source_sha256": "de5d458571fec06182c2af63edc99d0b7b973d39864d67e5a489996ce74b8a7e"
         }

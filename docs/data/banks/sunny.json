@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:25:29+08:00",
+  "generated_at": "2026-12-03T07:21:52+08:00",
   "bank_id": "sunny",
   "bank_name": "陽信銀行",
   "activity_count": 36,
@@ -1072,9 +1072,9 @@
       "registration_timing_contracts": [
         "unknown"
       ],
-      "max_reward_percent": null,
+      "max_reward_percent": 5,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "國內餐飲消費單筆滿2,000元(含)以上,登錄享最高5%現金紅利回饋。",
       "featured": true,
       "tags": [],
       "official_status": "published",
@@ -1088,8 +1088,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "supported",
         "issues": [
@@ -1098,9 +1098,10 @@
         "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "ocr_reviewed",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -1355,11 +1356,13 @@
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
           "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -1424,11 +1427,13 @@
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
           "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },
@@ -1800,11 +1805,13 @@
         "spend_period_reason": "relative_dates",
         "period_note": "官方採相對日期、即日起或另依檔期公告，無法確認完整消費起訖。",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "installment"
+        ],
         "review_notes": {
           "registration": "此服務不適用活動登錄。",
           "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -2400,9 +2407,9 @@
       "registration_url_kind": "official_instructions",
       "registration_windows": [],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
+      "max_reward_percent": 10,
       "max_reward_amount_twd": null,
-      "reward_label": "",
+      "reward_label": "贈10% OPENPOiNT",
       "featured": false,
       "tags": [],
       "official_status": "published",
@@ -2416,18 +2423,19 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [],
         "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "ocr_reviewed",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "points"
+        ],
         "review_notes": {
-          "registration": "此服務不適用活動登錄。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。"
+          "registration": "此服務不適用活動登錄。"
         }
       },
       "detail_ref": "activities/sunny-f1dc84c172b7.json"
@@ -2742,11 +2750,13 @@
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
           "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
       },

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-519f1b12b27b",
   "bank_id": "taipei_fubon",
   "title": "和逸飯店 桃園館",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "024176271fedc5cbf927de11"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -121,6 +121,24 @@
         "start": 895,
         "end": 1017,
         "quote": "9.使用此信用卡優惠的貴賓恕無法同時合併於和逸飯店使用國泰飯店觀光事業 AMAZZING CLUB、亞洲萬里通、LINE 會員等優惠折扣與獎勵積點，以及於台北慕軒飯店，臻品之選使用萬豪旅享家Marriott Bonvoy 會員優惠與累積會員點數"
+      },
+      {
+        "id": "024176271fedc5cbf927de11",
+        "field": "spend_period",
+        "document_hash": "a42d0ee4656d0228bd19fc871aad14d4b3f90e4b8a7a087eff1082546a2cf53f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000154",
+        "start": 77,
+        "end": 98,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "fe1013b62c8ab15c6bdb0818",
+        "field": "offer_condition",
+        "document_hash": "a42d0ee4656d0228bd19fc871aad14d4b3f90e4b8a7a087eff1082546a2cf53f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000154",
+        "start": 77,
+        "end": 98,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -145,6 +163,12 @@
           "card"
         ],
         "evidence_id": "b6a63b453b6f3a367abe78e7"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "fe1013b62c8ab15c6bdb0818"
       }
     ],
     "issuer_review": {
@@ -180,8 +204,22 @@
           "format": "html"
         }
       ],
-      "observations": {},
-      "field_clauses": []
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/01/01~2026/12/31"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "e10dc0107315cf52dd6b7b6eedfd56114754138a5f8a02ca0fdb1da8222fec9a"
+        }
+      ]
     }
   },
   "source_links": [],

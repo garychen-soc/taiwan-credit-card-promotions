@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-bd3366460bfb",
   "bank_id": "first",
   "title": "美妝通路滿額享回饋-杏一",
@@ -285,6 +285,22 @@
           "page": "2",
           "status": 200,
           "sha256": "01106064dd53ef9ebeb960c76de34143404cc817403d63acf9ee52b89aee7aee"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696429554",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.919948+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -315,6 +331,12 @@
         {
           "field": "threshold",
           "quote": "於杏一全台實體門市刷卡單筆滿1,000元贈88元刷卡金",
+          "source": 3,
+          "source_sha256": "01106064dd53ef9ebeb960c76de34143404cc817403d63acf9ee52b89aee7aee"
+        },
+        {
+          "field": "card",
+          "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加",
           "source": 3,
           "source_sha256": "01106064dd53ef9ebeb960c76de34143404cc817403d63acf9ee52b89aee7aee"
         }

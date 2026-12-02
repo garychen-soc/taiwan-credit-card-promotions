@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-063fb723ff62",
   "bank_id": "taipei_fubon",
   "title": "J卡日本專屬伴手禮",
@@ -93,6 +93,15 @@
         "start": 944,
         "end": 1007,
         "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次日本行程中，須於兌換當日(含)前一週內累積消費滿10,000日圓(正附卡合併計算)"
+      },
+      {
+        "id": "b4b9114c9d12a3c4d87f3716",
+        "field": "offer_condition",
+        "document_hash": "50b96d7824b8666c17ee039fd7c7fb04f112fb587e8f6274bc58e2337e434500",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000004",
+        "start": 90,
+        "end": 111,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -107,7 +116,9 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "gift",
+          "card"
         ],
         "evidence_id": "8c1ce91b0488f10ba0d06e3a"
       },
@@ -117,6 +128,12 @@
           "threshold"
         ],
         "evidence_id": "f129cbbe932f72189937e14c"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "b4b9114c9d12a3c4d87f3716"
       }
     ],
     "issuer_review": {
@@ -179,7 +196,39 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "於該次日本行程中，須於兌換當日(含)前一週內累積消費滿10,000日圓(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【日本伴手禮兌換券】免費兌換日本伴手禮",
+          "source": 0,
+          "source_sha256": "66a4344cf6a1520bcc6a09baa9c90da39588f7a68194749a242b4362c3135793",
+          "value": "gift"
+        },
+        {
+          "field": "threshold",
+          "quote": "於該次日本行程中，須於兌換當日(含)前一週內累積消費滿10,000日圓(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【日本伴手禮兌換券】免費兌換日本伴手禮",
+          "source": 0,
+          "source_sha256": "66a4344cf6a1520bcc6a09baa9c90da39588f7a68194749a242b4362c3135793"
+        },
+        {
+          "field": "card",
+          "quote": "於該次日本行程中，須於兌換當日(含)前一週內累積消費滿10,000日圓(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【日本伴手禮兌換券】免費兌換日本伴手禮",
+          "source": 0,
+          "source_sha256": "66a4344cf6a1520bcc6a09baa9c90da39588f7a68194749a242b4362c3135793"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "66a4344cf6a1520bcc6a09baa9c90da39588f7a68194749a242b4362c3135793"
+        },
+        {
+          "field": "threshold",
+          "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次日本行程中，須於兌換當日(含)前一週內累積消費滿10,000日圓(正附卡合併計算)",
+          "source": 0,
+          "source_sha256": "66a4344cf6a1520bcc6a09baa9c90da39588f7a68194749a242b4362c3135793"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-825bbd964427",
   "bank_id": "taipei_fubon",
   "title": "鋼琴巨星 郎朗",
@@ -61,6 +61,15 @@
         "start": 286,
         "end": 325,
         "quote": "※售票期間富邦卡友透過MNA售票網購票，可獲贈節目冊乙份（每購票帳號限領乙份）"
+      },
+      {
+        "id": "ff45dbe1ded9751388817784",
+        "field": "offer_condition",
+        "document_hash": "17a5ef3310e6b933c5972991e746113904781998a5c17e5e188fd49f34a2a9ce",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000167",
+        "start": 84,
+        "end": 105,
+        "quote": "2026/10/05~2026/12/26"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "gift"
         ],
         "evidence_id": "895e1d42ebe1547e0c88a5bf"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "ff45dbe1ded9751388817784"
       }
     ],
     "issuer_review": {
@@ -115,7 +130,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/10/05~2026/12/26",
+          "source": 0,
+          "source_sha256": "b55d369c0b455c8b512c94fb1647ecd6bdb609e1ffe865ecb4f76d952b85d06c"
+        }
+      ]
     }
   },
   "source_links": [],

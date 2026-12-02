@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-154dfbfaf8c1",
   "bank_id": "first",
   "title": "義享天地聯名卡迎賓好禮",
@@ -214,6 +214,15 @@
         "start": 740,
         "end": 765,
         "quote": "每戶限贈乙份，且每戶限選擇一次品項，選定後不可變更"
+      },
+      {
+        "id": "5bb0dbae8d6c7434261b4f6f",
+        "field": "offer_condition",
+        "document_hash": "0c1bccd5d7a320a233998a7c2c4cd2e68b0aca476de828f3f041067641b6b798",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457",
+        "start": 153,
+        "end": 168,
+        "quote": "義享時尚廣場500元館內刷卡金"
       }
     ],
     "issues": [
@@ -255,6 +264,12 @@
           "cap"
         ],
         "evidence_id": "ff2710a87a6ccda63b47ce5b"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "5bb0dbae8d6c7434261b4f6f"
       }
     ],
     "issuer_review": {
@@ -314,6 +329,22 @@
           "page": "1",
           "status": 200,
           "sha256": "096bb70df854ce384ce14781cc05617e6887f7b0c4c3117f99e7052f98763084"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:51.945266+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -328,7 +359,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "義享時尚廣場500元館內刷卡金",
+          "source": 5,
+          "source_sha256": "096bb70df854ce384ce14781cc05617e6887f7b0c4c3117f99e7052f98763084",
+          "value": "cashback"
+        }
+      ]
     }
   },
   "source_links": [],

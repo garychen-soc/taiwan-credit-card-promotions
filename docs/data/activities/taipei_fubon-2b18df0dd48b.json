@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-2b18df0dd48b",
   "bank_id": "taipei_fubon",
   "title": "雄獅旅遊運動專案優惠",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "a51657bcf5ad75afb427cceb"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -76,6 +76,33 @@
         "start": 184,
         "end": 244,
         "quote": "1.本專案限刷富邦信用卡於活動時間內報名且刷付本人及同行者之全額費用可依行程享最高折1,500元之優惠折扣，每卡限訂4人"
+      },
+      {
+        "id": "a51657bcf5ad75afb427cceb",
+        "field": "spend_period",
+        "document_hash": "49da3d5033a5774c7509c4f72a07e84455f3cbaf347a45a637cdc1ab8c1acc83",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000258",
+        "start": 91,
+        "end": 112,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "ce39b464bb275a601212bd3b",
+        "field": "offer_condition",
+        "document_hash": "49da3d5033a5774c7509c4f72a07e84455f3cbaf347a45a637cdc1ab8c1acc83",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000258",
+        "start": 113,
+        "end": 171,
+        "quote": "刷富邦卡預訂主題運動行程，享長程線折1,500元；短程線折1,000限量優惠！(數量有限，優先完成訂購優先享有優惠)"
+      },
+      {
+        "id": "eaae17d1ddfbec50f8b98ca3",
+        "field": "offer_condition",
+        "document_hash": "49da3d5033a5774c7509c4f72a07e84455f3cbaf347a45a637cdc1ab8c1acc83",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000258",
+        "start": 91,
+        "end": 112,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -87,6 +114,18 @@
           "card"
         ],
         "evidence_id": "d94bf32af9e0eca65529362a"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "ce39b464bb275a601212bd3b"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "eaae17d1ddfbec50f8b98ca3"
       }
     ],
     "issuer_review": {
@@ -129,9 +168,29 @@
             "source": 0,
             "quote": "1.本專案限刷富邦信用卡於活動時間內報名且刷付本人及同行者之全額費用可依行程享最高折1,500元之優惠折扣，每卡限訂4人。須請富邦卡友刷卡前主動告知業務，優惠恕不追溯，亦不接受出團後再提折扣。"
           }
+        ],
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/01/01~2026/12/31"
+          }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "刷富邦卡預訂主題運動行程，享長程線折1,500元；短程線折1,000限量優惠！(數量有限，優先完成訂購優先享有優惠)",
+          "source": 0,
+          "source_sha256": "fb77200f80ef21fec2ca4a60f8f913cd95446169b0b0be7ca82245de924bad7e",
+          "value": "discount"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "fb77200f80ef21fec2ca4a60f8f913cd95446169b0b0be7ca82245de924bad7e"
+        }
+      ]
     }
   },
   "source_links": [],

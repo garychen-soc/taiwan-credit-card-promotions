@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-7973445255bf",
   "bank_id": "esun",
   "title": "北投晶泉丰旅",
@@ -116,7 +116,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "channel"
+          "channel",
+          "special_price"
         ],
         "evidence_id": "265de3e1a88c80f4e24c1262"
       },
@@ -164,7 +165,21 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "於北投晶泉丰旅官網-專案代碼訂房輸入「ESGOV26」，持玉山公務人員國民旅遊卡享「指定房型NT$8,000起 (含翌日2客早餐)」",
+          "source": 0,
+          "source_sha256": "b960b807a3a1e0de240d9345dace050986090989874082673a2a10272e171736",
+          "value": "special_price"
+        },
+        {
+          "field": "channel",
+          "quote": "於北投晶泉丰旅官網-專案代碼訂房輸入「ESGOV26」，持玉山公務人員國民旅遊卡享「指定房型NT$8,000起 (含翌日2客早餐)」",
+          "source": 0,
+          "source_sha256": "b960b807a3a1e0de240d9345dace050986090989874082673a2a10272e171736"
+        }
+      ]
     }
   },
   "source_links": [

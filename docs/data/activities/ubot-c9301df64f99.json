@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "ubot-c9301df64f99",
   "bank_id": "ubot",
   "title": "卡友募集中 注意事項",
@@ -47,7 +47,15 @@
       "evidence_id": "36505b53abe430057cd9e719"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "unit": "TWD",
+        "value": 300,
+        "conditions": "被推薦人(限新戶)需於115年1月1日至115年12月31日前以卡友專屬推薦連結進件申請，且於116年1月31日前核卡，被推薦人於核卡後30日內持聯邦賴點卡任刷一筆不限金額之一般消費則為成功推薦，每成功推薦一名新戶享刷卡金300元",
+        "evidence_id": "ec62a93dbcfe3c6d6f35c081"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-01-01",
@@ -91,6 +99,15 @@
         "start": 753,
         "end": 786,
         "quote": "本活動詳細內容、注意事項及限制條件，請依聯邦銀行信用卡網站公告為準"
+      },
+      {
+        "id": "ec62a93dbcfe3c6d6f35c081",
+        "field": "reward",
+        "document_hash": "9df51459b831ebf01656c68fe7d1179b6eaa91047ff48c59b75f722f4f250c30",
+        "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+        "start": 171,
+        "end": 286,
+        "quote": "被推薦人(限新戶)需於115年1月1日至115年12月31日前以卡友專屬推薦連結進件申請，且於116年1月31日前核卡，被推薦人於核卡後30日內持聯邦賴點卡任刷一筆不限金額之一般消費則為成功推薦，每成功推薦一名新戶享刷卡金300元"
       }
     ],
     "issues": [
@@ -106,7 +123,8 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "3a7a0a6d6052232460553388"
       },
@@ -154,7 +172,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "被推薦人(限新戶)需於115年1月1日至115年12月31日前以卡友專屬推薦連結進件申請，且於116年1月31日前核卡，被推薦人於核卡後30日內持聯邦賴點卡任刷一筆不限金額之一般消費則為成功推薦，每成功推薦一名新戶享刷卡金300元",
+          "source": 0,
+          "source_sha256": "211a05f48d1945b3b3a1197da97dfc85f8b613dbdb750e2a06d9177605fd0363",
+          "value": "cashback"
+        }
+      ]
     }
   },
   "source_links": [

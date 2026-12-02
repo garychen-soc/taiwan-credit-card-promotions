@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-f1a44d172c73",
   "bank_id": "taipei_fubon",
   "title": "台中福華大飯店",
@@ -154,6 +154,15 @@
         "start": 69,
         "end": 86,
         "quote": "住宿最高35折、餐飲最高85折優惠"
+      },
+      {
+        "id": "260eb5affc2678edf06f2c88",
+        "field": "offer_condition",
+        "document_hash": "4c96470de87ebc0e8ae6a08522d615cbc2df9dfbb21b3eff698c5ba10276a823",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000144",
+        "start": 87,
+        "end": 108,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -190,6 +199,12 @@
           "discount"
         ],
         "evidence_id": "5c26cc770fdf449222bb655b"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "260eb5affc2678edf06f2c88"
       }
     ],
     "issuer_review": {
@@ -226,7 +241,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "15f1696be63665dcefc65062f56f585726e25da78a4cc0df19fef439dc18a572"
+        }
+      ]
     }
   },
   "source_links": [],

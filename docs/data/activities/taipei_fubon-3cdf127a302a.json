@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "taipei_fubon-3cdf127a302a",
   "bank_id": "taipei_fubon",
   "title": "Agoda訂房最高享12%",
@@ -161,6 +161,15 @@
         "start": 768,
         "end": 796,
         "quote": "◎入住期間: 2026/1/15 – 2028/3/31"
+      },
+      {
+        "id": "7315a19632b3a609a4b50f74",
+        "field": "offer_condition",
+        "document_hash": "91e6a42971a2d262847c094579dba01636c55b8bd469ad71f84090629b0e7459",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000296",
+        "start": 93,
+        "end": 114,
+        "quote": "2026/01/15~2027/12/31"
       }
     ],
     "issues": [
@@ -222,6 +231,12 @@
           "period_scope"
         ],
         "evidence_id": "dfcc1e52219a22165860d202"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "7315a19632b3a609a4b50f74"
       }
     ],
     "issuer_review": {
@@ -295,6 +310,12 @@
             "source": 0,
             "quote": "Agoda訂房最高享12%"
           }
+        ],
+        "spend_period": [
+          {
+            "quote": "訂房期間：2026/4/1 – 2026/5/15",
+            "source": 0
+          }
         ]
       },
       "field_clauses": [
@@ -307,6 +328,12 @@
         {
           "field": "period_scope",
           "quote": "◎入住期間: 2026/1/15 – 2028/3/31",
+          "source": 0,
+          "source_sha256": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/15~2027/12/31",
           "source": 0,
           "source_sha256": "a4da88979d9fb62a07c84218b459b6fa5b3638435c248da10125c98b486a856e"
         }

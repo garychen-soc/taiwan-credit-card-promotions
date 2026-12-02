@@ -1,0 +1,189 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-03T07:17:54+08:00",
+  "activity_id": "ctbc-f03434b223f8",
+  "bank_id": "ctbc",
+  "title": "POYA 寶雅",
+  "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "POYA 寶雅\n2026/10/1~2026/12/31\n最高LINE POINTS 3%\n每週三單筆滿額享回饋",
+  "terms_sections": {
+    "overview": "POYA 寶雅\n2026/10/1~2026/12/31\n最高LINE POINTS 3%\n每週三單筆滿額享回饋"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ctbc-f03434b223f8",
+    "campaign_id": "ctbc-f03434b223f8",
+    "bank_id": "ctbc",
+    "title": "POYA 寶雅",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+      "text_hash": "70f4f7ba8dfecc8b6dfa9df019cd59855aac643a7751575b87519f65d540f4d1",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+        "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "5817d22a53927ad8f845b4803d82511675b0ee332cb0e9de1cbad9da41b36e56",
+        "fetched_at": "2026-12-02T10:16:22.804591+00:00"
+      },
+      "listing": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "5817d22a53927ad8f845b4803d82511675b0ee332cb0e9de1cbad9da41b36e56",
+          "fetched_at": "2026-12-02T10:16:22.804591+00:00"
+        },
+        "text": "POYA 寶雅\n2026/10/1~2026/12/31\n最高LINE POINTS 3%\n每週三單筆滿額享回饋",
+        "card_title": "POYA 寶雅",
+        "period": "2026/10/1~2026/12/31",
+        "headline": "最高LINE POINTS 3%",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/1~2026/12/31",
+          "reward_excerpts": [
+            "最高LINE POINTS 3%"
+          ]
+        }
+      },
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "b46cc559d6f133f150dac444"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 3.0,
+        "conditions": "最高LINE POINTS 3%",
+        "evidence_id": "f5a1cc743f8751c24bb08f10",
+        "unit": "percent"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "b46cc559d6f133f150dac444",
+        "field": "spend_period",
+        "document_hash": "70f4f7ba8dfecc8b6dfa9df019cd59855aac643a7751575b87519f65d540f4d1",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+        "start": 8,
+        "end": 28,
+        "quote": "2026/10/1~2026/12/31"
+      },
+      {
+        "id": "f5a1cc743f8751c24bb08f10",
+        "field": "reward",
+        "document_hash": "70f4f7ba8dfecc8b6dfa9df019cd59855aac643a7751575b87519f65d540f4d1",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+        "start": 29,
+        "end": 45,
+        "quote": "最高LINE POINTS 3%"
+      },
+      {
+        "id": "8cd9881897648f3563d569c4",
+        "field": "offer_condition",
+        "document_hash": "70f4f7ba8dfecc8b6dfa9df019cd59855aac643a7751575b87519f65d540f4d1",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+        "start": 0,
+        "end": 7,
+        "quote": "POYA 寶雅"
+      },
+      {
+        "id": "d53d9fd616aedfa28d8e42fb",
+        "field": "offer_condition",
+        "document_hash": "70f4f7ba8dfecc8b6dfa9df019cd59855aac643a7751575b87519f65d540f4d1",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+        "start": 29,
+        "end": 45,
+        "quote": "最高LINE POINTS 3%"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "8cd9881897648f3563d569c4"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d53d9fd616aedfa28d8e42fb"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "中國信託LINE Pay卡：脆時尚(美妝保養類)",
+    "每週五活動・注意事項",
+    "每週日活動・注意事項",
+    "【單筆滿$888享LINE POINTS 7%活動】",
+    "【不限金額享寵i點7倍活動】",
+    "VACANZA活動・注意事項",
+    "KAFEN活動・注意事項",
+    "Sisley活動・注意事項",
+    "雅詩蘭黛集團活動・注意事項",
+    "資生堂集團活動・注意事項",
+    "Sabon活動・注意事項",
+    "hearth活動・注意事項",
+    "雪花秀活動・注意事項",
+    "蘭芝活動・注意事項",
+    "SHOPBACK活動・注意事項"
+  ],
+  "source_document": {
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+    "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "5817d22a53927ad8f845b4803d82511675b0ee332cb0e9de1cbad9da41b36e56",
+    "fetched_at": "2026-12-02T10:16:22.804591+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "5817d22a53927ad8f845b4803d82511675b0ee332cb0e9de1cbad9da41b36e56",
+      "fetched_at": "2026-12-02T10:16:22.804591+00:00"
+    },
+    "text": "POYA 寶雅\n2026/10/1~2026/12/31\n最高LINE POINTS 3%\n每週三單筆滿額享回饋",
+    "card_title": "POYA 寶雅",
+    "period": "2026/10/1~2026/12/31",
+    "headline": "最高LINE POINTS 3%",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/1~2026/12/31",
+      "reward_excerpts": [
+        "最高LINE POINTS 3%"
+      ]
+    }
+  },
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:25:29+08:00",
+  "generated_at": "2026-12-03T07:21:52+08:00",
   "bank_id": "taipei_fubon",
   "bank_name": "台北富邦銀行",
-  "activity_count": 186,
+  "activity_count": 185,
   "activities": [
     {
       "id": "taipei_fubon-9bf136760b06",
@@ -402,6 +402,90 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-03cd14552e88.json"
+    },
+    {
+      "id": "taipei_fubon-84249cb7c1ec",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "momo悠遊卡加值回饋",
+      "merchant": "momo悠遊卡加值回饋",
+      "categories": [
+        "網購",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+      "registration_required": true,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [
+        {
+          "start": "2026-07-02T15:00:00+08:00",
+          "end": "2026-12-31T23:59:00+08:00",
+          "label": "活動登錄期間",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": 20.0,
+      "max_reward_amount_twd": 100,
+      "reward_label": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
+      "featured": false,
+      "tags": [
+        "momo悠遊卡加值回饋",
+        "台北富邦銀行",
+        "網購",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-84249cb7c1ec.json"
     },
     {
       "id": "taipei_fubon-172c36299c44",
@@ -2676,92 +2760,11 @@
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [],
         "review_notes": {
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/07/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-7bff8a4ac1b1.json"
-    },
-    {
-      "id": "taipei_fubon-84249cb7c1ec",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "momo悠遊卡加值回饋",
-      "merchant": "momo悠遊卡加值回饋",
-      "categories": [
-        "網購",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "繳費稅款",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "官方條款摘錄：活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
-      "registration_required": true,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [
-        {
-          "start": "2026-07-02T15:00:00+08:00",
-          "end": "2026-12-31T23:59:00+08:00",
-          "label": "活動登錄期間",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        }
-      ],
-      "registration_timing_contracts": [],
-      "max_reward_percent": 20.0,
-      "max_reward_amount_twd": 100,
-      "reward_label": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
-      "featured": false,
-      "tags": [
-        "momo悠遊卡加值回饋",
-        "台北富邦銀行",
-        "網購",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "繳費稅款",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "required",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "supported",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "supported",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "reward_condition_excerpt": true,
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
-        "review_notes": {
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-84249cb7c1ec.json"
     },
     {
       "id": "taipei_fubon-874bea5e0dc2",
@@ -2916,7 +2919,7 @@
           "gift"
         ],
         "review_notes": {
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/08/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -2992,7 +2995,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -3076,7 +3079,7 @@
         "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [],
         "review_notes": {
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。"
+          "spend_period": "富邦活動頁列示優惠期間 2026/07/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。"
         }
       },
       "detail_ref": "activities/taipei_fubon-7e6eef551fd6.json"
@@ -3152,7 +3155,7 @@
         ],
         "review_notes": {
           "registration": "缺少能直接對應這項優惠的登錄日期、時刻或可換算的完整規則。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -3235,7 +3238,7 @@
           "installment"
         ],
         "review_notes": {
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/04/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -3316,7 +3319,7 @@
           "installment"
         ],
         "review_notes": {
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/07/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -3394,7 +3397,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "已找到按消費月份或帳期登錄的規定，須確認各期對應的開放時段。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -3937,6 +3940,84 @@
       "detail_ref": "activities/taipei_fubon-bf596ad9c005.json"
     },
     {
+      "id": "taipei_fubon-55ce03b37c04",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "DJB全球上網",
+      "merchant": "DJB全球上網",
+      "categories": [
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-02-15",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000299",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-02-15",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "DJB全球上網",
+        "台北富邦銀行",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": true,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-55ce03b37c04.json"
+    },
+    {
       "id": "taipei_fubon-95ca4a206f7b",
       "bank_id": "taipei_fubon",
       "bank_name": "台北富邦銀行",
@@ -4013,6 +4094,79 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-95ca4a206f7b.json"
+    },
+    {
+      "id": "taipei_fubon-dbc76e7f975a",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "FunNow單筆滿千折百",
+      "merchant": "FunNow單筆滿千折百",
+      "categories": [
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：2. FunNow全台餐飲單筆滿千現折100元，折扣碼「FBFB100」，每月限使用一次",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000139",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "FunNow單筆滿千折百",
+        "台北富邦銀行",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-dbc76e7f975a.json"
     },
     {
       "id": "taipei_fubon-f6f7859dfe2b",
@@ -4243,6 +4397,84 @@
       "detail_ref": "activities/taipei_fubon-c5195ff4b446.json"
     },
     {
+      "id": "taipei_fubon-d7dc33f8887a",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "J卡KLOOK優惠",
+      "merchant": "J卡KLOOK優惠",
+      "categories": [
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "J卡KLOOK優惠",
+        "台北富邦銀行",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-d7dc33f8887a.json"
+    },
+    {
       "id": "taipei_fubon-6a8279f5acf6",
       "bank_id": "taipei_fubon",
       "bank_name": "台北富邦銀行",
@@ -4392,6 +4624,85 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-ddeead4627cd.json"
+    },
+    {
+      "id": "taipei_fubon-23508d19e249",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "KKBOX訂閱卡友優惠",
+      "merchant": "KKBOX訂閱卡友優惠",
+      "categories": [
+        "網購",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "分期"
+      ],
+      "start_date": "2026-02-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000081",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-02-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "KKBOX訂閱卡友優惠",
+        "台北富邦銀行",
+        "網購",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount",
+          "special_price"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-23508d19e249.json"
     },
     {
       "id": "taipei_fubon-677b4c642a04",
@@ -4614,10 +4925,12 @@
         "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "discount"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -4775,6 +5088,76 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-1488ce3718f3.json"
+    },
+    {
+      "id": "taipei_fubon-d0280a1596f1",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "SPORTS NATION",
+      "merchant": "SPORTS NATION",
+      "categories": [
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000180",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "SPORTS NATION",
+        "台北富邦銀行",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-d0280a1596f1.json"
     },
     {
       "id": "taipei_fubon-411e11c28f65",
@@ -5001,6 +5384,84 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-7c83a046b11d.json"
+    },
+    {
+      "id": "taipei_fubon-09405f511918",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "中租租車",
+      "merchant": "中租租車",
+      "categories": [
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000076",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "中租租車",
+        "台北富邦銀行",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-09405f511918.json"
     },
     {
       "id": "taipei_fubon-9e6e1d5badba",
@@ -5308,6 +5769,89 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-e0f22d03ca5f.json"
+    },
+    {
+      "id": "taipei_fubon-bbd17a9fe32c",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "可樂旅遊",
+      "merchant": "可樂旅遊",
+      "categories": [
+        "行動支付",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "加油交通",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000126",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "可樂旅遊",
+        "台北富邦銀行",
+        "行動支付",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "加油交通",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount",
+          "voucher"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-bbd17a9fe32c.json"
     },
     {
       "id": "taipei_fubon-f339a70bb6ce",
@@ -5689,6 +6233,80 @@
       "detail_ref": "activities/taipei_fubon-00c54fddb21a.json"
     },
     {
+      "id": "taipei_fubon-0ee84cbddfc9",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "台北慕軒飯店．臻品之選",
+      "merchant": "台北慕軒飯店．臻品之選",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000151",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "台北慕軒飯店．臻品之選",
+        "台北富邦銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-0ee84cbddfc9.json"
+    },
+    {
       "id": "taipei_fubon-45db9a916dfd",
       "bank_id": "taipei_fubon",
       "bank_name": "台北富邦銀行",
@@ -6061,6 +6679,302 @@
       "detail_ref": "activities/taipei_fubon-bcee664e0632.json"
     },
     {
+      "id": "taipei_fubon-b4d6753e87b9",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "和逸飯店 台南西門館",
+      "merchant": "和逸飯店 台南西門館",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000152",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "和逸飯店 台南西門館",
+        "台北富邦銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-b4d6753e87b9.json"
+    },
+    {
+      "id": "taipei_fubon-519f1b12b27b",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "和逸飯店 桃園館",
+      "merchant": "和逸飯店 桃園館",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000154",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "和逸飯店 桃園館",
+        "台北富邦銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-519f1b12b27b.json"
+    },
+    {
+      "id": "taipei_fubon-91b07cbb323e",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "和逸飯店 高雄中山館",
+      "merchant": "和逸飯店 高雄中山館",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000153",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "和逸飯店 高雄中山館",
+        "台北富邦銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-91b07cbb323e.json"
+    },
+    {
+      "id": "taipei_fubon-bbc6109586fa",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "和逸飯店台北民生館/忠孝館",
+      "merchant": "和逸飯店台北民生館/忠孝館",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000150",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "和逸飯店台北民生館/忠孝館",
+        "台北富邦銀行",
+        "行動支付",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-bbc6109586fa.json"
+    },
+    {
       "id": "taipei_fubon-12966d67e8e5",
       "bank_id": "taipei_fubon",
       "bank_name": "台北富邦銀行",
@@ -6356,6 +7270,86 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-3704baf8024c.json"
+    },
+    {
+      "id": "taipei_fubon-ca2781da749c",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "太平洋旅行社",
+      "merchant": "太平洋旅行社",
+      "categories": [
+        "行動支付",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-04-21",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000315",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-04-21",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "太平洋旅行社",
+        "台北富邦銀行",
+        "行動支付",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-ca2781da749c.json"
     },
     {
       "id": "taipei_fubon-70ae13d29c7a",
@@ -7104,10 +8098,12 @@
         "detail_checked_at": "2026-12-02T18:16:09+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
-        "benefit_types": [],
+        "benefit_types": [
+          "cashback"
+        ],
         "review_notes": {
           "registration": "依明細所列登錄條件，尚未確認完整開放時段。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -7268,6 +8264,84 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-5c061819ff11.json"
+    },
+    {
+      "id": "taipei_fubon-709de5de8767",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "東南旅遊",
+      "merchant": "東南旅遊",
+      "categories": [
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-10-05",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000333",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-10-05",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "東南旅遊",
+        "台北富邦銀行",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-709de5de8767.json"
     },
     {
       "id": "taipei_fubon-e6448e00b7a7",
@@ -8021,6 +9095,84 @@
         }
       },
       "detail_ref": "activities/taipei_fubon-134e0e1ef18a.json"
+    },
+    {
+      "id": "taipei_fubon-2b18df0dd48b",
+      "bank_id": "taipei_fubon",
+      "bank_name": "台北富邦銀行",
+      "title": "雄獅旅遊運動專案優惠",
+      "merchant": "雄獅旅遊運動專案優惠",
+      "categories": [
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000258",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "雄獅旅遊運動專案優惠",
+        "台北富邦銀行",
+        "百貨購物",
+        "生活消費",
+        "旅遊交通",
+        "餐飲美食",
+        "海外消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "discount"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/taipei_fubon-2b18df0dd48b.json"
     },
     {
       "id": "taipei_fubon-b71475b95da5",
@@ -9714,7 +10866,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/19~2027/03/27。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -9791,7 +10943,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/15~2027/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "同頁有多個方案，須依各方案分別認定。"
         }
@@ -9868,7 +11020,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -9941,155 +11093,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-813de046360e.json"
-    },
-    {
-      "id": "taipei_fubon-55ce03b37c04",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "DJB全球上網",
-      "merchant": "DJB全球上網",
-      "categories": [
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000299",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "DJB全球上網",
-        "台北富邦銀行",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": true,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "來源按檔期、門市或指定日期限制消費，不能合併為連續期間。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-55ce03b37c04.json"
-    },
-    {
-      "id": "taipei_fubon-dbc76e7f975a",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "FunNow單筆滿千折百",
-      "merchant": "FunNow單筆滿千折百",
-      "categories": [
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "官方條款摘錄：2. FunNow全台餐飲單筆滿千現折100元，折扣碼「FBFB100」，每月限使用一次",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000139",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "FunNow單筆滿千折百",
-        "台北富邦銀行",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "reward_condition_excerpt": true,
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-dbc76e7f975a.json"
     },
     {
       "id": "taipei_fubon-48a191761291",
@@ -10159,87 +11168,12 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/02~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-48a191761291.json"
-    },
-    {
-      "id": "taipei_fubon-d7dc33f8887a",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "J卡KLOOK優惠",
-      "merchant": "J卡KLOOK優惠",
-      "categories": [
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000322",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "J卡KLOOK優惠",
-        "台北富邦銀行",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "來源按檔期、門市或指定日期限制消費，不能合併為連續期間。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-d7dc33f8887a.json"
     },
     {
       "id": "taipei_fubon-063fb723ff62",
@@ -10304,11 +11238,13 @@
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
+        "benefit_types": [
+          "gift"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -10379,11 +11315,13 @@
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
+        "benefit_types": [
+          "gift"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -10452,91 +11390,17 @@
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-3f9eff0d3eaf.json"
-    },
-    {
-      "id": "taipei_fubon-23508d19e249",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "KKBOX訂閱卡友優惠",
-      "merchant": "KKBOX訂閱卡友優惠",
-      "categories": [
-        "網購",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000081",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "KKBOX訂閱卡友優惠",
-        "台北富邦銀行",
-        "網購",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
         "benefit_types": [
-          "discount",
-          "special_price"
+          "gift"
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
-      "detail_ref": "activities/taipei_fubon-23508d19e249.json"
+      "detail_ref": "activities/taipei_fubon-3f9eff0d3eaf.json"
     },
     {
       "id": "taipei_fubon-e7d892be374e",
@@ -10608,7 +11472,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -10679,7 +11543,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/03~2026/12/30。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -10750,7 +11614,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/03~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -10817,79 +11681,12 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/07/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-26b3e0eb9e11.json"
-    },
-    {
-      "id": "taipei_fubon-d0280a1596f1",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "SPORTS NATION",
-      "merchant": "SPORTS NATION",
-      "categories": [
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000180",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "SPORTS NATION",
-        "台北富邦銀行",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-d0280a1596f1.json"
     },
     {
       "id": "taipei_fubon-f25c1169b76e",
@@ -10959,7 +11756,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/05/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11028,7 +11825,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/14~2026/12/27。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11097,7 +11894,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/19~2027/06/19。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11166,7 +11963,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/19~2027/05/30。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11235,7 +12032,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/14~2026/12/13。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11304,7 +12101,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/14~2026/12/06。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11373,7 +12170,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/08/21~2026/12/06。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11442,87 +12239,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/19~2026/12/20。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-7c02bc81813d.json"
-    },
-    {
-      "id": "taipei_fubon-09405f511918",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "中租租車",
-      "merchant": "中租租車",
-      "categories": [
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000076",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "中租租車",
-        "台北富邦銀行",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-09405f511918.json"
     },
     {
       "id": "taipei_fubon-713ce85d1d9f",
@@ -11594,7 +12316,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11663,7 +12385,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/04/08~2026/12/27。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11736,7 +12458,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -11805,92 +12527,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/19~2027/06/06。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-1497cb2d9e5c.json"
-    },
-    {
-      "id": "taipei_fubon-bbd17a9fe32c",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "可樂旅遊",
-      "merchant": "可樂旅遊",
-      "categories": [
-        "行動支付",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "加油交通",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000126",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "可樂旅遊",
-        "台北富邦銀行",
-        "行動支付",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "加油交通",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount",
-          "voucher"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-bbd17a9fe32c.json"
     },
     {
       "id": "taipei_fubon-f1a44d172c73",
@@ -11954,83 +12596,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-f1a44d172c73.json"
-    },
-    {
-      "id": "taipei_fubon-0ee84cbddfc9",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "台北慕軒飯店．臻品之選",
-      "merchant": "台北慕軒飯店．臻品之選",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000151",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "台北慕軒飯店．臻品之選",
-        "台北富邦銀行",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-0ee84cbddfc9.json"
     },
     {
       "id": "taipei_fubon-b7a92b4a5118",
@@ -12096,296 +12667,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-b7a92b4a5118.json"
-    },
-    {
-      "id": "taipei_fubon-b4d6753e87b9",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "和逸飯店 台南西門館",
-      "merchant": "和逸飯店 台南西門館",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000152",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "和逸飯店 台南西門館",
-        "台北富邦銀行",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-b4d6753e87b9.json"
-    },
-    {
-      "id": "taipei_fubon-519f1b12b27b",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "和逸飯店 桃園館",
-      "merchant": "和逸飯店 桃園館",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000154",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "和逸飯店 桃園館",
-        "台北富邦銀行",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-519f1b12b27b.json"
-    },
-    {
-      "id": "taipei_fubon-91b07cbb323e",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "和逸飯店 高雄中山館",
-      "merchant": "和逸飯店 高雄中山館",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000153",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "和逸飯店 高雄中山館",
-        "台北富邦銀行",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-91b07cbb323e.json"
-    },
-    {
-      "id": "taipei_fubon-bbc6109586fa",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "和逸飯店台北民生館/忠孝館",
-      "merchant": "和逸飯店台北民生館/忠孝館",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000150",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "和逸飯店台北民生館/忠孝館",
-        "台北富邦銀行",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-bbc6109586fa.json"
     },
     {
       "id": "taipei_fubon-3f680eaec7f0",
@@ -12451,89 +12738,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-3f680eaec7f0.json"
-    },
-    {
-      "id": "taipei_fubon-ca2781da749c",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "太平洋旅行社",
-      "merchant": "太平洋旅行社",
-      "categories": [
-        "行動支付",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000315",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "太平洋旅行社",
-        "台北富邦銀行",
-        "行動支付",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-ca2781da749c.json"
     },
     {
       "id": "taipei_fubon-b35c699fed06",
@@ -12599,7 +12809,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/30~2026/12/06。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -12667,7 +12877,7 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/23~2026/12/06。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -12738,11 +12948,13 @@
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
+        "benefit_types": [
+          "installment"
+        ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/02/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
+          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
@@ -12816,7 +13028,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -12893,7 +13105,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/07/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -12964,7 +13176,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13039,7 +13251,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13116,87 +13328,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-18c40d7769f5.json"
-    },
-    {
-      "id": "taipei_fubon-709de5de8767",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "東南旅遊",
-      "merchant": "東南旅遊",
-      "categories": [
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000333",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "東南旅遊",
-        "台北富邦銀行",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-709de5de8767.json"
     },
     {
       "id": "taipei_fubon-72257f4f2969",
@@ -13264,7 +13401,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13341,7 +13478,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13410,7 +13547,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/09/10~2026/12/27。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13481,7 +13618,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13556,7 +13693,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/30。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13625,7 +13762,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/08/01~2026/12/27。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13696,7 +13833,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/05~2026/12/26。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13771,7 +13908,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -13844,92 +13981,12 @@
         "benefit_types": [],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-283bbc67cce8.json"
-    },
-    {
-      "id": "taipei_fubon-7fe8696792ae",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "限時辦mo卡享店內最高10%",
-      "merchant": "momo新會員歡迎禮",
-      "categories": [
-        "網購",
-        "行動支付",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
-      "registration_required": false,
-      "parent_activity_id": "taipei_fubon-5a23c5cbda6a",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "momo新會員歡迎禮",
-        "台北富邦銀行",
-        "網購",
-        "行動支付",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "靜態官方索引快照：後續登錄尚未重新核對。 尚未取得可核對的官方條款。 來源未完整重新核對，定時提醒暫停。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "unknown",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "incomplete_terms_text",
-          "missing_source_text",
-          "offer_conditions_unconfirmed",
-          "source_incomplete",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": null,
-        "detail_text_coverage": "unknown",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "listing_only",
-        "benefit_types": [],
-        "review_notes": {
-          "title": "僅有清單名稱，明細未找到可對應本方案的標題。",
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "消費期間尚未確認，請核對官方方案。",
-          "reward": "本次來源僅能核對清單或部分條款。",
-          "conditions": "本次來源僅能核對清單或部分條款。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-7fe8696792ae.json"
     },
     {
       "id": "taipei_fubon-684958979009",
@@ -14001,85 +14058,12 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/10/30~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
       },
       "detail_ref": "activities/taipei_fubon-684958979009.json"
-    },
-    {
-      "id": "taipei_fubon-2b18df0dd48b",
-      "bank_id": "taipei_fubon",
-      "bank_name": "台北富邦銀行",
-      "title": "雄獅旅遊運動專案優惠",
-      "merchant": "雄獅旅遊運動專案優惠",
-      "categories": [
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000258",
-      "registration_required": false,
-      "parent_activity_id": "",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "雄獅旅遊運動專案優惠",
-        "台北富邦銀行",
-        "百貨購物",
-        "生活消費",
-        "旅遊交通",
-        "餐飲美食",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "須辨別消費、預訂與使用期限，缺少可獨立採用的消費起訖。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/taipei_fubon-2b18df0dd48b.json"
     },
     {
       "id": "taipei_fubon-211a4def9fc2",
@@ -14145,7 +14129,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -14214,7 +14198,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/11/19~2027/03/28。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -14293,7 +14277,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }
@@ -14362,7 +14346,7 @@
         ],
         "review_notes": {
           "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "缺少與本項消費明確對應且有完整年、月、日的起訖依據。",
+          "spend_period": "富邦活動頁列示優惠期間 2026/01/01~2026/12/31。尚缺獨立條款證明此起訖可直接用作本項刷卡消費日。",
           "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
           "conditions": "目前取得的本方案條款未能確認此欄。"
         }

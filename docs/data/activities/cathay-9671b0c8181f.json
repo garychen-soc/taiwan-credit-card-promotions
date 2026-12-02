@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "cathay-9671b0c8181f",
   "bank_id": "cathay",
   "title": "活動四：國泰世華全卡友12/25蝦皮商城汽機車商品加碼活動",
@@ -54,10 +54,10 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "verification": "supported",
+      "evidence_id": "2936ae719bce5d8160645289"
     },
     "registration_actions": [
       {
@@ -84,9 +84,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -132,11 +132,19 @@
         "end": 177,
         "quote": "本活動需至蝦皮購物登錄（登錄期間：2026/12/26 12:00 ~ 12/27 12:00）",
         "target_url": "https://shopee.tw/m/motorshop-dis"
+      },
+      {
+        "id": "2936ae719bce5d8160645289",
+        "field": "spend_period",
+        "document_hash": "29283f30b8c8e19052f7fd11916dd2065b20827d26a3a0c8f4eda8a14dfddeb8",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+        "start": 32,
+        "end": 60,
+        "quote": "12/25當日以國泰世華銀行信用卡消費蝦皮商城汽機車商品"
       }
     ],
     "issues": [
-      "offer_conditions_unconfirmed",
-      "spend_period_unknown"
+      "offer_conditions_unconfirmed"
     ],
     "title_source": {
       "quote": "【活動四：國泰世華全卡友12/25蝦皮商城汽機車商品加碼活動】",
@@ -255,6 +263,12 @@
           {
             "source": 3,
             "quote": "【活動四：國泰世華全卡友12/25蝦皮商城汽機車商品加碼活動】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 7,
+            "quote": "12/25當日以國泰世華銀行信用卡消費蝦皮商城汽機車商品"
           }
         ]
       },

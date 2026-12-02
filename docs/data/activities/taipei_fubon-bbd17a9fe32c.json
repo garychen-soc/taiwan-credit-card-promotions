@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-bbd17a9fe32c",
   "bank_id": "taipei_fubon",
   "title": "可樂旅遊",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "db977e11b37a11fe338988e9"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -71,6 +71,15 @@
         "quote": "2.本優惠行程限於活動期間內以指定銀行信用卡刷付訂單全額費用方可享有"
       },
       {
+        "id": "db977e11b37a11fe338988e9",
+        "field": "spend_period",
+        "document_hash": "05c55cc88ca9894bac30ff941336d24d95003213a63933ba0842fb26737a66c8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000126",
+        "start": 70,
+        "end": 91,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
         "id": "9420d6247789ccdc5bb23cce",
         "field": "offer_condition",
         "document_hash": "05c55cc88ca9894bac30ff941336d24d95003213a63933ba0842fb26737a66c8",
@@ -78,6 +87,15 @@
         "start": 334,
         "end": 481,
         "quote": "3.不得與可樂旅遊官網信用卡活動、企業優惠(如:國泰憑證、各式禮券)、其他優惠折扣(如:早鳥優惠、LINE旅遊、旅展優惠、旅遊兌換券、旅遊抵用券、兌換憑證)等合併適用，並排除使用行動支付(如:Google Pay、Apple Pay)及第三方支付平台付款之交易(如:LINE Pay/街口支付)"
+      },
+      {
+        "id": "0ec7b4e5a2f74aff8cf994c7",
+        "field": "offer_condition",
+        "document_hash": "05c55cc88ca9894bac30ff941336d24d95003213a63933ba0842fb26737a66c8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000126",
+        "start": 70,
+        "end": 91,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -101,6 +119,12 @@
           "voucher"
         ],
         "evidence_id": "9420d6247789ccdc5bb23cce"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "0ec7b4e5a2f74aff8cf994c7"
       }
     ],
     "issuer_review": {
@@ -149,11 +173,18 @@
         "spend_period": [
           {
             "source": 0,
-            "quote": "2.本優惠行程限於活動期間內以指定銀行信用卡刷付訂單全額費用方可享有。"
+            "quote": "2026/01/01~2026/12/31"
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "9e22f0a6d7b4aaf0cc8d3a9e53a145522fb83321a34f4c206c995ff653498da5"
+        }
+      ]
     }
   },
   "source_links": [],

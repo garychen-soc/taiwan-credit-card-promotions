@@ -32,6 +32,7 @@ def reward_claims(text: str) -> list[dict]:
                            "end": clause.start() + match.end(), "quote": match.group(),
                            "context": value.strip()})
         patterns = (
+            r"(?:享額外加碼新台幣|再加贈新台幣|最高享「)\s*([\d,]+)元(?:現金回饋|刷卡金)",
             r"(?:新戶|舊戶|附卡|上限|加贈|贈|送|回饋)\s*(?:為|新臺幣|NT\$)?\s*([\d,]+)\s*元刷卡金",
             r"(?:享|贈|送|回饋|加碼贈)\s*(?:一卡通綠點|環保綠點|紅利點數|寶雅會員點數|粉獅幣)\s*([\d,]+)\s*點",
             r"(?:贈|送|回饋|加碼贈)\s*([\d,]+)\s*(?:全點|P幣|蝦幣|mo幣)",
@@ -85,7 +86,7 @@ def reward_values(text: str) -> tuple[float | None, int | None]:
 def reward_unit(claim: dict) -> str:
     if claim["kind"] == "percent":
         return "percent"
-    text = claim["context"]
+    text = claim["context"].replace("賴點卡", "")
     for unit, pattern in (("CNY", r"人民幣|RMB|CNY"), ("JPY", r"日圓|日元|JPY"), ("USD", r"美元|美金|USD|US\$"), ("HKD", r"港幣|港元|HKD")):
         if re.search(pattern, text, re.I):
             return unit

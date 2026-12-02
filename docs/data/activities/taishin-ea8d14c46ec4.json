@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taishin-ea8d14c46ec4",
   "bank_id": "taishin",
   "title": "行健旅遊，指定行程折1,000元",
@@ -89,6 +89,15 @@
         "start": 41,
         "end": 56,
         "quote": "適用卡別：台新Richart卡"
+      },
+      {
+        "id": "80bed17458d4af0a81f20385",
+        "field": "offer_condition",
+        "document_hash": "9aeaf1a1803b90d507c77525d53693f7be301c0f7e3b9cd05161583ab79e3e4c",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 57,
+        "end": 94,
+        "quote": "行健旅遊訂購【團體行程】，刷Richart卡並支付全額，每人折1,000元"
       }
     ],
     "issues": [
@@ -100,6 +109,13 @@
           "card"
         ],
         "evidence_id": "1150820ba1358179ffac7a93"
+      },
+      {
+        "fields": [
+          "discount",
+          "threshold"
+        ],
+        "evidence_id": "80bed17458d4af0a81f20385"
       }
     ],
     "issuer_review": {
@@ -216,7 +232,21 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "行健旅遊訂購【團體行程】，刷Richart卡並支付全額，每人折1,000元",
+          "source": 6,
+          "source_sha256": "9d0ca1c55f6c41a405d6691d138797dfc0fec523ae20b7d89929057d3fb8f9a1",
+          "value": "discount"
+        },
+        {
+          "field": "threshold",
+          "quote": "行健旅遊訂購【團體行程】，刷Richart卡並支付全額，每人折1,000元",
+          "source": 6,
+          "source_sha256": "9d0ca1c55f6c41a405d6691d138797dfc0fec523ae20b7d89929057d3fb8f9a1"
+        }
+      ]
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-835fecfeab5b",
   "bank_id": "taipei_fubon",
   "title": "《慾望城國》",
@@ -61,6 +61,15 @@
         "start": 141,
         "end": 154,
         "quote": "優惠內容：富邦卡購票享9折"
+      },
+      {
+        "id": "f054d7ee310812506e0dbe01",
+        "field": "offer_condition",
+        "document_hash": "ffd88554419d4dd9aea902b99a85882e2eb6e4177fe9814c96e645d3da82e3c2",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000177",
+        "start": 84,
+        "end": 105,
+        "quote": "2026/10/14~2026/12/13"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "discount"
         ],
         "evidence_id": "9598aac5ded7eff96cf52ad5"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "f054d7ee310812506e0dbe01"
       }
     ],
     "issuer_review": {
@@ -108,7 +123,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/10/14~2026/12/13",
+          "source": 0,
+          "source_sha256": "0c6e64b4da688ee12ab5d08a36a3b9625287118d7781d9d3710702536ba30eb0"
+        }
+      ]
     }
   },
   "source_links": [],

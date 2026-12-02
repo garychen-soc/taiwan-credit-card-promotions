@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "sinopac-23b09556a7d6",
   "bank_id": "sinopac",
   "title": "【活動三｜好朋友限定!繳納指定稅款享回饋金】",
@@ -230,6 +230,15 @@
         "start": 695,
         "end": 745,
         "quote": "活動二及活動三皆為限量登錄，統一於1/1 00:00開放登錄，自登錄當月起享活動資格，不得溯及既往。"
+      },
+      {
+        "id": "6faf5151a83b20dc5d816c31",
+        "field": "offer_condition",
+        "document_hash": "5162ad150cc8ec9efa162bde12c3505a18c53e4c9de872b6f034c0f4b906b375",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+        "start": 325,
+        "end": 417,
+        "quote": "範例說明：若當月繳納兩筆指定稅款，第一筆1,620元、第二筆15,200元，系統將依各段金額計算回饋(每一級距以500元 × 0.2%計算) ，最終回饋金額以每卡戶每月上限100元為準"
       }
     ],
     "issues": [
@@ -299,6 +308,12 @@
           "period_scope"
         ],
         "evidence_id": "cf3c92414221b2dee052d67c"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "6faf5151a83b20dc5d816c31"
       }
     ],
     "title_source": {
@@ -399,6 +414,30 @@
         {
           "field": "period_scope",
           "quote": "活動二及活動三皆為限量登錄，統一於1/1 00:00開放登錄，自登錄當月起享活動資格，不得溯及既往。",
+          "source": 2,
+          "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
+        },
+        {
+          "field": "card",
+          "quote": "本活動限正卡持卡人於活動期間透過永豐銀行網站進行線上登錄",
+          "source": 2,
+          "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
+        },
+        {
+          "field": "cap",
+          "quote": "正附卡合併計算，每卡戶每月總回饋上限100元刷卡金，並於代繳成功之次次月陸續回饋(例: 7月繳納將於9月回饋、8月繳納將於10月回饋，依此類推)，將回饋至有效正卡人之信用卡帳單",
+          "source": 2,
+          "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
+        },
+        {
+          "field": "threshold",
+          "quote": "本活動回饋採「單筆每滿500元」為一級距計算，並以各筆金額分段計算後加總，每卡戶每月總回饋上限100元刷卡金",
+          "source": 2,
+          "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
+        },
+        {
+          "field": "cap",
+          "quote": "範例說明：若當月繳納兩筆指定稅款，第一筆1,620元、第二筆15,200元，系統將依各段金額計算回饋(每一級距以500元 × 0.2%計算) ，最終回饋金額以每卡戶每月上限100元為準",
           "source": 2,
           "source_sha256": "b47432c793b95a97b3e0a2291edea97aa1d460baa949e93810f691e34ca6c3a0"
         }

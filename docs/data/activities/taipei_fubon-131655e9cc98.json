@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-131655e9cc98",
   "bank_id": "taipei_fubon",
   "title": "舞台劇《明星養老院》2.0",
@@ -89,6 +89,15 @@
         "start": 347,
         "end": 357,
         "quote": "優惠折扣：購票享9折"
+      },
+      {
+        "id": "a36d5f170a7df671cf8a3399",
+        "field": "offer_condition",
+        "document_hash": "c5ac1cb38454fc79175c5856b97b6c83d04ad9174bd0b9724dc184e07523a137",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000081",
+        "start": 100,
+        "end": 121,
+        "quote": "2026/08/01~2026/12/27"
       }
     ],
     "issues": [
@@ -100,6 +109,12 @@
           "discount"
         ],
         "evidence_id": "8771d159a2cc9a6cbc706330"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "a36d5f170a7df671cf8a3399"
       }
     ],
     "issuer_review": {
@@ -136,7 +151,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/08/01~2026/12/27",
+          "source": 0,
+          "source_sha256": "946b4b6e5be4171309bab181b567d5326086cbcccb13a794a286225d81a3bc63"
+        }
+      ]
     }
   },
   "source_links": [],

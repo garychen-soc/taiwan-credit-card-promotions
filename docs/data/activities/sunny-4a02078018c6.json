@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "sunny-4a02078018c6",
   "bank_id": "sunny",
   "title": "陽信一卡通聯名卡「呷好逗相報」",
@@ -174,7 +174,15 @@
         "calendar_uid": "5aa9375afd24f5300c375895@card-promotion-radar"
       }
     ],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "unit": "percent",
+        "value": 5,
+        "conditions": "國內餐飲消費單筆滿2,000元(含)以上,登錄享最高5%現金紅利回饋。",
+        "evidence_id": "edb99270afcdf96f91d00e58"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-11-01",
@@ -278,6 +286,33 @@
         "start": 473,
         "end": 518,
         "quote": "計算至整位數),本行最遲將於消費月之次次月月底前回饋紅利點數至正卡持卡人信用卡帳戶,不得要"
+      },
+      {
+        "id": "edb99270afcdf96f91d00e58",
+        "field": "reward",
+        "document_hash": "6a9afa25ca58ed2ebfeebaa14a02dabb34faa28ffa8bc3f788f21a7dba94a76a",
+        "url": "https://www.sunnybank.com.tw/activityevent/115eatwell/web.html",
+        "start": 122,
+        "end": 157,
+        "quote": "國內餐飲消費單筆滿2,000元(含)以上,登錄享最高5%現金紅利回饋。"
+      },
+      {
+        "id": "8ba318116816e2df792e9cdb",
+        "field": "offer_condition",
+        "document_hash": "6a9afa25ca58ed2ebfeebaa14a02dabb34faa28ffa8bc3f788f21a7dba94a76a",
+        "url": "https://www.sunnybank.com.tw/activityevent/115eatwell/web.html",
+        "start": 122,
+        "end": 157,
+        "quote": "國內餐飲消費單筆滿2,000元(含)以上,登錄享最高5%現金紅利回饋。"
+      },
+      {
+        "id": "7ac922f1a0a2b6cf9a14bbcf",
+        "field": "offer_condition",
+        "document_hash": "6a9afa25ca58ed2ebfeebaa14a02dabb34faa28ffa8bc3f788f21a7dba94a76a",
+        "url": "https://www.sunnybank.com.tw/activityevent/115eatwell/web.html",
+        "start": 219,
+        "end": 265,
+        "quote": "※5%回饋=基本回饋1.1%(無上限)+國內餐飲消費3.9%(正附卡每月歸戶上限200點)。"
       }
     ],
     "issues": [
@@ -319,6 +354,24 @@
           "card"
         ],
         "evidence_id": "4cd50ad08e38d6cfbbcd7337"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "edb99270afcdf96f91d00e58"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "8ba318116816e2df792e9cdb"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "7ac922f1a0a2b6cf9a14bbcf"
       }
     ],
     "issuer_review": {
@@ -344,10 +397,51 @@
           "checked_at": "2026-12-02T10:17:14.185916+00:00",
           "format": "html",
           "label": ""
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115eatwell/web_01.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:55.683711+00:00",
+          "sha256": "bc958322ca75420eb5984752fdfac1fb218c53f75240af8c6fbbdc76fe072fe8"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115eatwell/web_02.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:55.902392+00:00",
+          "sha256": "ab780565fa5325b1e1db2e0b13f540ab453fabf37abc39c870d3fa6af871abae"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115eatwell/web_03.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:56.151650+00:00",
+          "sha256": "9386bab868c3f247adfb0b8ac5a5892eb9aa2eebe3050aa18567e31966b15513"
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "quote": "國內餐飲消費單筆滿2,000元(含)以上,登錄享最高5%現金紅利回饋。",
+          "source": 2,
+          "source_sha256": "bc958322ca75420eb5984752fdfac1fb218c53f75240af8c6fbbdc76fe072fe8",
+          "field": "benefit",
+          "value": "points"
+        },
+        {
+          "quote": "※5%回饋=基本回饋1.1%(無上限)+國內餐飲消費3.9%(正附卡每月歸戶上限200點)。",
+          "source": 2,
+          "source_sha256": "bc958322ca75420eb5984752fdfac1fb218c53f75240af8c6fbbdc76fe072fe8",
+          "field": "cap"
+        }
+      ]
     }
   },
   "source_links": [],

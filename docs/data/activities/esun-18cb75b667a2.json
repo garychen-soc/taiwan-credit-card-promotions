@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-18cb75b667a2",
   "bank_id": "esun",
   "title": "池上牧野渡假村",
@@ -99,6 +99,24 @@
         "start": 1468,
         "end": 1573,
         "quote": "本優惠限刷玉山銀行信用卡或簽帳金融卡結帳始享優惠，恕不得與其他優惠合併使用；透過街口支付、LINE Pay、Apple Pay、Google Pay、Samsung Pay或其他第三方支付結帳者恕無法參加本活動"
+      },
+      {
+        "id": "819af97d8b7763acdcddd4bc",
+        "field": "offer_condition",
+        "document_hash": "9a7fc7e8bf943f19c9adf00dd8e04f362d74c0a7c198721269929c1fa0d3d467",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3108",
+        "start": 1262,
+        "end": 1293,
+        "quote": "玉山信用卡或簽帳金融電話訂房，住宿享「豪華房型」現場售價95折"
+      },
+      {
+        "id": "da6c1851de7607eac4c8864d",
+        "field": "offer_condition",
+        "document_hash": "9a7fc7e8bf943f19c9adf00dd8e04f362d74c0a7c198721269929c1fa0d3d467",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3108",
+        "start": 1444,
+        "end": 1466,
+        "quote": "本優惠已含稅金及服務費，並依房型人數贈送早餐"
       }
     ],
     "issues": [
@@ -110,6 +128,19 @@
           "card"
         ],
         "evidence_id": "8ac761e5c73f6182544d5a22"
+      },
+      {
+        "fields": [
+          "discount",
+          "card"
+        ],
+        "evidence_id": "819af97d8b7763acdcddd4bc"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "da6c1851de7607eac4c8864d"
       }
     ],
     "issuer_review": {
@@ -145,7 +176,34 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "玉山信用卡或簽帳金融電話訂房，住宿享「豪華房型」現場售價95折",
+          "source": 0,
+          "source_sha256": "52952e273a3c1cffd20d972eeb6612bf3163a761cf0318a972a058a07a872537",
+          "value": "discount"
+        },
+        {
+          "field": "card",
+          "quote": "玉山信用卡或簽帳金融電話訂房，住宿享「豪華房型」現場售價95折",
+          "source": 0,
+          "source_sha256": "52952e273a3c1cffd20d972eeb6612bf3163a761cf0318a972a058a07a872537"
+        },
+        {
+          "field": "benefit",
+          "quote": "本優惠已含稅金及服務費，並依房型人數贈送早餐",
+          "source": 0,
+          "source_sha256": "52952e273a3c1cffd20d972eeb6612bf3163a761cf0318a972a058a07a872537",
+          "value": "gift"
+        },
+        {
+          "field": "card",
+          "quote": "本優惠限刷玉山銀行信用卡或簽帳金融卡結帳始享優惠，恕不得與其他優惠合併使用；透過街口支付、LINE Pay、Apple Pay、Google Pay、Samsung Pay或其他第三方支付結帳者恕無法參加本活動",
+          "source": 0,
+          "source_sha256": "52952e273a3c1cffd20d972eeb6612bf3163a761cf0318a972a058a07a872537"
+        }
+      ]
     }
   },
   "source_links": [

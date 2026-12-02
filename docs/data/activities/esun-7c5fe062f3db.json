@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-7c5fe062f3db",
   "bank_id": "esun",
   "title": "分期滿額贈",
@@ -137,13 +137,15 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "points"
         ],
         "evidence_id": "1960ee5eeee85e862271c755"
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "points"
         ],
         "evidence_id": "d407f44f6980f502cf8038c4"
       },
@@ -209,6 +211,32 @@
           "quote": "單筆分期滿 80,000元以上，贈「1,400點全國電子點數」(限量100份)。",
           "source": 0,
           "source_sha256": "f3b790eecb3b45f95731fd8e0840dea353e5bed8267fbe3cdc3273c1b8006dbf"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿 25,000元以上，贈「400點全國電子點數」(限量300份)",
+          "source": 0,
+          "source_sha256": "f3b790eecb3b45f95731fd8e0840dea353e5bed8267fbe3cdc3273c1b8006dbf"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿 80,000元以上，贈「1,400點全國電子點數」(限量100份)",
+          "source": 0,
+          "source_sha256": "f3b790eecb3b45f95731fd8e0840dea353e5bed8267fbe3cdc3273c1b8006dbf"
+        },
+        {
+          "field": "benefit",
+          "quote": "單筆分期滿 25,000元以上，贈「400點全國電子點數」(限量300份)",
+          "source": 0,
+          "source_sha256": "f3b790eecb3b45f95731fd8e0840dea353e5bed8267fbe3cdc3273c1b8006dbf",
+          "value": "points"
+        },
+        {
+          "field": "benefit",
+          "quote": "單筆分期滿 80,000元以上，贈「1,400點全國電子點數」(限量100份)",
+          "source": 0,
+          "source_sha256": "f3b790eecb3b45f95731fd8e0840dea353e5bed8267fbe3cdc3273c1b8006dbf",
+          "value": "points"
         }
       ]
     }

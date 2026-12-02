@@ -1113,7 +1113,8 @@ def compile_public_catalog(activities, health):
             quote = reviewed.get("confirmed_spending_quote")
             if quote and quote in scoped_derivation_text(item["terms_raw"], item["title"]):
                 from .extractors import _parse_period
-                dates = _parse_period(quote, int(quote[:4]))
+                year = reviewed["period_source_year"] if "period_source_year" in reviewed else int(quote[:4])
+                dates = _parse_period(quote, year)
                 if not dates or not dates[1]:
                     raise ValueError("Invalid reviewed purchase period for " + item["id"])
                 start, end = (day.isoformat() for day in dates)
@@ -1155,7 +1156,9 @@ def bind_reviewed_registration(item, reviewed):
     if not target:
         return
     year = int(starts[0][:4]) if starts else int(re.search(r"20\d{2}/", quote).group()[:4])
-    parsed = _registration_windows(quote, year)
+    parsed = _registration_windows(quote, year,
+                                   date.fromisoformat(item["start_date"]) if item.get("start_date") else None,
+                                   date.fromisoformat(item["end_date"]) if item.get("end_date") else None)
     if starts:
         if [window.start for window in parsed] != starts or any(window.end for window in parsed):
             raise ValueError("Invalid reviewed opening times for " + item["id"])

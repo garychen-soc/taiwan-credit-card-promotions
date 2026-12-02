@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-b2a706f309b3",
   "bank_id": "esun",
   "title": "【VOLVO車主專屬】新申辦玉山Unicard專屬首刷活動",
@@ -100,7 +100,8 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "points"
         ],
         "evidence_id": "a5e4416321309763310eb7dc"
       },
@@ -200,6 +201,19 @@
         {
           "field": "cap",
           "quote": "須於活動期間首次申辦玉山Unicard正卡且核卡成功，並於核卡後30天內持該卡新增一般消費累積滿999元，始符合回饋資格，每歸戶限回饋1次，回饋上限200點。",
+          "source": 0,
+          "source_sha256": "1bdd8d4abb076a0fd9e4956cd5331103d24abf7322fec34dcf7509368bb67d78"
+        },
+        {
+          "field": "benefit",
+          "quote": "活動期間內透過VOLVO專屬連結首次申辦玉山Unicard正卡，於核卡後30天內持該卡新增一般消費累積滿999元，不分新舊戶享「玉山e point 200點」回饋",
+          "source": 0,
+          "source_sha256": "1bdd8d4abb076a0fd9e4956cd5331103d24abf7322fec34dcf7509368bb67d78",
+          "value": "points"
+        },
+        {
+          "field": "threshold",
+          "quote": "活動期間內透過VOLVO專屬連結首次申辦玉山Unicard正卡，於核卡後30天內持該卡新增一般消費累積滿999元，不分新舊戶享「玉山e point 200點」回饋",
           "source": 0,
           "source_sha256": "1bdd8d4abb076a0fd9e4956cd5331103d24abf7322fec34dcf7509368bb67d78"
         }

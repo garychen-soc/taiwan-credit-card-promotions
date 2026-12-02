@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "yuanta-3f4a32707d4c",
   "bank_id": "yuanta",
   "title": "【已額滿】Apple Pay綁定元大指定Visa信用卡 消費滿額享200元超商購物金",
@@ -171,6 +171,15 @@
         "start": 566,
         "end": 616,
         "quote": "持卡人須於2026/12/31 23:59前至活動登錄專區完成登錄，贈品限量18,000名，滿額即止"
+      },
+      {
+        "id": "e888101dbf58d56daa9fe08d",
+        "field": "offer_condition",
+        "document_hash": "12e6d70aa4bf01fd42a3b1093ae6676e0b8461fac7109c60ce736c098dc27a37",
+        "url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6b5609431f0000033260",
+        "start": 540,
+        "end": 738,
+        "quote": "3.本活動係以登錄成功且符合活動條件之先後順序計算。持卡人須於2026/12/31 23:59前至活動登錄專區完成登錄，贈品限量18,000名，滿額即止。若未於登錄截止時間內完成登錄（包括但不限於任何因電腦、網路、電話、技術問題等事由）或資料輸入錯誤者（最終登錄資料以元大銀行系統留存紀錄為準），即視為自動放棄參加活動資格，恕無法補登錄或要求延期，亦不得額外要求以其他方式獲得回饋或主張任何權益。"
       }
     ],
     "issues": [
@@ -233,6 +242,12 @@
           "registration_scope"
         ],
         "evidence_id": "c511221f1379f4fbcdaf01c0"
+      },
+      {
+        "fields": [
+          "registration_rule"
+        ],
+        "evidence_id": "e888101dbf58d56daa9fe08d"
       }
     ],
     "issuer_review": {
@@ -290,7 +305,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "3.本活動係以登錄成功且符合活動條件之先後順序計算。持卡人須於2026/12/31 23:59前至活動登錄專區完成登錄，贈品限量18,000名，滿額即止。若未於登錄截止時間內完成登錄（包括但不限於任何因電腦、網路、電話、技術問題等事由）或資料輸入錯誤者（最終登錄資料以元大銀行系統留存紀錄為準），即視為自動放棄參加活動資格，恕無法補登錄或要求延期，亦不得額外要求以其他方式獲得回饋或主張任何權益。",
+          "source": 0,
+          "source_sha256": "36538a2fdf548a12e33e08cd2acd7aa10b827dff78680b6d9bee987681c50768"
+        }
+      ]
     }
   },
   "source_links": [

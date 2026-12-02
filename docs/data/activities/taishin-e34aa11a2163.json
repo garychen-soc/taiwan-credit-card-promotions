@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taishin-e34aa11a2163",
   "bank_id": "taishin",
   "title": "五福旅遊，指定行程折1,000元",
@@ -81,7 +81,9 @@
     "condition_clauses": [
       {
         "fields": [
-          "card"
+          "card",
+          "discount",
+          "threshold"
         ],
         "evidence_id": "b4593b3b8e78105203a0acdf"
       }
@@ -128,7 +130,27 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "訂購五福旅遊指定「日本關西」團體行程，刷台新信用卡，並支付全額，每人每卡折1,000元",
+          "source": 2,
+          "source_sha256": "9d0ca1c55f6c41a405d6691d138797dfc0fec523ae20b7d89929057d3fb8f9a1",
+          "value": "discount"
+        },
+        {
+          "field": "threshold",
+          "quote": "訂購五福旅遊指定「日本關西」團體行程，刷台新信用卡，並支付全額，每人每卡折1,000元",
+          "source": 2,
+          "source_sha256": "9d0ca1c55f6c41a405d6691d138797dfc0fec523ae20b7d89929057d3fb8f9a1"
+        },
+        {
+          "field": "card",
+          "quote": "訂購五福旅遊指定「日本關西」團體行程，刷台新信用卡，並支付全額，每人每卡折1,000元",
+          "source": 2,
+          "source_sha256": "9d0ca1c55f6c41a405d6691d138797dfc0fec523ae20b7d89929057d3fb8f9a1"
+        }
+      ]
     }
   },
   "source_links": [

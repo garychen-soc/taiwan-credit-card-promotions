@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-dd72765624ff",
   "bank_id": "taipei_fubon",
   "title": "富邦信用卡單筆自動分期服務",
@@ -89,6 +89,24 @@
         "start": 217,
         "end": 262,
         "quote": "「單筆自動分期」服務（下稱本服務）僅限台北富邦銀行信用卡正卡持卡人申請，惟正、附卡均可設定"
+      },
+      {
+        "id": "1d80d8f1e1475a47afb45f2a",
+        "field": "offer_condition",
+        "document_hash": "7540a1edb5f763d03765407d1819b9445fffab9076cc839b916dafdfc5b979c8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000210",
+        "start": 97,
+        "end": 118,
+        "quote": "2026/02/01~2026/12/31"
+      },
+      {
+        "id": "5b91022451577801a904a282",
+        "field": "offer_condition",
+        "document_hash": "7540a1edb5f763d03765407d1819b9445fffab9076cc839b916dafdfc5b979c8",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000210",
+        "start": 891,
+        "end": 963,
+        "quote": "分期利率=本行指數型房貸基準利率(I)+不同客戶區隔適用之分期加碼利率(加碼利率區間2.91%~12.29%，依個人信用評等調整)，上限為15%"
       }
     ],
     "issues": [
@@ -100,6 +118,18 @@
           "card"
         ],
         "evidence_id": "d84906a078d9f5a3d7f85b9e"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "1d80d8f1e1475a47afb45f2a"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "5b91022451577801a904a282"
       }
     ],
     "issuer_review": {
@@ -137,7 +167,27 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/02/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "2647588ad2f13bafaffe48f2442ad8b0a14f4d54a0f4c5c9dcbbf5897cf7cf43"
+        },
+        {
+          "field": "card",
+          "quote": "「單筆自動分期」服務（下稱本服務）僅限台北富邦銀行信用卡正卡持卡人申請，惟正、附卡均可設定",
+          "source": 0,
+          "source_sha256": "2647588ad2f13bafaffe48f2442ad8b0a14f4d54a0f4c5c9dcbbf5897cf7cf43"
+        },
+        {
+          "field": "benefit",
+          "quote": "分期利率=本行指數型房貸基準利率(I)+不同客戶區隔適用之分期加碼利率(加碼利率區間2.91%~12.29%，依個人信用評等調整)，上限為15%",
+          "source": 0,
+          "source_sha256": "2647588ad2f13bafaffe48f2442ad8b0a14f4d54a0f4c5c9dcbbf5897cf7cf43",
+          "value": "installment"
+        }
+      ]
     }
   },
   "source_links": [],

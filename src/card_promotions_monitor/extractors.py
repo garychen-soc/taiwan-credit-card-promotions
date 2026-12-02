@@ -1610,6 +1610,8 @@ def _parse_period(value: str, default_year: int) -> tuple[date, date | None] | N
     # original quote in evidence; normalization is only for value parsing.
     value = unicodedata.normalize("NFKC", value)
     one_day = re.fullmatch(r"刷卡指定\s*消費期間\s*(?:(20\d{2})[/.])?(\d{1,2})[/.](\d{1,2})(?:\s*\(限當日下單\))?", value.strip())
+    if not one_day:
+        one_day = re.fullmatch(r"(?:(20\d{2})/)?(\d{1,2})/(\d{1,2})當日(?:以|持)[^。\n]{2,30}信用卡消費[^。\n]{1,50}", value.strip())
     if one_day:
         try:
             day=date(int(one_day.group(1) or default_year),int(one_day.group(2)),int(one_day.group(3)))

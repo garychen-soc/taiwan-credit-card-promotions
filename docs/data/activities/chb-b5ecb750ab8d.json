@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "chb-b5ecb750ab8d",
   "bank_id": "chb",
   "title": "【藝文娛樂】刷Visa商旅御璽Fun心卡，追星/藝文購票最高享3%回饋！",
@@ -228,6 +228,15 @@
         "start": 446,
         "end": 492,
         "quote": "3. 刷卡金回饋每月限量200名，贈完為止，每月每一歸戶 (正附卡合計)回饋上限為200元。"
+      },
+      {
+        "id": "71e921a14070e480c813bc50",
+        "field": "offer_condition",
+        "document_hash": "30e5b88baea8ebea05afcdf7110d6aa64bdb65bf7f32f8996ed9bc40aa8aa52b",
+        "url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3531",
+        "start": 373,
+        "end": 444,
+        "quote": "登錄只取得參加活動資格，並非保證獲得回饋，滿額贈活動採限量回饋，限量名額以交易時間排序，回饋名單以彰化銀行資料為主，限回饋至正卡持卡人信用帳戶"
       }
     ],
     "issues": [
@@ -258,7 +267,8 @@
       },
       {
         "fields": [
-          "channel"
+          "channel",
+          "card"
         ],
         "evidence_id": "24b539e609a69807632f9a0f"
       },
@@ -299,6 +309,12 @@
           "cap"
         ],
         "evidence_id": "f047ee79ed5b34b7ba8a7ae2"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "71e921a14070e480c813bc50"
       }
     ],
     "issuer_review": {
@@ -364,6 +380,24 @@
         {
           "field": "cap",
           "quote": "3. 刷卡金回饋每月限量200名，贈完為止，每月每一歸戶 (正附卡合計)回饋上限為200元。",
+          "source": 2,
+          "source_sha256": "a49a30ebe573cd572b6baeeb367c3c8c5959ed0217700444d5ca3f3c4e58b575"
+        },
+        {
+          "field": "cap",
+          "quote": "活動期間內，於指定購票平台『tixcraft拓元售票、寬宏售票系統、KKTIX』，刷彰銀刷Visa商旅御璽Fun心卡購票並至彰銀官網完成活動登錄，享刷卡金最高3%回饋(含卡片0.6%原始回饋)，每月每戶回饋上限200元，每月限量200名",
+          "source": 2,
+          "source_sha256": "a49a30ebe573cd572b6baeeb367c3c8c5959ed0217700444d5ca3f3c4e58b575"
+        },
+        {
+          "field": "card",
+          "quote": "1. 正卡持卡人須於活動登錄期間於彰化銀行網站 (彰銀官網--信用卡--優惠訊息/登錄--活動登錄) 成功完成登錄，以彰銀信用卡於指定通路之消費方得享有刷卡金回饋資格，且不得與其他優惠合併使用，限回饋至正卡持卡人信用帳戶",
+          "source": 2,
+          "source_sha256": "a49a30ebe573cd572b6baeeb367c3c8c5959ed0217700444d5ca3f3c4e58b575"
+        },
+        {
+          "field": "card",
+          "quote": "登錄只取得參加活動資格，並非保證獲得回饋，滿額贈活動採限量回饋，限量名額以交易時間排序，回饋名單以彰化銀行資料為主，限回饋至正卡持卡人信用帳戶",
           "source": 2,
           "source_sha256": "a49a30ebe573cd572b6baeeb367c3c8c5959ed0217700444d5ca3f3c4e58b575"
         }

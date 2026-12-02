@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-7eff2d021a8b",
   "bank_id": "taipei_fubon",
   "title": "《崔斯坦與伊索德》",
@@ -61,6 +61,15 @@
         "start": 189,
         "end": 209,
         "quote": "優惠內容： 富邦信用卡友購票享95折優惠"
+      },
+      {
+        "id": "5618883d0da0ae7f288a56ab",
+        "field": "offer_condition",
+        "document_hash": "302ff1d5ca70cd11fcd07e7b2b3abf2f0b24a8b71849a2652ed3589c1a516cde",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000183",
+        "start": 92,
+        "end": 113,
+        "quote": "2026/11/19~2027/05/30"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "discount"
         ],
         "evidence_id": "aa509f3b60e85bad49a93865"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "5618883d0da0ae7f288a56ab"
       }
     ],
     "issuer_review": {
@@ -126,7 +141,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/11/19~2027/05/30",
+          "source": 0,
+          "source_sha256": "bb101ea2ff96389af0313d08c0c780962fccb1ba4c48fc4b752e2e22c12c2ab7"
+        }
+      ]
     }
   },
   "source_links": [],

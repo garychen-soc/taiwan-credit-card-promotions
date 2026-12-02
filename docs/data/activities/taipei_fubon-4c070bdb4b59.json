@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-4c070bdb4b59",
   "bank_id": "taipei_fubon",
   "title": "全明星喜劇《英雄所賤略同》",
@@ -69,6 +69,15 @@
         "start": 463,
         "end": 481,
         "quote": "3. 結帳時，使用富邦信用卡即享優惠"
+      },
+      {
+        "id": "9add38e61e92840ab551202f",
+        "field": "offer_condition",
+        "document_hash": "c03d95b801ae689940afde6652a6576da347b83b2e724bf190c962f63810b37e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000124",
+        "start": 100,
+        "end": 121,
+        "quote": "2026/04/08~2026/12/27"
       }
     ],
     "issues": [
@@ -86,6 +95,12 @@
           "card"
         ],
         "evidence_id": "d84e2f3804c4d23e9474458a"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "9add38e61e92840ab551202f"
       }
     ],
     "issuer_review": {
@@ -122,7 +137,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/04/08~2026/12/27",
+          "source": 0,
+          "source_sha256": "b8af45bf411a9a2fe4dc1150f658c943aba536bae5d16421723e1b65206b64e4"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-ad84f50803a1",
   "bank_id": "taipei_fubon",
   "title": "澎湖福朋喜來登酒店",
@@ -75,6 +75,15 @@
         "start": 101,
         "end": 149,
         "quote": "於澎湖福朋喜來登酒店官網以富邦卡訂房，「信用卡專案」，專享酒店住宿85折優惠，並贈送金牌啤酒兩瓶"
+      },
+      {
+        "id": "aec9b257e87a9397b85c9058",
+        "field": "offer_condition",
+        "document_hash": "b6792e1f1327f602733be2a02ae2e30746d0f095eab5c8a3c65536be0bd50909",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000059",
+        "start": 79,
+        "end": 100,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -87,6 +96,12 @@
           "discount"
         ],
         "evidence_id": "4887c045bd8a71e19af3109b"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "aec9b257e87a9397b85c9058"
       }
     ],
     "issuer_review": {
@@ -123,7 +138,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "907ea3e0e204553e5f72a213a838924400cbffcc4d739a0ad3ccef3934f0920d"
+        }
+      ]
     }
   },
   "source_links": [],

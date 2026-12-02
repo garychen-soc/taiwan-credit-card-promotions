@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taishin-e43380a50800",
   "bank_id": "taishin",
   "title": "雞湯大叔消費享肉品加量，Richart卡再享最高10%",
@@ -120,7 +120,9 @@
       },
       {
         "fields": [
-          "card"
+          "card",
+          "gift",
+          "channel"
         ],
         "evidence_id": "3f6dc71029e521838de4f27f"
       },
@@ -188,6 +190,25 @@
         {
           "field": "card",
           "quote": "適用卡別：台新信用卡／簽帳金融卡",
+          "source": 2,
+          "source_sha256": "c2d6bb9f6e0e2e566cb7f133a934d555a70930c76b7d126ece5e18f875e182c6"
+        },
+        {
+          "field": "benefit",
+          "quote": "於【雞湯大叔】餐廳內用消費，刷台新信用卡/簽帳金融卡並出示「阿爾法餐飲集團－加肉祭」優惠券，享「肉品加量50%」優惠！(價值79元)",
+          "source": 2,
+          "source_sha256": "c2d6bb9f6e0e2e566cb7f133a934d555a70930c76b7d126ece5e18f875e182c6",
+          "value": "gift"
+        },
+        {
+          "field": "card",
+          "quote": "於【雞湯大叔】餐廳內用消費，刷台新信用卡/簽帳金融卡並出示「阿爾法餐飲集團－加肉祭」優惠券，享「肉品加量50%」優惠！(價值79元)",
+          "source": 2,
+          "source_sha256": "c2d6bb9f6e0e2e566cb7f133a934d555a70930c76b7d126ece5e18f875e182c6"
+        },
+        {
+          "field": "channel",
+          "quote": "於【雞湯大叔】餐廳內用消費，刷台新信用卡/簽帳金融卡並出示「阿爾法餐飲集團－加肉祭」優惠券，享「肉品加量50%」優惠！(價值79元)",
           "source": 2,
           "source_sha256": "c2d6bb9f6e0e2e566cb7f133a934d555a70930c76b7d126ece5e18f875e182c6"
         }

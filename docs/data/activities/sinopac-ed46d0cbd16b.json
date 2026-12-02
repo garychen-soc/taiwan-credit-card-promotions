@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "sinopac-ed46d0cbd16b",
   "bank_id": "sinopac",
   "title": "永豐帳戶扣繳卡費活動",
@@ -283,7 +283,20 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "2026/1/1~12/31期間首次成功以永豐銀行/京城銀行帳戶自動扣繳本人之永豐信用卡費，並完成登錄者，享500元刷卡金回饋(每戶限回饋一次)",
+          "source": 3,
+          "source_sha256": "5f9dd7fdaca69f2d1e29c177c1981233ac6907d504148e20043d50798fe6f6b1"
+        },
+        {
+          "field": "card",
+          "quote": "約定自動轉帳繳款者，須限定以正卡持卡人本人之帳戶繳付本人之信用卡款",
+          "source": 3,
+          "source_sha256": "5f9dd7fdaca69f2d1e29c177c1981233ac6907d504148e20043d50798fe6f6b1"
+        }
+      ]
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-9a2e9b6bf62b",
   "bank_id": "taipei_fubon",
   "title": "烏克蘭國家歌劇院管弦樂團",
@@ -61,6 +61,15 @@
         "start": 194,
         "end": 231,
         "quote": "優惠內容：全啟售票期間富邦卡友享92折 (折扣適用$3,500元以上票區)"
+      },
+      {
+        "id": "c95351e21cbab24530a85119",
+        "field": "offer_condition",
+        "document_hash": "d8e53ef574b7590b2991843f461f3d2f14e5be14aac8ea1b02e7f37038583eba",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000163",
+        "start": 89,
+        "end": 110,
+        "quote": "2026/09/10~2026/12/27"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "discount"
         ],
         "evidence_id": "80cd6fda6fc64ccb8dade409"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "c95351e21cbab24530a85119"
       }
     ],
     "issuer_review": {
@@ -108,7 +123,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/09/10~2026/12/27",
+          "source": 0,
+          "source_sha256": "cc58d79c333bd4e6031acbf1aa46ab2d13e79281938280b4b135b627b53c33ff"
+        }
+      ]
     }
   },
   "source_links": [],

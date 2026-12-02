@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-3f9eff0d3eaf",
   "bank_id": "taipei_fubon",
   "title": "J卡韓國專屬伴手禮",
@@ -93,6 +93,15 @@
         "start": 831,
         "end": 894,
         "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次韓國行程中，須於兌換當日(含)前一週內累積消費滿50,000韓圜(正附卡合併計算)"
+      },
+      {
+        "id": "2a61107f5fc60c3fe4e91c0d",
+        "field": "offer_condition",
+        "document_hash": "8c4d951e22d5f7937767a83e808b94a5ff417ce93d62a2386cf9769404ca223e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000005",
+        "start": 87,
+        "end": 108,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -107,7 +116,9 @@
       },
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "gift",
+          "card"
         ],
         "evidence_id": "784ea415423cb2db32525eee"
       },
@@ -117,6 +128,12 @@
           "threshold"
         ],
         "evidence_id": "df75fe6352a84f15bcdcdd28"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "2a61107f5fc60c3fe4e91c0d"
       }
     ],
     "issuer_review": {
@@ -170,7 +187,39 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "於該次韓國行程中，須於兌換當日(含)前一週內累積消費滿50,000韓圜(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【韓國伴手禮兌換券】免費兌換伴手禮",
+          "source": 0,
+          "source_sha256": "8d471d9d6929c934ed82fe6922dcbe75b4fe2002c9c54823aad3b34d9c23dbb1",
+          "value": "gift"
+        },
+        {
+          "field": "threshold",
+          "quote": "於該次韓國行程中，須於兌換當日(含)前一週內累積消費滿50,000韓圜(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【韓國伴手禮兌換券】免費兌換伴手禮",
+          "source": 0,
+          "source_sha256": "8d471d9d6929c934ed82fe6922dcbe75b4fe2002c9c54823aad3b34d9c23dbb1"
+        },
+        {
+          "field": "card",
+          "quote": "於該次韓國行程中，須於兌換當日(含)前一週內累積消費滿50,000韓圜(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【韓國伴手禮兌換券】免費兌換伴手禮",
+          "source": 0,
+          "source_sha256": "8d471d9d6929c934ed82fe6922dcbe75b4fe2002c9c54823aad3b34d9c23dbb1"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "8d471d9d6929c934ed82fe6922dcbe75b4fe2002c9c54823aad3b34d9c23dbb1"
+        },
+        {
+          "field": "threshold",
+          "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次韓國行程中，須於兌換當日(含)前一週內累積消費滿50,000韓圜(正附卡合併計算)",
+          "source": 0,
+          "source_sha256": "8d471d9d6929c934ed82fe6922dcbe75b4fe2002c9c54823aad3b34d9c23dbb1"
+        }
+      ]
     }
   },
   "source_links": [],

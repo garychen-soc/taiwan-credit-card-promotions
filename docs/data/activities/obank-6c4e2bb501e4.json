@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "obank-6c4e2bb501e4",
   "bank_id": "obank",
   "title": "全支付首次綁定王道銀行簽帳金融卡，單筆消費滿額享最高50全點限量回饋！",
@@ -113,7 +113,8 @@
       },
       {
         "fields": [
-          "cap"
+          "cap",
+          "points"
         ],
         "evidence_id": "1c9b08159008912ec4fce432"
       }
@@ -177,7 +178,21 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "本活動每週回饋限量10,000全點，活動期間總回饋上限27萬全點，按首次成功綁定後之消費優先順序計算，贈完為止",
+          "source": 3,
+          "source_sha256": "4f25af54194eb29985cb75577ff005af6e04af5d1a302ac14472b167697c81b8",
+          "value": "points"
+        },
+        {
+          "field": "cap",
+          "quote": "本活動每週回饋限量10,000全點，活動期間總回饋上限27萬全點，按首次成功綁定後之消費優先順序計算，贈完為止",
+          "source": 3,
+          "source_sha256": "4f25af54194eb29985cb75577ff005af6e04af5d1a302ac14472b167697c81b8"
+        }
+      ]
     }
   },
   "source_links": [],

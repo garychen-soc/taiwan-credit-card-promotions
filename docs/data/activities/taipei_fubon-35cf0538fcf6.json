@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-35cf0538fcf6",
   "bank_id": "taipei_fubon",
   "title": "高鐵/臺鐵購票優惠",
@@ -190,6 +190,24 @@
         "start": 1987,
         "end": 2078,
         "quote": "持卡人於計算回饋時需持有所回饋類別之有效卡，且上一期無逾期未繳款之紀錄；若持卡人終止信用卡或遭本行停止使用信用卡權利、延滯繳款或其他違反本行信用卡約定條款等情事時，將喪失活動回饋資格"
+      },
+      {
+        "id": "d7d093dbefceb16770768e33",
+        "field": "offer_condition",
+        "document_hash": "9c79ce428b1e20a268464178661eab8473c15063c5ed3a6d5853620a76428927",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000288",
+        "start": 89,
+        "end": 110,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "94fdc0128069023cbf530961",
+        "field": "offer_condition",
+        "document_hash": "9c79ce428b1e20a268464178661eab8473c15063c5ed3a6d5853620a76428927",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000288",
+        "start": 763,
+        "end": 811,
+        "quote": "限以正卡持卡人本人之台北富邦銀行存款帳戶，約定扣繳台北富邦銀行信用卡正卡(含其下附卡)之應付帳款"
       }
     ],
     "issues": [
@@ -241,6 +259,18 @@
           "card"
         ],
         "evidence_id": "8ff594695c6a12ca0d442252"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "d7d093dbefceb16770768e33"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "94fdc0128069023cbf530961"
       }
     ],
     "issuer_review": {
@@ -313,7 +343,26 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "b8b036c1faed74bc7a292360874fdd8b446263e75e513c2d6d740bc2abc73718"
+        },
+        {
+          "field": "card",
+          "quote": "限以正卡持卡人本人之台北富邦銀行存款帳戶，約定扣繳台北富邦銀行信用卡正卡(含其下附卡)之應付帳款",
+          "source": 0,
+          "source_sha256": "b8b036c1faed74bc7a292360874fdd8b446263e75e513c2d6d740bc2abc73718"
+        },
+        {
+          "field": "cap",
+          "quote": "富邦Costco世界卡每戶每月加碼高鐵/臺鐵消費回饋上限為550元刷卡金、富邦Costco鈦商卡及富邦Costco鈦金卡每戶每月加碼高鐵/臺鐵消費回饋上限為450元刷卡金",
+          "source": 0,
+          "source_sha256": "b8b036c1faed74bc7a292360874fdd8b446263e75e513c2d6d740bc2abc73718"
+        }
+      ]
     }
   },
   "source_links": [

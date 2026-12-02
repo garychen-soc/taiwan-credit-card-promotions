@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-1497cb2d9e5c",
   "bank_id": "taipei_fubon",
   "title": "創作社劇團《孃孃狂言》",
@@ -61,6 +61,15 @@
         "start": 165,
         "end": 185,
         "quote": "優惠內容： 富邦信用卡友購票享95折優惠"
+      },
+      {
+        "id": "1d62eea8564fb9519b04bd98",
+        "field": "offer_condition",
+        "document_hash": "cf664d776163db6dcd4c3f7c80fdabd5d7ecffaed462d004738c23ffda08b38a",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000184",
+        "start": 89,
+        "end": 110,
+        "quote": "2026/11/19~2027/06/06"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "discount"
         ],
         "evidence_id": "0ec7117a2d3851955633085a"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "1d62eea8564fb9519b04bd98"
       }
     ],
     "issuer_review": {
@@ -126,7 +141,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/11/19~2027/06/06",
+          "source": 0,
+          "source_sha256": "f96541e00bcca21c2bd34ca579daaa4d319350b1984320dce75c0e3f9407ea5e"
+        }
+      ]
     }
   },
   "source_links": [],

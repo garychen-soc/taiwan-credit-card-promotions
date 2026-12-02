@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-ec28ed697877",
   "bank_id": "first",
   "title": "【FUN購物】",
@@ -269,6 +269,30 @@
           "page": "1",
           "status": 200,
           "sha256": "eeeb6f6f8247765650fbdc78b8d134657e90dd71c71a02dad825c4b69bee6956"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709774805",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.194534+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
+        },
+        {
+          "role": "linked_page",
+          "label": "登錄",
+          "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "status": null,
+          "error": "<urlopen error timed out>",
+          "checked_at": "2026-12-02T23:15:51.172270+00:00"
         }
       ],
       "observations": {
@@ -283,6 +307,24 @@
         {
           "field": "cap",
           "quote": "活動期間於昇恆昌及采盟分期消費達門檻享滿額回饋，各門檻擇優回饋一次，每戶每月最高回饋1,500元，需完成登錄。",
+          "source": 5,
+          "source_sha256": "eeeb6f6f8247765650fbdc78b8d134657e90dd71c71a02dad825c4b69bee6956"
+        },
+        {
+          "field": "threshold",
+          "quote": "累積分期滿15,000元",
+          "source": 5,
+          "source_sha256": "eeeb6f6f8247765650fbdc78b8d134657e90dd71c71a02dad825c4b69bee6956"
+        },
+        {
+          "field": "threshold",
+          "quote": "累積分期滿30,000元",
+          "source": 5,
+          "source_sha256": "eeeb6f6f8247765650fbdc78b8d134657e90dd71c71a02dad825c4b69bee6956"
+        },
+        {
+          "field": "threshold",
+          "quote": "累積分期滿50,000元",
           "source": 5,
           "source_sha256": "eeeb6f6f8247765650fbdc78b8d134657e90dd71c71a02dad825c4b69bee6956"
         }

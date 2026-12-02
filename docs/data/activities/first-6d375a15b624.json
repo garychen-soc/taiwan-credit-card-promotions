@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-6d375a15b624",
   "bank_id": "first",
   "title": "全國電子12月加碼禮",
@@ -229,6 +229,30 @@
           "page": "1",
           "status": 200,
           "sha256": "276c6fc938dbd14bf6614924c4a36cc2c79a19c98e80a0edda7f2f11eb290ba6"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709817846",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:52.908285+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
+        },
+        {
+          "role": "linked_page",
+          "label": "活動詳情",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696258085",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:52.433584+00:00"
         }
       ],
       "observations": {
@@ -249,6 +273,12 @@
         {
           "field": "threshold",
           "quote": "單筆分期滿66,000元，贈1,200元全國電子點數，限量50份。",
+          "source": 4,
+          "source_sha256": "276c6fc938dbd14bf6614924c4a36cc2c79a19c98e80a0edda7f2f11eb290ba6"
+        },
+        {
+          "field": "threshold",
+          "quote": "單筆分期滿66,000元，贈1,200元全國電子點數，限量50份",
           "source": 4,
           "source_sha256": "276c6fc938dbd14bf6614924c4a36cc2c79a19c98e80a0edda7f2f11eb290ba6"
         }

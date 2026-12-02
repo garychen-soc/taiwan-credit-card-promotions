@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-da47bc52c072",
   "bank_id": "first",
   "title": "【FUN旅遊】",
@@ -342,6 +342,30 @@
           "page": "1",
           "status": 200,
           "sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709773007",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.351487+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
+        },
+        {
+          "role": "linked_page",
+          "label": "登錄",
+          "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "status": null,
+          "error": "<urlopen error timed out>",
+          "checked_at": "2026-12-02T23:15:51.172270+00:00"
         }
       ],
       "observations": {
@@ -356,6 +380,36 @@
         {
           "field": "threshold",
           "quote": "單筆分期滿18,000元(含)以上，",
+          "source": 5,
+          "source_sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
+        },
+        {
+          "field": "threshold",
+          "quote": "當月累積滿18,000元",
+          "source": 5,
+          "source_sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
+        },
+        {
+          "field": "threshold",
+          "quote": "當月累積滿30,000元",
+          "source": 5,
+          "source_sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
+        },
+        {
+          "field": "threshold",
+          "quote": "當月累積滿60,000元",
+          "source": 5,
+          "source_sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
+        },
+        {
+          "field": "threshold",
+          "quote": "當月累積滿100,000元",
+          "source": 5,
+          "source_sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
+        },
+        {
+          "field": "threshold",
+          "quote": "當月累積滿300,000元",
           "source": 5,
           "source_sha256": "4d372341658cdd5c7a39f452c34f9b10e3e0c1d8242fed88fa48ab4bad391bbf"
         }

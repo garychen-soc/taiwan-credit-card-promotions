@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-7c02bc81813d",
   "bank_id": "taipei_fubon",
   "title": "《遇見胡桃鉗》",
@@ -61,6 +61,15 @@
         "start": 181,
         "end": 201,
         "quote": "優惠內容： 富邦信用卡友購票享95折優惠"
+      },
+      {
+        "id": "57d12bbe3744800ca5ec9b1a",
+        "field": "offer_condition",
+        "document_hash": "9eabfea92fe1d292289eca6b82753cdd63914348a39bf866b33bcc0edff38270",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000181",
+        "start": 84,
+        "end": 105,
+        "quote": "2026/11/19~2026/12/20"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "discount"
         ],
         "evidence_id": "d58e29764f789ac2a8d89d8a"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "57d12bbe3744800ca5ec9b1a"
       }
     ],
     "issuer_review": {
@@ -126,7 +141,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/11/19~2026/12/20",
+          "source": 0,
+          "source_sha256": "6493195de74b3eb5f1c5f77f3cb41b0b1b30124aaa095f53e1f78edc806ea1d3"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "cathay-149ce8e80c1e",
   "bank_id": "cathay",
   "title": "活動一：國泰世華全卡友 12月蝦皮商城汽機車商品加碼活動",
@@ -54,10 +54,10 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "79695a4e2f5e8690e290ad0b"
     },
     "registration_actions": [
       {
@@ -84,9 +84,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -117,6 +117,15 @@
         "end": 188,
         "quote": "本活動需至蝦皮購物登錄（登錄期間：2026/12/31 12:00 ~ 2027/01/01 12:00）",
         "target_url": "https://shopee.tw/m/motorshop-dis"
+      },
+      {
+        "id": "79695a4e2f5e8690e290ad0b",
+        "field": "spend_period",
+        "document_hash": "7c58b72ec906b78d81c49d02c555b15dfc889bdc8a2fdcba77bfe2afe3bd8c50",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+        "start": 31,
+        "end": 64,
+        "quote": "12/01-12/31 以國泰世華銀行信用卡消費蝦皮商城汽機車商品"
       }
     ],
     "issues": [
@@ -238,6 +247,12 @@
           {
             "source": 3,
             "quote": "【活動一：國泰世華全卡友 12月蝦皮商城汽機車商品加碼活動】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 7,
+            "quote": "12/01-12/31 以國泰世華銀行信用卡消費蝦皮商城汽機車商品"
           }
         ]
       },

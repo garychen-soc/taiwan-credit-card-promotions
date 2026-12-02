@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-2d182c1c06ea",
   "bank_id": "esun",
   "title": "高鐵聯票",
@@ -229,6 +229,14 @@
           "status": 403,
           "checked_at": "2026-12-02T10:17:01.366433+00:00",
           "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "role": "linked_page",
+          "label": "活動詳情",
+          "url": "https://activity.eztravel.com.tw/activity/thsr/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:51.310249+00:00"
         }
       ],
       "observations": {
@@ -243,6 +251,12 @@
         {
           "field": "card",
           "quote": "※ 適用卡別：玉山全卡友。",
+          "source": 0,
+          "source_sha256": "8aef69dff67f9ce708516c621714eeb9c52e3935587dcade2a72d24247e2ae73"
+        },
+        {
+          "field": "threshold",
+          "quote": "於活動期間購買高鐵國旅聯票，結帳輸入【esun180】並刷玉山信用卡，單筆訂單滿3,000元，現折180元",
           "source": 0,
           "source_sha256": "8aef69dff67f9ce708516c621714eeb9c52e3935587dcade2a72d24247e2ae73"
         }

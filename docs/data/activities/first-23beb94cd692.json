@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-23beb94cd692",
   "bank_id": "first",
   "title": "美妝通路滿額享回饋-躍獅藥局",
@@ -292,6 +292,22 @@
           "page": "2",
           "status": 200,
           "sha256": "c3a461175ab8e4874338965d3b9fc8e5eba106fc509f1940eb2c78585c237186"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700776374",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:52.199929+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -322,6 +338,12 @@
         {
           "field": "threshold",
           "quote": "於躍獅藥局全台實體門市刷卡單筆滿1,000元贈88元刷卡金",
+          "source": 4,
+          "source_sha256": "c3a461175ab8e4874338965d3b9fc8e5eba106fc509f1940eb2c78585c237186"
+        },
+        {
+          "field": "card",
+          "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加",
           "source": 4,
           "source_sha256": "c3a461175ab8e4874338965d3b9fc8e5eba106fc509f1940eb2c78585c237186"
         }

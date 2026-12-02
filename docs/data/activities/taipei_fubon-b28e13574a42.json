@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-b28e13574a42",
   "bank_id": "taipei_fubon",
   "title": "日暉國際渡假村",
@@ -69,6 +69,15 @@
         "start": 180,
         "end": 208,
         "quote": "加贈休閒好禮二選一: 單車劵每人乙張或精緻下午茶每人乙份"
+      },
+      {
+        "id": "521d535554c25153f4325088",
+        "field": "offer_condition",
+        "document_hash": "fd78d22d0a035ce4c816a6cf340a63cc6687fc88bccbd52ae977ffcec89d7975",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000089",
+        "start": 76,
+        "end": 97,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -86,6 +95,12 @@
           "gift"
         ],
         "evidence_id": "9f82871e8f95581b77a01a09"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "521d535554c25153f4325088"
       }
     ],
     "issuer_review": {
@@ -122,7 +137,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "712b4ca92ccdbb11b0e3fe4e17fea2de0ede272824c08af73be4148305f1f703"
+        }
+      ]
     }
   },
   "source_links": [],

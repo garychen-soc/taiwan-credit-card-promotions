@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "cathay-d97570149cfd",
   "bank_id": "cathay",
   "title": "樹享券",
@@ -51,12 +51,29 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "a3d3fd7bd971fb97e8792e81",
+        "field": "offer_condition",
+        "document_hash": "7f7872f49b1cf7581a43ef9cd38afded73310e58021649a999070785c4b6b96e",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.html",
+        "start": 4,
+        "end": 28,
+        "quote": "電子現金抵用券，消費主動提醒 刷卡優惠速享不漏接"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "a3d3fd7bd971fb97e8792e81"
+      }
+    ],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -110,7 +127,15 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "value": "voucher",
+          "quote": "電子現金抵用券，消費主動提醒 刷卡優惠速享不漏接",
+          "source": 4,
+          "source_sha256": "c0e27a1a5bd45c1cd7847fb6cb0a27e918be52eae58fa10b4679a382c7ca1430"
+        }
+      ]
     }
   },
   "source_links": [],

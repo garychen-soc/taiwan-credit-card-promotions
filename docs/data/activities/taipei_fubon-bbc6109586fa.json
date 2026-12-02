@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-bbc6109586fa",
   "bank_id": "taipei_fubon",
   "title": "和逸飯店台北民生館/忠孝館",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "baf751d64e12a1b800232b58"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -112,6 +112,24 @@
         "start": 742,
         "end": 865,
         "quote": "9. 使用此信用卡優惠的貴賓恕無法同時合併於和逸飯店使用國泰飯店觀光事業 AMAZZING CLUB、亞洲萬里通、LINE 會員等優惠折扣與獎勵積點，以及於台北慕軒飯店，臻品之選使用萬豪旅享家Marriott Bonvoy 會員優惠與累積會員點數"
+      },
+      {
+        "id": "baf751d64e12a1b800232b58",
+        "field": "spend_period",
+        "document_hash": "947c3081c4b3e7854293651e28be13042431c2690db27f101b1fe0958df3d548",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000150",
+        "start": 87,
+        "end": 108,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "599602a5190ace813e9ebf7d",
+        "field": "offer_condition",
+        "document_hash": "947c3081c4b3e7854293651e28be13042431c2690db27f101b1fe0958df3d548",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000150",
+        "start": 87,
+        "end": 108,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -130,6 +148,12 @@
           "card"
         ],
         "evidence_id": "b9b76ec422e79ee580e43d62"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "599602a5190ace813e9ebf7d"
       }
     ],
     "issuer_review": {
@@ -165,8 +189,22 @@
           "format": "html"
         }
       ],
-      "observations": {},
-      "field_clauses": []
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/01/01~2026/12/31"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "a008220a10943513cfb913556b73b3301399e0d0c8facf937b50fe71fee62c69"
+        }
+      ]
     }
   },
   "source_links": [],

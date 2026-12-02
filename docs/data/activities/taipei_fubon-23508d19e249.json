@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-23508d19e249",
   "bank_id": "taipei_fubon",
   "title": "KKBOX訂閱卡友優惠",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-02-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "74c6eba262a855f017649fa8"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-02-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -77,6 +77,15 @@
         "quote": "訂閱最高享家庭方案85折優惠"
       },
       {
+        "id": "74c6eba262a855f017649fa8",
+        "field": "spend_period",
+        "document_hash": "59e72f8962adb6f9d841b40994c27032e6619873f1e53e059947e5ecc2837e44",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000081",
+        "start": 92,
+        "end": 113,
+        "quote": "2026/02/01~2026/12/31"
+      },
+      {
         "id": "a3a7f8916b3ec2399d3e44a6",
         "field": "offer_condition",
         "document_hash": "59e72f8962adb6f9d841b40994c27032e6619873f1e53e059947e5ecc2837e44",
@@ -93,6 +102,15 @@
         "start": 215,
         "end": 250,
         "quote": "6人家庭方案85折 (365天，優惠價2,650元，原價3,120元)"
+      },
+      {
+        "id": "97026caf9c7783d6a00b2891",
+        "field": "offer_condition",
+        "document_hash": "59e72f8962adb6f9d841b40994c27032e6619873f1e53e059947e5ecc2837e44",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000081",
+        "start": 92,
+        "end": 113,
+        "quote": "2026/02/01~2026/12/31"
       }
     ],
     "issues": [
@@ -116,6 +134,12 @@
           "special_price"
         ],
         "evidence_id": "5e16fabd91e881becd795b95"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "97026caf9c7783d6a00b2891"
       }
     ],
     "issuer_review": {
@@ -160,8 +184,22 @@
           "format": "html"
         }
       ],
-      "observations": {},
-      "field_clauses": []
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/02/01~2026/12/31"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/02/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "a47bbc65314930f1fd22d311768eae44b86306bab89b586adc5bb7b44136ba24"
+        }
+      ]
     }
   },
   "source_links": [],

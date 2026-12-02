@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-84249cb7c1ec",
   "bank_id": "taipei_fubon",
   "title": "momo悠遊卡加值回饋",
@@ -52,10 +52,10 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "a93ff81d01d59457a73d4cfe"
     },
     "registration_actions": [
       {
@@ -96,9 +96,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -190,13 +190,13 @@
         "quote": "持卡人於計算回饋時需持有所回饋類別之有效卡，且上一期無逾期未繳款之紀錄；若持卡人終止信用卡或遭本行停止使用信用卡權利、延滯繳款或其他違反本行信用卡約定條款等情事時，將喪失活動回饋資格"
       },
       {
-        "id": "0c7bc1df380e936dd81d20b1",
-        "field": "offer_condition",
+        "id": "a93ff81d01d59457a73d4cfe",
+        "field": "spend_period",
         "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
         "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
-        "start": 444,
-        "end": 526,
-        "quote": "活動符合資格：於活動期間（2026/7/1~2026/12/31）新申辦momo悠遊聯名卡，並於2027/1/31前核卡完成，並於Fubon+登錄活動享參與活動資格"
+        "start": 86,
+        "end": 107,
+        "quote": "2026/07/01~2026/12/31"
       },
       {
         "id": "10195041695a195346ded44e",
@@ -206,6 +206,15 @@
         "start": 108,
         "end": 162,
         "quote": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）。"
+      },
+      {
+        "id": "4677eaadce3f85075b8042c7",
+        "field": "offer_condition",
+        "document_hash": "b06aaf3c0895e5776f8c0d9eb9e127f75b083b5a333e2d0e839478a90a1131f0",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000090",
+        "start": 86,
+        "end": 107,
+        "quote": "2026/07/01~2026/12/31"
       }
     ],
     "issues": [
@@ -251,15 +260,15 @@
       },
       {
         "fields": [
-          "period_scope"
-        ],
-        "evidence_id": "0c7bc1df380e936dd81d20b1"
-      },
-      {
-        "fields": [
           "cap"
         ],
         "evidence_id": "10195041695a195346ded44e"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "4677eaadce3f85075b8042c7"
       }
     ],
     "issuer_review": {
@@ -308,11 +317,7 @@
         "spend_period": [
           {
             "source": 0,
-            "quote": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）。"
-          },
-          {
-            "source": 0,
-            "quote": "本活動需於活動期間內完成登錄即符合活動參加資格，登錄名額上限6萬名，若登錄戶數達上限，將提前關閉並於本活動頁面公告，登錄時間以本行系統為準，恕無法補登享回饋資格，登錄未成功者亦同。回饋名額依悠遊聯名卡首次自動加值交易時間排序。"
+            "quote": "2026/07/01~2026/12/31"
           }
         ]
       },
@@ -320,6 +325,24 @@
         {
           "field": "cap",
           "quote": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）。",
+          "source": 0,
+          "source_sha256": "97ac610de30558ef0227bbf191264b517e266f6e615403f1d81b4c20de2405ee"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/07/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "97ac610de30558ef0227bbf191264b517e266f6e615403f1d81b4c20de2405ee"
+        },
+        {
+          "field": "cap",
+          "quote": "活動期間新申辦momo悠遊聯名卡，首次自動加值享20%刷卡金回饋（每戶回饋上限100元刷卡金，活動需登錄）",
+          "source": 0,
+          "source_sha256": "97ac610de30558ef0227bbf191264b517e266f6e615403f1d81b4c20de2405ee"
+        },
+        {
+          "field": "cap",
+          "quote": "每戶限回饋 1 次（回饋上限最高100 元）",
           "source": 0,
           "source_sha256": "97ac610de30558ef0227bbf191264b517e266f6e615403f1d81b4c20de2405ee"
         }

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-2020af0dcb4c",
   "bank_id": "esun",
   "title": "文華道會館",
@@ -76,12 +76,43 @@
         "start": 1524,
         "end": 1587,
         "quote": "優惠不適用時間：特殊節慶及例假日不適用本優惠，另平、假日之定義、相關使用條件 / 限制需提前洽詢店家並以其公告或現場說明為準。"
+      },
+      {
+        "id": "9bfb10958f40203aa10afa01",
+        "field": "offer_condition",
+        "document_hash": "569004713a3ecb780a4cda994becd83d7d46126645c4cf3642c3f2b13c397973",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3259",
+        "start": 1285,
+        "end": 1314,
+        "quote": "雙人入住「商務客房」，享1,900元優惠價 (含2客早餐)"
+      },
+      {
+        "id": "23554b0dd1f2a83419332dcc",
+        "field": "offer_condition",
+        "document_hash": "569004713a3ecb780a4cda994becd83d7d46126645c4cf3642c3f2b13c397973",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3259",
+        "start": 1347,
+        "end": 1369,
+        "quote": "入住其他房型，享年度現場售價折300元之優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "9bfb10958f40203aa10afa01"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "23554b0dd1f2a83419332dcc"
+      }
+    ],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -119,7 +150,22 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "雙人入住「商務客房」，享1,900元優惠價 (含2客早餐)",
+          "source": 0,
+          "source_sha256": "bcf1929599429ca869fa52c71e2dd2be9520870289fec90b98f4afb0ce9ea137",
+          "value": "special_price"
+        },
+        {
+          "field": "benefit",
+          "quote": "入住其他房型，享年度現場售價折300元之優惠",
+          "source": 0,
+          "source_sha256": "bcf1929599429ca869fa52c71e2dd2be9520870289fec90b98f4afb0ce9ea137",
+          "value": "discount"
+        }
+      ]
     }
   },
   "source_links": [

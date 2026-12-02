@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-f67fd5a73faf",
   "bank_id": "taipei_fubon",
   "title": "驫舞20《大群舞》",
@@ -61,6 +61,15 @@
         "start": 164,
         "end": 184,
         "quote": "優惠內容： 富邦信用卡友購票享95折優惠"
+      },
+      {
+        "id": "72f0106949a444b35f133de7",
+        "field": "offer_condition",
+        "document_hash": "1ce19c2258b1715c7b996679e14e49973641397ae2e8b7e268c310411e596680",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000182",
+        "start": 88,
+        "end": 109,
+        "quote": "2026/11/19~2027/03/28"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "discount"
         ],
         "evidence_id": "5d4dd2db480efa912bd42fcc"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "72f0106949a444b35f133de7"
       }
     ],
     "issuer_review": {
@@ -126,7 +141,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/11/19~2027/03/28",
+          "source": 0,
+          "source_sha256": "77ca6a7ea376af46c0094839a8ea6f1f7d14b7b2459efc59d6c138d1a5148630"
+        }
+      ]
     }
   },
   "source_links": [],

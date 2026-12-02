@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "cathay-a2e92586afff",
   "bank_id": "cathay",
   "title": "活動１：momo會員刷卡滿額加碼享最高1%mo點",
@@ -40,10 +40,10 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "a1803b00cabb1e74932dff9b"
     },
     "registration_actions": [],
     "reward_rules": [
@@ -57,9 +57,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -71,6 +71,15 @@
         "start": 0,
         "end": 199,
         "quote": "【活動１：momo會員刷卡滿額加碼享最高1%mo點】 2026/12/1~2026/12/31 momo會員於momo購物網刷國泰世華信用卡，指定消費累積(含一次付清及分期付款)滿NT$150,000(含)以上 ，成功登錄再享1,500 mo點！ ※本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格，登錄名額限量800名，額滿即關閉"
+      },
+      {
+        "id": "a1803b00cabb1e74932dff9b",
+        "field": "spend_period",
+        "document_hash": "efff08c8a1bdb74f51566d10cd87fd518b01c8b79605b29bc8d3ccb6aaf6e807",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_3.html",
+        "start": 27,
+        "end": 47,
+        "quote": "2026/12/1~2026/12/31"
       }
     ],
     "issues": [
@@ -149,6 +158,14 @@
           "sha256": "aa724187922194c883c0ba9b7e1abde601f11aa7aa11928349dfb8c3037baa9c",
           "checked_at": "2026-12-02T10:17:03.891061+00:00",
           "format": "html"
+        },
+        {
+          "role": "linked_page",
+          "label": "momo 登錄網頁",
+          "url": "https://www.momoshop.com.tw/edm/cmmedm.jsp?lpn=O7x0Cprfkd8",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:52.229116+00:00"
         }
       ],
       "observations": {
@@ -156,6 +173,12 @@
           {
             "source": 3,
             "quote": "【活動１：momo會員刷卡滿額加碼享最高1%mo點】"
+          }
+        ],
+        "spend_period": [
+          {
+            "source": 5,
+            "quote": "2026/12/1~2026/12/31"
           }
         ]
       },

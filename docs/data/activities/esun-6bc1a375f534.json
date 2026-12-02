@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:25:29+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "esun-6bc1a375f534",
   "bank_id": "esun",
   "title": "KKday 日本JR鐵路享93折；全球商品滿額現折10%",
@@ -1279,9 +1279,24 @@
           "sha256": "ef704d2392bf1db85a9e66467fe8fb1256fcf0e3ac4097d26ee6fbe812c1c037",
           "checked_at": "2026-12-02T10:16:56.773412+00:00",
           "format": "html"
+        },
+        {
+          "role": "linked_page",
+          "label": "活動詳情",
+          "url": "https://www.kkday.com/zh-tw/promo/esun_FX",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:52.637847+00:00"
         }
       ],
-      "observations": {},
+      "observations": {
+        "spend_period": [
+          {
+            "quote": "活動期間：2026/11/15~2026/12/31",
+            "source": 0
+          }
+        ]
+      },
       "field_clauses": [
         {
           "field": "card",

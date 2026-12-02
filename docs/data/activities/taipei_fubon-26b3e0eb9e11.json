@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-26b3e0eb9e11",
   "bank_id": "taipei_fubon",
   "title": "SPACE場館免費體驗課程",
@@ -51,11 +51,28 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [],
+    "evidence": [
+      {
+        "id": "83fbb3119eec45e05917a108",
+        "field": "offer_condition",
+        "document_hash": "deaeb02e240934b80b3e79b90828a4bb1c835c16d6906f723fd1e394c32f30ab",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000143",
+        "start": 95,
+        "end": 116,
+        "quote": "2026/07/01~2026/12/31"
+      }
+    ],
     "issues": [
       "offer_conditions_unconfirmed"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "83fbb3119eec45e05917a108"
+      }
+    ],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -102,7 +119,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/07/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "e2735bd50978c46b0c71459eca922f6514d272810c81542970b33a0e304e3c0e"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-d3dbffa4e6b6",
   "bank_id": "esun",
   "title": "日本Visa Select｜指定百貨精品滿額回饋",
@@ -228,6 +228,15 @@
         "start": 1823,
         "end": 1929,
         "quote": "成功參與活動的交易，僅限使用成功報名並綁定之指定的玉山Visa卡所進行之境外實體刷卡交易 (不含Apple Pay、Google Pay 等行動支付或其他第三方及電子錢包支付)，且相關交易通過Visa清算網絡處理"
+      },
+      {
+        "id": "7b777df071f88f772ac53896",
+        "field": "offer_condition",
+        "document_hash": "c8581ab39240b3ed5cc783b41499e0c5fa097be3ebfe673fddd487e5b932df12",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3179",
+        "start": 633,
+        "end": 705,
+        "quote": "專屬券碼查看方式：登入Visa Select優選回饋頁面→「日本旅遊刷Visa全球精品名牌最高10%現金回饋」→在活動頁面向店員出示專屬券碼圖片"
       }
     ],
     "issues": [
@@ -311,6 +320,12 @@
           "card"
         ],
         "evidence_id": "dc572eadcb1fc9265ed72e5b"
+      },
+      {
+        "fields": [
+          "cashback"
+        ],
+        "evidence_id": "7b777df071f88f772ac53896"
       }
     ],
     "issuer_review": {
@@ -351,7 +366,39 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "專屬券碼查看方式：登入Visa Select優選回饋頁面→「日本旅遊刷Visa全球精品名牌最高10%現金回饋」→在活動頁面向店員出示專屬券碼圖片",
+          "source": 0,
+          "source_sha256": "0fe687ed3f523b0613ca69fdab128fcb573862eb7a19c19490e0e509aabf8949",
+          "value": "cashback"
+        },
+        {
+          "field": "threshold",
+          "quote": "指定國際高奢品牌 (含愛馬仕 / 香奈兒 / 卡地亞 / LV等) 單筆滿100,000日圓 (未稅) 回饋10,000日圓",
+          "source": 0,
+          "source_sha256": "0fe687ed3f523b0613ca69fdab128fcb573862eb7a19c19490e0e509aabf8949"
+        },
+        {
+          "field": "threshold",
+          "quote": "指定國際潮奢品牌 (含Tory burch / Bottega Veneta / Coach等) 單筆滿50,000日圓 (未稅) 回饋5,000日圓",
+          "source": 0,
+          "source_sha256": "0fe687ed3f523b0613ca69fdab128fcb573862eb7a19c19490e0e509aabf8949"
+        },
+        {
+          "field": "threshold",
+          "quote": "指定美妝服飾戶外母嬰品牌單筆滿20,000日圓 (未稅) 回饋2,000日圓",
+          "source": 0,
+          "source_sha256": "0fe687ed3f523b0613ca69fdab128fcb573862eb7a19c19490e0e509aabf8949"
+        },
+        {
+          "field": "threshold",
+          "quote": "於指定美妝服飾戶外母嬰品牌單筆滿20,000日圓 (未稅) 回饋2,000日圓 (每月限1次)",
+          "source": 0,
+          "source_sha256": "0fe687ed3f523b0613ca69fdab128fcb573862eb7a19c19490e0e509aabf8949"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-813de046360e",
   "bank_id": "taipei_fubon",
   "title": "Costco聯名卡分期優惠",
@@ -112,6 +112,15 @@
         "start": 81,
         "end": 99,
         "quote": "Costco店內消費分期享前3期免息"
+      },
+      {
+        "id": "7df010d3faf61b3ffbad382e",
+        "field": "offer_condition",
+        "document_hash": "41a24b6abff9ef7258dd0b5ac7e2c414b221215c7c428b59f651db440e9f639e",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000018",
+        "start": 100,
+        "end": 121,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -149,6 +158,12 @@
           "installment"
         ],
         "evidence_id": "5368e83216a491b6ba1ecf32"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "7df010d3faf61b3ffbad382e"
       }
     ],
     "issuer_review": {
@@ -201,7 +216,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "5751baa733c09b3eaa87de6bdcbaaef23f077a86ee83081227ca45c0386af25c"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-b26287e3c523",
   "bank_id": "taipei_fubon",
   "title": "Klook eSIM 5折",
@@ -85,6 +85,15 @@
         "start": 337,
         "end": 398,
         "quote": "2. 優惠碼限用於Klook 台灣地區用戶使用Klook 預訂，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)全額付款方可折抵"
+      },
+      {
+        "id": "567869282d96583fca81f7c7",
+        "field": "offer_condition",
+        "document_hash": "9c40faaf951562ae000af3597343bae032f06884a0a465dedde44b4955f61adb",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000321",
+        "start": 170,
+        "end": 218,
+        "quote": "1. Klook eSIM 5折，折抵上限100元，折扣碼「FUBONES265」，限量200組"
       }
     ],
     "issues": [
@@ -96,6 +105,13 @@
           "card"
         ],
         "evidence_id": "cab7ce7a8492b8982d8654f7"
+      },
+      {
+        "fields": [
+          "discount",
+          "cap"
+        ],
+        "evidence_id": "567869282d96583fca81f7c7"
       }
     ],
     "issuer_review": {
@@ -152,7 +168,21 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "1. Klook eSIM 5折，折抵上限100元，折扣碼「FUBONES265」，限量200組",
+          "source": 0,
+          "source_sha256": "2a720ceb6c26a3923a3537807b21d7c98c5740472d8a198a7ff0628c9fa993df",
+          "value": "discount"
+        },
+        {
+          "field": "cap",
+          "quote": "1. Klook eSIM 5折，折抵上限100元，折扣碼「FUBONES265」，限量200組",
+          "source": 0,
+          "source_sha256": "2a720ceb6c26a3923a3537807b21d7c98c5740472d8a198a7ff0628c9fa993df"
+        }
+      ]
     }
   },
   "source_links": [],

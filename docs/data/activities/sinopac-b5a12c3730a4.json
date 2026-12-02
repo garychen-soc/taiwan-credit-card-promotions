@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "sinopac-b5a12c3730a4",
   "bank_id": "sinopac",
   "title": "永豐隨意分期",
@@ -124,6 +124,15 @@
         "start": 989,
         "end": 1016,
         "quote": "永豐商業銀行保留最終核准持卡人信用卡分期付款與否之權利"
+      },
+      {
+        "id": "6e865531646e609b7a746b70",
+        "field": "offer_condition",
+        "document_hash": "b5f71ee74ddb1ba4b89d1061ffb2627820cb776cec50a9261b0894ef43c0845d",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/845537577.html",
+        "start": 676,
+        "end": 710,
+        "quote": "本行不另向持卡人收取分期利息及其他相關手續費用，總費用年百分率為０%"
       }
     ],
     "issues": [
@@ -154,6 +163,12 @@
           "card"
         ],
         "evidence_id": "16a5c668ac59563b3cf4d322"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "6e865531646e609b7a746b70"
       }
     ],
     "issuer_review": {
@@ -199,7 +214,15 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "本行不另向持卡人收取分期利息及其他相關手續費用，總費用年百分率為０%",
+          "source": 2,
+          "source_sha256": "5234cff7bf920df7953d07f5693bebb0f5c8c0b8c09142b913e71676f7830ef2",
+          "value": "installment"
+        }
+      ]
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "sunny-f1dc84c172b7",
   "bank_id": "sunny",
   "title": "陽信信用卡綁定icash Pay，7-ELEVEN贈 10% OPEN POINT",
@@ -91,7 +91,15 @@
       "evidence_id": "7d554b0c5a9660314d05e151"
     },
     "registration_actions": [],
-    "reward_rules": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "unit": "percent",
+        "value": 10,
+        "conditions": "贈10% OPENPOiNT",
+        "evidence_id": "10b857d93332aecfcf6198fb"
+      }
+    ],
     "offer_period": {
       "kind": "spending",
       "start": "2026-07-01",
@@ -225,6 +233,33 @@
         "start": 829,
         "end": 886,
         "quote": "7.本活動限7-ELEVEN實體門市適用,消費所享之基本點數回饋依7-ELEVEN規定為主,本活動點數計算至小數點"
+      },
+      {
+        "id": "10b857d93332aecfcf6198fb",
+        "field": "reward",
+        "document_hash": "615cef5e23a4111041d90d329c31811874af94b7d09d29d5c840b39e8ed848a1",
+        "url": "https://www.sunnybank.com.tw/activityevent/115icashpay711/web.html",
+        "start": 128,
+        "end": 142,
+        "quote": "贈10% OPENPOiNT"
+      },
+      {
+        "id": "9b511971f630eddfb8426e1e",
+        "field": "offer_condition",
+        "document_hash": "615cef5e23a4111041d90d329c31811874af94b7d09d29d5c840b39e8ed848a1",
+        "url": "https://www.sunnybank.com.tw/activityevent/115icashpay711/web.html",
+        "start": 128,
+        "end": 142,
+        "quote": "贈10% OPENPOiNT"
+      },
+      {
+        "id": "1d76b5c95a5353634116b1e3",
+        "field": "offer_condition",
+        "document_hash": "615cef5e23a4111041d90d329c31811874af94b7d09d29d5c840b39e8ed848a1",
+        "url": "https://www.sunnybank.com.tw/activityevent/115icashpay711/web.html",
+        "start": 104,
+        "end": 127,
+        "quote": "7-ELEVEn 實體門市單筆消費滿$150元"
       }
     ],
     "issues": [],
@@ -284,6 +319,24 @@
           "channel"
         ],
         "evidence_id": "05d96eda0334f0fa9470fb37"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "10b857d93332aecfcf6198fb"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "9b511971f630eddfb8426e1e"
+      },
+      {
+        "fields": [
+          "threshold"
+        ],
+        "evidence_id": "1d76b5c95a5353634116b1e3"
       }
     ],
     "issuer_review": {
@@ -309,10 +362,39 @@
           "checked_at": "2026-12-02T10:17:14.185916+00:00",
           "format": "html",
           "label": ""
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115icashpay711/01.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:55.684117+00:00",
+          "sha256": "e5fc78c741b4beefdb035cf8ec8ad5231190a015bd40af53f0d44a39bc20d324"
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "quote": "贈10% OPENPOiNT",
+          "source": 2,
+          "source_sha256": "e5fc78c741b4beefdb035cf8ec8ad5231190a015bd40af53f0d44a39bc20d324",
+          "field": "benefit",
+          "value": "points"
+        },
+        {
+          "quote": "※每月每戶回饋上限100點",
+          "source": 2,
+          "source_sha256": "e5fc78c741b4beefdb035cf8ec8ad5231190a015bd40af53f0d44a39bc20d324",
+          "field": "cap"
+        },
+        {
+          "quote": "7-ELEVEn 實體門市單筆消費滿$150元",
+          "source": 2,
+          "source_sha256": "e5fc78c741b4beefdb035cf8ec8ad5231190a015bd40af53f0d44a39bc20d324",
+          "field": "threshold"
+        }
+      ]
     }
   },
   "source_links": [],

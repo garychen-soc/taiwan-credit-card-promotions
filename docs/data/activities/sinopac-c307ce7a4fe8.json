@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "sinopac-c307ce7a4fe8",
   "bank_id": "sinopac",
   "title": "高爾夫球擊球",
@@ -231,6 +231,15 @@
         "start": 3268,
         "end": 3345,
         "quote": "A4：本活動每月定義以使用日為準，每卡戶（正、附卡合計）每月享1次（跨球場合併計算）擊球「禮遇價」，且需於本次預約擊球使用完成後，方可預約下次擊球禮遇優惠"
+      },
+      {
+        "id": "c2e6f88818ea6501465d72ad",
+        "field": "offer_condition",
+        "document_hash": "9020d5ccc838cb18035167d3e69c3c2220dd48a695928d64634863347d7c91eb",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/250392714.html",
+        "start": 810,
+        "end": 917,
+        "quote": "本活動之擊球禮遇優惠僅適用於永豐銀行發行之永傳世界卡、永富世界卡正卡持卡人預約使用，附卡持卡人如欲享有用禮遇優惠，如同正卡人之使用，需經由正卡人完成預約相關手續，並請正卡人提供附卡持卡人卡號末四碼，以利通知球場核對"
       }
     ],
     "issues": [
@@ -319,6 +328,12 @@
           "card"
         ],
         "evidence_id": "d075bfdd7e8fe58f06a782ef"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c2e6f88818ea6501465d72ad"
       }
     ],
     "issuer_review": {
@@ -374,7 +389,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "本活動之擊球禮遇優惠僅適用於永豐銀行發行之永傳世界卡、永富世界卡正卡持卡人預約使用，附卡持卡人如欲享有用禮遇優惠，如同正卡人之使用，需經由正卡人完成預約相關手續，並請正卡人提供附卡持卡人卡號末四碼，以利通知球場核對",
+          "source": 2,
+          "source_sha256": "82870f5a07f07311152f693d067545e1c64ab0f5912ce8f6f9815809ab8c4314"
+        }
+      ]
     }
   },
   "source_links": [

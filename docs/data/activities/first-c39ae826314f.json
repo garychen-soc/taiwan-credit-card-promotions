@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-c39ae826314f",
   "bank_id": "first",
   "title": "義享時尚廣場",
@@ -115,6 +115,22 @@
           "page": "1",
           "status": 200,
           "sha256": "62dc49485e2dc14ed7acbecf324ef1aa63cebde2822d0823e38166dd95fcd442"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/CardActivitySchedule?typeDepartment=ESKYLAND_shopping",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:49.358372+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -129,7 +145,14 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "每卡每日限領乙次，正、附卡分開計算，同筆消費不得重複累計兌換，當日消費限當日兌換，恕不接受代領",
+          "source": 3,
+          "source_sha256": "62dc49485e2dc14ed7acbecf324ef1aa63cebde2822d0823e38166dd95fcd442"
+        }
+      ]
     }
   },
   "source_links": [],

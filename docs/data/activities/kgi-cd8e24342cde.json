@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "kgi-cd8e24342cde",
   "bank_id": "kgi",
   "title": "花蓮特色選物 滿額贈【小米好好】好禮 - 凱基銀行 KGI Bank",
@@ -105,6 +105,15 @@
         "start": 145,
         "end": 160,
         "quote": "免登錄，每卡每日限擇優回饋乙次"
+      },
+      {
+        "id": "ccb194c25deb0c8109585582",
+        "field": "offer_condition",
+        "document_hash": "bdb27831e2a871b7efa8be56d898ed4db63b0ecfe143ad7dfe96f82d197e8690",
+        "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shanhai",
+        "start": 22,
+        "end": 33,
+        "quote": "滿額贈【小米好好】好禮"
       }
     ],
     "issues": [
@@ -139,6 +148,12 @@
           "registration_scope"
         ],
         "evidence_id": "709d1a85caaeeab21d4db9d4"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "ccb194c25deb0c8109585582"
       }
     ],
     "issuer_review": {
@@ -194,7 +209,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "滿額贈【小米好好】好禮",
+          "source": 2,
+          "source_sha256": "8324eafd81e0672d1915836e58948c9afd4de454002a984bde595f320fa7d038",
+          "value": "gift"
+        }
+      ]
     }
   },
   "source_links": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "taipei_fubon-1ed03fb1b52a",
   "bank_id": "taipei_fubon",
   "title": "長榮酒店(連鎖系列)",
@@ -196,6 +196,15 @@
         "start": 1240,
         "end": 1271,
         "quote": "優惠入住期間：2026年1月1日起至2026年12月31日止。"
+      },
+      {
+        "id": "54da311e6f62f8382052f8ff",
+        "field": "offer_condition",
+        "document_hash": "f38b4b23e5ee7c2fe18d7327047aed3402bcdc41a6cc1c237fa6c59a537b4fe5",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000286",
+        "start": 83,
+        "end": 104,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -231,6 +240,12 @@
           "period_scope"
         ],
         "evidence_id": "b6902333bd07c4c50d055e3c"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "54da311e6f62f8382052f8ff"
       }
     ],
     "issuer_review": {
@@ -266,11 +281,24 @@
           "format": "html"
         }
       ],
-      "observations": {},
+      "observations": {
+        "spend_period": [
+          {
+            "quote": "優惠入住期間：2026年1月1日起至2026年12月31日止。",
+            "source": 0
+          }
+        ]
+      },
       "field_clauses": [
         {
           "field": "period_scope",
           "quote": "優惠入住期間：2026年1月1日起至2026年12月31日止。",
+          "source": 0,
+          "source_sha256": "46d32deefc7d326169d9fb64f476dfb073cd92d0768a7816643460f06f31935d"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
           "source": 0,
           "source_sha256": "46d32deefc7d326169d9fb64f476dfb073cd92d0768a7816643460f06f31935d"
         }

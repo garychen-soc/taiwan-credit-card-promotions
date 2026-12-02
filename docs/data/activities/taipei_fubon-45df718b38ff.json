@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-45df718b38ff",
   "bank_id": "taipei_fubon",
   "title": "NSO歲末饗宴-法蘭西群星",
@@ -70,6 +70,15 @@
         "start": 135,
         "end": 199,
         "quote": "優惠內容：10/3（六）12:00起至演出日，富邦信用卡卡友透過OPENTIX售票網購買票券（不限票級）享9折優惠，票券售完為止"
+      },
+      {
+        "id": "5e4bc8e374ec27027ef631b9",
+        "field": "offer_condition",
+        "document_hash": "d963666775a53c623fcd0fc86ee3b3ea8ec0940e00ab19f7b60bae92c6cd0e4f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000165",
+        "start": 89,
+        "end": 110,
+        "quote": "2026/10/03~2026/12/30"
       }
     ],
     "issues": [
@@ -87,6 +96,12 @@
           "discount"
         ],
         "evidence_id": "3fe8812fa655ffbdb1a4278f"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "5e4bc8e374ec27027ef631b9"
       }
     ],
     "issuer_review": {
@@ -123,7 +138,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/10/03~2026/12/30",
+          "source": 0,
+          "source_sha256": "f356a3800a2183b87fe50fbac1f6eebfc53b03a45cc408bbb955357a3e7c6dec"
+        }
+      ]
     }
   },
   "source_links": [],

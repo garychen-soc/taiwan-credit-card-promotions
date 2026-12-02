@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-b6344f281650",
   "bank_id": "esun",
   "title": "繳費專屬回饋",
@@ -104,7 +104,9 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "wallet_credit",
+          "card"
         ],
         "evidence_id": "34832d6ca712a663c289abe1"
       },
@@ -173,6 +175,19 @@
       "field_clauses": [
         {
           "field": "threshold",
+          "quote": "玉山信用卡綁定全盈+PAY (不限首綁)，使用繳費服務或綁定「生活自動繳」，並繳納指定項目，單筆滿1,200元，享30元全盈儲值金！",
+          "source": 0,
+          "source_sha256": "d36a5cef141771f8e6a9cee8fb50f2f45d27d3f15cb4a0d65617de4138afe537"
+        },
+        {
+          "field": "benefit",
+          "quote": "玉山信用卡綁定全盈+PAY (不限首綁)，使用繳費服務或綁定「生活自動繳」，並繳納指定項目，單筆滿1,200元，享30元全盈儲值金！",
+          "source": 0,
+          "source_sha256": "d36a5cef141771f8e6a9cee8fb50f2f45d27d3f15cb4a0d65617de4138afe537",
+          "value": "wallet_credit"
+        },
+        {
+          "field": "card",
           "quote": "玉山信用卡綁定全盈+PAY (不限首綁)，使用繳費服務或綁定「生活自動繳」，並繳納指定項目，單筆滿1,200元，享30元全盈儲值金！",
           "source": 0,
           "source_sha256": "d36a5cef141771f8e6a9cee8fb50f2f45d27d3f15cb4a0d65617de4138afe537"

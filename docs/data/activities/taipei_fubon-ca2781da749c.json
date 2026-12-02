@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-ca2781da749c",
   "bank_id": "taipei_fubon",
   "title": "太平洋旅行社",
@@ -37,18 +37,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-04-21",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "1cddd60ff09faffa87dd27dc"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-04-21",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -68,6 +68,15 @@
         "quote": "2.不可與其他優惠合併使用、不適用嬰兒參團、同業轉報名、自組團、聯營團、湊票。"
       },
       {
+        "id": "1cddd60ff09faffa87dd27dc",
+        "field": "spend_period",
+        "document_hash": "d0c6933621f37a95f6aecf5036df6bfc673fcb5aa260583271300f3a5c425538",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000315",
+        "start": 79,
+        "end": 100,
+        "quote": "2026/04/21~2026/12/31"
+      },
+      {
         "id": "d29560be5f925f67cad72c88",
         "field": "offer_condition",
         "document_hash": "d0c6933621f37a95f6aecf5036df6bfc673fcb5aa260583271300f3a5c425538",
@@ -84,6 +93,15 @@
         "start": 156,
         "end": 174,
         "quote": "歐洲團體全線行程現折2,000元/人"
+      },
+      {
+        "id": "7f20b14cd7ec54f08e6cb29d",
+        "field": "offer_condition",
+        "document_hash": "d0c6933621f37a95f6aecf5036df6bfc673fcb5aa260583271300f3a5c425538",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000315",
+        "start": 79,
+        "end": 100,
+        "quote": "2026/04/21~2026/12/31"
       }
     ],
     "issues": [
@@ -101,6 +119,12 @@
           "discount"
         ],
         "evidence_id": "7762a28dd4fee83fd907069f"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "7f20b14cd7ec54f08e6cb29d"
       }
     ],
     "issuer_review": {
@@ -154,8 +178,22 @@
           "format": "html"
         }
       ],
-      "observations": {},
-      "field_clauses": []
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/04/21~2026/12/31"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/04/21~2026/12/31",
+          "source": 0,
+          "source_sha256": "4e732773ab41c5688764cfaf370d03d876b40500e9e566c8c12727b4b125fece"
+        }
+      ]
     }
   },
   "source_links": [],

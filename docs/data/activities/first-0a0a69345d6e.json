@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-0a0a69345d6e",
   "bank_id": "first",
   "title": "居家好生活-特力屋",
@@ -357,6 +357,22 @@
           "page": "3",
           "status": 200,
           "sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696437127",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:49.358536+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -399,6 +415,30 @@
         {
           "field": "cap",
           "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "channel",
+          "quote": "指定通路：特力屋",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "threshold",
+          "quote": "累積分期滿120,000元",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "cap",
+          "quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元",
+          "source": 3,
+          "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
+        },
+        {
+          "field": "card",
+          "quote": "交易金額係正附卡合併計算，限正卡持卡人登錄參加，且計入【居家好生活】活動特店交易(即本活動特店：特力屋、HOLA、hoi! 好好生活、詩肯柚木、歐德、優渥、宜得利、床的世界、大成鋼隆美家居、有情門、億進寢具、席伊麗、丹普、瑪荷尼、上品寢具、睡眠王國、KIKY睡眠概念館、居家先生，每季交易金額一併計算)，每戶每季十八特店擇優回饋一次，十八特店每季最高回饋4,500元",
           "source": 3,
           "source_sha256": "8fa37bba8375ace5c8d24bc444bbd209f01f28cbfed1523db25a8ca360287be9"
         }

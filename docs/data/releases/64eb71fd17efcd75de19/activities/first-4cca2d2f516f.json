@@ -1,0 +1,155 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-03T07:17:54+08:00",
+  "activity_id": "first-4cca2d2f516f",
+  "bank_id": "first",
+  "title": "義式屋古拉爵",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "義式屋古拉爵\n活動期間：2026.7.1～2026.12.31\n滿額現折100元\n於義式屋古拉爵單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+  "terms_sections": {
+    "period": "活動期間：2026.7.1～2026.12.31\n滿額現折100元\n於義式屋古拉爵單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+    "overview": "義式屋古拉爵"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-4cca2d2f516f",
+    "campaign_id": "first-4cca2d2f516f",
+    "bank_id": "first",
+    "title": "義式屋古拉爵",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+      "text_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "955ef8466c79dd898a1ec245"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "53971d35c673bf3bb16aabcd"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。",
+        "evidence_id": "a812586e1d6028de191e85ef"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "955ef8466c79dd898a1ec245",
+        "field": "spend_period",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 7,
+        "end": 31,
+        "quote": "活動期間：2026.7.1～2026.12.31"
+      },
+      {
+        "id": "53971d35c673bf3bb16aabcd",
+        "field": "eligibility",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 166,
+        "end": 191,
+        "quote": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "a812586e1d6028de191e85ef",
+        "field": "eligibility",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 192,
+        "end": 241,
+        "quote": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。"
+      },
+      {
+        "id": "e97b6a9a32e6ff643de00667",
+        "field": "reward_condition",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 41,
+        "end": 68,
+        "quote": "於義式屋古拉爵單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "88553c21190d550b40fea00d",
+        "field": "offer_condition",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 41,
+        "end": 68,
+        "quote": "於義式屋古拉爵單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "f8873c22e724d5393a408d72",
+        "field": "offer_condition",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 69,
+        "end": 106,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "eb9e0f9979dfb96c9fe3e957",
+        "field": "offer_condition",
+        "document_hash": "ee229e0683622072b899a430e6f1ccfc4846c735e43c6b3f47b2784cb94992ff",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712260146",
+        "start": 32,
+        "end": 40,
+        "quote": "滿額現折100元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "88553c21190d550b40fea00d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f8873c22e724d5393a408d72"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "eb9e0f9979dfb96c9fe3e957"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

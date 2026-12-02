@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-ef33061fd98b",
   "bank_id": "first",
   "title": "中油直營站",
@@ -294,6 +294,30 @@
           "page": "3",
           "status": 200,
           "sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:51.005799+00:00"
+        },
+        {
+          "role": "source_document",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565708116959&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:49.358596+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -318,6 +342,24 @@
         {
           "field": "threshold",
           "quote": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋。每月限量1,250名，每戶每月回饋上限100元，須完成登錄。",
+          "source": 4,
+          "source_sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
+        },
+        {
+          "field": "threshold",
+          "quote": "持本行實體信用卡於中油直營站單筆消費滿800元，享5%刷卡金回饋",
+          "source": 4,
+          "source_sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
+        },
+        {
+          "field": "cap",
+          "quote": "每月限量1,250名，每戶每月回饋上限100元，須完成登錄",
+          "source": 4,
+          "source_sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
+        },
+        {
+          "field": "card",
+          "quote": "本活動交易金額係正附卡合併計算，限正卡持卡人登錄參加",
           "source": 4,
           "source_sha256": "34d4764a58b0ab78dba1880ad8b85b522470a88a3c4def17b9af15698f55322c"
         }

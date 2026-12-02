@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-5ecbc4272760",
   "bank_id": "first",
-  "title": "可樂旅遊專屬優惠｜活動二 加購高鐵票享優惠",
+  "title": "【活動二】加購高鐵票享優惠",
   "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
   "registration_text": "",
   "registration_windows": [],
@@ -17,7 +17,7 @@
     "id": "first-5ecbc4272760",
     "campaign_id": "first-ab1f9d39e731",
     "bank_id": "first",
-    "title": "可樂旅遊專屬優惠｜活動二 加購高鐵票享優惠",
+    "title": "【活動二】加購高鐵票享優惠",
     "product_kind": "credit_card",
     "source": {
       "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
@@ -111,6 +111,22 @@
           "page": "2",
           "status": 200,
           "sha256": "3ea23862dee2ccb2947015bb331778de18ada6df5e944d48f01c2c3d27517711"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701040616",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.831890+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -122,6 +138,10 @@
         ]
       },
       "field_clauses": []
+    },
+    "title_source": {
+      "url": "https://card.firstbank.com.tw/sites/REST/controller/CardActivityListCTL/zh/queryActivityListByCategory2",
+      "quote": "【活動二】加購高鐵票享優惠"
     }
   },
   "source_links": [],

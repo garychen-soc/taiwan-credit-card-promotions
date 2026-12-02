@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-709de5de8767",
   "bank_id": "taipei_fubon",
   "title": "東南旅遊",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-10-05",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "daa8e424ea078a104fc9a3c3"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-10-05",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -63,6 +63,15 @@
         "quote": "活動期間刷富邦信用卡購買東南旅遊【日本中四國指定行程】，輸入專屬折扣碼FBJP1000，即可享有現折1000元，限每筆訂單現折乙次"
       },
       {
+        "id": "daa8e424ea078a104fc9a3c3",
+        "field": "spend_period",
+        "document_hash": "6cf85b9da065df0f3df707fa1d98167a12541f513f81d58bebdabca38410cb04",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000333",
+        "start": 73,
+        "end": 94,
+        "quote": "2026/10/05~2026/12/31"
+      },
+      {
         "id": "7416f1bf5714b17a2d317f8c",
         "field": "offer_condition",
         "document_hash": "6cf85b9da065df0f3df707fa1d98167a12541f513f81d58bebdabca38410cb04",
@@ -70,6 +79,15 @@
         "start": 162,
         "end": 190,
         "quote": "※ 可同享東南會員優惠，兩人成行，每人最高現折2500元"
+      },
+      {
+        "id": "2e01175a2bb08b90c398c63e",
+        "field": "offer_condition",
+        "document_hash": "6cf85b9da065df0f3df707fa1d98167a12541f513f81d58bebdabca38410cb04",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000333",
+        "start": 73,
+        "end": 94,
+        "quote": "2026/10/05~2026/12/31"
       }
     ],
     "issues": [
@@ -88,6 +106,12 @@
           "discount"
         ],
         "evidence_id": "7416f1bf5714b17a2d317f8c"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "2e01175a2bb08b90c398c63e"
       }
     ],
     "issuer_review": {
@@ -136,11 +160,18 @@
         "spend_period": [
           {
             "source": 0,
-            "quote": "活動期間刷富邦信用卡購買東南旅遊【日本中四國指定行程】，輸入專屬折扣碼FBJP1000，即可享有現折1000元，限每筆訂單現折乙次。"
+            "quote": "2026/10/05~2026/12/31"
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/10/05~2026/12/31",
+          "source": 0,
+          "source_sha256": "555774dc4a3bf7a6db058c004d5ae8db33389403b1186046c8defeeb095ab771"
+        }
+      ]
     }
   },
   "source_links": [],

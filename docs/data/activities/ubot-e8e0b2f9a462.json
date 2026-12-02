@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "ubot-e8e0b2f9a462",
   "bank_id": "ubot",
   "title": "學費分期輕鬆繳",
@@ -185,6 +185,15 @@
         "start": 375,
         "end": 430,
         "quote": "本活動認定之刷卡消費，須於信用卡帳單明細有明確顯示交易名稱，若因帳單明細未顯示本行認定之交易名稱恕不適用本活動"
+      },
+      {
+        "id": "7118db67855648fb4ecd4b57",
+        "field": "offer_condition",
+        "document_hash": "44ae45d3ad614568d9562d72dbbc786b35e0e26f4dfa6da064721979e2b4425e",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/202611school/index.htm",
+        "start": 604,
+        "end": 738,
+        "quote": "繳納學雜費單筆金額(以各平台請款金額判斷)達指定金額，即可申請「學費分期輕鬆繳」想分就分專案，完成登錄並同意參與分期者，本行系統將主動撈取各平台於同意之日起請款，且正附卡所為符合本專案條件之交易款項分期入帳，惟於結帳日前三天內入帳之交易及已逾持卡人帳單結帳日者將不列入"
       }
     ],
     "issues": [
@@ -202,6 +211,12 @@
           "card"
         ],
         "evidence_id": "1bfcbf348deafcdca79499b9"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "7118db67855648fb4ecd4b57"
       }
     ],
     "issuer_review": {
@@ -283,6 +298,13 @@
           "quote": "活動對象：聯邦銀行信用卡持卡人且於指定期間完成登錄者",
           "source": 0,
           "source_sha256": "8c757e54b44ec97bfe6d1e9208836e34eaf05a8f5b89fb03ba983f55b5589824"
+        },
+        {
+          "field": "benefit",
+          "quote": "繳納學雜費單筆金額(以各平台請款金額判斷)達指定金額，即可申請「學費分期輕鬆繳」想分就分專案，完成登錄並同意參與分期者，本行系統將主動撈取各平台於同意之日起請款，且正附卡所為符合本專案條件之交易款項分期入帳，惟於結帳日前三天內入帳之交易及已逾持卡人帳單結帳日者將不列入",
+          "source": 0,
+          "source_sha256": "8c757e54b44ec97bfe6d1e9208836e34eaf05a8f5b89fb03ba983f55b5589824",
+          "value": "installment"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-19dd53772529",
   "bank_id": "esun",
   "title": "台糖台北會館",
@@ -85,6 +85,24 @@
         "start": 1746,
         "end": 1851,
         "quote": "本優惠限刷玉山銀行信用卡或簽帳金融卡結帳始享優惠，恕不得與其他優惠合併使用；透過街口支付、LINE Pay、Apple Pay、Google Pay、Samsung Pay或其他第三方支付結帳者恕無法參加本活動"
+      },
+      {
+        "id": "8b9bc04eaa410fb06d8ac72a",
+        "field": "offer_condition",
+        "document_hash": "424f32c0522a9eb0d88b6c782d997fc205287e9370084b9e349184a5d58e002c",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3154",
+        "start": 1260,
+        "end": 1293,
+        "quote": "豪華雙人房一晚：平日享2,750元優惠價、假日享3,000元優惠價"
+      },
+      {
+        "id": "f5bf6b7fc1d53ef6dba21f16",
+        "field": "offer_condition",
+        "document_hash": "424f32c0522a9eb0d88b6c782d997fc205287e9370084b9e349184a5d58e002c",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3154",
+        "start": 1722,
+        "end": 1744,
+        "quote": "本優惠已含稅金及服務費，並依房型人數贈送早餐"
       }
     ],
     "issues": [
@@ -96,6 +114,18 @@
           "card"
         ],
         "evidence_id": "51e08172693b613be97c07fe"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "8b9bc04eaa410fb06d8ac72a"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "f5bf6b7fc1d53ef6dba21f16"
       }
     ],
     "issuer_review": {
@@ -135,7 +165,28 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "豪華雙人房一晚：平日享2,750元優惠價、假日享3,000元優惠價",
+          "source": 0,
+          "source_sha256": "15e0d07323c4a5210a7ac75abb59967ec6c382b8b8c27455c0b502d1d6f63e5a",
+          "value": "special_price"
+        },
+        {
+          "field": "benefit",
+          "quote": "本優惠已含稅金及服務費，並依房型人數贈送早餐",
+          "source": 0,
+          "source_sha256": "15e0d07323c4a5210a7ac75abb59967ec6c382b8b8c27455c0b502d1d6f63e5a",
+          "value": "gift"
+        },
+        {
+          "field": "card",
+          "quote": "本優惠限刷玉山銀行信用卡或簽帳金融卡結帳始享優惠，恕不得與其他優惠合併使用；透過街口支付、LINE Pay、Apple Pay、Google Pay、Samsung Pay或其他第三方支付結帳者恕無法參加本活動",
+          "source": 0,
+          "source_sha256": "15e0d07323c4a5210a7ac75abb59967ec6c382b8b8c27455c0b502d1d6f63e5a"
+        }
+      ]
     }
   },
   "source_links": [

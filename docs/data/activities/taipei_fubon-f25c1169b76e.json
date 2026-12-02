@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-f25c1169b76e",
   "bank_id": "taipei_fubon",
   "title": "Trip.com",
@@ -171,6 +171,15 @@
         "start": 428,
         "end": 445,
         "quote": "訂單滿NT$15,000享7%折扣"
+      },
+      {
+        "id": "bc8fcf12969ccce17a9f8a73",
+        "field": "offer_condition",
+        "document_hash": "fb85bd5f707decf7eb066994df99a0f6f3de2aab56b32b068afaefa64976e754",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000302",
+        "start": 89,
+        "end": 110,
+        "quote": "2026/05/01~2026/12/31"
       }
     ],
     "issues": [
@@ -218,6 +227,12 @@
           "discount"
         ],
         "evidence_id": "c889504feaf9b4d1da920985"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "bc8fcf12969ccce17a9f8a73"
       }
     ],
     "issuer_review": {
@@ -263,7 +278,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/05/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "e3a2726f6fbe30c4c838749d5277900b21cdb7f7028e67720a9853421b0488c7"
+        }
+      ]
     }
   },
   "source_links": [],

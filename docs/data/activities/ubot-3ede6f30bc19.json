@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "ubot-3ede6f30bc19",
   "bank_id": "ubot",
   "title": "雙12購物節",
@@ -298,7 +298,8 @@
       },
       {
         "fields": [
-          "reward"
+          "reward",
+          "cap"
         ],
         "evidence_id": "2a57249ace0b6b87f995e105"
       },
@@ -404,6 +405,30 @@
         {
           "field": "threshold",
           "quote": "單筆滿3,000元",
+          "source": 0,
+          "source_sha256": "35eaffb76fcb8d7a39e4efd828d0c402278c4af3c5d6a2b2e191588426ad27ad"
+        },
+        {
+          "field": "threshold",
+          "quote": "分期累積滿50,000元",
+          "source": 0,
+          "source_sha256": "35eaffb76fcb8d7a39e4efd828d0c402278c4af3c5d6a2b2e191588426ad27ad"
+        },
+        {
+          "field": "threshold",
+          "quote": "分期累積滿30,000元",
+          "source": 0,
+          "source_sha256": "35eaffb76fcb8d7a39e4efd828d0c402278c4af3c5d6a2b2e191588426ad27ad"
+        },
+        {
+          "field": "threshold",
+          "quote": "累積滿6,000元",
+          "source": 0,
+          "source_sha256": "35eaffb76fcb8d7a39e4efd828d0c402278c4af3c5d6a2b2e191588426ad27ad"
+        },
+        {
+          "field": "cap",
+          "quote": "正附卡合併計算，每戶當月擇優回饋乙次，最高享4,000元刷卡金",
           "source": 0,
           "source_sha256": "35eaffb76fcb8d7a39e4efd828d0c402278c4af3c5d6a2b2e191588426ad27ad"
         }

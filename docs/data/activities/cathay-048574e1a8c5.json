@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "cathay-048574e1a8c5",
   "bank_id": "cathay",
   "title": "蝦皮購物聯名卡加碼",
@@ -51,10 +51,10 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "526a4b8ddda54a0020b95321"
     },
     "registration_actions": [
       {
@@ -102,9 +102,9 @@
     ],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [
       {
@@ -258,6 +258,15 @@
         "start": 3540,
         "end": 3668,
         "quote": "2026/12/1~2026/12/31於『蝦皮商城』刷聯名卡，結帳時輸入折扣碼【CUBSP2612】，獨享以下優惠： ◎單筆消費(含一次付清及分期付款，不含運費)滿NT$3,000(含)以上，享NT$220現折優惠 (限量400名，數量有限，要搶要快！）"
+      },
+      {
+        "id": "526a4b8ddda54a0020b95321",
+        "field": "spend_period",
+        "document_hash": "23aaf05602bc4a2b4e1c91ccf752168dc037b1a0efe02fb4af88b152994c8146",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202410/sp-permonth.html",
+        "start": 269,
+        "end": 289,
+        "quote": "2026/12/1~2026/12/31"
       },
       {
         "id": "5f0fff1159a1a782ffe0b3d7",
@@ -423,9 +432,22 @@
             "source": 3,
             "quote": "持卡人須於2026/12/18 16:00至23:59透過本行官網登錄專區、國泰優惠APP完成活動登錄始符合資格"
           }
+        ],
+        "spend_period": [
+          {
+            "source": 5,
+            "quote": "2026/12/1~2026/12/31"
+          }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "cap",
+          "quote": "每戶限回饋乙次且最高回饋上限為2,700蝦幣",
+          "source": 5,
+          "source_sha256": "fb27ec2e7cdb2358a3548028210dc9f34a3288b553855fafed3327018a26d62a"
+        }
+      ]
     }
   },
   "source_links": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-dbc76e7f975a",
   "bank_id": "taipei_fubon",
   "title": "FunNow單筆滿千折百",
@@ -38,18 +38,18 @@
       "detail_fetched_at": "2026-12-02T18:16:09+08:00"
     },
     "spend_period": {
-      "start": null,
-      "end": null,
-      "verification": "unknown",
-      "evidence_id": null
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "f5eb1a280987b5d3054a1b20"
     },
     "registration_actions": [],
     "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": null,
-      "end": null,
-      "verification": "unknown"
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
     },
     "eligibility": [],
     "evidence": [
@@ -72,6 +72,15 @@
         "quote": "悍將勇士聯名卡(含信用卡/簽帳金融卡)卡友於FunNow網頁/app預訂全台餐飲、按摩服務，於結帳時使用優惠券，並以悍將勇士聯名卡線上輸入卡號方式結帳並全額付款，即可享有優惠"
       },
       {
+        "id": "f5eb1a280987b5d3054a1b20",
+        "field": "spend_period",
+        "document_hash": "f8f366e9204f921d63b40708de498d8fe9971975bc3afd43291f0708a359bc60",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000139",
+        "start": 93,
+        "end": 114,
+        "quote": "2026/07/01~2026/12/31"
+      },
+      {
         "id": "7ac7ba0f4e0f1b17844ad988",
         "field": "offer_condition",
         "document_hash": "f8f366e9204f921d63b40708de498d8fe9971975bc3afd43291f0708a359bc60",
@@ -88,6 +97,15 @@
         "start": 267,
         "end": 311,
         "quote": "3. FunNow全台按摩單筆滿千現折100元，折扣碼「FBMG100」，每月限使用一次"
+      },
+      {
+        "id": "0dd66db20c03eb95fda80259",
+        "field": "offer_condition",
+        "document_hash": "f8f366e9204f921d63b40708de498d8fe9971975bc3afd43291f0708a359bc60",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000139",
+        "start": 93,
+        "end": 114,
+        "quote": "2026/07/01~2026/12/31"
       }
     ],
     "issues": [
@@ -111,6 +129,12 @@
           "discount"
         ],
         "evidence_id": "34a83b332604cc29c8fbe183"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "0dd66db20c03eb95fda80259"
       }
     ],
     "issuer_review": {
@@ -159,11 +183,18 @@
         "spend_period": [
           {
             "source": 0,
-            "quote": "活動期間悍將勇士聯名卡(含信用卡/簽帳金融卡)卡友登入FunNow網頁/app，即可領取折扣碼，惟折扣碼「FBNEW2026」限FunNow新戶領取。"
+            "quote": "2026/07/01~2026/12/31"
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/07/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "c2de76d396187cb2a517989e9600870eb13df4b6b1071bdb082b2bc98fdb0da1"
+        }
+      ]
     }
   },
   "source_links": [],

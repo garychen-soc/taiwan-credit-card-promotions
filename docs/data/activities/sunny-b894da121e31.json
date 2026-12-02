@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "sunny-b894da121e31",
   "bank_id": "sunny",
   "title": "旅遊就刷陽信JCB晶緻卡 全球訂房/機票享現折優惠",
@@ -125,6 +125,24 @@
         "start": 26,
         "end": 44,
         "quote": "活動期間:即日起-115/12/31"
+      },
+      {
+        "id": "c2513091ad63f75432ef49f8",
+        "field": "offer_condition",
+        "document_hash": "83eeb958482ad342ca6f3c4bc22a43d685e014dac94ab20fa93595fa62d13758",
+        "url": "https://www.sunnybank.com.tw/activityevent/HotelBooking/web.html",
+        "start": 239,
+        "end": 260,
+        "quote": "1.預訂日本飯店,享最高14%OFF優惠!"
+      },
+      {
+        "id": "76b549e5b7c4d454de16cf26",
+        "field": "offer_condition",
+        "document_hash": "83eeb958482ad342ca6f3c4bc22a43d685e014dac94ab20fa93595fa62d13758",
+        "url": "https://www.sunnybank.com.tw/activityevent/HotelBooking/web.html",
+        "start": 261,
+        "end": 280,
+        "quote": "每筆訂單折扣金額上限為 USD 30。"
       }
     ],
     "issues": [
@@ -151,6 +169,18 @@
           "period_scope"
         ],
         "evidence_id": "9e372fe57947f5e7cee90073"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "c2513091ad63f75432ef49f8"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "76b549e5b7c4d454de16cf26"
       }
     ],
     "issuer_review": {
@@ -177,10 +207,33 @@
           "checked_at": "2026-12-02T10:17:14.185916+00:00",
           "format": "html",
           "label": ""
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/HotelBooking/01.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:55.684154+00:00",
+          "sha256": "460c6fb4f1ffc09e4ec6ae21052478809fa98ef88b613e1c2b3044d8e5f15d37"
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "quote": "1.預訂日本飯店,享最高14%OFF優惠!",
+          "source": 2,
+          "source_sha256": "460c6fb4f1ffc09e4ec6ae21052478809fa98ef88b613e1c2b3044d8e5f15d37",
+          "field": "benefit",
+          "value": "discount"
+        },
+        {
+          "quote": "每筆訂單折扣金額上限為 USD 30。",
+          "source": 2,
+          "source_sha256": "460c6fb4f1ffc09e4ec6ae21052478809fa98ef88b613e1c2b3044d8e5f15d37",
+          "field": "cap"
+        }
+      ]
     }
   },
   "source_links": [],

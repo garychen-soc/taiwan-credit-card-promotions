@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "sunny-994cc70b5d3b",
   "bank_id": "sunny",
   "title": "115年刷陽信卡 單筆消費分期",
@@ -124,6 +124,15 @@
         "start": 16,
         "end": 34,
         "quote": "活動期間:即日起-115/12/31"
+      },
+      {
+        "id": "61ccfd8a44bc5fc381ef62b0",
+        "field": "offer_condition",
+        "document_hash": "9b4bed5d2aba9861a8a5ebb0f23b88d77611ed48d3f6842c7ae3ffbe024f7c19",
+        "url": "https://www.sunnybank.com.tw/activityevent/2026installment/edm.html",
+        "start": 158,
+        "end": 180,
+        "quote": "該筆消費即可享最長24期超低手續費分期優惠。"
       }
     ],
     "issues": [
@@ -148,6 +157,12 @@
           "period_scope"
         ],
         "evidence_id": "4043a16d32a0839afcd1e6f1"
+      },
+      {
+        "fields": [
+          "installment"
+        ],
+        "evidence_id": "61ccfd8a44bc5fc381ef62b0"
       }
     ],
     "issuer_review": {
@@ -183,10 +198,33 @@
           "status": 200,
           "checked_at": "2026-12-01T09:15:39.064630+00:00",
           "format": "archive"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/2026installment/edm.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:55.684261+00:00",
+          "sha256": "e1479c20cb7c26b51ed2beb1814af1a086fdf6ba8effa2f97a33f328041040e0"
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "quote": "該筆消費即可享最長24期超低手續費分期優惠。",
+          "source": 3,
+          "source_sha256": "e1479c20cb7c26b51ed2beb1814af1a086fdf6ba8effa2f97a33f328041040e0",
+          "field": "benefit",
+          "value": "installment"
+        },
+        {
+          "quote": "即日起,持陽信銀行信用卡單筆消費達3,000元(含)以上,並於當期帳單結帳日之前三天設定分期,",
+          "source": 3,
+          "source_sha256": "e1479c20cb7c26b51ed2beb1814af1a086fdf6ba8effa2f97a33f328041040e0",
+          "field": "threshold"
+        }
+      ]
     }
   },
   "source_links": [],

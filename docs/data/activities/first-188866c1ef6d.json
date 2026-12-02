@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-188866c1ef6d",
   "bank_id": "first",
   "title": "北捷感應 輕鬆回饋",
@@ -298,6 +298,38 @@
           "page": "1",
           "status": 200,
           "sha256": "ad472994908bbcdf5eb86690ecd08398be747fa19df75c3cebe04790a99cdab9"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712046784",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.974030+00:00"
+        },
+        {
+          "role": "source_document",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/Satellite?c=CreditCard&cid=1565712046784&d=Touch&pagename=FirstBankCard%2FCreditCard%2Fzh%2FCardActivityDetailView",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:51.084374+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
+        },
+        {
+          "role": "linked_page",
+          "label": "登錄",
+          "url": "http://ccard.firstbank.com.tw/cmsweb/home/CreditCardActivityApply",
+          "status": null,
+          "error": "<urlopen error timed out>",
+          "checked_at": "2026-12-02T23:15:51.172270+00:00"
         }
       ],
       "observations": {
@@ -328,6 +360,18 @@
         {
           "field": "cap",
           "quote": "本活動交易金額以正附卡合併計算，並依實際搭乘票價計算回饋金，名下持多卡者將以加總趟次與金額計算回饋，活動期間每戶回饋上限總計新臺幣50元，回饋之刷卡金計算至新臺幣元為止，元以下之小數點第一位無條件捨去。",
+          "source": 5,
+          "source_sha256": "ad472994908bbcdf5eb86690ecd08398be747fa19df75c3cebe04790a99cdab9"
+        },
+        {
+          "field": "cap",
+          "quote": "參加本活動之持卡人於活動期間僅需登錄一次，完成登錄後始享有回饋資格（活動期間每戶回饋上限50元，限量15,000名，登錄關閉即表示名額已滿）；逾期未登錄或活動名額額滿致無法完成登錄者，恕無法補登參加",
+          "source": 5,
+          "source_sha256": "ad472994908bbcdf5eb86690ecd08398be747fa19df75c3cebe04790a99cdab9"
+        },
+        {
+          "field": "cap",
+          "quote": "本活動交易金額以正附卡合併計算，並依實際搭乘票價計算回饋金，名下持多卡者將以加總趟次與金額計算回饋，活動期間每戶回饋上限總計新臺幣50元，回饋之刷卡金計算至新臺幣元為止，元以下之小數點第一位無條件捨去",
           "source": 5,
           "source_sha256": "ad472994908bbcdf5eb86690ecd08398be747fa19df75c3cebe04790a99cdab9"
         }

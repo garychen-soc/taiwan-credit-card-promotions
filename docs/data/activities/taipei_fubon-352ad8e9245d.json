@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "taipei_fubon-352ad8e9245d",
   "bank_id": "taipei_fubon",
   "title": "鑽保卡新戶享保費分期優惠",
@@ -187,6 +187,15 @@
         "start": 875,
         "end": 928,
         "quote": "分期0利率優惠專案按所適用之分期期數以每一月為一期平均攤還本金，未能整除之餘額(以元為單位)將併入首期帳款"
+      },
+      {
+        "id": "68c98ce1e454871dc47837c8",
+        "field": "offer_condition",
+        "document_hash": "50b46e3cbe009ecbc9c267e3f7f22055e68fcd99677d024f588b1bf80e0998bd",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000219",
+        "start": 98,
+        "end": 119,
+        "quote": "2026/04/01~2026/12/31"
       }
     ],
     "issues": [
@@ -234,6 +243,12 @@
           "installment"
         ],
         "evidence_id": "895baa120510e6fea06b6642"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "68c98ce1e454871dc47837c8"
       }
     ],
     "issuer_review": {
@@ -287,8 +302,22 @@
           "format": "no_readable_text"
         }
       ],
-      "observations": {},
-      "field_clauses": []
+      "observations": {
+        "spend_period": [
+          {
+            "quote": "新戶線上申辦鑽保卡正卡，核卡後60天內，單筆5萬元以下保費，享首年12期分期0利率(需登錄，分期保費不再享原產品0.5%現金回饋)",
+            "source": 0
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/04/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "28ba029172f15a00a453d90ce0ae464ef813049507389009304ef48475d53aa5"
+        }
+      ]
     }
   },
   "source_links": [

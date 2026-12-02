@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "cathay-c0fa4e85fd8d",
   "bank_id": "cathay",
   "title": "台塑指定通路刷CUBE信用卡，享專屬購物優惠。",
@@ -302,6 +302,15 @@
         "start": 1712,
         "end": 1805,
         "quote": "【共同注意事項】 台塑關係企業優惠限CUBE信用卡持卡人本人使用，限以CUBE信用卡實體卡、或綁定於Apple Pay/Samsung Pay/Google Pay等行動支付消費始得適用"
+      },
+      {
+        "id": "44a6895685aeef261118ec0e",
+        "field": "offer_condition",
+        "document_hash": "816c15cf78fae41cd28fc9280ea4bd3cce475208cf5c3e1e0c78d04289c5e12c",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202606/FPG2026.html",
+        "start": 763,
+        "end": 845,
+        "quote": "「台塑家」權益方案適用期間：2026/6/1-2026/12/31，CUBE信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人（下稱「正卡人」）設定為準"
       }
     ],
     "issues": [
@@ -432,6 +441,12 @@
           "card"
         ],
         "evidence_id": "73dee686b9f53984d732bb16"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "44a6895685aeef261118ec0e"
       }
     ],
     "issuer_review": {
@@ -486,7 +501,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "card",
+          "quote": "「台塑家」權益方案適用期間：2026/6/1-2026/12/31，CUBE信用卡權益方案每正卡人每日限變更一次，附卡適用方案依正卡持卡人（下稱「正卡人」）設定為準",
+          "source": 4,
+          "source_sha256": "6cfb54f2261f7108a543ea48aaad2d388bb5461cf6c2084b3b7d381f839b37e5"
+        }
+      ]
     }
   },
   "source_links": [],

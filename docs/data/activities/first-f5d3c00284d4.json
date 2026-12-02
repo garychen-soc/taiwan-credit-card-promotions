@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-f5d3c00284d4",
   "bank_id": "first",
   "title": "Klook【刷一銀卡享專屬折扣】",
@@ -132,6 +132,15 @@
         "start": 824,
         "end": 881,
         "quote": "不限新舊客，需單筆消費綁定第一銀行信用卡並全額付款，且輸入指定活動優惠碼方可適用；本優惠碼不得與第三方平台回饋併用"
+      },
+      {
+        "id": "9b7bf428dee21a6d4e2a2818",
+        "field": "offer_condition",
+        "document_hash": "7432bcf240dc19e1bd244c90c6698a0d44c9dde9ce630ff3f8073a4d966571b6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712015828",
+        "start": 42,
+        "end": 61,
+        "quote": "刷一銀卡享專屬折扣 最高折1,000元"
       }
     ],
     "issues": [
@@ -161,6 +170,12 @@
           "card"
         ],
         "evidence_id": "d01a1f0fcad4282924fe67ae"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9b7bf428dee21a6d4e2a2818"
       }
     ],
     "issuer_review": {
@@ -211,6 +226,22 @@
           "page": "1",
           "status": 200,
           "sha256": "449c521e4b1cab9b474fa6a5d3177e223fafb34a1c8c92e75eace515d2b82bb5"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712015828",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:51.042233+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
         }
       ],
       "observations": {
@@ -225,7 +256,15 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "刷一銀卡享專屬折扣 最高折1,000元",
+          "source": 4,
+          "source_sha256": "449c521e4b1cab9b474fa6a5d3177e223fafb34a1c8c92e75eace515d2b82bb5",
+          "value": "discount"
+        }
+      ]
     }
   },
   "source_links": [],

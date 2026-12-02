@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taishin-ec297d4fedef",
   "bank_id": "taishin",
   "title": "【消費享指定飲品優惠】",
@@ -98,6 +98,15 @@
         "start": 54,
         "end": 87,
         "quote": "於全臺【gonnaEAT】餐廳用餐，刷台新信用卡/簽帳金融卡消費，"
+      },
+      {
+        "id": "2ee04aa4a43d17f163a72283",
+        "field": "offer_condition",
+        "document_hash": "a8b6939175e57bc3a6ef733fab4b1f621546f68937b1524bbded721ec7cf2c1d",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20251124184612987",
+        "start": 88,
+        "end": 120,
+        "quote": "享「GONNA精選黑咖啡」售價130元；第2杯半價(折抵65元)"
       }
     ],
     "issues": [
@@ -115,6 +124,12 @@
           "card"
         ],
         "evidence_id": "43d7223df819b16b9dd935f4"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "2ee04aa4a43d17f163a72283"
       }
     ],
     "issuer_review": {
@@ -165,6 +180,13 @@
           "quote": "適用卡別：台新信用卡/簽帳金融卡",
           "source": 2,
           "source_sha256": "8f42bf09c4430de46fcdeddc43e306f901bdafad6ec86e0933cead2176922480"
+        },
+        {
+          "field": "benefit",
+          "quote": "享「GONNA精選黑咖啡」售價130元；第2杯半價(折抵65元)",
+          "source": 2,
+          "source_sha256": "8f42bf09c4430de46fcdeddc43e306f901bdafad6ec86e0933cead2176922480",
+          "value": "discount"
         }
       ]
     }

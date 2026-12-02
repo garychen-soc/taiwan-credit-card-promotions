@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "sunny-9a46aaef233d",
   "bank_id": "sunny",
   "title": "115年陽信JCB晶緻卡 日韓泰3%無上限",
@@ -311,6 +311,15 @@
         "start": 1172,
         "end": 1232,
         "quote": "(2)活動需登錄,登錄時間為115/10/1上午10:00起至115/12/31下午23:59止,活動期間僅須登錄乙次,"
+      },
+      {
+        "id": "30a362ff16319c17f3c27203",
+        "field": "offer_condition",
+        "document_hash": "05b26a842315ddf390f5a85c50f75326ced8113f7af9a551c7a9e0cb914ecc72",
+        "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web.html",
+        "start": 139,
+        "end": 154,
+        "quote": "享最高10%現金紅利點數回饋。"
       }
     ],
     "issues": [
@@ -434,6 +443,12 @@
           "registration_scope"
         ],
         "evidence_id": "0c465bc32d4a23940168e45b"
+      },
+      {
+        "fields": [
+          "points"
+        ],
+        "evidence_id": "30a362ff16319c17f3c27203"
       }
     ],
     "issuer_review": {
@@ -460,10 +475,45 @@
           "checked_at": "2026-12-02T10:17:14.185916+00:00",
           "format": "html",
           "label": ""
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web01.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:55.684226+00:00",
+          "sha256": "8c466aa4f02d7dcf60a1a01b09d8d4d8fb624487432bb5e71b5ef5c30bc511fc"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web02.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:56.744542+00:00",
+          "sha256": "46be442aac4f9889603addeef6e4a5338096ff16cd8575b1875478f48f269c1a"
+        },
+        {
+          "url": "https://www.sunnybank.com.tw/activityevent/115JCB01/web03.jpg",
+          "role": "attachment",
+          "label": "陽信銀行活動海報",
+          "format": "image",
+          "status": 200,
+          "checked_at": "2026-12-02T23:18:55.683520+00:00",
+          "sha256": "5af2a74a9b021c175f8fc62427411a62f8c6d902dcb0cd9452ffc81ece4b6f03"
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "quote": "享最高10%現金紅利點數回饋。",
+          "source": 2,
+          "source_sha256": "8c466aa4f02d7dcf60a1a01b09d8d4d8fb624487432bb5e71b5ef5c30bc511fc",
+          "field": "benefit",
+          "value": "points"
+        }
+      ]
     }
   },
   "source_links": [],

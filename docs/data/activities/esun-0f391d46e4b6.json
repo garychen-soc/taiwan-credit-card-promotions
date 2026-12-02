@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "esun-0f391d46e4b6",
   "bank_id": "esun",
   "title": "澎澄飯店",
@@ -94,6 +94,15 @@
         "start": 1568,
         "end": 1618,
         "quote": "住房優惠每卡每日限使用1間，限持卡本人入住，入住時須出示玉山信用卡或簽帳金融卡刷卡消費，方得享有優惠"
+      },
+      {
+        "id": "b66cea91b37aa2e645430cb2",
+        "field": "offer_condition",
+        "document_hash": "79eb715f52b863f7a629c51a2f1dd3475183dc583820c7ae6da60de25c749552",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3075",
+        "start": 1261,
+        "end": 1282,
+        "quote": "全年度不分平假日依官網房價每房折扣200元"
       }
     ],
     "issues": [
@@ -111,6 +120,13 @@
           "card"
         ],
         "evidence_id": "62bde9ba88fed035d0d4d7e9"
+      },
+      {
+        "fields": [
+          "discount",
+          "channel"
+        ],
+        "evidence_id": "b66cea91b37aa2e645430cb2"
       }
     ],
     "issuer_review": {
@@ -150,7 +166,21 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "全年度不分平假日依官網房價每房折扣200元",
+          "source": 0,
+          "source_sha256": "2ad78b3da7cf002989266f0b0a3f4d907ba58e8a52217174c307d4cdc16755d8",
+          "value": "discount"
+        },
+        {
+          "field": "channel",
+          "quote": "全年度不分平假日依官網房價每房折扣200元",
+          "source": 0,
+          "source_sha256": "2ad78b3da7cf002989266f0b0a3f4d907ba58e8a52217174c307d4cdc16755d8"
+        }
+      ]
     }
   },
   "source_links": [

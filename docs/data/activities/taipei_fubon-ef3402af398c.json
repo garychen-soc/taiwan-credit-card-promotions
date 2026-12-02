@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:20:22+08:00",
   "activity_id": "taipei_fubon-ef3402af398c",
   "bank_id": "taipei_fubon",
   "title": "礁溪寒沐酒店",
@@ -116,6 +116,15 @@
         "start": 200,
         "end": 228,
         "quote": "3.入住期間客房Mini Bar及迎賓小點免費使用乙次。"
+      },
+      {
+        "id": "3179a0325ce56aa00ddb3609",
+        "field": "offer_condition",
+        "document_hash": "95a9744c7f89b3fa33c551ddf1d39c604923dfb37b52401c5933204b58e92658",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000260",
+        "start": 77,
+        "end": 98,
+        "quote": "2026/01/01~2026/12/30"
       }
     ],
     "issues": [
@@ -145,6 +154,12 @@
           "period_scope"
         ],
         "evidence_id": "f35deca7abb829532e4b5554"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "3179a0325ce56aa00ddb3609"
       }
     ],
     "issuer_review": {
@@ -180,11 +195,24 @@
           "format": "html"
         }
       ],
-      "observations": {},
+      "observations": {
+        "spend_period": [
+          {
+            "quote": "3.入住期間客房Mini Bar及迎賓小點免費使用乙次。",
+            "source": 0
+          }
+        ]
+      },
       "field_clauses": [
         {
           "field": "period_scope",
           "quote": "3.入住期間客房Mini Bar及迎賓小點免費使用乙次。",
+          "source": 0,
+          "source_sha256": "e667f31ed20be1ce99d0436bcb8dc3b628fc5d3d12ff1d788eb8c9a2620dbd8a"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/30",
           "source": 0,
           "source_sha256": "e667f31ed20be1ce99d0436bcb8dc3b628fc5d3d12ff1d788eb8c9a2620dbd8a"
         }

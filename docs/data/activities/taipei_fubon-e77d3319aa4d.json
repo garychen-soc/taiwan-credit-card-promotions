@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-e77d3319aa4d",
   "bank_id": "taipei_fubon",
   "title": "J卡泰國專屬伴手禮",
@@ -84,6 +84,15 @@
         "start": 737,
         "end": 799,
         "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次泰國行程中，須於兌換當日(含)前一週內累積消費滿1,000泰銖(正附卡合併計算)"
+      },
+      {
+        "id": "ea90abe4235f5d9f2a7447ea",
+        "field": "offer_condition",
+        "document_hash": "7db0eb96a6d7e0e6a6ffc943a63affa6051392badb0982655805ddd3d45c4f72",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000033",
+        "start": 88,
+        "end": 109,
+        "quote": "2026/01/01~2026/12/31"
       }
     ],
     "issues": [
@@ -92,7 +101,9 @@
     "condition_clauses": [
       {
         "fields": [
-          "threshold"
+          "threshold",
+          "gift",
+          "card"
         ],
         "evidence_id": "5ed26057d794c666a17c6e04"
       },
@@ -102,6 +113,12 @@
           "threshold"
         ],
         "evidence_id": "86e542f3762ac3c5707d31c4"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "ea90abe4235f5d9f2a7447ea"
       }
     ],
     "issuer_review": {
@@ -164,7 +181,39 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "於該次泰國行程中，須於兌換當日(含)前一週內累積消費滿1,000泰銖(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【泰國伴手禮兌換券】免費兌換伴手禮乙份",
+          "source": 0,
+          "source_sha256": "d4b4b1d3db98cf7a1f4ac8e9b363c3a7b7748f2b5b4bcc925333b40faac446f6",
+          "value": "gift"
+        },
+        {
+          "field": "threshold",
+          "quote": "於該次泰國行程中，須於兌換當日(含)前一週內累積消費滿1,000泰銖(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【泰國伴手禮兌換券】免費兌換伴手禮乙份",
+          "source": 0,
+          "source_sha256": "d4b4b1d3db98cf7a1f4ac8e9b363c3a7b7748f2b5b4bcc925333b40faac446f6"
+        },
+        {
+          "field": "card",
+          "quote": "於該次泰國行程中，須於兌換當日(含)前一週內累積消費滿1,000泰銖(正附卡合併計算)，正卡人本人即可於指定地點出示【J卡】與【泰國伴手禮兌換券】免費兌換伴手禮乙份",
+          "source": 0,
+          "source_sha256": "d4b4b1d3db98cf7a1f4ac8e9b363c3a7b7748f2b5b4bcc925333b40faac446f6"
+        },
+        {
+          "field": "campaign_period",
+          "quote": "2026/01/01~2026/12/31",
+          "source": 0,
+          "source_sha256": "d4b4b1d3db98cf7a1f4ac8e9b363c3a7b7748f2b5b4bcc925333b40faac446f6"
+        },
+        {
+          "field": "threshold",
+          "quote": "本活動限富邦J卡正卡人本人兌換及使用，於該次泰國行程中，須於兌換當日(含)前一週內累積消費滿1,000泰銖(正附卡合併計算)",
+          "source": 0,
+          "source_sha256": "d4b4b1d3db98cf7a1f4ac8e9b363c3a7b7748f2b5b4bcc925333b40faac446f6"
+        }
+      ]
     }
   },
   "source_links": [],

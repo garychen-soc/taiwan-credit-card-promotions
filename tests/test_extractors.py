@@ -50,6 +50,12 @@ from card_promotions_monitor.models import Promotion, RegistrationWindow
 
 
 class RegistrationWindowTests(unittest.TestCase):
+    def test_purchase_on_one_day_and_card_name_in_cash_award(self):
+        from card_promotions_monitor.semantics import reward_unit
+        self.assertEqual(_parse_period("12/25當日以國泰世華銀行信用卡消費蝦皮商城汽機車商品", 2026),
+                         (date(2026, 12, 25), date(2026, 12, 25)))
+        self.assertEqual(reward_unit({"kind": "amount", "context": "持賴點卡消費享刷卡金300元"}), "TWD")
+
     def test_registration_deadline_and_shared_openings_keep_their_action_types(self):
         for text, expected in [
             ("並於2026年12月31日 23:59前至登錄網址完成登錄", [("2026-12-31", "登錄截止")]),

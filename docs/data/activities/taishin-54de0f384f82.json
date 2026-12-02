@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taishin-54de0f384f82",
   "bank_id": "taishin",
   "title": "馥蘭朵烏來渡假酒店",
@@ -89,6 +89,15 @@
         "start": 32,
         "end": 48,
         "quote": "適用卡別：台新信用卡/簽帳金融卡"
+      },
+      {
+        "id": "50ca85574de1ae4d5a5d4320",
+        "field": "offer_condition",
+        "document_hash": "2d9a2b8207eb2967b7e6c585b8cb214c905ae199a74596502d56c767828430c2",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20250211103223803",
+        "start": 49,
+        "end": 99,
+        "quote": "大浴場(2人同行優惠價)：淡季平日1,300元；淡季假日/旺季平日1,400元；旺季假日1,500元"
       }
     ],
     "issues": [
@@ -105,6 +114,12 @@
           "card"
         ],
         "evidence_id": "707a11b631dc62d8aaf7e2d9"
+      },
+      {
+        "fields": [
+          "special_price"
+        ],
+        "evidence_id": "50ca85574de1ae4d5a5d4320"
       }
     ],
     "issuer_review": {
@@ -162,6 +177,13 @@
           "quote": "適用卡別：台新信用卡/簽帳金融卡",
           "source": 2,
           "source_sha256": "9b9531598f85e39bbbcbfed803baf1a1b6501206cd814fb3ce01d5db413a9e7a"
+        },
+        {
+          "field": "benefit",
+          "quote": "大浴場(2人同行優惠價)：淡季平日1,300元；淡季假日/旺季平日1,400元；旺季假日1,500元",
+          "source": 2,
+          "source_sha256": "9b9531598f85e39bbbcbfed803baf1a1b6501206cd814fb3ce01d5db413a9e7a",
+          "value": "special_price"
         }
       ]
     }

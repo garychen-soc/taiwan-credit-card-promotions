@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "ubot-0c6bb62314fb",
   "bank_id": "ubot",
   "title": "日本指定藥妝電器門市",
@@ -120,7 +120,8 @@
         "fields": [
           "card",
           "channel",
-          "threshold"
+          "threshold",
+          "cashback"
         ],
         "evidence_id": "80fcb34ff57c09f80b55e71e"
       },
@@ -168,7 +169,27 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，報名成功後即可獲得活動專屬券碼，於日本指定的科摩思藥妝店、國民藥妝店、杉藥局、鶴羽藥妝店及愛電王電器城門市，單筆消費滿20,000日圓享2,000日圓現金回饋",
+          "source": 0,
+          "source_sha256": "6f33391db14617c6f9d934ceb695632be7cafce076a4d3b2300dc5c0195c7bfa",
+          "value": "cashback"
+        },
+        {
+          "field": "threshold",
+          "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，報名成功後即可獲得活動專屬券碼，於日本指定的科摩思藥妝店、國民藥妝店、杉藥局、鶴羽藥妝店及愛電王電器城門市，單筆消費滿20,000日圓享2,000日圓現金回饋",
+          "source": 0,
+          "source_sha256": "6f33391db14617c6f9d934ceb695632be7cafce076a4d3b2300dc5c0195c7bfa"
+        },
+        {
+          "field": "channel",
+          "quote": "活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名，報名成功後即可獲得活動專屬券碼，於日本指定的科摩思藥妝店、國民藥妝店、杉藥局、鶴羽藥妝店及愛電王電器城門市，單筆消費滿20,000日圓享2,000日圓現金回饋",
+          "source": 0,
+          "source_sha256": "6f33391db14617c6f9d934ceb695632be7cafce076a4d3b2300dc5c0195c7bfa"
+        }
+      ]
     }
   },
   "source_links": [],

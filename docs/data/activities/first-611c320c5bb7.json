@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:25:29+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "first-611c320c5bb7",
   "bank_id": "first",
   "title": "學費滿額贈｜活動二",
@@ -195,6 +195,30 @@
           "page": "1",
           "status": 200,
           "sha256": "a4f358b95069b63341a166cb55aa491743455dc375bbca7ce868879f36bc233f"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:51.995630+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.966001+00:00"
+        },
+        {
+          "role": "linked_page",
+          "label": "信用卡繳學雜費免手續費，分3期0利率！申辦6、12期享優惠利率",
+          "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705282629",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden",
+          "checked_at": "2026-12-02T23:15:50.799279+00:00"
         }
       ],
       "observations": {
@@ -209,6 +233,12 @@
         {
           "field": "cap",
           "quote": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)。",
+          "source": 3,
+          "source_sha256": "a4f358b95069b63341a166cb55aa491743455dc375bbca7ce868879f36bc233f"
+        },
+        {
+          "field": "cap",
+          "quote": "2026/1~2026/12繳交國外學費單筆達5萬元以上，完成登錄後回饋刷卡金0.5%，每筆回饋上限1,000元(每戶回饋上限2,000元)",
           "source": 3,
           "source_sha256": "a4f358b95069b63341a166cb55aa491743455dc375bbca7ce868879f36bc233f"
         }

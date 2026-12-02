@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T01:20:27+08:00",
+  "generated_at": "2026-12-03T07:17:54+08:00",
   "activity_id": "taipei_fubon-145963b783b9",
   "bank_id": "taipei_fubon",
   "title": "《南都幽靈夜譚》",
@@ -61,6 +61,15 @@
         "start": 144,
         "end": 157,
         "quote": "優惠內容：富邦卡購票享9折"
+      },
+      {
+        "id": "97f2c83199eb69b4e294d838",
+        "field": "offer_condition",
+        "document_hash": "3dcd7a0794bb4ff52be94f3198f74a569c46bb450cb97aab4b67eec470388a67",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000178",
+        "start": 87,
+        "end": 108,
+        "quote": "2026/10/14~2026/12/27"
       }
     ],
     "issues": [
@@ -72,6 +81,12 @@
           "discount"
         ],
         "evidence_id": "36c9275df96cf3e4b665b420"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "97f2c83199eb69b4e294d838"
       }
     ],
     "issuer_review": {
@@ -108,7 +123,14 @@
         }
       ],
       "observations": {},
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/10/14~2026/12/27",
+          "source": 0,
+          "source_sha256": "6aae1d680c1d816598d847fccb024bdda503fe2b9f55ceb743614d8fb4259299"
+        }
+      ]
     }
   },
   "source_links": [],
