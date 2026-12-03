@@ -1,0 +1,104 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-04T06:26:28+08:00",
+  "activity_id": "ubot-edb0b53aed25",
+  "bank_id": "ubot",
+  "title": "全國加油站週三爽加油",
+  "source_url": "https://activity.ubot.com.tw/aws_act/2026/npckeepitup/index.htm",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "﻿\n聯邦銀行 | 全國加油站週三爽加油\n回主頁\n立即申辦\n回主頁\n立即申請",
+  "terms_sections": {
+    "overview": "﻿\n聯邦銀行 | 全國加油站週三爽加油\n回主頁\n立即申辦\n立即申請"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ubot-edb0b53aed25",
+    "campaign_id": "ubot-edb0b53aed25",
+    "bank_id": "ubot",
+    "title": "全國加油站週三爽加油",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://activity.ubot.com.tw/aws_act/2026/npckeepitup/index.htm",
+      "text_hash": "376a8814af0880bb2c20bfbf474132b0f014c56df89527fc263f8a88a2c3258c",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://activity.ubot.com.tw/aws_act/2026/npckeepitup/index.htm",
+        "requested_url": "https://activity.ubot.com.tw/aws_act/2026/npckeepitup/index.htm",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "3453eeefa0dc4332a7131eaa107ce99b81f33e923d4492903b9654ac567e78d0",
+        "fetched_at": "2026-12-02T10:19:20.820338+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [],
+    "evidence": [],
+    "issues": [
+      "incomplete_terms_text",
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://activity.ubot.com.tw/aws_act/2026/npckeepitup/index.htm",
+          "role": "activity",
+          "status": 200,
+          "sha256": "3453eeefa0dc4332a7131eaa107ce99b81f33e923d4492903b9654ac567e78d0",
+          "checked_at": "2026-12-02T10:16:57.409862+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://card.ubot.com.tw/CardActivity?category=%E7%B6%B2%E8%B3%BC%E6%95%B8%E4%BD%8D",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "8a1936f5ec2bf1f993f764619aea57907bc7972f029bd4305010081103b1aae0",
+          "checked_at": "2026-12-02T10:17:02.318095+00:00",
+          "format": "no_readable_text",
+          "label": ""
+        }
+      ],
+      "observations": {},
+      "field_clauses": []
+    },
+    "condition_clauses": []
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {
+    "url": "https://activity.ubot.com.tw/aws_act/2026/npckeepitup/index.htm",
+    "requested_url": "https://activity.ubot.com.tw/aws_act/2026/npckeepitup/index.htm",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "3453eeefa0dc4332a7131eaa107ce99b81f33e923d4492903b9654ac567e78d0",
+    "fetched_at": "2026-12-02T10:19:20.820338+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

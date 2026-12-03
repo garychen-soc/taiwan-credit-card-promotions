@@ -1,0 +1,156 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-04T06:26:28+08:00",
+  "activity_id": "tcbbank-2ccda8a4b336",
+  "bank_id": "tcbbank",
+  "title": "樂購卡【台中銀行】",
+  "source_url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "﻿\n樂購卡【台中銀行】\n信用卡\n信用卡介紹\n樂購卡",
+  "terms_sections": {
+    "overview": "﻿\n樂購卡【台中銀行】\n信用卡\n信用卡介紹\n樂購卡"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "tcbbank-2ccda8a4b336",
+    "campaign_id": "tcbbank-2ccda8a4b336",
+    "bank_id": "tcbbank",
+    "title": "樂購卡【台中銀行】",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+      "text_hash": "fb5d1d937fa16ba57b55d6baa9c773cb9956c840ef3d5f3ed1418d1a6494b650",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+        "requested_url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "390207a54ad095e6eba6d5764314264a62faa1b1bfbadbf5f7b49d9afd40139c",
+        "fetched_at": "2026-12-02T10:17:55.799857+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [],
+    "evidence": [],
+    "issues": [
+      "incomplete_terms_text",
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "title_source": {
+      "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+      "content_hash": "390207a54ad095e6eba6d5764314264a62faa1b1bfbadbf5f7b49d9afd40139c",
+      "quote": "樂購卡【台中銀行】"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+          "role": "activity",
+          "status": null,
+          "checked_at": "2026-12-02T10:17:01.731936+00:00",
+          "error": "[Errno 54] Connection reset by peer",
+          "label": ""
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "role": "issuer_listing",
+          "status": null,
+          "checked_at": "2026-12-02T10:16:57.228825+00:00",
+          "error": "[Errno 54] Connection reset by peer",
+          "label": ""
+        },
+        {
+          "role": "issuer_archive",
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+          "label": "上次取得的銀行明細",
+          "sha256": "390207a54ad095e6eba6d5764314264a62faa1b1bfbadbf5f7b49d9afd40139c",
+          "status": 200,
+          "checked_at": "2026-12-01T09:12:15.049993+00:00",
+          "format": "archive"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=/news/1071228_7news.html&newstype=1",
+          "role": "linked_page",
+          "label": "電影優惠",
+          "status": null,
+          "checked_at": "2026-12-02T10:17:01.642918+00:00",
+          "error": "[Errno 54] Connection reset by peer"
+        },
+        {
+          "role": "activity",
+          "label": "",
+          "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+          "status": null,
+          "error": "[Errno 54] Connection reset by peer",
+          "checked_at": "2026-12-02T23:15:51.389313+00:00"
+        },
+        {
+          "role": "issuer_listing",
+          "label": "",
+          "url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
+          "status": null,
+          "error": "[Errno 54] Connection reset by peer",
+          "checked_at": "2026-12-02T23:15:50.816247+00:00"
+        },
+        {
+          "role": "linked_page",
+          "label": "電影優惠",
+          "url": "https://www.tcbbank.com.tw/news/news_content.asp?url=/news/1071228_7news.html&newstype=1",
+          "status": null,
+          "error": "[Errno 54] Connection reset by peer",
+          "checked_at": "2026-12-02T23:15:51.387959+00:00"
+        }
+      ],
+      "observations": {
+        "title": [
+          {
+            "source": 2,
+            "quote": "樂購卡【台中銀行】"
+          }
+        ]
+      },
+      "field_clauses": []
+    },
+    "condition_clauses": []
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {
+    "url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+    "requested_url": "https://www.tcbbank.com.tw/CreditCard/J_Credit_Lego_01.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "390207a54ad095e6eba6d5764314264a62faa1b1bfbadbf5f7b49d9afd40139c",
+    "fetched_at": "2026-12-02T10:17:55.799857+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}
