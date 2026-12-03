@@ -1,0 +1,170 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-04T00:16:58+08:00",
+  "activity_id": "first-be862f6fb5d5",
+  "bank_id": "first",
+  "title": "咖哩樹",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "咖哩樹\n活動期間：2026.7.1～2026.12.31\n滿額現折50元\n於咖哩樹單筆消費滿600元，享現折50元(每筆最高折抵50元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n每卡每日限使用本優惠乙次，單筆消費最高折抵50元，單筆金額恕無法拆刷。\n本優惠適用到店外帶刷卡支付，不適用外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+  "terms_sections": {
+    "period": "活動期間：2026.7.1～2026.12.31\n滿額現折50元\n於咖哩樹單筆消費滿600元，享現折50元(每筆最高折抵50元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n每卡每日限使用本優惠乙次，單筆消費最高折抵50元，單筆金額恕無法拆刷。\n本優惠適用到店外帶刷卡支付，不適用外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+    "overview": "咖哩樹"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-be862f6fb5d5",
+    "campaign_id": "first-be862f6fb5d5",
+    "bank_id": "first",
+    "title": "咖哩樹",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+      "text_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "4468bf31472f422f4fdfdbca"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠適用到店外帶刷卡支付，不適用外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "698fe1946b94e2299ec58402"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。",
+        "evidence_id": "a376d1d9a5f5786bdb6d1d45"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "4468bf31472f422f4fdfdbca",
+        "field": "spend_period",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 4,
+        "end": 28,
+        "quote": "活動期間：2026.7.1～2026.12.31"
+      },
+      {
+        "id": "698fe1946b94e2299ec58402",
+        "field": "eligibility",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 145,
+        "end": 181,
+        "quote": "本優惠適用到店外帶刷卡支付，不適用外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "a376d1d9a5f5786bdb6d1d45",
+        "field": "eligibility",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 182,
+        "end": 281,
+        "quote": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。"
+      },
+      {
+        "id": "4d2c1261ecf554dcae3eb185",
+        "field": "reward_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 37,
+        "end": 68,
+        "quote": "於咖哩樹單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "8d9ab3eb312127419b49d035",
+        "field": "offer_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 37,
+        "end": 68,
+        "quote": "於咖哩樹單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "0610218c133807cc780942d8",
+        "field": "offer_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 70,
+        "end": 107,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "c64ac9561d92b7e0a93da9ff",
+        "field": "offer_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 222,
+        "end": 280,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "39eb9f94e0fbb7e36c33241a",
+        "field": "offer_condition",
+        "document_hash": "c7f31bf577a6aa06eda571c77c8475690c9521327fec45b8147e056cc1a93f17",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705102723",
+        "start": 29,
+        "end": 36,
+        "quote": "滿額現折50元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "8d9ab3eb312127419b49d035"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0610218c133807cc780942d8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "c64ac9561d92b7e0a93da9ff"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "39eb9f94e0fbb7e36c33241a"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

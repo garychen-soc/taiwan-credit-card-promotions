@@ -1,0 +1,158 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-04T00:16:58+08:00",
+  "activity_id": "taipei_fubon-6a22516729ea",
+  "bank_id": "taipei_fubon",
+  "title": "異人館",
+  "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "富邦信用卡 - 異人館\n美食饗宴\n運動娛樂\n旅遊探索\n購物禮遇\n數位生活\n量販超商\n回到優惠首頁\n回上頁\n回上頁\n異人館\n刷富邦卡享95折優惠\n2026/01/01~2026/12/31\n活動期間至異人館餐廳門市消費，刷富邦信用卡/簽帳金融卡享95折優惠。\n【餐廳介紹】\n異人館無國界料理，嚴選食材與多樣化的豐富料理選擇，寬敞舒適的風格與溫和大地色系，營造舒適的空間感，親切的服務滿足消費者的需求，創造全新的生活體驗。\n【餐廳網頁】\nhttp://www.ezkon.com.tw/\n注意事項\n需使用富邦信用卡消費結帳方得享有本優惠。不得與其他優惠合併使用，需另加原價10%服務費，不得折抵現金或退款。特殊節日不適用，相關不適用日期依店家公告為主。\n台北富邦銀行非商品之出售方，持卡人對於商家商品或優惠內容有任何爭議，請逕洽各商家客服單位，請卡友消費及參加活動前理解及知悉。",
+  "terms_sections": {
+    "period": "活動期間至異人館餐廳門市消費，刷富邦信用卡/簽帳金融卡享95折優惠。\n【餐廳介紹】\n異人館無國界料理，嚴選食材與多樣化的豐富料理選擇，寬敞舒適的風格與溫和大地色系，營造舒適的空間感，親切的服務滿足消費者的需求，創造全新的生活體驗。\n【餐廳網頁】\nhttp://www.ezkon.com.tw/",
+    "notes": "注意事項\n需使用富邦信用卡消費結帳方得享有本優惠。不得與其他優惠合併使用，需另加原價10%服務費，不得折抵現金或退款。特殊節日不適用，相關不適用日期依店家公告為主。\n台北富邦銀行非商品之出售方，持卡人對於商家商品或優惠內容有任何爭議，請逕洽各商家客服單位，請卡友消費及參加活動前理解及知悉。",
+    "overview": "富邦信用卡 - 異人館\n美食饗宴\n運動娛樂\n旅遊探索\n購物禮遇\n數位生活\n量販超商\n回到優惠首頁\n回上頁\n異人館\n刷富邦卡享95折優惠\n2026/01/01~2026/12/31"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "taipei_fubon-6a22516729ea",
+    "campaign_id": "taipei_fubon-6a22516729ea",
+    "bank_id": "taipei_fubon",
+    "title": "異人館",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+      "text_hash": "8af4f5106f4d9ad7f5253eb661d06261dbf94e2e4c8f68966a67d5cf91ec600f",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+        "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "ee4c2a60481486b5c9d0525b2ddfe804fa68a4ae180a53dcdda97db9fce8a335",
+        "fetched_at": "2026-12-02T10:18:29.649565+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "a0ead48c3a0c781bff2b1003"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "需使用富邦信用卡消費結帳方得享有本優惠。不得與其他優惠合併使用，需另加原價10%服務費，不得折抵現金或退款。特殊節日不適用，相關不適用日期依店家公告為主。",
+        "evidence_id": "2a4a7088d0d728a3d5b411bd"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "a0ead48c3a0c781bff2b1003",
+        "field": "spend_period",
+        "document_hash": "8af4f5106f4d9ad7f5253eb661d06261dbf94e2e4c8f68966a67d5cf91ec600f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+        "start": 72,
+        "end": 93,
+        "quote": "2026/01/01~2026/12/31"
+      },
+      {
+        "id": "2a4a7088d0d728a3d5b411bd",
+        "field": "eligibility",
+        "document_hash": "8af4f5106f4d9ad7f5253eb661d06261dbf94e2e4c8f68966a67d5cf91ec600f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+        "start": 247,
+        "end": 324,
+        "quote": "需使用富邦信用卡消費結帳方得享有本優惠。不得與其他優惠合併使用，需另加原價10%服務費，不得折抵現金或退款。特殊節日不適用，相關不適用日期依店家公告為主。"
+      },
+      {
+        "id": "6d6fd6c9c7afdf638f124dc2",
+        "field": "offer_condition",
+        "document_hash": "8af4f5106f4d9ad7f5253eb661d06261dbf94e2e4c8f68966a67d5cf91ec600f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+        "start": 61,
+        "end": 71,
+        "quote": "刷富邦卡享95折優惠"
+      },
+      {
+        "id": "339c8bf513307f53296f64ce",
+        "field": "offer_condition",
+        "document_hash": "8af4f5106f4d9ad7f5253eb661d06261dbf94e2e4c8f68966a67d5cf91ec600f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+        "start": 94,
+        "end": 127,
+        "quote": "活動期間至異人館餐廳門市消費，刷富邦信用卡/簽帳金融卡享95折優惠"
+      },
+      {
+        "id": "52215ccab4616355a0e1e74a",
+        "field": "offer_condition",
+        "document_hash": "8af4f5106f4d9ad7f5253eb661d06261dbf94e2e4c8f68966a67d5cf91ec600f",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+        "start": 247,
+        "end": 266,
+        "quote": "需使用富邦信用卡消費結帳方得享有本優惠"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "6d6fd6c9c7afdf638f124dc2"
+      },
+      {
+        "fields": [
+          "card",
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "339c8bf513307f53296f64ce"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "52215ccab4616355a0e1e74a"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "異人館",
+    "刷富邦卡享95折優惠",
+    "J卡尊享王品集團精選饗宴",
+    "消費達檻享中西日料理限時贈佳餚",
+    "高雄中央公園英迪格酒店",
+    "用餐刷富邦卡享9折",
+    "貳虎消費刷悍勇 滿額贈雞排",
+    "悍將勇士聯名卡卡友專屬優惠",
+    "謹慎理財 信用無價"
+  ],
+  "source_document": {
+    "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+    "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000163",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "ee4c2a60481486b5c9d0525b2ddfe804fa68a4ae180a53dcdda97db9fce8a335",
+    "fetched_at": "2026-12-02T10:18:29.649565+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}
