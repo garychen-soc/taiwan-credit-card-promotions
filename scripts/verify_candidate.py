@@ -24,7 +24,7 @@ from card_promotions_monitor.cli import implementation_manifest, load_previous_p
 from card_promotions_monitor.extractors import _parse_period
 from card_promotions_monitor.html_tools import parse_page
 from card_promotions_monitor.image_terms import normalize as normalize_ocr
-from card_promotions_monitor.v2 import digest, validate_offer
+from card_promotions_monitor.v2 import digest, expand_offers, validate_offer
 from scripts.validate_public_artifacts import validate
 
 
@@ -35,6 +35,31 @@ def read(path: Path) -> dict:
 def require(condition: bool, message: str) -> None:
     if not condition:
         raise ValueError(message)
+
+
+def has_parent_context(activity, context, records):
+    for row in records:
+        if row['source_url'] != activity['source_url']:
+            continue
+        parent_id = activity.get('parent_activity_id')
+        if row['id'] == parent_id and row.get('terms_raw') == context['text']:
+            return True
+        # Replay may start from a published child retaining the original parent.
+        stored = row.get('source_extraction', {})
+        if (row['id'] == parent_id == row.get('parent_activity_id')
+                and stored.get('method') == 'text_context' and stored.get('text') == context['text']
+                and stored.get('text_hash') == context['text_hash']
+                and any(child['id'] == activity['id'] and child['terms_raw'] == activity['terms_raw']
+                        for child in expand_offers(row))):
+            return True
+        if (row['id'] == activity['id'] and parent_id
+                and row.get('parent_activity_id') == parent_id
+                and row.get('terms_raw') == activity.get('terms_raw')
+                and stored.get('method') == 'text_context'
+                and stored.get('text') == context['text']
+                and stored.get('text_hash') == context['text_hash']):
+            return True
+    return False
 
 
 def verify(candidate_path: Path, data_root: Path, baseline_path: Path, captures: Path, reviewed_cases_path: Path) -> dict:
@@ -216,10 +241,15 @@ def verify(candidate_path: Path, data_root: Path, baseline_path: Path, captures:
                 revision = read(ROOT/'config/source_campaign_revisions.json')[activity['id']]
                 require(revision['url'] == activity['source_url'] and revision['sections'] == extraction['sections'], 'revised campaign does not match source sections')
                 if revision.get('document_hash'):
-                    require(receipt['content_hash'] == revision['document_hash'], 'revised issuer document changed')
                     original = parse_page(document_cache[receipt['content_hash']]['body'], activity['source_url']).text
+                    require(receipt['content_hash'] == revision['document_hash'] or digest(original) == revision.get('page_text_sha256'), 'revised issuer document changed')
                 else:
-                    original = next(r['terms_raw'] for r in capture['activities'] if r['id'] == activity['id'])
+                    captured = next(r for r in capture['activities'] if r['id'] == activity['id'])
+                    original = captured['terms_raw']
+                    if (captured['source_url'] == activity['source_url'] and original == activity['terms_raw']
+                            and captured.get('source_extraction', {}).get('sections') == revision['sections']
+                            and revision.get('captured_text')):
+                        original = revision['captured_text']
                     require(digest(original) == revision['raw_hash'], 'original campaign terms changed')
                 require(all(s in original for s in revision['sections']), 'revised section absent from official response')
                 policy = None
@@ -258,7 +288,7 @@ def verify(candidate_path: Path, data_root: Path, baseline_path: Path, captures:
                 require(all(segment in source_text for segment in segments) and extraction["text"] == "\n".join(segments), "scoped HTML not present in source document")
             if extraction.get('method') == 'text_context':
                 require(digest(extraction['text']) == extraction['text_hash'], 'parent text context corrupted')
-                require(any(parent['source_url']==activity['source_url'] and parent.get('terms_raw')==extraction['text'] for parent in [*capture['activities'], *previous_rows]), 'parent context is absent from captures and published baseline')
+                require(has_parent_context(activity, extraction, [*capture['activities'], *previous_rows]), 'parent context is absent from captures and published baseline')
             row_actions = {action["id"]: action for action in offer["registration_actions"]}
             require(len(row_actions) == len(offer["registration_actions"]), "duplicate action identity within offer")
             exact = False

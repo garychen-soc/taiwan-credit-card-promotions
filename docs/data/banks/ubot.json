@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T07:21:52+08:00",
+  "generated_at": "2026-12-03T16:29:06+08:00",
   "bank_id": "ubot",
   "bank_name": "聯邦銀行",
-  "activity_count": 126,
+  "activity_count": 127,
   "activities": [
     {
       "id": "ubot-7800e5ec92cb",
@@ -55,7 +55,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -145,7 +145,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -216,7 +216,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -296,7 +296,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -706,7 +706,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -928,7 +928,7 @@
         "point_value_confirmed": false,
         "registration": "supported",
         "issues": [],
-        "detail_checked_at": "2026-12-02T10:19:21.942334+00:00",
+        "detail_checked_at": "2026-12-03T04:45:25.012033+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1218,7 +1218,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1230,6 +1230,108 @@
         }
       },
       "detail_ref": "activities/ubot-30879341d03d.json"
+    },
+    {
+      "id": "ubot-d20e45ac7fb4",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "注意事項",
+      "merchant": "聯邦陪您輕鬆玩世界",
+      "categories": [
+        "旅遊交通",
+        "行動支付",
+        "加油交通",
+        "海外消費",
+        "分期",
+        "強打優惠"
+      ],
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "summary": "官方條款摘錄：客戶Ａ於活動期間符合回饋之消費共２筆，一筆於商店分期付款2萬元、一筆於商店分期付款6萬元，合計消費8萬元，本案可獲得之刷卡金為滿額禮1,500元+分期加碼750元，合計2,250元",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
+      "registration_required": true,
+      "parent_activity_id": "ubot-b6bff58ca72a",
+      "activity_periods": [
+        {
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [
+        {
+          "start": "2026-10-10T15:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-11-10T15:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        },
+        {
+          "start": "2026-12-10T15:00:00+08:00",
+          "end": null,
+          "label": "每月登錄開放",
+          "precision": "datetime",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "聯邦陪您輕鬆玩世界",
+        "聯邦銀行",
+        "旅遊優惠",
+        "旅遊交通",
+        "行動支付",
+        "加油交通",
+        "海外消費",
+        "分期",
+        "強打優惠"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-d20e45ac7fb4.json"
     },
     {
       "id": "ubot-ddc126a5232b",
@@ -1285,7 +1387,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -1365,7 +1467,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -1462,7 +1564,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1707,7 +1809,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -1927,9 +2029,9 @@
         }
       ],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 14.0,
+      "max_reward_amount_twd": 9500,
+      "reward_label": "依各級距（展開查看回饋數值與條件）",
       "featured": false,
       "tags": [
         "海外實體消費優惠層層加碼",
@@ -1950,8 +2052,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": true,
         "registration": "supported",
         "issues": [
@@ -1967,10 +2069,7 @@
           "installment",
           "points"
         ],
-        "review_notes": {
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
+        "review_notes": {}
       },
       "detail_ref": "activities/ubot-88054727f0db.json"
     },
@@ -2024,7 +2123,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -2132,9 +2231,9 @@
         }
       ],
       "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
+      "max_reward_percent": 8.0,
+      "max_reward_amount_twd": 150,
+      "reward_label": "回饋計算方式：回饋刷卡金150元=美廉社回饋49元（消費金額988元x活動回饋率5%）+小北百貨回饋127元（消費金額1,588元x活動回饋率8%），因每月上限150元，故次月月底前回饋150元刷卡金",
       "featured": false,
       "tags": [
         "美廉社、小北百貨最高８％",
@@ -2154,8 +2253,8 @@
         "spend_period": "supported",
         "period_kind": "spending",
         "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
+        "reward": "supported",
+        "reward_rate_unit": "points",
         "point_value_confirmed": false,
         "registration": "supported",
         "issues": [
@@ -2168,115 +2267,9 @@
         "benefit_types": [
           "cashback"
         ],
-        "review_notes": {
-          "reward": "優惠形式及適用條件見下方官方條款。可比較的回饋數值仍待確認。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
+        "review_notes": {}
       },
       "detail_ref": "activities/ubot-dd8f1e0a0770.json"
-    },
-    {
-      "id": "ubot-d20e45ac7fb4",
-      "bank_id": "ubot",
-      "bank_name": "聯邦銀行",
-      "title": "聯邦陪您輕鬆玩世界｜注意事項",
-      "merchant": "聯邦陪您輕鬆玩世界",
-      "categories": [
-        "旅遊交通",
-        "行動支付",
-        "加油交通",
-        "海外消費",
-        "分期",
-        "強打優惠"
-      ],
-      "start_date": "2026-10-01",
-      "end_date": "2026-12-31",
-      "summary": "官方條款摘錄：客戶Ａ於活動期間符合回饋之消費共２筆，一筆於商店分期付款2萬元、一筆於商店分期付款6萬元，合計消費8萬元，本案可獲得之刷卡金為滿額禮1,500元+分期加碼750元，合計2,250元",
-      "source_url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm",
-      "registration_required": true,
-      "parent_activity_id": "ubot-b6bff58ca72a",
-      "activity_periods": [
-        {
-          "start": "2026-10-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
-      "registration_url_kind": "bank_portal",
-      "registration_windows": [
-        {
-          "start": "2026-10-10T15:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        },
-        {
-          "start": "2026-11-10T15:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        },
-        {
-          "start": "2026-12-10T15:00:00+08:00",
-          "end": null,
-          "label": "每月登錄開放",
-          "precision": "datetime",
-          "kind": "open",
-          "verification": "supported"
-        }
-      ],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "聯邦陪您輕鬆玩世界",
-        "聯邦銀行",
-        "旅遊優惠",
-        "旅遊交通",
-        "行動支付",
-        "加油交通",
-        "海外消費",
-        "分期",
-        "強打優惠"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "required",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "supported",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "listing_only",
-        "reward_condition_excerpt": true,
-        "benefit_types": [],
-        "review_notes": {
-          "title": "缺少可與清單活動及其分項一一對應的銀行明細標題。",
-          "reward": "缺少能把適用資格與回饋數值、單位或具體優惠形式連在一起的條款。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/ubot-d20e45ac7fb4.json"
     },
     {
       "id": "ubot-f788cfb624f3",
@@ -2437,7 +2430,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -2509,7 +2502,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2680,7 +2673,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2851,7 +2844,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2976,7 +2969,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3039,7 +3032,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 官方註明需登錄，但尚未取得可確認的登錄時點。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -3112,7 +3105,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -3189,7 +3182,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -3264,7 +3257,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -3335,7 +3328,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -3421,7 +3414,7 @@
           "registration_time_unknown",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -3481,7 +3474,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -3562,7 +3555,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -3659,7 +3652,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3738,7 +3731,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-02T18:16:09+08:00",
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3750,6 +3743,82 @@
         }
       },
       "detail_ref": "activities/ubot-88061c555dbf.json"
+    },
+    {
+      "id": "ubot-374348ea24d0",
+      "bank_id": "ubot",
+      "bank_name": "聯邦銀行",
+      "title": "微風聖誕假期",
+      "merchant": "微風聖誕假期",
+      "categories": [
+        "百貨購物",
+        "行動支付",
+        "生活消費",
+        "分期"
+      ],
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "summary": "官方條款摘錄：持指定聯邦微風聯名卡，當館單日單卡累積消費滿650,000元，加贈「電子酬賓券6,500元」乙份",
+      "source_url": "https://activity.ubot.com.tw/aws_act/2026/2026breeze/index.htm",
+      "registration_required": false,
+      "parent_activity_id": "",
+      "activity_periods": [
+        {
+          "start": "2026-12-02",
+          "end": "2026-12-06",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "贈 20,000點",
+      "featured": false,
+      "tags": [
+        "微風聖誕假期",
+        "聯邦銀行",
+        "百貨零售",
+        "百貨購物",
+        "行動支付",
+        "生活消費",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-03T12:43:02+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "gift",
+          "voucher"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/ubot-374348ea24d0.json"
     },
     {
       "id": "ubot-3a24d853c68c",
@@ -5265,7 +5334,7 @@
         "point_value_confirmed": false,
         "registration": "unknown",
         "issues": [],
-        "detail_checked_at": "2026-12-02T10:19:21.942334+00:00",
+        "detail_checked_at": "2026-12-03T04:45:25.012033+00:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -8702,7 +8771,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -8780,7 +8849,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -8860,7 +8929,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -8999,7 +9068,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9068,7 +9137,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9204,7 +9273,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9281,7 +9350,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -9351,7 +9420,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -9419,7 +9488,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9557,7 +9626,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9621,7 +9690,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9686,7 +9755,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 條款文字尚未完整取得，回饋數值及定時提醒暫停。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9758,7 +9827,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -9827,7 +9896,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -9898,7 +9967,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",

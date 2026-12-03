@@ -30,6 +30,25 @@ def offer(**changes):
 
 
 class CriticalSemanticRegressions(unittest.TestCase):
+    def test_replaying_fubon_child_keeps_registration_inside_offer(self):
+        from scripts.verify_candidate import has_parent_context
+        raw = "【活動一】滿6000元享600元刷卡金\n【活動二】滿15000元享1500元刷卡金\n【活動三】滿30000元享4500元刷卡金\n注意事項\n上述各活動請點選【活動登錄】勾選活動即可完成登錄。\n【活動一至活動三】採分別登錄制。"
+        parent = offer(bank_id="taipei_fubon", terms_raw=raw)
+        children = expand_offers(parent)
+        self.assertEqual(len(children), 3)
+        root_child = dict(children[0], id=parent['id'])
+        siblings = expand_offers(root_child)
+        self.assertEqual({s['id'] for s in siblings[1:]}, {c['id'] for c in children[1:]})
+        self.assertTrue(has_parent_context(siblings[1], siblings[1]['source_extraction'], [root_child]))
+        for child in children:
+            self.assertIn("勾選活動", child["terms_raw"])
+            self.assertEqual(expand_offers(child), [child])
+            context = child["source_extraction"]
+            self.assertTrue(has_parent_context(child, context, [parent]))
+            self.assertTrue(has_parent_context(child, context, [deepcopy(child)]))
+            self.assertFalse(has_parent_context(child, context, [dict(child, parent_activity_id="other")]))
+            self.assertFalse(has_parent_context(child, context, [dict(child, terms_raw="other")]))
+
     def test_chb_numbered_official_titles_are_not_lost(self):
         html = '<a class="editor_link" href="bonusDetail.jsp?id=3771">25.【百貨購物】信用卡專屬禮遇</a>'
         cards = _chb_cards(html, "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3655", "chb", date(2026, 11, 15))

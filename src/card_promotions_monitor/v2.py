@@ -129,6 +129,8 @@ def _sections(raw: str, headings: list[str]) -> list[tuple[str, str]]:
     primary = re.split(r"[【〖](?:優惠這樣拿|回饋試算|試算範例)[】〗]", primary, maxsplit=1)[0]
     positions = {}
     for match in re.finditer(r"[【〖]([^】〗\n]{1,100})[】〗]([^\n【〖]{0,90})", primary):
+        if match.group(1) == "活動登錄" or re.fullmatch(r"活動[一二三四五六七八九十0-9]+至活動[一二三四五六七八九十0-9]+", match.group(1)):
+            continue
         if match.group(1) in {"活動地點", "活動對象", "活動內容", "活動說明", "活動細則", "活動期間", "活動辦法", "優惠內容", "優惠這樣拿"}:
             continue
         suffix = re.split(r"(?:20\d{2}|1\d{2})[年/.]\d|活動期間|※|參加本活動", match.group(2), maxsplit=1)[0]
@@ -174,6 +176,16 @@ def expand_offers(activity: dict) -> list[dict]:
     raw = str(activity.get("terms_raw") or "")
     extraction = activity.get("source_extraction", {})
     review = extraction.get("review", {})
+    # Cached scoped children already contain their own offer plus shared notes.
+    # Splitting them again would turn the registration instructions into offers.
+    if extraction.get("method") == "text_context" and activity.get("parent_activity_id"):
+        if activity["parent_activity_id"] != activity["id"]:
+            return [activity]
+        # A root can retain its original ID as one child. Its full archived
+        # context still supplies the sibling sections on the next refresh.
+        raw = extraction["text"]
+        if digest(raw) != extraction["text_hash"]:
+            raise ValueError("Archived parent terms changed: " + activity["id"])
     if review.get('no_expand'):
         return [activity]
     if review.get("sections"):

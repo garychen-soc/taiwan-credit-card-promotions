@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T07:17:54+08:00",
+  "generated_at": "2026-12-03T12:43:02+08:00",
   "activity_id": "ubot-bf50b2c5ca0a",
   "bank_id": "ubot",
   "title": "聯邦銀行 | 國賓看電影，94刷聯邦",
@@ -108,13 +108,29 @@
         "start": 934,
         "end": 963,
         "quote": "聯邦銀行商務卡、採購卡與Visa金融卡恕不適用本活動優惠。"
+      },
+      {
+        "id": "0d5b0a4fef45106d686c3058",
+        "field": "offer_condition",
+        "document_hash": "4e4e0a18dcb8c93c224710df4e939f5d6b5da5e7279bf9fa7355c027bb10bd94",
+        "url": "https://activity.ubot.com.tw/aws_act/2026/2026ambassador/index.htm",
+        "start": 58,
+        "end": 141,
+        "quote": "『聯邦信用卡天天65折起』活動僅適用於一般影廳之全票，尊爵席、D-BOX座椅及金鑽貴賓廳不適用，活動僅限以聯邦銀行信用卡於全臺國賓影城刷卡購買當日場次方可享有對應優惠"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "0d5b0a4fef45106d686c3058"
+      }
+    ],
     "title_source": {
       "quote": "聯邦銀行 | 國賓看電影，94刷聯邦",
       "url": "https://activity.ubot.com.tw/aws_act/2026/2026ambassador/index.htm",

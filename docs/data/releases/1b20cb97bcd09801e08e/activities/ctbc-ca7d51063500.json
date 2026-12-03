@@ -1,0 +1,237 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-03T12:43:02+08:00",
+  "activity_id": "ctbc-ca7d51063500",
+  "bank_id": "ctbc",
+  "title": "LOPIA",
+  "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "LOPIA\n2026/10/1~2026/12/31\n最高LINE POINTS 6%\n每週三/週四單筆滿額享回饋",
+  "terms_sections": {
+    "overview": "LOPIA\n2026/10/1~2026/12/31\n最高LINE POINTS 6%\n每週三/週四單筆滿額享回饋"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ctbc-ca7d51063500",
+    "campaign_id": "ctbc-ca7d51063500",
+    "bank_id": "ctbc",
+    "title": "LOPIA",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "text_hash": "730ae6a4c383559d2d4f9b8ff60bde1837aa6b4359b6563eb4132e937c542340",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "cf9d8ca39bdedd350fe9557f3424041705981cf87860255409256da85218cdc4",
+        "fetched_at": "2026-12-03T04:43:12.291587+00:00"
+      },
+      "listing": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "89b03e877841c48d76b02ebe32fc8af5f8fe524e37bd21ef9f172303549564b7",
+          "fetched_at": "2026-12-02T10:16:22.768316+00:00"
+        },
+        "text": "LOPIA\n2026/10/1~2026/12/31\n最高LINE POINTS 6%\n每週三/週四單筆滿額享回饋",
+        "card_title": "LOPIA",
+        "period": "2026/10/1~2026/12/31",
+        "headline": "最高LINE POINTS 6%",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/1~2026/12/31",
+          "reward_excerpts": [
+            "最高LINE POINTS 6%"
+          ]
+        }
+      },
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "68e47e177945a085375f904d"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 6.0,
+        "conditions": "最高LINE POINTS 6%",
+        "evidence_id": "1d4c0158668f80ec6766bd04",
+        "unit": "percent"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "68e47e177945a085375f904d",
+        "field": "spend_period",
+        "document_hash": "730ae6a4c383559d2d4f9b8ff60bde1837aa6b4359b6563eb4132e937c542340",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 6,
+        "end": 26,
+        "quote": "2026/10/1~2026/12/31"
+      },
+      {
+        "id": "1d4c0158668f80ec6766bd04",
+        "field": "reward",
+        "document_hash": "730ae6a4c383559d2d4f9b8ff60bde1837aa6b4359b6563eb4132e937c542340",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 27,
+        "end": 43,
+        "quote": "最高LINE POINTS 6%"
+      },
+      {
+        "id": "581172cfe3453ce2b628042b",
+        "field": "offer_condition",
+        "document_hash": "730ae6a4c383559d2d4f9b8ff60bde1837aa6b4359b6563eb4132e937c542340",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 0,
+        "end": 5,
+        "quote": "LOPIA"
+      },
+      {
+        "id": "d04e8acdc0c69222671be9d9",
+        "field": "offer_condition",
+        "document_hash": "730ae6a4c383559d2d4f9b8ff60bde1837aa6b4359b6563eb4132e937c542340",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+        "start": 27,
+        "end": 43,
+        "quote": "最高LINE POINTS 6%"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "581172cfe3453ce2b628042b"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "d04e8acdc0c69222671be9d9"
+      }
+    ]
+  },
+  "source_links": [
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    }
+  ],
+  "source_headings": [
+    "中國信託LINE Pay卡：脆饗食，美食餐廳類",
+    "foodpanda活動・注意事項",
+    "優惠使用說明",
+    "【指定新用戶首購】",
+    "【每月優惠、早餐優惠】",
+    "【共同注意事項】",
+    "Uber Eats活動・注意事項",
+    "星巴克活動・注意事項",
+    "壽司郎・注意事項",
+    "客美多咖啡活動・注意事項",
+    "摩斯漢堡活動・注意事項",
+    "藏壽司活動・注意事項",
+    "板橋凱薩大飯店活動・注意事項",
+    "SHOPBACK活動・注意事項"
+  ],
+  "source_document": {
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+    "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "cf9d8ca39bdedd350fe9557f3424041705981cf87860255409256da85218cdc4",
+    "fetched_at": "2026-12-03T04:43:12.291587+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "89b03e877841c48d76b02ebe32fc8af5f8fe524e37bd21ef9f172303549564b7",
+      "fetched_at": "2026-12-02T10:16:22.768316+00:00"
+    },
+    "text": "LOPIA\n2026/10/1~2026/12/31\n最高LINE POINTS 6%\n每週三/週四單筆滿額享回饋",
+    "card_title": "LOPIA",
+    "period": "2026/10/1~2026/12/31",
+    "headline": "最高LINE POINTS 6%",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/1~2026/12/31",
+      "reward_excerpts": [
+        "最高LINE POINTS 6%"
+      ]
+    }
+  },
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

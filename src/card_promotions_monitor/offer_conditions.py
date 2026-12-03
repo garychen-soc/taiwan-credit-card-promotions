@@ -133,6 +133,12 @@ def reviewed_revision(row, status):
             return None
     else:
         original = row["terms_raw"]
+        previous = row.get("source_extraction", {})
+        if previous.get("method") == "reviewed_revision" and previous.get("sections") == spec["sections"]:
+            primary = spec["sections"][:spec.get("primary_count", len(spec["sections"]))]
+            rendered = "\n".join(filter(None, [spec["title"], spec.get("period"), *primary]))
+            if original == rendered and spec.get("captured_text"):
+                original = spec["captured_text"]
         if digest(original) != spec["raw_hash"]:
             return None
     sections = spec["sections"]

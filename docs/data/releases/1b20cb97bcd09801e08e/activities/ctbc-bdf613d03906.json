@@ -1,0 +1,239 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-03T12:43:02+08:00",
+  "activity_id": "ctbc-bdf613d03906",
+  "bank_id": "ctbc",
+  "title": "萬家福/樂家康",
+  "source_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "萬家福/樂家康\n2026/10/1~2026/12/31\n最高享LINE POINTS 8%\n每週一單筆滿額享回饋",
+  "terms_sections": {
+    "overview": "萬家福/樂家康\n2026/10/1~2026/12/31\n最高享LINE POINTS 8%\n每週一單筆滿額享回饋"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ctbc-bdf613d03906",
+    "campaign_id": "ctbc-bdf613d03906",
+    "bank_id": "ctbc",
+    "title": "萬家福/樂家康",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "text_hash": "deb9ee6073c83333add0914ecb8d9a756706d494724aff7dfa0f68826ee0e1b5",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "87f344c09089e161c9c3d43bc9fcf3a7cc2903972c9f78c22dba6c1a7497b896",
+        "fetched_at": "2026-12-03T04:43:12.425217+00:00"
+      },
+      "listing": {},
+      "extraction": {
+        "method": "issuer_card",
+        "document": {
+          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "42ded9e23a97a12b52d8de81f4620a35d4cbc5bbb45d76605bbbda64b9cfa1c5",
+          "fetched_at": "2026-12-02T10:16:22.865638+00:00"
+        },
+        "text": "萬家福/樂家康\n2026/10/1~2026/12/31\n最高享LINE POINTS 8%\n每週一單筆滿額享回饋",
+        "card_title": "萬家福/樂家康",
+        "period": "2026/10/1~2026/12/31",
+        "headline": "最高享LINE POINTS 8%",
+        "dialog": "",
+        "review": {
+          "no_expand": true,
+          "period_excerpt": "2026/10/1~2026/12/31",
+          "reward_excerpts": [
+            "最高享LINE POINTS 8%"
+          ]
+        }
+      },
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "324d8bf9c88dc2cd94e7308a"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 8.0,
+        "conditions": "最高享LINE POINTS 8%",
+        "evidence_id": "0fddc872e18ee4a312aaf1fe",
+        "unit": "percent"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "324d8bf9c88dc2cd94e7308a",
+        "field": "spend_period",
+        "document_hash": "deb9ee6073c83333add0914ecb8d9a756706d494724aff7dfa0f68826ee0e1b5",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 8,
+        "end": 28,
+        "quote": "2026/10/1~2026/12/31"
+      },
+      {
+        "id": "0fddc872e18ee4a312aaf1fe",
+        "field": "reward",
+        "document_hash": "deb9ee6073c83333add0914ecb8d9a756706d494724aff7dfa0f68826ee0e1b5",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 29,
+        "end": 46,
+        "quote": "最高享LINE POINTS 8%"
+      },
+      {
+        "id": "5f6b7ac758c17f26d00f75d4",
+        "field": "offer_condition",
+        "document_hash": "deb9ee6073c83333add0914ecb8d9a756706d494724aff7dfa0f68826ee0e1b5",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 0,
+        "end": 7,
+        "quote": "萬家福/樂家康"
+      },
+      {
+        "id": "9ba5d4ab8f54c27956b9d197",
+        "field": "offer_condition",
+        "document_hash": "deb9ee6073c83333add0914ecb8d9a756706d494724aff7dfa0f68826ee0e1b5",
+        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+        "start": 29,
+        "end": 46,
+        "quote": "最高享LINE POINTS 8%"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "5f6b7ac758c17f26d00f75d4"
+      },
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "9ba5d4ab8f54c27956b9d197"
+      }
+    ]
+  },
+  "source_links": [
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/onlinecounter_index/cc_service/cc_service_register.html",
+      "text": "立即登錄"
+    }
+  ],
+  "source_headings": [
+    "中國信託LINE Pay卡：脆慢活，生活百貨、影音串流類",
+    "大樹藥局活動・注意事項",
+    "杏一藥局活動・注意事項",
+    "購精彩｜閱讀生活、健康生活、品味生活",
+    "購精彩活動・注意事項",
+    "Verve活動・注意事項",
+    "FUNTE活動・注意事項",
+    "綠綠好日活動・注意事項",
+    "KKBOX活動・注意事項",
+    "Netflix活動・注意事項",
+    "Under Armour活動・注意事項",
+    "年終盛典！滿額最高享6%回饋",
+    "注意事項",
+    "STUDIO A 活動・注意事項",
+    "dyson活動・注意事項",
+    "小北百貨活動・注意事項",
+    "萬家福/樂家康活動・注意事項",
+    "DON DON DONKI 唐吉訶德活動・注意事項",
+    "IKEA活動・注意事項",
+    "宜得利家居活動・注意事項",
+    "CASETiFY活動・注意事項",
+    "CHARLES & KEITH活動・注意事項",
+    "PEDRO活動・注意事項",
+    "SHOPBACK活動・注意事項"
+  ],
+  "source_document": {
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+    "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "87f344c09089e161c9c3d43bc9fcf3a7cc2903972c9f78c22dba6c1a7497b896",
+    "fetched_at": "2026-12-03T04:43:12.425217+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {
+    "method": "issuer_card",
+    "document": {
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "42ded9e23a97a12b52d8de81f4620a35d4cbc5bbb45d76605bbbda64b9cfa1c5",
+      "fetched_at": "2026-12-02T10:16:22.865638+00:00"
+    },
+    "text": "萬家福/樂家康\n2026/10/1~2026/12/31\n最高享LINE POINTS 8%\n每週一單筆滿額享回饋",
+    "card_title": "萬家福/樂家康",
+    "period": "2026/10/1~2026/12/31",
+    "headline": "最高享LINE POINTS 8%",
+    "dialog": "",
+    "review": {
+      "no_expand": true,
+      "period_excerpt": "2026/10/1~2026/12/31",
+      "reward_excerpts": [
+        "最高享LINE POINTS 8%"
+      ]
+    }
+  },
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

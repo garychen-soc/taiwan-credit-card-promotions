@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-03T07:17:54+08:00",
+  "generated_at": "2026-12-03T16:27:09+08:00",
   "activity_id": "taipei_fubon-5c6f9e07e746",
   "bank_id": "taipei_fubon",
   "title": "第四季PChome活動｜活動二 單筆分期消費滿15,000元，享1,500元刷卡金(限量300名)",
@@ -156,6 +156,33 @@
         "start": 22,
         "end": 60,
         "quote": "【活動二】單筆分期消費滿15,000元，享1,500元刷卡金(限量300名)"
+      },
+      {
+        "id": "2b6854df4ea7ce54bab79701",
+        "field": "spend_period",
+        "document_hash": "a285d1c153cb47f6cecc01d327d2ad246afab630a72f3e2ed5e4413731b63e32",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000306",
+        "start": 0,
+        "end": 21,
+        "quote": "2026/10/01~2026/12/31"
+      },
+      {
+        "id": "7ed3e72ab53b4818ec5b1dcc",
+        "field": "offer_condition",
+        "document_hash": "a285d1c153cb47f6cecc01d327d2ad246afab630a72f3e2ed5e4413731b63e32",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000306",
+        "start": 284,
+        "end": 344,
+        "quote": "(2)登錄時間：2026/12/22 14:00起開放登錄至2026/12/31 23:59止，登錄額滿活動即提前終止。"
+      },
+      {
+        "id": "51e722394463cce70b07cebc",
+        "field": "offer_condition",
+        "document_hash": "a285d1c153cb47f6cecc01d327d2ad246afab630a72f3e2ed5e4413731b63e32",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000306",
+        "start": 79,
+        "end": 126,
+        "quote": "刷富邦信用卡(不含簽帳金融卡及LINE Pay、街口支付等行動支付、便利商店貨到付款刷卡方式)"
       }
     ],
     "issues": [
@@ -170,15 +197,38 @@
       {
         "fields": [
           "threshold",
-          "reward"
+          "reward",
+          "cashback"
         ],
         "evidence_id": "6d8cd925c9815525ff011e5c"
+      },
+      {
+        "fields": [
+          "registration_rule"
+        ],
+        "evidence_id": "7ed3e72ab53b4818ec5b1dcc"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "51e722394463cce70b07cebc"
       }
     ],
     "issuer_review": {
-      "confirmed_fields": [],
+      "confirmed_fields": [
+        "card",
+        "channel"
+      ],
       "requested": [
-        "title"
+        "title",
+        "card",
+        "channel",
+        "threshold",
+        "reward",
+        "cap",
+        "spend_period",
+        "registration"
       ],
       "sources": [
         {
@@ -186,20 +236,69 @@
           "role": "activity",
           "status": 200,
           "sha256": "ffbfea481b57f1a7785b4d1d8ed3633c96805aba035b4344fbf98d22e233a204",
-          "checked_at": "2026-12-01T21:22:23.304877+00:00",
-          "format": "html"
-        },
-        {
-          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
-          "role": "issuer_listing",
-          "status": 200,
-          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
-          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "checked_at": "2026-12-02T10:18:28.354344+00:00",
           "format": "html"
         }
       ],
-      "observations": {},
-      "field_clauses": []
+      "observations": {
+        "spend_period": [
+          {
+            "source": 0,
+            "quote": "2026/10/01~2026/12/31"
+          }
+        ],
+        "registration": [
+          {
+            "source": 0,
+            "quote": "(2)登錄時間：2026/12/22 14:00起開放登錄至2026/12/31 23:59止，登錄額滿活動即提前終止。"
+          }
+        ],
+        "card": [
+          {
+            "source": 0,
+            "quote": "活動內容：活動指定期間內，於PChome24h購物刷富邦信用卡，單筆分期滿額享最高15%刷卡金回饋。"
+          }
+        ],
+        "channel": [
+          {
+            "source": 0,
+            "quote": "活動內容：活動指定期間內，於PChome24h購物刷富邦信用卡，單筆分期滿額享最高15%刷卡金回饋。"
+          }
+        ],
+        "title": [
+          {
+            "source": 0,
+            "quote": "【活動二】單筆分期消費滿15,000元，享1,500元刷卡金(限量300名)"
+          }
+        ]
+      },
+      "field_clauses": [
+        {
+          "field": "registration_rule",
+          "quote": "(2)登錄時間：2026/12/22 14:00起開放登錄至2026/12/31 23:59止，登錄額滿活動即提前終止。",
+          "source": 0,
+          "source_sha256": "ffbfea481b57f1a7785b4d1d8ed3633c96805aba035b4344fbf98d22e233a204"
+        },
+        {
+          "field": "threshold",
+          "quote": "【活動二】單筆分期消費滿15,000元，享1,500元刷卡金(限量300名)",
+          "source": 0,
+          "source_sha256": "ffbfea481b57f1a7785b4d1d8ed3633c96805aba035b4344fbf98d22e233a204"
+        },
+        {
+          "field": "benefit",
+          "quote": "【活動二】單筆分期消費滿15,000元，享1,500元刷卡金(限量300名)",
+          "source": 0,
+          "source_sha256": "ffbfea481b57f1a7785b4d1d8ed3633c96805aba035b4344fbf98d22e233a204",
+          "value": "cashback"
+        },
+        {
+          "field": "card",
+          "quote": "刷富邦信用卡(不含簽帳金融卡及LINE Pay、街口支付等行動支付、便利商店貨到付款刷卡方式)",
+          "source": 0,
+          "source_sha256": "ffbfea481b57f1a7785b4d1d8ed3633c96805aba035b4344fbf98d22e233a204"
+        }
+      ]
     }
   },
   "source_links": [
