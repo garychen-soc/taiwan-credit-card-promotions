@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-04T06:26:28+08:00",
+  "generated_at": "2026-12-04T08:23:24+08:00",
   "activity_id": "sinopac-a03eb833f7c7",
   "bank_id": "sinopac",
   "title": "2026H1新戶首刷活動",
@@ -32,7 +32,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
-        "fetched_at": "2026-12-03T22:18:24.719594+00:00"
+        "fetched_at": "2026-12-04T00:18:48.244946+00:00"
       },
       "listing": {},
       "extraction": {
@@ -44,7 +44,7 @@
         "document_hash": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-04T06:18:03+08:00"
+      "detail_fetched_at": "2026-12-04T08:15:51+08:00"
     },
     "spend_period": {
       "start": "2026-01-01",
@@ -171,6 +171,33 @@
         "start": 168,
         "end": 238,
         "quote": "指定卡別：保倍卡、現金回饋Green卡、永豐55688聯名卡、永豐美麗華聯名卡、永豐東森網連通聯名卡、永豐中興大學認同卡、永豐美樂家生活卡。"
+      },
+      {
+        "id": "82986cfdabbd328dc243b676",
+        "field": "offer_condition",
+        "document_hash": "fe9ee1f8fc19ae3b97fb6babecfc14e66b196dfa1c5f4f7b1fb4ea61c7b9ae39",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1282,
+        "end": 1298,
+        "quote": "M.Rino 萬向四輪折疊購物車"
+      },
+      {
+        "id": "798e896dce37da964dd18b6f",
+        "field": "offer_condition",
+        "document_hash": "fe9ee1f8fc19ae3b97fb6babecfc14e66b196dfa1c5f4f7b1fb4ea61c7b9ae39",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1400,
+        "end": 1413,
+        "quote": "Dale達樂渦輪對流循環扇"
+      },
+      {
+        "id": "e4abeafe8d437fd024652871",
+        "field": "offer_condition",
+        "document_hash": "fe9ee1f8fc19ae3b97fb6babecfc14e66b196dfa1c5f4f7b1fb4ea61c7b9ae39",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 1551,
+        "end": 1559,
+        "quote": "刷卡金500元:"
       }
     ],
     "issues": [
@@ -224,6 +251,24 @@
           "card"
         ],
         "evidence_id": "84f36a4f9fafb0d2b8b65ee2"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "82986cfdabbd328dc243b676"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "798e896dce37da964dd18b6f"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "e4abeafe8d437fd024652871"
       }
     ],
     "issuer_review": {
@@ -265,6 +310,14 @@
           "sha256": "456aa6a5d816e37b1c2bc345a3eb62cf5e7083da778b857d13663fba787854a2",
           "checked_at": "2026-12-02T10:16:55.832332+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
+          "checked_at": "2026-12-04T00:18:48.244946+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -303,6 +356,27 @@
           "quote": "持卡人於『大亞國際行銷(股)公司』提供的活動專屬網頁兌換後3個月內，單筆一般消費達500元(含)以上且店家完成請款入帳，消費次月回饋500元至信用卡帳單，若逾期未達成任一筆消費將自動歸零，恕不得要求延長期間、轉讓、提領或兌現",
           "source": 2,
           "source_sha256": "618a6970997e7e41b4ed10b9b7a0ed58238809ad056a3e042edfcc97bdecc7c9"
+        },
+        {
+          "field": "benefit",
+          "value": "gift",
+          "quote": "M.Rino 萬向四輪折疊購物車",
+          "source": 4,
+          "source_sha256": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce"
+        },
+        {
+          "field": "benefit",
+          "value": "gift",
+          "quote": "Dale達樂渦輪對流循環扇",
+          "source": 4,
+          "source_sha256": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce"
+        },
+        {
+          "field": "benefit",
+          "value": "gift",
+          "quote": "刷卡金500元:",
+          "source": 4,
+          "source_sha256": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce"
         }
       ]
     }
@@ -358,7 +432,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
-    "fetched_at": "2026-12-03T22:18:24.719594+00:00"
+    "fetched_at": "2026-12-04T00:18:48.244946+00:00"
   },
   "source_listing": {},
   "source_extraction": {

@@ -1,0 +1,138 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-04T08:15:51+08:00",
+  "activity_id": "obank-1512b4d8344a",
+  "bank_id": "obank",
+  "title": "全支付綁定王道銀行簽帳金融卡，享最高5%全點限量回饋！",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "活動期間：2026/07/01～2027/01/03每週一至週日 活動內容： 【指定場域消費回饋】：凡於活動期間內於指定場域使用全支付綁定之王道銀行簽帳金融卡付款，消費不限金額，筆筆消費最高享5%全點回饋（每一全支付帳號每週最高享30全點回饋，回饋之全點以四捨五入計算至個位，以消費優先順序計算，贈完為止）。 本活動每週回饋限量5,000全點，活動期間總回饋上限13.5萬全點，按成功綁定後之消費優先順序計算，贈完為止。 活動詳情>>",
+  "terms_sections": {
+    "period": "活動期間：2026/07/01～2027/01/03每週一至週日",
+    "offer": "活動內容： 【指定場域消費回饋】：凡於活動期間內於指定場域使用全支付綁定之王道銀行簽帳金融卡付款，消費不限金額，筆筆消費最高享5%全點回饋（每一全支付帳號每週最高享30全點回饋，回饋之全點以四捨五入計算至個位，以消費優先順序計算，贈完為止）。 本活動每週回饋限量5,000全點，活動期間總回饋上限13.5萬全點，按成功綁定後之消費優先順序計算，贈完為止。 活動詳情>>"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-1512b4d8344a",
+    "campaign_id": "obank-1512b4d8344a",
+    "bank_id": "obank",
+    "title": "全支付綁定王道銀行簽帳金融卡，享最高5%全點限量回饋！",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+      "text_hash": "00b394546dacd85b4608c72a8787edba6ae25ca3e2277d8d2f90fa6c4945072d",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20270103_1",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "4f9614fb8b506104c1721498931b9df9d74d9e1707e9e0ce9350aaaf5053a0c0",
+        "fetched_at": "2026-12-01T15:49:34.445633+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2027-01-03",
+      "verification": "supported",
+      "evidence_id": "e24fbc9a0aab5fb5c999ce3b"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間：2026/07/01～2027/01/03每週一至週日 活動內容： 【指定場域消費回饋】：凡於活動期間內於指定場域使用全支付綁定之王道銀行簽帳金融卡付款，消費不限金額，筆筆消費最高享5%全點回饋（每一全支付帳號每週最高享30全點回饋，回饋之全點以四捨五入計算至個位，以消費優先順序計算，贈完為止）",
+        "unit": "percent",
+        "evidence_id": "17107459d74f590a61ee1e9d"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2027-01-03",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "e24fbc9a0aab5fb5c999ce3b",
+        "field": "spend_period",
+        "document_hash": "00b394546dacd85b4608c72a8787edba6ae25ca3e2277d8d2f90fa6c4945072d",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+        "start": 0,
+        "end": 26,
+        "quote": "活動期間：2026/07/01～2027/01/03"
+      },
+      {
+        "id": "17107459d74f590a61ee1e9d",
+        "field": "offer_condition",
+        "document_hash": "00b394546dacd85b4608c72a8787edba6ae25ca3e2277d8d2f90fa6c4945072d",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+        "start": 0,
+        "end": 153,
+        "quote": "活動期間：2026/07/01～2027/01/03每週一至週日 活動內容： 【指定場域消費回饋】：凡於活動期間內於指定場域使用全支付綁定之王道銀行簽帳金融卡付款，消費不限金額，筆筆消費最高享5%全點回饋（每一全支付帳號每週最高享30全點回饋，回饋之全點以四捨五入計算至個位，以消費優先順序計算，贈完為止）"
+      },
+      {
+        "id": "e4552f27e27722bcb6e6918e",
+        "field": "offer_condition",
+        "document_hash": "00b394546dacd85b4608c72a8787edba6ae25ca3e2277d8d2f90fa6c4945072d",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+        "start": 155,
+        "end": 209,
+        "quote": "本活動每週回饋限量5,000全點，活動期間總回饋上限13.5萬全點，按成功綁定後之消費優先順序計算，贈完為止"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "title_source": {
+      "quote": "全支付綁定王道銀行簽帳金融卡，享最高5%全點限量回饋！",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20270103_1",
+      "content_hash": "4f9614fb8b506104c1721498931b9df9d74d9e1707e9e0ce9350aaaf5053a0c0"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "threshold",
+          "reward"
+        ],
+        "evidence_id": "17107459d74f590a61ee1e9d"
+      },
+      {
+        "fields": [
+          "cap"
+        ],
+        "evidence_id": "e4552f27e27722bcb6e6918e"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "全支付綁定王道銀行簽帳金融卡，享最高5%全點限量回饋！",
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20270103_1",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20270103_1",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "4f9614fb8b506104c1721498931b9df9d74d9e1707e9e0ce9350aaaf5053a0c0",
+    "fetched_at": "2026-12-01T15:49:34.445633+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

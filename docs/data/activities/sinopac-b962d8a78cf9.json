@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-04T06:26:28+08:00",
+  "generated_at": "2026-12-04T08:23:24+08:00",
   "activity_id": "sinopac-b962d8a78cf9",
   "bank_id": "sinopac",
   "title": "2026H2新戶首刷活動",
@@ -31,7 +31,7 @@
         "status_code": 200,
         "content_type": "text/html",
         "content_hash": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
-        "fetched_at": "2026-12-03T22:18:24.719594+00:00"
+        "fetched_at": "2026-12-04T00:18:48.244946+00:00"
       },
       "listing": {},
       "extraction": {
@@ -43,7 +43,7 @@
         "document_hash": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
         "selection": "official_campaign_container"
       },
-      "detail_fetched_at": "2026-12-04T06:18:03+08:00"
+      "detail_fetched_at": "2026-12-04T08:15:51+08:00"
     },
     "spend_period": {
       "start": "2026-07-01",
@@ -129,6 +129,15 @@
         "start": 219,
         "end": 289,
         "quote": "指定卡別：保倍卡、現金回饋Green卡、永豐55688聯名卡、永豐美麗華聯名卡、永豐東森網連通聯名卡、永豐中興大學認同卡、永豐美樂家生活卡。"
+      },
+      {
+        "id": "eed56c0c3782671da21e9d03",
+        "field": "offer_condition",
+        "document_hash": "03b8a828bce75e6846b4ffa0a2eeeb734545c708e256d4a238f48b416a7e024f",
+        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+        "start": 43,
+        "end": 132,
+        "quote": "新戶申辦永豐指定信用卡於核卡後30天內，完成以下任一消費條件，即可獲得新戶首刷「M.Rino萬向四輪折疊購物車」、「MunaKami不鏽鋼料理鍋」、「刷卡金５００元」好禮3選1："
       }
     ],
     "issues": [
@@ -164,6 +173,12 @@
           "card"
         ],
         "evidence_id": "19355f4892016d7fbe38ff7e"
+      },
+      {
+        "fields": [
+          "gift"
+        ],
+        "evidence_id": "eed56c0c3782671da21e9d03"
       }
     ],
     "issuer_review": {
@@ -214,6 +229,14 @@
           "sha256": "456aa6a5d816e37b1c2bc345a3eb62cf5e7083da778b857d13663fba787854a2",
           "checked_at": "2026-12-02T10:16:55.832332+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
+          "checked_at": "2026-12-04T00:18:48.244946+00:00",
+          "format": "html"
         }
       ],
       "observations": {
@@ -246,6 +269,13 @@
           "quote": "(二)消費條件B: 綁定特選行動支付，『一般消費』或『大全聯、全聯消費』累積滿1,000元",
           "source": 3,
           "source_sha256": "618a6970997e7e41b4ed10b9b7a0ed58238809ad056a3e042edfcc97bdecc7c9"
+        },
+        {
+          "field": "benefit",
+          "value": "gift",
+          "quote": "新戶申辦永豐指定信用卡於核卡後30天內，完成以下任一消費條件，即可獲得新戶首刷「M.Rino萬向四輪折疊購物車」、「MunaKami不鏽鋼料理鍋」、「刷卡金５００元」好禮3選1：",
+          "source": 5,
+          "source_sha256": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce"
         }
       ]
     }
@@ -301,7 +331,7 @@
     "status_code": 200,
     "content_type": "text/html",
     "content_hash": "b070d8e5eecf506b5532a38c3b567efe806a9f7e9267913e14ef84ac38c88cce",
-    "fetched_at": "2026-12-03T22:18:24.719594+00:00"
+    "fetched_at": "2026-12-04T00:18:48.244946+00:00"
   },
   "source_listing": {},
   "source_extraction": {

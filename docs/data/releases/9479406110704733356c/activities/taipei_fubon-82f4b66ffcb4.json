@@ -1,0 +1,179 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-04T08:15:51+08:00",
+  "activity_id": "taipei_fubon-82f4b66ffcb4",
+  "bank_id": "taipei_fubon",
+  "title": "《回到貝多芬》",
+  "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "富邦信用卡 - 《回到貝多芬》\n美食饗宴\n運動娛樂\n旅遊探索\n購物禮遇\n數位生活\n量販超商\n回到優惠首頁\n回上頁\n回上頁\n《回到貝多芬》\n約第沙瓦爾與萬國古樂合奏團\n2026/11/19~2027/06/19\n演出期間：衛武營音樂廳\n2027/06/18 (五) 19:30\n2027/06/19 (六) 19:00\n優惠內容： 富邦信用卡友購票享95折優惠\n立即購票\n注意事項\n詳見售票網站或官網",
+  "terms_sections": {
+    "offer": "優惠內容： 富邦信用卡友購票享95折優惠\n立即購票",
+    "notes": "注意事項\n詳見售票網站或官網",
+    "overview": "富邦信用卡 - 《回到貝多芬》\n美食饗宴\n運動娛樂\n旅遊探索\n購物禮遇\n數位生活\n量販超商\n回到優惠首頁\n回上頁\n《回到貝多芬》\n約第沙瓦爾與萬國古樂合奏團\n2026/11/19~2027/06/19\n演出期間：衛武營音樂廳\n2027/06/18 (五) 19:30\n2027/06/19 (六) 19:00"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "taipei_fubon-82f4b66ffcb4",
+    "campaign_id": "taipei_fubon-82f4b66ffcb4",
+    "bank_id": "taipei_fubon",
+    "title": "《回到貝多芬》",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+      "text_hash": "c9d57af49bf343ca2723aa9747b66e14c7aca3adb1329a75f7e45e53e20e54db",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+        "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "81b1e2524ea2a848b2b2ada8e028a4309efbfa97590dcf42d7434f6279ff6e18",
+        "fetched_at": "2026-12-02T10:18:28.026310+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "172e75dd7f65e4f026404602",
+        "field": "offer_condition",
+        "document_hash": "c9d57af49bf343ca2723aa9747b66e14c7aca3adb1329a75f7e45e53e20e54db",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+        "start": 159,
+        "end": 179,
+        "quote": "優惠內容： 富邦信用卡友購票享95折優惠"
+      },
+      {
+        "id": "004d37641d24aa160bbec0c4",
+        "field": "offer_condition",
+        "document_hash": "c9d57af49bf343ca2723aa9747b66e14c7aca3adb1329a75f7e45e53e20e54db",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+        "start": 83,
+        "end": 104,
+        "quote": "2026/11/19~2027/06/19"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "172e75dd7f65e4f026404602"
+      },
+      {
+        "fields": [
+          "campaign_period"
+        ],
+        "evidence_id": "004d37641d24aa160bbec0c4"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+          "role": "activity",
+          "status": 200,
+          "sha256": "81b1e2524ea2a848b2b2ada8e028a4309efbfa97590dcf42d7434f6279ff6e18",
+          "checked_at": "2026-12-02T10:17:01.765288+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "f490d280a0b64e19cdcbf98150acf85a2a76d25dc7af697dbfbbac628ac7a435",
+          "checked_at": "2026-12-01T21:22:23.811725+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.npac-weiwuying.org/programs/6ad7194d86975700089a4a7b?lang=zh",
+          "role": "linked_page",
+          "label": "官網",
+          "status": 200,
+          "sha256": "ef35e5fa5725b4bce69bbfa83a540be4d945fcc92a91780b57b032f9bc75cc1f",
+          "checked_at": "2026-12-01T21:24:22.591610+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "9aa45731956e17c7de797e2f17711a7959517d9bde29f1332f26c5a53487d22c",
+          "checked_at": "2026-12-02T10:17:09.718801+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.npac-weiwuying.org/programs/6ad7194d86975700089a4a7b?lang=zh",
+          "role": "linked_page",
+          "label": "官網",
+          "status": 200,
+          "sha256": "38f06580877075fcdb9d4ed283f483fef0b59babb9bfb2d84d352395fb830b68",
+          "checked_at": "2026-12-02T10:17:15.270177+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {},
+      "field_clauses": [
+        {
+          "field": "campaign_period",
+          "quote": "2026/11/19~2027/06/19",
+          "source": 0,
+          "source_sha256": "81b1e2524ea2a848b2b2ada8e028a4309efbfa97590dcf42d7434f6279ff6e18"
+        }
+      ]
+    }
+  },
+  "source_links": [],
+  "source_headings": [
+    "《回到貝多芬》",
+    "約第沙瓦爾與萬國古樂合奏團",
+    "2027年春季巧虎大型舞臺",
+    "尋找蒙娜麗莎的微笑｜購票9折",
+    "《遇見胡桃鉗》",
+    "衛武營芭蕾舞劇《遇見胡桃鉗》",
+    "驫舞20《大群舞》",
+    "驫舞劇場－驫舞20《大群舞》",
+    "謹慎理財 信用無價"
+  ],
+  "source_document": {
+    "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+    "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000185",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "81b1e2524ea2a848b2b2ada8e028a4309efbfa97590dcf42d7434f6279ff6e18",
+    "fetched_at": "2026-12-02T10:18:28.026310+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}
