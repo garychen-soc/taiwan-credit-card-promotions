@@ -1,0 +1,170 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-06T07:53:23+08:00",
+  "activity_id": "first-1dde7eb920a9",
+  "bank_id": "first",
+  "title": "一風堂",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "一風堂\n活動期間：2026.7.1～2026.12.31\n滿額現折50元\n於一風堂單筆消費滿600元，享現折50元(每筆最高折抵50元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵50元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+  "terms_sections": {
+    "period": "活動期間：2026.7.1～2026.12.31\n滿額現折50元\n於一風堂單筆消費滿600元，享現折50元(每筆最高折抵50元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵50元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+    "overview": "一風堂"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-1dde7eb920a9",
+    "campaign_id": "first-1dde7eb920a9",
+    "bank_id": "first",
+    "title": "一風堂",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+      "text_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "0b88b04bc8a389a5e6d706f5"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "b8a715dded38db1ff211c070"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。",
+        "evidence_id": "6b3d01a6d1644a527181f92a"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "0b88b04bc8a389a5e6d706f5",
+        "field": "spend_period",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 4,
+        "end": 28,
+        "quote": "活動期間：2026.7.1～2026.12.31"
+      },
+      {
+        "id": "b8a715dded38db1ff211c070",
+        "field": "eligibility",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 166,
+        "end": 194,
+        "quote": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "6b3d01a6d1644a527181f92a",
+        "field": "eligibility",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 195,
+        "end": 294,
+        "quote": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。"
+      },
+      {
+        "id": "a19f9b27116ef50a75831e34",
+        "field": "reward_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 37,
+        "end": 68,
+        "quote": "於一風堂單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "feb6db6bb80ce0186f47f697",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 37,
+        "end": 68,
+        "quote": "於一風堂單筆消費滿600元，享現折50元(每筆最高折抵50元)"
+      },
+      {
+        "id": "3d5a7d18b099066fe22362b8",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 70,
+        "end": 107,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "f53a77e5a1fd9e84ac820310",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 235,
+        "end": 293,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "f8245f8379d1f6afb88bdf6c",
+        "field": "offer_condition",
+        "document_hash": "80d032669a8830f2d488d7aa8af1966858b715c50f4676167a1bd3be592bc481",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565702193055",
+        "start": 29,
+        "end": 36,
+        "quote": "滿額現折50元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "feb6db6bb80ce0186f47f697"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3d5a7d18b099066fe22362b8"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "f53a77e5a1fd9e84ac820310"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f8245f8379d1f6afb88bdf6c"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

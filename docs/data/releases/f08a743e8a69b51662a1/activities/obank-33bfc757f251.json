@@ -1,0 +1,167 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-06T07:53:23+08:00",
+  "activity_id": "obank-33bfc757f251",
+  "bank_id": "obank",
+  "title": "王道財富無限卡享Trip.com機票住宿優惠",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "迎接夏日，為自己放個暑假吧 無論是在峇里島獨棟 Villa 放空、漫步長灘島細緻白沙灘感受陽光海風，或搭乘快艇展開富國島跳島之旅，在專屬島嶼時光中，讓異國美景與獨特體驗為生活重新充電！ 即日起，於 Trip.com 刷王道財富無限卡享機票住宿優惠，再享香格里拉酒店專屬折扣！ Trip.com刷王道財富無限卡訂房最高享8%折扣、訂機票最高享3%折扣 活動日期：即日起至2026/12/31止",
+  "terms_sections": {
+    "period": "活動日期：即日起至2026/12/31止",
+    "overview": "迎接夏日，為自己放個暑假吧 無論是在峇里島獨棟 Villa 放空、漫步長灘島細緻白沙灘感受陽光海風，或搭乘快艇展開富國島跳島之旅，在專屬島嶼時光中，讓異國美景與獨特體驗為生活重新充電！ 即日起，於 Trip.com 刷王道財富無限卡享機票住宿優惠，再享香格里拉酒店專屬折扣！ Trip.com刷王道財富無限卡訂房最高享8%折扣、訂機票最高享3%折扣"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-33bfc757f251",
+    "campaign_id": "obank-33bfc757f251",
+    "bank_id": "obank",
+    "title": "王道財富無限卡享Trip.com機票住宿優惠",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+      "text_hash": "332763c7e818fb92e87cae2887063213bc7c1202967d7acc9e9fb3d240efa6d3",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2025072110",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "338086a3312d5bd40619b1ed9a6245c73487771bca4275606d2828deedbc5fed",
+        "fetched_at": "2026-12-01T15:49:30.854258+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "698300585c56f422765dcb85",
+        "field": "offer_condition",
+        "document_hash": "332763c7e818fb92e87cae2887063213bc7c1202967d7acc9e9fb3d240efa6d3",
+        "url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+        "start": 0,
+        "end": 195,
+        "quote": "迎接夏日，為自己放個暑假吧 無論是在峇里島獨棟 Villa 放空、漫步長灘島細緻白沙灘感受陽光海風，或搭乘快艇展開富國島跳島之旅，在專屬島嶼時光中，讓異國美景與獨特體驗為生活重新充電！ 即日起，於 Trip.com 刷王道財富無限卡享機票住宿優惠，再享香格里拉酒店專屬折扣！ Trip.com刷王道財富無限卡訂房最高享8%折扣、訂機票最高享3%折扣 活動日期：即日起至2026/12/31止"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "title_source": {
+      "quote": "王道財富無限卡享Trip.com機票住宿優惠",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2025072110",
+      "content_hash": "338086a3312d5bd40619b1ed9a6245c73487771bca4275606d2828deedbc5fed"
+    },
+    "condition_clauses": [
+      {
+        "fields": [
+          "period_scope",
+          "discount"
+        ],
+        "evidence_id": "698300585c56f422765dcb85"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+          "role": "activity",
+          "status": 200,
+          "sha256": "9c474225d25ff7bd21bb7c76e5ce3ddabf9e5f9539d435c4170fb335e54a4ed7",
+          "checked_at": "2026-12-01T21:22:08.069329+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2025072110",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "fe27667139047522f13ffa84068c428e9ced0e827c00b3703c589cd6d8070856",
+          "checked_at": "2026-12-01T21:22:11.405815+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "92ae27433fcb186017198cd71336fa8a723c544cdf6f38805b8b5b4e136e19a6",
+          "checked_at": "2026-12-02T10:16:51.640496+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2025072110",
+          "role": "source_document",
+          "label": "",
+          "status": 200,
+          "sha256": "39786664f773ba5ac384761a78b1f53640202454b21b8894f7e0d1acdb9c8573",
+          "checked_at": "2026-12-02T10:16:54.257071+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "ddef29971db74483a34d227efbe5b0191bea3db9ced4ffd49597defded21036f",
+          "checked_at": "2026-12-02T10:16:49.038227+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {},
+      "field_clauses": []
+    }
+  },
+  "source_links": [],
+  "source_headings": [
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/2025072110",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/2025072110",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "338086a3312d5bd40619b1ed9a6245c73487771bca4275606d2828deedbc5fed",
+    "fetched_at": "2026-12-01T15:49:30.854258+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}
