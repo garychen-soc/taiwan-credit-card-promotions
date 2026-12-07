@@ -1,0 +1,157 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-07T09:42:09+08:00",
+  "activity_id": "cathay-d97570149cfd",
+  "bank_id": "cathay",
+  "title": "樹享券",
+  "source_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "樹享券\n電子現金抵用券，消費主動提醒 刷卡優惠速享不漏接\n卡友登錄專區\n謹慎理財 信用無價 信用卡暨預借現金之各級別循環信用年利率為6.75％~15％（依本行信用評分制度定期評估，循環利率之基準日為104年9月1日）。 預借現金手續費：預借現金金額乘以3％加上新臺幣150元或美元5元，其他相關費用係依本行網站公告。 由特約商店提供之分期付款優惠，不另收取分期利息及其他相關費用，總費用年百分率為0%。 為提供您最佳個人化且即時的服務，本網站透過使用Cookies記錄、存取及蒐集您的網路行為活動資料。當您使用本網站，即表示您同意Cookies技術支援。更多資訊請參閱隱私權保護政策",
+  "terms_sections": {
+    "installment": "謹慎理財 信用無價 信用卡暨預借現金之各級別循環信用年利率為6.75％~15％（依本行信用評分制度定期評估，循環利率之基準日為104年9月1日）。 預借現金手續費：預借現金金額乘以3％加上新臺幣150元或美元5元，其他相關費用係依本行網站公告。 由特約商店提供之分期付款優惠，不另收取分期利息及其他相關費用，總費用年百分率為0%。 為提供您最佳個人化且即時的服務，本網站透過使用Cookies記錄、存取及蒐集您的網路行為活動資料。當您使用本網站，即表示您同意Cookies技術支援。更多資訊請參閱隱私權保護政策",
+    "overview": "樹享券\n電子現金抵用券，消費主動提醒 刷卡優惠速享不漏接\n卡友登錄專區"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "cathay-d97570149cfd",
+    "campaign_id": "cathay-d97570149cfd",
+    "bank_id": "cathay",
+    "title": "樹享券",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.html",
+      "text_hash": "7f7872f49b1cf7581a43ef9cd38afded73310e58021649a999070785c4b6b96e",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon",
+        "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "6f4b15fccf4010d26ba89a83f16032c5ad21f73228dcd851e9698c945a2079b2",
+        "fetched_at": "2026-11-30T16:35:06.070374+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": null
+    },
+    "spend_period": {
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": null,
+      "end": null,
+      "verification": "unknown"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "a3d3fd7bd971fb97e8792e81",
+        "field": "offer_condition",
+        "document_hash": "7f7872f49b1cf7581a43ef9cd38afded73310e58021649a999070785c4b6b96e",
+        "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.html",
+        "start": 4,
+        "end": 28,
+        "quote": "電子現金抵用券，消費主動提醒 刷卡優惠速享不漏接"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed",
+      "spend_period_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "voucher"
+        ],
+        "evidence_id": "a3d3fd7bd971fb97e8792e81"
+      }
+    ],
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "spend_period"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "6f4b15fccf4010d26ba89a83f16032c5ad21f73228dcd851e9698c945a2079b2",
+          "checked_at": "2026-12-02T10:17:04.965217+00:00",
+          "format": "no_readable_text",
+          "label": ""
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "6f4b15fccf4010d26ba89a83f16032c5ad21f73228dcd851e9698c945a2079b2",
+          "checked_at": "2026-12-02T10:16:58.977540+00:00",
+          "format": "no_readable_text",
+          "label": ""
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "2f3edf9e025647f3e1ca6d7304785f3dd630b2b55b630f92ad2e8baa670bfde3",
+          "checked_at": "2026-12-02T10:17:03.831785+00:00",
+          "format": "html",
+          "label": ""
+        },
+        {
+          "status": 200,
+          "sha256": "25c2f5fa34d2e0e3809ac5fc1d9853b4f1dd3c05e35e7bb3fcaee75a064462eb",
+          "checked_at": "2026-12-02T02:35:22.307759+00:00",
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細"
+        },
+        {
+          "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.model.json",
+          "role": "issuer_api",
+          "label": "國泰活動明細",
+          "status": 200,
+          "sha256": "c0e27a1a5bd45c1cd7847fb6cb0a27e918be52eae58fa10b4679a382c7ca1430",
+          "checked_at": "2026-12-02T10:16:58.456882+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {},
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "value": "voucher",
+          "quote": "電子現金抵用券，消費主動提醒 刷卡優惠速享不漏接",
+          "source": 4,
+          "source_sha256": "c0e27a1a5bd45c1cd7847fb6cb0a27e918be52eae58fa10b4679a382c7ca1430"
+        }
+      ]
+    }
+  },
+  "source_links": [],
+  "source_headings": [
+    "樹享券(外連)"
+  ],
+  "source_document": {
+    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon",
+    "requested_url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202406/treecoupon.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "6f4b15fccf4010d26ba89a83f16032c5ad21f73228dcd851e9698c945a2079b2",
+    "fetched_at": "2026-11-30T16:35:06.070374+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

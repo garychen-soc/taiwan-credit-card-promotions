@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-06T07:53:23+08:00",
+  "generated_at": "2026-12-07T09:42:09+08:00",
   "activity_id": "taishin-7214033fbe5b",
   "bank_id": "taishin",
   "title": "喜鴻假期，指定行程享最高7%",
@@ -107,6 +107,15 @@
         "start": 126,
         "end": 156,
         "quote": "2. 「日韓、東南亞、郵輪」團體行程(單筆上限1,500元)"
+      },
+      {
+        "id": "5e16468b314593c404603fd2",
+        "field": "offer_condition",
+        "document_hash": "0cf1c34c6190dd066933fa70a003c8c6f4719de6958c9b4d20baffceaf5e81de",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 55,
+        "end": 93,
+        "quote": "於喜鴻假期，訂購以下指定行程，刷Richart卡並支付全額，享最高7%折扣："
       }
     ],
     "issues": [
@@ -130,6 +139,13 @@
           "cap"
         ],
         "evidence_id": "cf2130e3b8411ad75bcbf0f9"
+      },
+      {
+        "fields": [
+          "discount",
+          "reward"
+        ],
+        "evidence_id": "5e16468b314593c404603fd2"
       }
     ],
     "issuer_review": {
@@ -243,6 +259,14 @@
           "sha256": "93cca42f5b3a414bf605d095b62add1f39f30c2b3a7132c8cddff1b8d839cf26",
           "checked_at": "2026-12-02T10:16:56.646415+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338",
+          "format": "html",
+          "checked_at": "2026-12-03T04:44:55.261993+00:00"
         }
       ],
       "observations": {
@@ -253,7 +277,43 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "於喜鴻假期，訂購以下指定行程，刷Richart卡並支付全額，享最高7%折扣：",
+          "value": "discount",
+          "source": 12,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
+        },
+        {
+          "field": "card",
+          "quote": "適用卡別：台新Richart卡",
+          "value": "",
+          "source": 12,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
+        },
+        {
+          "field": "reward",
+          "quote": "於喜鴻假期，訂購以下指定行程，刷Richart卡並支付全額，享最高7%折扣：",
+          "value": "",
+          "source": 12,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
+        },
+        {
+          "field": "cap",
+          "quote": "1. 「歐美、中東亞非、紐澳」團體行程(單筆上限3,000元)",
+          "value": "",
+          "source": 12,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
+        },
+        {
+          "field": "cap",
+          "quote": "2. 「日韓、東南亞、郵輪」團體行程(單筆上限1,500元)",
+          "value": "",
+          "source": 12,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
+        }
+      ]
     }
   },
   "source_links": [

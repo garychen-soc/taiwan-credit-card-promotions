@@ -1111,6 +1111,8 @@ def _discover_replacement(
         page = parse_page(result.text, result.final_url)
         candidates = []
         for link in page.links:
+            if not is_allowed_url(link["url"], source["official_domains"]):
+                continue
             haystack = f"{link['text']} {link['url']}".lower()
             score = sum(1 for word in keywords if word.lower() in haystack)
             if score and link["url"].startswith("https://"):

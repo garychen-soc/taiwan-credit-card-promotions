@@ -1,0 +1,445 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-07T09:42:09+08:00",
+  "activity_id": "tcbbank-c02fcff92d2b",
+  "bank_id": "tcbbank",
+  "title": "旅遊刷卡趣，最高享3200元刷卡金!",
+  "source_url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+  "registration_text": "門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。 門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。 門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。",
+  "registration_windows": [
+    {
+      "start": "2026-12-15T10:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "c9e703b59b4c03f9cdf8d2f5",
+      "action_id": "1d8939807531b0f2813723de"
+    },
+    {
+      "start": "2026-12-15T14:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "ab29e23625ce5385a9f0fde1",
+      "action_id": "8bbd50a8bd79d835eabca376"
+    },
+    {
+      "start": "2026-12-15T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "label": "活動登錄期間",
+      "source_text": "門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。",
+      "reminder_minutes": 10,
+      "precision": "datetime",
+      "kind": "open",
+      "verification": "supported",
+      "evidence_id": "cf5a87f73502e8bb7a2c8e15",
+      "action_id": "5e9534d9afc23b1a3a988efc"
+    }
+  ],
+  "terms_raw": "活動期間：2026/12/5~2027/3/5\n適用對象：登錄成功之本行正卡持卡人。\n限旅行社或航空公司直接請款之團費或機票款。第三方支付、訂房網站、飯店、境內外旅遊預訂平台等交易除外。\n單筆滿20,000元，享600元刷卡金，LINE加碼200元，最高回饋800元。限量200名。\n門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。\n單筆滿50,000元，享1,500元刷卡金，LINE加碼200元，最高回饋1,700元。限量100名。\n門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。\n單筆滿100,000元，享3,000元刷卡金，LINE加碼200元，最高回饋3,200元。限量50名。\n門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。\n每戶擇優回饋乙次，不得跨級距重複領取。LINE加碼須於116/3/5前完成個人化綁定及啟用信用卡消費通知。",
+  "terms_sections": {
+    "period": "活動期間：2026/12/5~2027/3/5",
+    "eligibility": "適用對象：登錄成功之本行正卡持卡人。\n限旅行社或航空公司直接請款之團費或機票款。第三方支付、訂房網站、飯店、境內外旅遊預訂平台等交易除外。\n單筆滿20,000元，享600元刷卡金，LINE加碼200元，最高回饋800元。限量200名。\n門檻一",
+    "registration": "登錄期間：2026/12/15 10:00~2026/12/31 23:59。\n單筆滿50,000元，享1,500元刷卡金，LINE加碼200元，最高回饋1,700元。限量100名。\n門檻二\n登錄期間：2026/12/15 14:00~2026/12/31 23:59。\n單筆滿100,000元，享3,000元刷卡金，LINE加碼200元，最高回饋3,200元。限量50名。\n門檻三\n登錄期間：2026/12/15 16:00~2026/12/31 23:59。\n每戶擇優回饋乙次，不得跨級距重複領取。LINE加碼須於116/3/5前完成個人化綁定及啟用信用卡消費通知。"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "tcbbank-c02fcff92d2b",
+    "campaign_id": "tcbbank-c02fcff92d2b",
+    "bank_id": "tcbbank",
+    "title": "旅遊刷卡趣，最高享3200元刷卡金!",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+      "text_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+        "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+        "status_code": 200,
+        "content_type": "application/json",
+        "content_hash": "d3d05e3b920e6fbcba6b366d40c012e2b85bc9cf3bfe61c0b0b3a0bd19ad31fd",
+        "fetched_at": "2026-11-30T22:31:41.718729+00:00"
+      },
+      "listing": {},
+      "extraction": {
+        "method": "api_image_ocr",
+        "text": "活動期間：2026/12/5~2027/3/5\n適用對象：登錄成功之本行正卡持卡人。\n限旅行社或航空公司直接請款之團費或機票款。第三方支付、訂房網站、飯店、境內外旅遊預訂平台等交易除外。\n單筆滿20,000元，享600元刷卡金，LINE加碼200元，最高回饋800元。限量200名。\n門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。\n單筆滿50,000元，享1,500元刷卡金，LINE加碼200元，最高回饋1,700元。限量100名。\n門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。\n單筆滿100,000元，享3,000元刷卡金，LINE加碼200元，最高回饋3,200元。限量50名。\n門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。\n每戶擇優回饋乙次，不得跨級距重複領取。LINE加碼須於116/3/5前完成個人化綁定及啟用信用卡消費通知。",
+        "text_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "api_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+        "image_sha256": "bd7194f8921ad86d08f9cd406775d1efd3b5700abd89d5f41d390041fb9bd31e",
+        "ocr_sha256": "85cfd9766a3e90686d99acb59998dbcc9955934e734b2179f99b5749b98099e7",
+        "document": {
+          "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+          "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+          "status_code": 200,
+          "content_type": "application/json",
+          "content_hash": "d3d05e3b920e6fbcba6b366d40c012e2b85bc9cf3bfe61c0b0b3a0bd19ad31fd",
+          "fetched_at": "2026-11-30T22:31:41.718729+00:00"
+        },
+        "documents": [
+          {
+            "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+            "image_sha256": "bd7194f8921ad86d08f9cd406775d1efd3b5700abd89d5f41d390041fb9bd31e",
+            "ocr_sha256": "85cfd9766a3e90686d99acb59998dbcc9955934e734b2179f99b5749b98099e7",
+            "text": "1 台中銀行\n活動期間 115/12/5~116/3/5\n旅遊刷卡趣\n旅行社團費或航空公司機票款\n最高享3,200元刷卡金\n限量350名 |活動需登錄\n一、活動期間:115/12/5~116/3/5(交易須於活動期間內入帳)。\n立即登錄》\n二、適用對象:登錄成功之本行正卡持卡人(以下稱持卡人)。\n三、活動內容:本活動採分級距限量登錄(共350名),持卡人於指定期間登錄成功,並於活\n動期間支付旅行社團費或機票款(排除不認列之交易)單筆消費達指定門檻即\n可享刷卡金回饋,每戶擇優回饋乙次,不得跨級距重複領取,最高回饋\n3,200元。\n★ 旅行社團費或機票款消費認列\n1. 旅行社團費或機票款消費係指由旅行社或航空公司直接請款,且符合下列商店類別代碼 (MCC)\n之一般消費:旅行社為4722、5962、7991;航空公司機票款為3000~3350、4511、4723。前\n述代碼之交易仍須由本行系統辨識為旅行社或航空公司直接請款,是否符合貴格,以本行信用卡\n交易及帳單所載特約商店名稱、MCC及系統資料綜合認定。\n2.\n本活動不包含下列交易:\n(1) 訂房網站、飯店、境內外旅遊預訂平台、團睛網站及非由旅行社或航空公司直接請款之交易。\n(2) 透過LINE Pay、街口支付、悠遊付、Pi錢包及其他第三方支付或電子支付平台付款之交易。\n(3) 無法由本行系統辨識實際交易商店為旅行社或航空公司之交易。\n• 門檻一\n限量登錄200名\n單筆滿20,000元\n基本回饋 600元\n+\nLINE 加碼200元\n最高口饋 800元\n曲登錄期間:115/12/15 10:00:00 起至 115/12/31 23:59:59止\n• 門檻二\n限量登錄 100名\n單筆滿50,000元\n基本回饋 1,500元\nLINE 加碼200元\n最高回饋 1,700元\n田\n登錄期間:115/12/15 14:00:00 起至 115/12/31 23:59:59 止\n• 門檻三\n限量登錄 50名\n單筆滿100,000元\n基本回饋3,000元\n基本回饋 3,000元\n+\nLINE 加碼 200元\n最高回饋 3,200元\n曲登錄期間:115/12/15 16:00:00 起至 115/12/31 23:59:59 止\n曲 登錄期間:115/12/15 16:00:00 起至 115/12/31 23:59:59止\n消費認定期間\n刷卡金發放日\n115/12/5~116/3/5\n116/4/15\n(116年1月份至3月份帳單列示交易)\n活動登錄及回饋資格說明\n1. LINE加碼須符合基本回饋資格,並於116/3(5煎完成本行UINE官方帳號個人化綁定及啟用\n「信用卡消費通知」°資格以116/3/523:59:59本行系統所載狀態為準;活動前已啟用者無\n須重新辦理,僅加入官方帳號但未完成綁定或啟用通知者,不具加碼資格。\n2.各級距登錄時間以本行系統時間為準,額滿即提前關閉該級距登錄,不另行通知。\n3. 各活動門檻之登錄名額分別計算,持卡人須就欲參加之級距分別完成登錄。登錄資格以活動\n登錄頁面所列示之活動項目結果顯示「登錄成功」為準。逾期未登錄、未輸入持卡人身分證\n字號、資料輸入有誤,或因電腦、網路、通訊、技術或不可歸責於本行之事由致登錄未成功\n者,均不具活動回饋資格,恕不受理補登。\n四、\n本活動採單筆一般消費達檻制,不包含分期付款及退貨交易;旅行社團費或機票款如分次支付\n訂金及尾款,應以各筆實際入帳金額分別認定,不同交易不得合併計算。正、附卡消費採合併\n歸戶認列,附卡符合活動條件之消費得併入正卡持卡人名下認定,惟仍須各筆交易單獨達指定\n門檻,不得合併不同交易金額計算。持卡人如於多個級距登錄成功且符合消費條件,僅擇最高\n回饋級距回饋乙次,不得重複領取。刷卡金將於116/4/15發放至正卡持卡人信用卡帳戶,僅限\n折抵信用卡消費帳款,不得折換現金、兌換其他商品或轉讓予第三人。\n五、消費認定限於活動期間內新增且完成入帳之一般消費,交易日及入帳日均須在115/12/5至\n116/3/5期間,並以本行系統所載交易及入帳資料為準。因特約商店延遲請款、付款未成功、\n訂單取消、退貨或退款,致交易逾期入帳或不符合活動資格者,均不納入計算;如有部分退款\n或折讓,依調整後實際消費金額重新認定是否達檻。持卡人於回饋後辦理退貨、退款、取消交\n易或轉換分期,致不符回饋資格者,本行得取消或追回已發放之刷卡金。\n六、持卡人於活動期間及刷卡金回饋檢核時,所持本行信用卡須為有效卡,且無逾期未繳款、遭限\n制使用、停卡或其他違反信用卡約定條款及本活動規定之情事,否則本行得取消其回饋資格。\n七、登錄參加本活動即視為同意本行於辦理本活動之特定目範圍內,蒐集、處理及利用參加人之\n個人資料,並同意遵守本活動注意事項。\n八、本活動相關之最新注意事項條款及細則皆以本行官網公告為準,參加者於參加本活動之同時,\n即同意接受本活動注意事項之規範。如有未盡事宜、疑義或爭議,本行於法令許可範圍內保留\n活動調整及修改之權利;其他活動詳情請洽詢24小時客戶服務專線,全國市話直撥4499888\n(行動電話請加04),或至本行網站www.tcbbank.com.tw查詢。\n信用卡循環息年利率:2.88%~14.98%(循環利率基準日113/10/1)\n謹慎理財 信用無價\n預借現金手續費:每筆預借現金額✕3.5%+NT$100\n客服專線:0809-096888/4499888(行動電話請加04)\n活動詳情及其他費用詳情請洽本行網站www.tcbbank.com.tw"
+          }
+        ],
+        "review": {
+          "scope": "single",
+          "no_expand": true,
+          "reward_excerpts": [
+            "單筆滿20,000元，享600元刷卡金，LINE加碼200元，最高回饋800元。限量200名。",
+            "單筆滿50,000元，享1,500元刷卡金，LINE加碼200元，最高回饋1,700元。限量100名。",
+            "單筆滿100,000元，享3,000元刷卡金，LINE加碼200元，最高回饋3,200元。限量50名。"
+          ],
+          "summary": "旅行社或航空公司直接請款，單筆滿2萬、5萬、10萬元，分別回饋600、1,500、3,000元。達LINE通知條件再加200元。各級距於12/15 10:00、14:00、16:00分別開始登錄，均至12/31 23:59:59，額滿提前結束。",
+          "period_excerpt": "活動期間：2026/12/5~2027/3/5",
+          "registration_excerpts": [
+            "門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。",
+            "門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。",
+            "門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。"
+          ],
+          "overlap_kind": "same_offer_quota_waves"
+        }
+      },
+      "detail_fetched_at": "2026-11-30T22:31:41.718729+00:00"
+    },
+    "spend_period": {
+      "start": "2026-12-05",
+      "end": "2027-03-05",
+      "verification": "supported",
+      "evidence_id": "e9be410e7357e13b5d495145"
+    },
+    "registration_actions": [
+      {
+        "id": "1d8939807531b0f2813723de",
+        "offer_id": "tcbbank-c02fcff92d2b",
+        "kind": "open",
+        "opens_at": "2026-12-15T10:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "c9e703b59b4c03f9cdf8d2f5",
+        "calendar_uid": "1d8939807531b0f2813723de@card-promotion-radar"
+      },
+      {
+        "id": "8bbd50a8bd79d835eabca376",
+        "offer_id": "tcbbank-c02fcff92d2b",
+        "kind": "open",
+        "opens_at": "2026-12-15T14:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "ab29e23625ce5385a9f0fde1",
+        "calendar_uid": "8bbd50a8bd79d835eabca376@card-promotion-radar"
+      },
+      {
+        "id": "5e9534d9afc23b1a3a988efc",
+        "offer_id": "tcbbank-c02fcff92d2b",
+        "kind": "open",
+        "opens_at": "2026-12-15T16:00:00+08:00",
+        "closes_at": "2026-12-31T23:59:00+08:00",
+        "precision": "datetime",
+        "timezone": "Asia/Taipei",
+        "verification": "supported",
+        "evidence_id": "cf5a87f73502e8bb7a2c8e15",
+        "calendar_uid": "5e9534d9afc23b1a3a988efc@card-promotion-radar"
+      }
+    ],
+    "reward_rules": [
+      {
+        "kind": "amount",
+        "value": 600,
+        "conditions": "享600元刷卡金",
+        "evidence_id": "798497aa3448ca09ec7a7f0b",
+        "unit": "TWD"
+      },
+      {
+        "kind": "amount",
+        "value": 800,
+        "conditions": "最高回饋800元",
+        "evidence_id": "5d445a4327a2b4114d4b6842",
+        "unit": "TWD"
+      },
+      {
+        "kind": "amount",
+        "value": 1500,
+        "conditions": "享1,500元刷卡金",
+        "evidence_id": "a78e3ae3f5511db1838e69b8",
+        "unit": "TWD"
+      },
+      {
+        "kind": "amount",
+        "value": 1700,
+        "conditions": "最高回饋1,700元",
+        "evidence_id": "af0972b706e813c947c4544d",
+        "unit": "TWD"
+      },
+      {
+        "kind": "amount",
+        "value": 3000,
+        "conditions": "享3,000元刷卡金",
+        "evidence_id": "38cb98c17eb40dac21c8d10f",
+        "unit": "TWD"
+      },
+      {
+        "kind": "amount",
+        "value": 3200,
+        "conditions": "最高回饋3,200元",
+        "evidence_id": "eaf61cfb60097881e2dda7af",
+        "unit": "TWD"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-12-05",
+      "end": "2027-03-05",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "e9be410e7357e13b5d495145",
+        "field": "spend_period",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 5,
+        "end": 23,
+        "quote": "2026/12/5~2027/3/5"
+      },
+      {
+        "id": "798497aa3448ca09ec7a7f0b",
+        "field": "reward",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 105,
+        "end": 113,
+        "quote": "享600元刷卡金"
+      },
+      {
+        "id": "5d445a4327a2b4114d4b6842",
+        "field": "reward",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 125,
+        "end": 133,
+        "quote": "最高回饋800元"
+      },
+      {
+        "id": "a78e3ae3f5511db1838e69b8",
+        "field": "reward",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 196,
+        "end": 206,
+        "quote": "享1,500元刷卡金"
+      },
+      {
+        "id": "af0972b706e813c947c4544d",
+        "field": "reward",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 218,
+        "end": 228,
+        "quote": "最高回饋1,700元"
+      },
+      {
+        "id": "38cb98c17eb40dac21c8d10f",
+        "field": "reward",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 292,
+        "end": 302,
+        "quote": "享3,000元刷卡金"
+      },
+      {
+        "id": "eaf61cfb60097881e2dda7af",
+        "field": "reward",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 314,
+        "end": 324,
+        "quote": "最高回饋3,200元"
+      },
+      {
+        "id": "c9e703b59b4c03f9cdf8d2f5",
+        "field": "registration",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 142,
+        "end": 184,
+        "quote": "門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。"
+      },
+      {
+        "id": "ab29e23625ce5385a9f0fde1",
+        "field": "registration",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 237,
+        "end": 279,
+        "quote": "門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。"
+      },
+      {
+        "id": "cf5a87f73502e8bb7a2c8e15",
+        "field": "registration",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 332,
+        "end": 374,
+        "quote": "門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。"
+      },
+      {
+        "id": "9e5d34ce32d082b1e5bb2a8a",
+        "field": "offer_condition",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 24,
+        "end": 41,
+        "quote": "適用對象：登錄成功之本行正卡持卡人"
+      },
+      {
+        "id": "c81b003719fc9c5083eeeb70",
+        "field": "offer_condition",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 94,
+        "end": 133,
+        "quote": "單筆滿20,000元，享600元刷卡金，LINE加碼200元，最高回饋800元"
+      },
+      {
+        "id": "b6820eca39a97412d990bf86",
+        "field": "offer_condition",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 185,
+        "end": 228,
+        "quote": "單筆滿50,000元，享1,500元刷卡金，LINE加碼200元，最高回饋1,700元"
+      },
+      {
+        "id": "a7012f8c571ab777f1c829ae",
+        "field": "offer_condition",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 280,
+        "end": 324,
+        "quote": "單筆滿100,000元，享3,000元刷卡金，LINE加碼200元，最高回饋3,200元"
+      },
+      {
+        "id": "d88d8cc8ccc8d8dc4bc2b5b2",
+        "field": "offer_condition",
+        "document_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "start": 394,
+        "end": 427,
+        "quote": "LINE加碼須於116/3/5前完成個人化綁定及啟用信用卡消費通知"
+      }
+    ],
+    "issues": [],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9e5d34ce32d082b1e5bb2a8a"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "c81b003719fc9c5083eeeb70"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "b6820eca39a97412d990bf86"
+      },
+      {
+        "fields": [
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "a7012f8c571ab777f1c829ae"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "d88d8cc8ccc8d8dc4bc2b5b2"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "優惠訊息"
+  ],
+  "source_document": {
+    "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+    "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+    "status_code": 200,
+    "content_type": "application/json",
+    "content_hash": "d3d05e3b920e6fbcba6b366d40c012e2b85bc9cf3bfe61c0b0b3a0bd19ad31fd",
+    "fetched_at": "2026-11-30T22:31:41.718729+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {
+    "method": "api_image_ocr",
+    "text": "活動期間：2026/12/5~2027/3/5\n適用對象：登錄成功之本行正卡持卡人。\n限旅行社或航空公司直接請款之團費或機票款。第三方支付、訂房網站、飯店、境內外旅遊預訂平台等交易除外。\n單筆滿20,000元，享600元刷卡金，LINE加碼200元，最高回饋800元。限量200名。\n門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。\n單筆滿50,000元，享1,500元刷卡金，LINE加碼200元，最高回饋1,700元。限量100名。\n門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。\n單筆滿100,000元，享3,000元刷卡金，LINE加碼200元，最高回饋3,200元。限量50名。\n門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。\n每戶擇優回饋乙次，不得跨級距重複領取。LINE加碼須於116/3/5前完成個人化綁定及啟用信用卡消費通知。",
+    "text_hash": "d9e8b2ff9662ba232b582e225168a94c47dfec22ceb90f81728c987a055d5c38",
+    "api_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+    "image_sha256": "bd7194f8921ad86d08f9cd406775d1efd3b5700abd89d5f41d390041fb9bd31e",
+    "ocr_sha256": "85cfd9766a3e90686d99acb59998dbcc9955934e734b2179f99b5749b98099e7",
+    "document": {
+      "url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+      "requested_url": "https://www.tcbbank.com.tw/WWWAPI/api/Promotion/Info?ID=832",
+      "status_code": 200,
+      "content_type": "application/json",
+      "content_hash": "d3d05e3b920e6fbcba6b366d40c012e2b85bc9cf3bfe61c0b0b3a0bd19ad31fd",
+      "fetched_at": "2026-11-30T22:31:41.718729+00:00"
+    },
+    "documents": [
+      {
+        "url": "https://www.tcbbank.com.tw/Promotion/Info.html?ID=832",
+        "image_sha256": "bd7194f8921ad86d08f9cd406775d1efd3b5700abd89d5f41d390041fb9bd31e",
+        "ocr_sha256": "85cfd9766a3e90686d99acb59998dbcc9955934e734b2179f99b5749b98099e7",
+        "text": "1 台中銀行\n活動期間 115/12/5~116/3/5\n旅遊刷卡趣\n旅行社團費或航空公司機票款\n最高享3,200元刷卡金\n限量350名 |活動需登錄\n一、活動期間:115/12/5~116/3/5(交易須於活動期間內入帳)。\n立即登錄》\n二、適用對象:登錄成功之本行正卡持卡人(以下稱持卡人)。\n三、活動內容:本活動採分級距限量登錄(共350名),持卡人於指定期間登錄成功,並於活\n動期間支付旅行社團費或機票款(排除不認列之交易)單筆消費達指定門檻即\n可享刷卡金回饋,每戶擇優回饋乙次,不得跨級距重複領取,最高回饋\n3,200元。\n★ 旅行社團費或機票款消費認列\n1. 旅行社團費或機票款消費係指由旅行社或航空公司直接請款,且符合下列商店類別代碼 (MCC)\n之一般消費:旅行社為4722、5962、7991;航空公司機票款為3000~3350、4511、4723。前\n述代碼之交易仍須由本行系統辨識為旅行社或航空公司直接請款,是否符合貴格,以本行信用卡\n交易及帳單所載特約商店名稱、MCC及系統資料綜合認定。\n2.\n本活動不包含下列交易:\n(1) 訂房網站、飯店、境內外旅遊預訂平台、團睛網站及非由旅行社或航空公司直接請款之交易。\n(2) 透過LINE Pay、街口支付、悠遊付、Pi錢包及其他第三方支付或電子支付平台付款之交易。\n(3) 無法由本行系統辨識實際交易商店為旅行社或航空公司之交易。\n• 門檻一\n限量登錄200名\n單筆滿20,000元\n基本回饋 600元\n+\nLINE 加碼200元\n最高口饋 800元\n曲登錄期間:115/12/15 10:00:00 起至 115/12/31 23:59:59止\n• 門檻二\n限量登錄 100名\n單筆滿50,000元\n基本回饋 1,500元\nLINE 加碼200元\n最高回饋 1,700元\n田\n登錄期間:115/12/15 14:00:00 起至 115/12/31 23:59:59 止\n• 門檻三\n限量登錄 50名\n單筆滿100,000元\n基本回饋3,000元\n基本回饋 3,000元\n+\nLINE 加碼 200元\n最高回饋 3,200元\n曲登錄期間:115/12/15 16:00:00 起至 115/12/31 23:59:59 止\n曲 登錄期間:115/12/15 16:00:00 起至 115/12/31 23:59:59止\n消費認定期間\n刷卡金發放日\n115/12/5~116/3/5\n116/4/15\n(116年1月份至3月份帳單列示交易)\n活動登錄及回饋資格說明\n1. LINE加碼須符合基本回饋資格,並於116/3(5煎完成本行UINE官方帳號個人化綁定及啟用\n「信用卡消費通知」°資格以116/3/523:59:59本行系統所載狀態為準;活動前已啟用者無\n須重新辦理,僅加入官方帳號但未完成綁定或啟用通知者,不具加碼資格。\n2.各級距登錄時間以本行系統時間為準,額滿即提前關閉該級距登錄,不另行通知。\n3. 各活動門檻之登錄名額分別計算,持卡人須就欲參加之級距分別完成登錄。登錄資格以活動\n登錄頁面所列示之活動項目結果顯示「登錄成功」為準。逾期未登錄、未輸入持卡人身分證\n字號、資料輸入有誤,或因電腦、網路、通訊、技術或不可歸責於本行之事由致登錄未成功\n者,均不具活動回饋資格,恕不受理補登。\n四、\n本活動採單筆一般消費達檻制,不包含分期付款及退貨交易;旅行社團費或機票款如分次支付\n訂金及尾款,應以各筆實際入帳金額分別認定,不同交易不得合併計算。正、附卡消費採合併\n歸戶認列,附卡符合活動條件之消費得併入正卡持卡人名下認定,惟仍須各筆交易單獨達指定\n門檻,不得合併不同交易金額計算。持卡人如於多個級距登錄成功且符合消費條件,僅擇最高\n回饋級距回饋乙次,不得重複領取。刷卡金將於116/4/15發放至正卡持卡人信用卡帳戶,僅限\n折抵信用卡消費帳款,不得折換現金、兌換其他商品或轉讓予第三人。\n五、消費認定限於活動期間內新增且完成入帳之一般消費,交易日及入帳日均須在115/12/5至\n116/3/5期間,並以本行系統所載交易及入帳資料為準。因特約商店延遲請款、付款未成功、\n訂單取消、退貨或退款,致交易逾期入帳或不符合活動資格者,均不納入計算;如有部分退款\n或折讓,依調整後實際消費金額重新認定是否達檻。持卡人於回饋後辦理退貨、退款、取消交\n易或轉換分期,致不符回饋資格者,本行得取消或追回已發放之刷卡金。\n六、持卡人於活動期間及刷卡金回饋檢核時,所持本行信用卡須為有效卡,且無逾期未繳款、遭限\n制使用、停卡或其他違反信用卡約定條款及本活動規定之情事,否則本行得取消其回饋資格。\n七、登錄參加本活動即視為同意本行於辦理本活動之特定目範圍內,蒐集、處理及利用參加人之\n個人資料,並同意遵守本活動注意事項。\n八、本活動相關之最新注意事項條款及細則皆以本行官網公告為準,參加者於參加本活動之同時,\n即同意接受本活動注意事項之規範。如有未盡事宜、疑義或爭議,本行於法令許可範圍內保留\n活動調整及修改之權利;其他活動詳情請洽詢24小時客戶服務專線,全國市話直撥4499888\n(行動電話請加04),或至本行網站www.tcbbank.com.tw查詢。\n信用卡循環息年利率:2.88%~14.98%(循環利率基準日113/10/1)\n謹慎理財 信用無價\n預借現金手續費:每筆預借現金額✕3.5%+NT$100\n客服專線:0809-096888/4499888(行動電話請加04)\n活動詳情及其他費用詳情請洽本行網站www.tcbbank.com.tw"
+      }
+    ],
+    "review": {
+      "scope": "single",
+      "no_expand": true,
+      "reward_excerpts": [
+        "單筆滿20,000元，享600元刷卡金，LINE加碼200元，最高回饋800元。限量200名。",
+        "單筆滿50,000元，享1,500元刷卡金，LINE加碼200元，最高回饋1,700元。限量100名。",
+        "單筆滿100,000元，享3,000元刷卡金，LINE加碼200元，最高回饋3,200元。限量50名。"
+      ],
+      "summary": "旅行社或航空公司直接請款，單筆滿2萬、5萬、10萬元，分別回饋600、1,500、3,000元。達LINE通知條件再加200元。各級距於12/15 10:00、14:00、16:00分別開始登錄，均至12/31 23:59:59，額滿提前結束。",
+      "period_excerpt": "活動期間：2026/12/5~2027/3/5",
+      "registration_excerpts": [
+        "門檻一登錄期間：2026/12/15 10:00~2026/12/31 23:59。",
+        "門檻二登錄期間：2026/12/15 14:00~2026/12/31 23:59。",
+        "門檻三登錄期間：2026/12/15 16:00~2026/12/31 23:59。"
+      ],
+      "overlap_kind": "same_offer_quota_waves"
+    }
+  },
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

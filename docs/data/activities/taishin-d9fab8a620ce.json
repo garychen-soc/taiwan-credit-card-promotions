@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-06T07:53:23+08:00",
+  "generated_at": "2026-12-07T09:42:09+08:00",
   "activity_id": "taishin-d9fab8a620ce",
   "bank_id": "taishin",
   "title": "可樂旅遊，指定行程享最高5%",
@@ -171,6 +171,33 @@
         "start": 238,
         "end": 257,
         "quote": "活動期間：2026/1/1-12/31"
+      },
+      {
+        "id": "50a06374d48f1b0b992d91b8",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 15,
+        "end": 59,
+        "quote": "一、Richart卡限定!自由行最高5%\n活動期間：2026/7/1-2027/3/31"
+      },
+      {
+        "id": "7ca1a42b94cc8f5a534051d0",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 224,
+        "end": 257,
+        "quote": "二、高鐵假期，享最高10%\n活動期間：2026/1/1-12/31"
+      },
+      {
+        "id": "fdf30ec481e1757038325dfe",
+        "field": "offer_condition",
+        "document_hash": "d044493cc1417559092f643984a16dcc40fa46f68ca8251eb73bc3ed4ce63838",
+        "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+        "start": 344,
+        "end": 388,
+        "quote": "三、Club Med 精緻全包式假期，享最高5%\n活動期間：2026/1/1-12/31"
       }
     ],
     "issues": [
@@ -236,6 +263,24 @@
           "period_scope"
         ],
         "evidence_id": "d8997f572db594c2788172da"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "50a06374d48f1b0b992d91b8"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "7ca1a42b94cc8f5a534051d0"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "fdf30ec481e1757038325dfe"
       }
     ],
     "issuer_review": {
@@ -278,6 +323,14 @@
           "sha256": "85a4e18bc0106b0567ff367a103de99e8205a01cc6fbb188491651be22e6522c",
           "checked_at": "2026-12-02T10:16:55.831475+00:00",
           "format": "html"
+        },
+        {
+          "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260127174827192",
+          "role": "activity",
+          "status": 200,
+          "sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338",
+          "format": "html",
+          "checked_at": "2026-12-03T04:44:55.261993+00:00"
         }
       ],
       "observations": {
@@ -308,6 +361,27 @@
           "quote": "適用卡別：台新信用卡(不含簽帳金融卡及企業卡)",
           "source": 2,
           "source_sha256": "9d0ca1c55f6c41a405d6691d138797dfc0fec523ae20b7d89929057d3fb8f9a1"
+        },
+        {
+          "field": "period_scope",
+          "quote": "一、Richart卡限定!自由行最高5%\n活動期間：2026/7/1-2027/3/31",
+          "value": "",
+          "source": 4,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
+        },
+        {
+          "field": "period_scope",
+          "quote": "二、高鐵假期，享最高10%\n活動期間：2026/1/1-12/31",
+          "value": "",
+          "source": 4,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
+        },
+        {
+          "field": "period_scope",
+          "quote": "三、Club Med 精緻全包式假期，享最高5%\n活動期間：2026/1/1-12/31",
+          "value": "",
+          "source": 4,
+          "source_sha256": "8f5450de9b8f0343b701c91db6170b7ee9b055ee12796c8760ba95688e051338"
         }
       ]
     }
