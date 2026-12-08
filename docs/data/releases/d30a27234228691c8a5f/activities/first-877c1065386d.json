@@ -1,0 +1,87 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-08T14:19:47+08:00",
+  "activity_id": "first-877c1065386d",
+  "bank_id": "first",
+  "title": "力麗觀光",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565707562287",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "力麗觀光\n活動期間：2026.1.1~2026.12.31\n住宿享優惠！\n持第一銀行信用卡於活動期間至力麗觀光消費可享住宿優惠:\n活動期間內於力麗觀光連鎖飯店官網上訂房，憑專屬折扣碼【FCB2026】可享有95折優惠！\n★同場加碼★\nFUN旅宿：國內飯店或優選訂房網滿額登錄享最高回饋1,000元!\n須輸入專屬折扣碼且於消費時刷卡支付全額費用優惠始能享有。\n平日、假日、連續假日、特殊假日、農曆過年定義以飯店公告為準。\n本優惠相關使用條件/限制請以飯店公告或現場說明為準。\n優惠恕不得併用；若有其他未盡事宜依 力麗觀光公告為準。\n力麗觀光及第一銀行保留優惠變更之權益。",
+  "terms_sections": {
+    "period": "活動期間：2026.1.1~2026.12.31\n住宿享優惠！\n持第一銀行信用卡於活動期間至力麗觀光消費可享住宿優惠:\n活動期間內於力麗觀光連鎖飯店官網上訂房，憑專屬折扣碼【FCB2026】可享有95折優惠！\n★同場加碼★\nFUN旅宿：國內飯店或優選訂房網滿額登錄享最高回饋1,000元!\n須輸入專屬折扣碼且於消費時刷卡支付全額費用優惠始能享有。\n平日、假日、連續假日、特殊假日、農曆過年定義以飯店公告為準。\n本優惠相關使用條件/限制請以飯店公告或現場說明為準。\n優惠恕不得併用；若有其他未盡事宜依 力麗觀光公告為準。\n力麗觀光及第一銀行保留優惠變更之權益。",
+    "overview": "力麗觀光"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-877c1065386d",
+    "campaign_id": "first-877c1065386d",
+    "bank_id": "first",
+    "title": "力麗觀光",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565707562287",
+      "text_hash": "0c690f5574345743dfa2489b9e55c7f4fe15798dabd104d218fad9d8a28a315f",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+    },
+    "spend_period": {
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "72a037713d6acb03d51709f9"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "72a037713d6acb03d51709f9",
+        "field": "spend_period",
+        "document_hash": "0c690f5574345743dfa2489b9e55c7f4fe15798dabd104d218fad9d8a28a315f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565707562287",
+        "start": 5,
+        "end": 29,
+        "quote": "活動期間：2026.1.1~2026.12.31"
+      },
+      {
+        "id": "501005a1a30040796e54d59b",
+        "field": "offer_condition",
+        "document_hash": "0c690f5574345743dfa2489b9e55c7f4fe15798dabd104d218fad9d8a28a315f",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565707562287",
+        "start": 65,
+        "end": 109,
+        "quote": "活動期間內於力麗觀光連鎖飯店官網上訂房，憑專屬折扣碼【FCB2026】可享有95折優惠！"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "501005a1a30040796e54d59b"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

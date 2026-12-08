@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-07T09:39:36+08:00",
+  "generated_at": "2026-12-08T14:23:03+08:00",
   "activity_id": "ubot-277d56a629b3",
   "bank_id": "ubot",
   "title": "數位帳戶優惠",
@@ -65,6 +65,24 @@
         "start": 93,
         "end": 110,
         "quote": "(每次上限300元，歸戶限領3次)"
+      },
+      {
+        "id": "b0d55820bfb1db419b6788d1",
+        "field": "offer_condition",
+        "document_hash": "a599a56d3757ad1ff51c96e85b46970b2c9da857480017e22e08698f84f8400f",
+        "url": "https://activity.ubot.com.tw/2026JiHoCard/index.htm",
+        "start": 31,
+        "end": 92,
+        "quote": "首次成功開立New New Bank數位帳戶，享New New Bank自動扣繳本人聯邦信用卡帳單成功金額10%刷卡金回饋"
+      },
+      {
+        "id": "1eb822b7111c2f13e1ae3353",
+        "field": "offer_condition",
+        "document_hash": "a599a56d3757ad1ff51c96e85b46970b2c9da857480017e22e08698f84f8400f",
+        "url": "https://activity.ubot.com.tw/2026JiHoCard/index.htm",
+        "start": 7,
+        "end": 92,
+        "quote": "活動期間：\n115/7/1-115/12/31\n首次成功開立New New Bank數位帳戶，享New New Bank自動扣繳本人聯邦信用卡帳單成功金額10%刷卡金回饋"
       }
     ],
     "issues": [
@@ -78,6 +96,19 @@
           "cap"
         ],
         "evidence_id": "2ec64c863f6bf94e7b50267c"
+      },
+      {
+        "fields": [
+          "cashback",
+          "reward"
+        ],
+        "evidence_id": "b0d55820bfb1db419b6788d1"
+      },
+      {
+        "fields": [
+          "period_scope"
+        ],
+        "evidence_id": "1eb822b7111c2f13e1ae3353"
       }
     ],
     "issuer_review": {
@@ -272,7 +303,36 @@
           }
         ]
       },
-      "field_clauses": []
+      "field_clauses": [
+        {
+          "field": "benefit",
+          "quote": "首次成功開立New New Bank數位帳戶，享New New Bank自動扣繳本人聯邦信用卡帳單成功金額10%刷卡金回饋",
+          "value": "cashback",
+          "source": 0,
+          "source_sha256": "38f935bf5ee292324c4821aad2cc2ad5c6702e88340875f48cabfda9dcd7ec7c"
+        },
+        {
+          "field": "reward",
+          "quote": "首次成功開立New New Bank數位帳戶，享New New Bank自動扣繳本人聯邦信用卡帳單成功金額10%刷卡金回饋",
+          "value": "",
+          "source": 0,
+          "source_sha256": "38f935bf5ee292324c4821aad2cc2ad5c6702e88340875f48cabfda9dcd7ec7c"
+        },
+        {
+          "field": "cap",
+          "quote": "(每次上限300元，歸戶限領3次)",
+          "value": "",
+          "source": 0,
+          "source_sha256": "38f935bf5ee292324c4821aad2cc2ad5c6702e88340875f48cabfda9dcd7ec7c"
+        },
+        {
+          "field": "period_scope",
+          "quote": "活動期間：\n115/7/1-115/12/31\n首次成功開立New New Bank數位帳戶，享New New Bank自動扣繳本人聯邦信用卡帳單成功金額10%刷卡金回饋",
+          "value": "",
+          "source": 0,
+          "source_sha256": "38f935bf5ee292324c4821aad2cc2ad5c6702e88340875f48cabfda9dcd7ec7c"
+        }
+      ]
     }
   },
   "source_links": [
