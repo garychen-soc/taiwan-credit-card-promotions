@@ -1,0 +1,189 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-12T18:34:57+08:00",
+  "activity_id": "obank-612e852cea3d",
+  "bank_id": "obank",
+  "title": "王道x薰衣草森林",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "活動時間：2026/07/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容：持王道銀行簽帳金融卡至薰衣草森林集團服務據點消費可享有專屬優惠折扣；綁定行動支付之交易不適用本活動。 活動詳情>>",
+  "terms_sections": {
+    "period": "活動時間：2026/07/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人",
+    "offer": "活動內容：持王道銀行簽帳金融卡至薰衣草森林集團服務據點消費可享有專屬優惠折扣；綁定行動支付之交易不適用本活動。 活動詳情>>"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-612e852cea3d",
+    "campaign_id": "obank-612e852cea3d",
+    "bank_id": "obank",
+    "title": "王道x薰衣草森林",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+      "text_hash": "45994047e3a5e2f55404013701ae913de38327e5a96a8c07c6fb844302f568fc",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+        "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "b95ffcc659decedd5ae856b58f39291d80bc85b8cb924b439677146c15c42771",
+        "fetched_at": "2026-12-01T15:49:37.605074+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-12T09:46:30+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "e6797ed13917728ef6c53d80"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "活動時間：2026/07/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容：持王道銀行簽帳金融卡至薰衣草森林集團服務據點消費可享有專屬優惠折扣；綁定行動支付之交易不適用本活動。 活動詳情>>",
+        "evidence_id": "2fa0cfdc8bba479488ae0ba1"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "e6797ed13917728ef6c53d80",
+        "field": "spend_period",
+        "document_hash": "45994047e3a5e2f55404013701ae913de38327e5a96a8c07c6fb844302f568fc",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+        "start": 0,
+        "end": 26,
+        "quote": "活動時間：2026/07/01~2026/12/31"
+      },
+      {
+        "id": "2fa0cfdc8bba479488ae0ba1",
+        "field": "eligibility",
+        "document_hash": "45994047e3a5e2f55404013701ae913de38327e5a96a8c07c6fb844302f568fc",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+        "start": 0,
+        "end": 107,
+        "quote": "活動時間：2026/07/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容：持王道銀行簽帳金融卡至薰衣草森林集團服務據點消費可享有專屬優惠折扣；綁定行動支付之交易不適用本活動。 活動詳情>>"
+      },
+      {
+        "id": "671248e9dcd91534c7c906c3",
+        "field": "offer_condition",
+        "document_hash": "45994047e3a5e2f55404013701ae913de38327e5a96a8c07c6fb844302f568fc",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+        "start": 0,
+        "end": 99,
+        "quote": "活動時間：2026/07/01~2026/12/31 活動對象：王道銀行簽帳金融卡持卡人 活動內容：持王道銀行簽帳金融卡至薰衣草森林集團服務據點消費可享有專屬優惠折扣；綁定行動支付之交易不適用本活動"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "671248e9dcd91534c7c906c3"
+      }
+    ],
+    "title_source": {
+      "quote": "王道x薰衣草森林",
+      "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+      "content_hash": "b95ffcc659decedd5ae856b58f39291d80bc85b8cb924b439677146c15c42771"
+    },
+    "issuer_review": {
+      "confirmed_fields": [],
+      "requested": [
+        "reward",
+        "title"
+      ],
+      "sources": [
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+          "role": "activity",
+          "status": 200,
+          "sha256": "200f480271dcff8d6f15087f3b4a535d28dc0b0fde53d85ad81d58aa69128733",
+          "checked_at": "2026-12-01T21:22:24.323110+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+          "role": "source_document",
+          "status": 200,
+          "sha256": "210fd015769965e2b27094a4e2a72ef82f60cf61ce6f9a81e2ea438b03e71285",
+          "checked_at": "2026-12-01T21:22:11.968267+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "status": 200,
+          "sha256": "ee749b305b2a30d6ee517348642c575358846fbb700e21547a6336b3ccdff059",
+          "checked_at": "2026-12-01T21:22:05.730735+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+          "role": "activity",
+          "label": "",
+          "status": 200,
+          "sha256": "f1dcf206b132604721b3e8edef33771f6143364543ea2eb4ee06dd7a084a1730",
+          "checked_at": "2026-12-02T10:17:10.331790+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+          "role": "source_document",
+          "label": "",
+          "status": 200,
+          "sha256": "da7d695cede1e588a17b254e7ce8238b4d9153be58bd7581349850681849e67d",
+          "checked_at": "2026-12-02T10:16:54.864324+00:00",
+          "format": "html"
+        },
+        {
+          "url": "https://www.o-bank.com/retail/event/event-compaign",
+          "role": "issuer_listing",
+          "label": "",
+          "status": 200,
+          "sha256": "ddef29971db74483a34d227efbe5b0191bea3db9ced4ffd49597defded21036f",
+          "checked_at": "2026-12-02T10:16:49.038227+00:00",
+          "format": "html"
+        }
+      ],
+      "observations": {},
+      "field_clauses": []
+    }
+  },
+  "source_links": [],
+  "source_headings": [
+    "您即將離開王道銀行",
+    "親愛的客戶，您好：",
+    "您即將離開王道銀行網站。",
+    "所有其他業者經營的網站均由各該業者自行負責(包括客戶隱私權保護及客戶資訊安全事項)，不屬王道銀行控制及負責範圍之內。",
+    "請確認是否前往該網站，謝謝！",
+    "本網站最佳閱讀螢幕畫面的縮放比例為100%，過大可能導致網頁跑版哦！"
+  ],
+  "source_document": {
+    "url": "https://www.o-bank.com/zh-tw/retail/event/event-announce/debit_20271231",
+    "requested_url": "https://www.o-bank.com/retail/event/event-announce/debit_20271231",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "b95ffcc659decedd5ae856b58f39291d80bc85b8cb924b439677146c15c42771",
+    "fetched_at": "2026-12-01T15:49:37.605074+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

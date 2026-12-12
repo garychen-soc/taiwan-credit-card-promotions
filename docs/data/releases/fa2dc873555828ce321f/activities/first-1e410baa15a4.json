@@ -1,0 +1,170 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-09T09:31:44+08:00",
+  "activity_id": "first-1e410baa15a4",
+  "bank_id": "first",
+  "title": "禪風茶樓",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "禪風茶樓\n活動期間：2027.1.1～2027.12.31\n滿額現折300元\n於禪風茶樓單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵300元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+  "terms_sections": {
+    "period": "活動期間：2027.1.1～2027.12.31\n滿額現折300元\n於禪風茶樓單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵300元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+    "overview": "禪風茶樓"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-1e410baa15a4",
+    "campaign_id": "first-1e410baa15a4",
+    "bank_id": "first",
+    "title": "禪風茶樓",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+      "text_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-08T14:19:47+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported",
+      "evidence_id": "d95be38c957c796b4144917b"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "cc4daf54496759751d0d6fc2"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。",
+        "evidence_id": "53187ee6c2f3b36ba1f8451e"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "d95be38c957c796b4144917b",
+        "field": "spend_period",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 5,
+        "end": 29,
+        "quote": "活動期間：2027.1.1～2027.12.31"
+      },
+      {
+        "id": "cc4daf54496759751d0d6fc2",
+        "field": "eligibility",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 188,
+        "end": 216,
+        "quote": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "53187ee6c2f3b36ba1f8451e",
+        "field": "eligibility",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 217,
+        "end": 316,
+        "quote": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。"
+      },
+      {
+        "id": "6555ac3ce1ec2fcba3c3c114",
+        "field": "reward_condition",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 39,
+        "end": 89,
+        "quote": "於禪風茶樓單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)"
+      },
+      {
+        "id": "85881916d25b37dab875b3d9",
+        "field": "offer_condition",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 39,
+        "end": 89,
+        "quote": "於禪風茶樓單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)"
+      },
+      {
+        "id": "3d889bbd79e7e49636f8019d",
+        "field": "offer_condition",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 91,
+        "end": 128,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "22b78ed78ff30d88aaa3e240",
+        "field": "offer_condition",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 257,
+        "end": 315,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "d43cde2178dc6ab1923ac7e6",
+        "field": "offer_condition",
+        "document_hash": "84672b9b1a7b2822815be767f1a3fd2078dc8e0aeeb8b6e302a71d62b5e59d4c",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816",
+        "start": 30,
+        "end": 38,
+        "quote": "滿額現折300元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "85881916d25b37dab875b3d9"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3d889bbd79e7e49636f8019d"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "22b78ed78ff30d88aaa3e240"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "d43cde2178dc6ab1923ac7e6"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

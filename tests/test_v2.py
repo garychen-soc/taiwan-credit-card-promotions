@@ -77,12 +77,21 @@ class CriticalSemanticRegressions(unittest.TestCase):
         self.assertNotIn("NT$", item["reward_label"])
 
     def test_shared_document_listing_aliases_do_not_cross_prefix_offers(self):
+        from scripts.verify_candidate import has_parent_context
+
         raw = "官方旅遊優惠\n【活動一】機場接送\n活動期間：2026/11/1~2026/11/30\n機場接送最高享10%回饋\n【活動二】飯店優惠\n活動期間：2026/11/1~2026/11/30\n飯店最高享5%回饋\n" + "共同條款\n" * 10
         rows = [offer(id="a", title="機場接送", terms_raw=raw), offer(id="b", title="飯店特價", terms_raw=raw)]
         compiled = compile_catalog(rows, [{"id": "esun", "status": "complete"}])
         self.assertEqual(len(compiled), 2)
         self.assertTrue(all(a["title"].startswith("官方旅遊優惠｜") for a in compiled))
         self.assertTrue(all(len(a["offer_v2"]["source"]["listing_aliases"]) == 2 for a in compiled))
+        for child in compiled:
+            context = child["source_extraction"]
+            self.assertTrue(has_parent_context(child, context, rows))
+            self.assertFalse(has_parent_context(child, context, [rows[0], rows[0]]))
+            self.assertFalse(has_parent_context(child, context, [rows[0], dict(rows[1], source_url="https://wrong.example/")]))
+            self.assertFalse(has_parent_context(dict(child, terms_raw="別筆活動條款"), context, rows))
+            self.assertFalse(has_parent_context(dict(child, parent_activity_id="wrong"), context, rows))
 
     def test_negation_stays_attached_to_excluded_cards(self):
         _, sections = _terms_content("不適用卡別：公司卡、Debit卡。")

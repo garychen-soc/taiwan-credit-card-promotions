@@ -754,6 +754,28 @@ def validate_offer(activity: dict) -> None:
             raise ValueError(f"displayed reward differs from offer: {activity['id']}")
 
 
+def merge_document_aliases(activities: list[dict]) -> list[dict]:
+    """Compile identical official documents once for their listing aliases."""
+    roots = defaultdict(list)
+    scoped = []
+    for activity in activities:
+        if not activity.get("parent_activity_id") and len(activity.get("terms_raw", "")) >= 100:
+            roots[(activity["bank_id"], activity["source_url"], digest(activity["terms_raw"]))].append(activity)
+        else:
+            scoped.append(activity)
+    for (_, url, _), aliases in roots.items():
+        if len(aliases) == 1:
+            scoped.append(aliases[0])
+            continue
+        canonical = deepcopy(aliases[0])
+        canonical["source_aliases"] = [{"id": a["id"], "title": a["title"]} for a in aliases]
+        canonical["id"] = f"{canonical['bank_id']}-{digest(url)[:12]}"
+        canonical["title"] = canonical["terms_raw"].splitlines()[0]
+        canonical["merchant"] = canonical["title"]
+        scoped.append(canonical)
+    return scoped
+
+
 def compile_catalog(activities: list[dict], health: list[dict]) -> list[dict]:
     from .documents import receipt_for, read_captured
     from .source_scope import campaign_body
@@ -847,30 +869,8 @@ def compile_catalog(activities: list[dict], health: list[dict]) -> list[dict]:
                     activity["source_extraction"] = {"method": "html_scoped", "text": page.text,
                         "segments": [page.text], "document_hash": receipt["content_hash"],
                         "selection": "official_campaign_container"}
-    # Several listings may point to the identical complete official document.
-    # Compile its actual sections once, without prefixing every section with
-    # each unrelated listing title (e.g. a shared HNCB travel portal).
-    roots = defaultdict(list)
-    scoped = []
-    for activity in activities:
-        if not activity.get("parent_activity_id") and len(activity.get("terms_raw", "")) >= 100:
-            roots[(activity["bank_id"], activity["source_url"], digest(activity["terms_raw"]))].append(activity)
-        else:
-            scoped.append(activity)
-    for (_, url, _), aliases in roots.items():
-        if len(aliases) == 1:
-            scoped.append(aliases[0])
-            continue
-        canonical = deepcopy(aliases[0])
-        canonical["source_aliases"] = [{"id": a["id"], "title": a["title"]} for a in aliases]
-        canonical["id"] = f"{canonical['bank_id']}-{digest(url)[:12]}"
-        # This first line is retained from the official document, not a newly
-        # invented common merchant or a concatenation of unrelated listings.
-        canonical["title"] = canonical["terms_raw"].splitlines()[0]
-        canonical["merchant"] = canonical["title"]
-        scoped.append(canonical)
     result = {}
-    for activity in scoped:
+    for activity in merge_document_aliases(activities):
         receipt = receipt_for(activity["source_url"])
         if receipt and activity.get('source_extraction',{}).get('method') not in {'aem_components','linked_html','issuer_partner','html_components'}:
             existing = activity.get("source_document", {})

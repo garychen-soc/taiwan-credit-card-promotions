@@ -1,0 +1,155 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-12T09:46:30+08:00",
+  "activity_id": "first-5d86d94b2e60",
+  "bank_id": "first",
+  "title": "陶板屋",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "陶板屋\n活動期間：2026.7.1～2026.12.31\n滿額現折130元\n於陶板屋單筆消費滿1,500元，享現折130元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵130元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+  "terms_sections": {
+    "period": "活動期間：2026.7.1～2026.12.31\n滿額現折130元\n於陶板屋單筆消費滿1,500元，享現折130元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵130元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+    "overview": "陶板屋"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-5d86d94b2e60",
+    "campaign_id": "first-5d86d94b2e60",
+    "bank_id": "first",
+    "title": "陶板屋",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+      "text_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-12T09:46:30+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "d74db28bf86d3b0cf656aef8"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "08414ddf50766abd29fbeee0"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。",
+        "evidence_id": "cafcd3fb00fdb975735908b7"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "d74db28bf86d3b0cf656aef8",
+        "field": "spend_period",
+        "document_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+        "start": 4,
+        "end": 28,
+        "quote": "活動期間：2026.7.1～2026.12.31"
+      },
+      {
+        "id": "08414ddf50766abd29fbeee0",
+        "field": "eligibility",
+        "document_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+        "start": 160,
+        "end": 185,
+        "quote": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "cafcd3fb00fdb975735908b7",
+        "field": "eligibility",
+        "document_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+        "start": 186,
+        "end": 235,
+        "quote": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。"
+      },
+      {
+        "id": "e864bc9b53b6c38102747d65",
+        "field": "reward_condition",
+        "document_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+        "start": 38,
+        "end": 62,
+        "quote": "於陶板屋單筆消費滿1,500元，享現折130元！"
+      },
+      {
+        "id": "ae37ec68717f0e2935e37bc7",
+        "field": "offer_condition",
+        "document_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+        "start": 38,
+        "end": 62,
+        "quote": "於陶板屋單筆消費滿1,500元，享現折130元！"
+      },
+      {
+        "id": "fb87284f31d5a68c70eea9e7",
+        "field": "offer_condition",
+        "document_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+        "start": 63,
+        "end": 100,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "9dcfd050cc9cc9ac979b0763",
+        "field": "offer_condition",
+        "document_hash": "ca4ce2d9090bcf553a8f0fd885e39f147035d0821fd2495a1d51222d58f578f6",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712257863",
+        "start": 29,
+        "end": 37,
+        "quote": "滿額現折130元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "ae37ec68717f0e2935e37bc7"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "fb87284f31d5a68c70eea9e7"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "9dcfd050cc9cc9ac979b0763"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

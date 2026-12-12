@@ -1,0 +1,216 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-12T09:46:30+08:00",
+  "activity_id": "taipei_fubon-57b7539c855d",
+  "bank_id": "taipei_fubon",
+  "title": "摩曼頓刷悍勇享95折優惠",
+  "source_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "富邦信用卡 - 摩曼頓刷悍勇享95折優惠\n美食饗宴\n運動娛樂\n旅遊探索\n購物禮遇\n數位生活\n量販超商\n回到優惠首頁\n回上頁\n回上頁\n摩曼頓刷悍勇享95折優惠\n悍將勇士聯名卡/簽帳金融卡同享優惠\n2026/07/01~2026/12/31\n於摩曼頓街邊獨立門市消費，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)付款，享全館商品95折\n※特殊、限量、排隊及低於7折之優惠商品等不適用，以門市公告為準\n※百貨專櫃、賣場、Outlet通路不適用\n注意事項\n優惠期間：2026/7/1-2026/12/31止。\n特殊商品不適用於本折扣，詳情請依門市公告為主。\n摩曼頓與台北富邦銀行保留活動最終解釋權。",
+  "terms_sections": {
+    "period": "優惠期間：2026/7/1-2026/12/31止。\n特殊商品不適用於本折扣，詳情請依門市公告為主。\n摩曼頓與台北富邦銀行保留活動最終解釋權。",
+    "quota": "※特殊、限量、排隊及低於7折之優惠商品等不適用，以門市公告為準\n※百貨專櫃、賣場、Outlet通路不適用",
+    "notes": "注意事項",
+    "overview": "富邦信用卡 - 摩曼頓刷悍勇享95折優惠\n美食饗宴\n運動娛樂\n旅遊探索\n購物禮遇\n數位生活\n量販超商\n回到優惠首頁\n回上頁\n摩曼頓刷悍勇享95折優惠\n悍將勇士聯名卡/簽帳金融卡同享優惠\n2026/07/01~2026/12/31\n於摩曼頓街邊獨立門市消費，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)付款，享全館商品95折"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "taipei_fubon-57b7539c855d",
+    "campaign_id": "taipei_fubon-57b7539c855d",
+    "bank_id": "taipei_fubon",
+    "title": "摩曼頓刷悍勇享95折優惠",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+      "text_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "9d071a84e1c623e6757077a8dabf21bd21ff277524f4a3b09b09008237b9cbfc",
+        "fetched_at": "2026-12-12T01:50:42.611551+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-12T09:46:30+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported",
+      "evidence_id": "927e7e4b7f84cff3117a6b61"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "※特殊、限量、排隊及低於7折之優惠商品等不適用，以門市公告為準",
+        "evidence_id": "5cb55f66fcadafbfe27be042"
+      },
+      {
+        "kind": "excluded",
+        "text": "※百貨專櫃、賣場、Outlet通路不適用",
+        "evidence_id": "727a72e9c032f3c5e7a886c4"
+      },
+      {
+        "kind": "excluded",
+        "text": "特殊商品不適用於本折扣，詳情請依門市公告為主。",
+        "evidence_id": "73db4b02610d9fb356e28a7d"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "927e7e4b7f84cff3117a6b61",
+        "field": "spend_period",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 223,
+        "end": 247,
+        "quote": "優惠期間：2026/7/1-2026/12/31"
+      },
+      {
+        "id": "5cb55f66fcadafbfe27be042",
+        "field": "eligibility",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 165,
+        "end": 196,
+        "quote": "※特殊、限量、排隊及低於7折之優惠商品等不適用，以門市公告為準"
+      },
+      {
+        "id": "727a72e9c032f3c5e7a886c4",
+        "field": "eligibility",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 197,
+        "end": 217,
+        "quote": "※百貨專櫃、賣場、Outlet通路不適用"
+      },
+      {
+        "id": "73db4b02610d9fb356e28a7d",
+        "field": "eligibility",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 250,
+        "end": 273,
+        "quote": "特殊商品不適用於本折扣，詳情請依門市公告為主。"
+      },
+      {
+        "id": "f1a15a0cf7b4cecd5563c4b0",
+        "field": "offer_condition",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 0,
+        "end": 20,
+        "quote": "富邦信用卡 - 摩曼頓刷悍勇享95折優惠"
+      },
+      {
+        "id": "02f441dfee472d6742502005",
+        "field": "offer_condition",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 8,
+        "end": 20,
+        "quote": "摩曼頓刷悍勇享95折優惠"
+      },
+      {
+        "id": "1f5ec264dc7446be69e9b908",
+        "field": "offer_condition",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 119,
+        "end": 164,
+        "quote": "於摩曼頓街邊獨立門市消費，並以悍將勇士聯名卡(含信用卡/簽帳金融卡)付款，享全館商品95折"
+      },
+      {
+        "id": "16f49d1a8e22fdcb3b052f54",
+        "field": "offer_condition",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 165,
+        "end": 196,
+        "quote": "※特殊、限量、排隊及低於7折之優惠商品等不適用，以門市公告為準"
+      },
+      {
+        "id": "6096a26962beec441c5f1b43",
+        "field": "offer_condition",
+        "document_hash": "7c7b78679f61b98fead95bb57b95b72b2163465f62be10066c2806099ab5326d",
+        "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+        "start": 250,
+        "end": 272,
+        "quote": "特殊商品不適用於本折扣，詳情請依門市公告為主"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "f1a15a0cf7b4cecd5563c4b0"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "02f441dfee472d6742502005"
+      },
+      {
+        "fields": [
+          "channel",
+          "discount"
+        ],
+        "evidence_id": "1f5ec264dc7446be69e9b908"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "16f49d1a8e22fdcb3b052f54"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "6096a26962beec441c5f1b43"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "摩曼頓刷悍勇享95折優惠",
+    "悍將勇士聯名卡/簽帳金融卡同享優惠",
+    "現代藝術百年：莫內到馬諦斯",
+    "現場購買全票9折與特展商店95折優惠",
+    "法式巨星音樂劇選粹演唱會",
+    "富邦卡購票優惠",
+    "2027年春季巧虎大型舞臺",
+    "尋找蒙娜麗莎的微笑｜購票9折",
+    "謹慎理財 信用無價"
+  ],
+  "source_document": {
+    "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+    "requested_url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=B000153",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "9d071a84e1c623e6757077a8dabf21bd21ff277524f4a3b09b09008237b9cbfc",
+    "fetched_at": "2026-12-12T01:50:42.611551+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

@@ -24,7 +24,7 @@ from card_promotions_monitor.cli import implementation_manifest, load_previous_p
 from card_promotions_monitor.extractors import _parse_period
 from card_promotions_monitor.html_tools import parse_page
 from card_promotions_monitor.image_terms import normalize as normalize_ocr
-from card_promotions_monitor.v2 import digest, expand_offers, validate_offer
+from card_promotions_monitor.v2 import digest, expand_offers, merge_document_aliases, validate_offer
 from scripts.validate_public_artifacts import validate
 
 
@@ -37,11 +37,11 @@ def require(condition: bool, message: str) -> None:
         raise ValueError(message)
 
 
-def has_parent_context(activity, context, records):
-    for row in records:
+def has_parent_context(activity, context, captures, previous_rows=()):
+    parent_id = activity.get('parent_activity_id')
+    for row in (*captures, *previous_rows):
         if row['source_url'] != activity['source_url']:
             continue
-        parent_id = activity.get('parent_activity_id')
         if row['id'] == parent_id and row.get('terms_raw') == context['text']:
             return True
         # Replay may start from a published child retaining the original parent.
@@ -59,6 +59,21 @@ def has_parent_context(activity, context, records):
                 and stored.get('text') == context['text']
                 and stored.get('text_hash') == context['text_hash']):
             return True
+    # A shared portal can have several listing IDs but only one compiled
+    # parent. Recreate it from this capture and reproduce the exact child.
+    aliases = {row['id']: row for row in captures
+               if row['bank_id'] == activity['bank_id']
+               and row['source_url'] == activity['source_url']
+               and not row.get('parent_activity_id')
+               and row.get('terms_raw') == context['text']}
+    if len(aliases) < 2:
+        return False
+    for parent in merge_document_aliases(list(aliases.values())):
+        if parent['id'] == parent_id and parent.get('source_aliases'):
+            return any(child['id'] == activity['id']
+                       and child['terms_raw'] == activity['terms_raw']
+                       and child.get('source_extraction', {}).get('text_hash') == context['text_hash']
+                       for child in expand_offers(parent))
     return False
 
 
@@ -288,7 +303,8 @@ def verify(candidate_path: Path, data_root: Path, baseline_path: Path, captures:
                 require(all(segment in source_text for segment in segments) and extraction["text"] == "\n".join(segments), "scoped HTML not present in source document")
             if extraction.get('method') == 'text_context':
                 require(digest(extraction['text']) == extraction['text_hash'], 'parent text context corrupted')
-                require(has_parent_context(activity, extraction, [*capture['activities'], *previous_rows]), 'parent context is absent from captures and published baseline')
+                require(has_parent_context(activity, extraction, capture['activities'], previous_rows),
+                        f"parent context is absent from captures and published baseline: {activity['id']}")
             row_actions = {action["id"]: action for action in offer["registration_actions"]}
             require(len(row_actions) == len(offer["registration_actions"]), "duplicate action identity within offer")
             exact = False

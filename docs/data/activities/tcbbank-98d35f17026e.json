@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-08T14:19:47+08:00",
+  "generated_at": "2026-12-12T18:45:23+08:00",
   "activity_id": "tcbbank-98d35f17026e",
   "bank_id": "tcbbank",
   "title": "特店分期0利率【台中銀行】",
@@ -30,12 +30,12 @@
         "requested_url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "aaa1a2aa0c3ae31655bbc5ab5c6138099fa70fdaa1a910201ee53f01ce3bc0cc",
-        "fetched_at": "2026-12-02T10:17:55.790785+00:00"
+        "content_hash": "c82c80493f73b49787ca32b36438e5f88422b1488b1f4db4721023835f8ddfe2",
+        "fetched_at": "2026-12-12T01:49:40.496414+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+      "detail_fetched_at": "2026-12-12T09:46:30+08:00"
     },
     "spend_period": {
       "start": null,
@@ -52,34 +52,12 @@
       "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [
-      {
-        "id": "aa49a7e2945a96923d44c6ba",
-        "field": "offer_condition",
-        "document_hash": "45722d60d54014ff273898fd4193c1e71406de981b61838d0bd0747487eb7d1f",
-        "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
-        "start": 2,
-        "end": 9,
-        "quote": "特店分期0利率"
-      }
-    ],
+    "evidence": [],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": [
-      {
-        "fields": [
-          "installment"
-        ],
-        "evidence_id": "aa49a7e2945a96923d44c6ba"
-      }
-    ],
-    "title_source": {
-      "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
-      "content_hash": "aaa1a2aa0c3ae31655bbc5ab5c6138099fa70fdaa1a910201ee53f01ce3bc0cc",
-      "quote": "特店分期0利率【台中銀行】"
-    },
+    "condition_clauses": [],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -128,6 +106,14 @@
           "status": null,
           "error": "[Errno 54] Connection reset by peer",
           "checked_at": "2026-12-02T23:15:50.816247+00:00"
+        },
+        {
+          "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
+          "role": "activity",
+          "status": 200,
+          "sha256": "c82c80493f73b49787ca32b36438e5f88422b1488b1f4db4721023835f8ddfe2",
+          "format": "html",
+          "checked_at": "2026-12-12T01:49:40.496414+00:00"
         }
       ],
       "observations": {
@@ -139,6 +125,10 @@
         ]
       },
       "field_clauses": []
+    },
+    "title_source": {
+      "url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
+      "quote": "特店分期0利率【台中銀行】"
     }
   },
   "source_links": [],
@@ -151,8 +141,8 @@
     "requested_url": "https://www.tcbbank.com.tw/creditcard/J_51.html",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "aaa1a2aa0c3ae31655bbc5ab5c6138099fa70fdaa1a910201ee53f01ce3bc0cc",
-    "fetched_at": "2026-12-02T10:17:55.790785+00:00"
+    "content_hash": "c82c80493f73b49787ca32b36438e5f88422b1488b1f4db4721023835f8ddfe2",
+    "fetched_at": "2026-12-12T01:49:40.496414+00:00"
   },
   "source_listing": {},
   "source_extraction": {},

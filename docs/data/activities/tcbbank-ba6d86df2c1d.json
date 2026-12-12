@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-08T14:19:47+08:00",
+  "generated_at": "2026-12-12T09:46:30+08:00",
   "activity_id": "tcbbank-ba6d86df2c1d",
   "bank_id": "tcbbank",
-  "title": "保費代繳好康-台中銀行",
+  "title": "保費代繳好康扣",
   "source_url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
   "registration_text": "",
   "registration_windows": [],
@@ -17,7 +17,7 @@
     "id": "tcbbank-ba6d86df2c1d",
     "campaign_id": "tcbbank-ba6d86df2c1d",
     "bank_id": "tcbbank",
-    "title": "保費代繳好康-台中銀行",
+    "title": "保費代繳好康扣",
     "product_kind": "credit_card",
     "source": {
       "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
@@ -28,12 +28,12 @@
         "requested_url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
         "status_code": 200,
         "content_type": "text/html",
-        "content_hash": "da23057ad95d34fad966b8fb48483c020a72ab9bca21908a8e14b5701e0fc4c6",
-        "fetched_at": "2026-12-02T10:17:55.621431+00:00"
+        "content_hash": "151fa80b6bab36a4475d8a812fbee05c8c8b98459cdbaacb5e8a637dd36bc46b",
+        "fetched_at": "2026-12-12T01:49:40.226007+00:00"
       },
       "listing": {},
       "extraction": {},
-      "detail_fetched_at": "2026-12-02T18:16:09+08:00"
+      "detail_fetched_at": "2026-12-12T09:46:30+08:00"
     },
     "spend_period": {
       "start": null,
@@ -47,29 +47,8 @@
         "kind": "percent",
         "value": 0.8,
         "conditions": "享0.8%現金回饋",
-        "unit": "percent",
-        "evidence_id": "3700e4b6ca2cafe05a3092a5"
-      },
-      {
-        "kind": "percent",
-        "value": 1.0,
-        "conditions": "2萬元~20萬元：1%現金回饋",
-        "unit": "percent",
-        "evidence_id": "d2ad73bc48495debe008a00c"
-      },
-      {
-        "kind": "percent",
-        "value": 1.2,
-        "conditions": "20萬元~50萬元：1.2%現金回饋",
-        "unit": "percent",
-        "evidence_id": "25d232184c79250ea0653964"
-      },
-      {
-        "kind": "percent",
-        "value": 1.5,
-        "conditions": "50萬元以上：1.5%現金回饋",
-        "unit": "percent",
-        "evidence_id": "1f7e31ab1cf62c7d69ca349b"
+        "evidence_id": "effcedf86079cef30d2ed8c2",
+        "unit": "percent"
       }
     ],
     "offer_period": {
@@ -81,77 +60,20 @@
     "eligibility": [],
     "evidence": [
       {
-        "id": "3700e4b6ca2cafe05a3092a5",
-        "field": "offer_condition",
+        "id": "effcedf86079cef30d2ed8c2",
+        "field": "reward",
         "document_hash": "ac830f0974944af78b2c69055a508a71c8fc1103f9ed00630d8ee3b7faf211cb",
         "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
         "start": 29,
         "end": 38,
         "quote": "享0.8%現金回饋"
-      },
-      {
-        "id": "d2ad73bc48495debe008a00c",
-        "field": "offer_condition",
-        "document_hash": "ac830f0974944af78b2c69055a508a71c8fc1103f9ed00630d8ee3b7faf211cb",
-        "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
-        "start": 485,
-        "end": 500,
-        "quote": "2萬元~20萬元：1%現金回饋"
-      },
-      {
-        "id": "25d232184c79250ea0653964",
-        "field": "offer_condition",
-        "document_hash": "ac830f0974944af78b2c69055a508a71c8fc1103f9ed00630d8ee3b7faf211cb",
-        "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
-        "start": 501,
-        "end": 519,
-        "quote": "20萬元~50萬元：1.2%現金回饋"
-      },
-      {
-        "id": "1f7e31ab1cf62c7d69ca349b",
-        "field": "offer_condition",
-        "document_hash": "ac830f0974944af78b2c69055a508a71c8fc1103f9ed00630d8ee3b7faf211cb",
-        "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
-        "start": 520,
-        "end": 535,
-        "quote": "50萬元以上：1.5%現金回饋"
       }
     ],
     "issues": [
       "offer_conditions_unconfirmed",
       "spend_period_unknown"
     ],
-    "condition_clauses": [
-      {
-        "fields": [
-          "reward"
-        ],
-        "evidence_id": "3700e4b6ca2cafe05a3092a5"
-      },
-      {
-        "fields": [
-          "reward"
-        ],
-        "evidence_id": "d2ad73bc48495debe008a00c"
-      },
-      {
-        "fields": [
-          "reward"
-        ],
-        "evidence_id": "25d232184c79250ea0653964"
-      },
-      {
-        "fields": [
-          "reward"
-        ],
-        "evidence_id": "1f7e31ab1cf62c7d69ca349b"
-      }
-    ],
-    "title_source": {
-      "url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
-      "content_hash": "da23057ad95d34fad966b8fb48483c020a72ab9bca21908a8e14b5701e0fc4c6",
-      "quote": "保費代繳好康-台中銀行"
-    },
+    "condition_clauses": [],
     "issuer_review": {
       "confirmed_fields": [],
       "requested": [
@@ -226,8 +148,8 @@
     "requested_url": "https://www.tcbbank.com.tw/CreditCard/event/InsuranceBill/index.html",
     "status_code": 200,
     "content_type": "text/html",
-    "content_hash": "da23057ad95d34fad966b8fb48483c020a72ab9bca21908a8e14b5701e0fc4c6",
-    "fetched_at": "2026-12-02T10:17:55.621431+00:00"
+    "content_hash": "151fa80b6bab36a4475d8a812fbee05c8c8b98459cdbaacb5e8a637dd36bc46b",
+    "fetched_at": "2026-12-12T01:49:40.226007+00:00"
   },
   "source_listing": {},
   "source_extraction": {},
