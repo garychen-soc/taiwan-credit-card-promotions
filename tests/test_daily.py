@@ -31,3 +31,18 @@ class SchedulerTests(unittest.TestCase):
         daily.daily()
         publish.assert_called_once()
         self.assertEqual(verify.call_count, 2)
+
+
+class FreshCheckoutTests(unittest.TestCase):
+    def test_download_creates_missing_media_directory(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from scripts import collect_sunny_images as images
+
+        with TemporaryDirectory() as folder, patch.object(images, "ROOT", Path(folder)), \
+                patch.object(images.urllib.request, "build_opener") as opener:
+            response = opener.return_value.open.return_value.__enter__.return_value
+            response.headers.get_content_type.return_value = "image/png"
+            response.read.return_value = b"test image"
+            result = images.download("https://www.sunnybank.com.tw/activityevent/test.png")
+            self.assertEqual(Path(result["path"]).read_bytes(), b"test image")

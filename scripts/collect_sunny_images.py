@@ -43,6 +43,7 @@ def download(url):
             raise ValueError("Invalid campaign image")
         digest = hashlib.sha256(raw).hexdigest()
         path = ROOT / "data/source_media" / (digest + ".image")
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(raw)
         return {"url": url, "resolved_url": response.geturl(), "status_code": response.status,
                 "content_type": response.headers.get_content_type(), "sha256": digest,
