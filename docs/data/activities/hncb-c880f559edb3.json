@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-12T09:46:30+08:00",
+  "generated_at": "2026-12-21T13:14:11+08:00",
   "activity_id": "hncb-c880f559edb3",
   "bank_id": "hncb",
   "title": "JCB晶緻卡 獨享禮遇",
@@ -33,8 +33,15 @@
         "fetched_at": "2026-12-12T01:50:36.229533+00:00"
       },
       "listing": {},
-      "extraction": {},
-      "detail_fetched_at": "2026-12-12T09:46:30+08:00"
+      "extraction": {
+        "method": "unresolved_scope",
+        "review": {
+          "scope": "multiple",
+          "no_expand": true,
+          "summary": "來源本次讀取失敗，保留上次清單供查詢。"
+        }
+      },
+      "detail_fetched_at": null
     },
     "spend_period": {
       "start": null,
@@ -139,15 +146,11 @@
       }
     ],
     "issues": [
+      "ambiguous_offer_scope",
       "offer_conditions_unconfirmed",
+      "source_incomplete",
       "spend_period_unknown"
-    ],
-    "title_source": {
-      "quote": "JCB晶緻卡 獨享禮遇",
-      "url": "https://www.hncb.com.tw/wps/portal/HNCB/card/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDQw93T3cnQ18DQIsDAzMAk3M_UMtwoxCPY30w_EpMDI0148iSj8O4GhApH7cCqLwGx-uH4XPCrAPCJlRkBsaGmGQ6QgAkO1qlw!!/?1dmy&urile=wcm%3apath%3a/wps/wcm/connect/hncb_v2/site_map/hncb/per_finance/service/public_item/best_offer",
-      "content_hash": "81065083cab0f292dfe1f48c5996dac5508e6ef28b343f52f7aa90de9c87ab67"
-    },
-    "condition_clauses": []
+    ]
   },
   "source_links": [
     {
@@ -184,7 +187,14 @@
     "fetched_at": "2026-12-12T01:50:36.229533+00:00"
   },
   "source_listing": {},
-  "source_extraction": {},
+  "source_extraction": {
+    "method": "unresolved_scope",
+    "review": {
+      "scope": "multiple",
+      "no_expand": true,
+      "summary": "來源本次讀取失敗，保留上次清單供查詢。"
+    }
+  },
   "source_aliases": [],
   "source_alternate_evidence": []
 }
