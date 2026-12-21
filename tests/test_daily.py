@@ -46,3 +46,37 @@ class FreshCheckoutTests(unittest.TestCase):
             response.read.return_value = b"test image"
             result = images.download("https://www.sunnybank.com.tw/activityevent/test.png")
             self.assertEqual(Path(result["path"]).read_bytes(), b"test image")
+
+
+class DocumentCacheTests(unittest.TestCase):
+    def test_saved_body_must_match_hash_to_reuse_fingerprint(self):
+        import contextlib
+        import hashlib
+        import json
+        import tempfile
+        from pathlib import Path
+
+        with tempfile.TemporaryDirectory() as directory, contextlib.chdir(directory), \
+                patch.object(daily, "APP", Path(directory) / "agent"):
+            daily.APP.mkdir()
+            details = Path("docs/data/activities")
+            details.mkdir(parents=True)
+            root = Path("data/source_documents")
+            root.mkdir(parents=True)
+            digest = hashlib.sha256(b"body").hexdigest()
+            source = root / (digest + ".json")
+            source.write_text(json.dumps({"body": "body"}))
+            daily.save_documents()
+            source.unlink()
+            ledger = Path("data/activity_cache.json")
+            for key, value in [("valid", digest), ("missing", "b"*64), ("invalid", "c"*64)]:
+                (details / (key + ".json")).write_text(json.dumps({"source_document": {"content_hash": value}}))
+            (daily.APP / "documents" / ("c"*64 + ".json")).write_text(json.dumps({"body": "wrong"}))
+            ledger.write_text(json.dumps({"activities": {k: {"fingerprint": "fp"} for k in
+                                                         ("valid", "missing", "invalid")}}))
+            daily.prepare_documents()
+            rows = json.loads(ledger.read_bytes())["activities"]
+            self.assertEqual(rows["valid"]["fingerprint"], "fp")
+            self.assertEqual(rows["missing"]["fingerprint"], "")
+            self.assertEqual(rows["invalid"]["fingerprint"], "")
+            self.assertEqual(json.loads(source.read_bytes())["body"], "body")

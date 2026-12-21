@@ -2,6 +2,8 @@
 import contextlib
 import datetime as dt
 import fcntl
+import hashlib
+import re
 import json
 import os
 from pathlib import Path
@@ -85,14 +87,60 @@ def validate(previous):
     return stamp
 
 
+def prepare_documents():
+    """Only reuse detail fingerprints backed by an available source body."""
+    ledger = Path("data/activity_cache.json")
+    cache = json.loads(ledger.read_bytes())
+    root = Path("data/source_documents")
+    root.mkdir(exist_ok=True)
+    saved = APP / "documents"
+    count = 0
+    for key, entry in cache["activities"].items():
+        if not re.fullmatch(r"[a-zA-Z0-9_-]+", key):
+            raise ValueError("Invalid activity id")
+        detail = Path("docs/data/activities") / (key + ".json")
+        row = json.loads(detail.read_bytes()) if detail.is_file() else {}
+        digest = (row.get("source_document") or {}).get("content_hash", "")
+        if re.fullmatch(r"[0-9a-f]{64}", digest):
+            target = root / (digest + ".json")
+            source = saved / target.name
+            if not target.exists() and source.is_file():
+                body = json.loads(source.read_bytes())["body"]
+                if hashlib.sha256(body.encode()).hexdigest() == digest:
+                    shutil.copyfile(source, target)
+            if target.is_file():
+                continue
+        if entry.get("fingerprint"):
+            count += 1
+            entry["fingerprint"] = ""
+    ledger.write_text(json.dumps(cache))
+    print("Missing source documents, invalidated fingerprints:", count, flush=True)
+
+
+def save_documents():
+    """Keep raw bodies private and expire unused ones after a cache cycle."""
+    saved = APP / "documents"
+    saved.mkdir(exist_ok=True)
+    for path in Path("data/source_documents").glob("*.json"):
+        target = saved / path.name
+        tmp = target.with_suffix(".tmp")
+        shutil.copyfile(path, tmp)
+        tmp.replace(target)
+    for path in saved.glob("*.json"):
+        if time.time() - path.stat().st_mtime > 35 * 86400:
+            path.unlink()
+
+
 def publish():
     with tempfile.TemporaryDirectory(dir=APP) as folder, contextlib.chdir(folder):
         run("git", "clone", "--depth=1", "--branch=main", (APP / "origin").read_text(), ".")
         run("git", "config", "--local", "user.name", "garychen-soc")
         run("git", "config", "--local", "user.email", "64972768+garychen-soc@users.noreply.github.com")
         previous = json.loads(Path(FILES[1]).read_bytes())["generated_at"]
+        prepare_documents()
         run(sys.executable, "scripts/update_data.py", timeout=7200, allowed=(0, 2))
         stamp = validate(previous)
+        save_documents()
         run("git", "commit", "-m", "Refresh credit card promotions " + stamp)
         sha = run("git", "rev-parse", "HEAD", capture=True)
         expected = {path: Path(path).read_bytes() for path in FILES}
