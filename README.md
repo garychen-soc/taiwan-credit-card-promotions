@@ -60,7 +60,15 @@ docs/
 
 ### 資料更新排程
 
-銀行資料擷取跑在本機 Codex cron，時區為 `Asia/Taipei`：每週一 00:00 與每月 1 日 00:00 各執行一次；兩者共用程序鎖與 30 分鐘重疊閘門。GitHub Actions 沒有銀行抓取排程，只在 PR／push 時驗證 artifact，並在 `main` 更新後部署 GitHub Pages。每日 10:00 的信用卡今日／明日登錄提醒是另一個唯讀 automation，只讀已發布資料並傳送到 Slack `#gary-test`，不會觸發抓取或修改 repo。
+在 Mac 的專案根目錄執行下列指令。請使用台北時區、Python 3.11+、Node 20+、已設定全域 Git 作者及可非互動推送的 GitHub 登入。安裝會先試驗推送權限，接著立即跑一次，之後由使用者 LaunchAgent 每天本機時間 08:00 執行。Mac 需登入，睡眠時錯過的排程會在喚醒後補跑。安裝成功後停用舊 Codex 週一與每月 1 日更新任務，保留每日唯讀提醒。
+
+```bash
+git pull --ff-only && python3 ops/daily.py install
+```
+
+每次從 main 建立臨時副本，只提交公開資料、行事曆與快取。失敗後隔 1、5、15 分鐘各重試一次。推送成功後只重試查驗 Actions、線上版本、索引與 ICS。日誌在 `~/Library/Logs/com.garychen.taiwan-credit-card-promotions/`。更新排程程式後重跑安裝指令。卸載時執行 `launchctl bootout gui/$(id -u)/com.garychen.taiwan-credit-card-promotions` 並移走 `~/Library/LaunchAgents/com.garychen.taiwan-credit-card-promotions.plist`。
+
+Slack 停更監控由獨立雲端任務檢查公開資料，超過 36 小時或反覆無法讀取時通知 #gary-test。安裝程式不含 Slack 金鑰，也不會建立第二份監控。
 
 更新是否成功不能只看 commit：排程必須同時通過 publish guard、測試與分層 artifact 驗證，且 GitHub Pages 部署完成；網站頁首顯示的是目前實際發布資料的產生時間。
 
