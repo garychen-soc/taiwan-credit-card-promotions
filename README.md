@@ -66,7 +66,11 @@ docs/
 git pull --ff-only && python3 ops/daily.py install
 ```
 
-每次從 main 建立臨時副本，只提交公開資料、行事曆與快取。失敗後隔 1、5、15 分鐘各重試一次。推送成功後只重試查驗 Actions、線上版本、索引與 ICS。日誌在 `~/Library/Logs/com.garychen.taiwan-credit-card-promotions/`。更新排程程式後重跑安裝指令。卸載時執行 `launchctl bootout gui/$(id -u)/com.garychen.taiwan-credit-card-promotions` 並移走 `~/Library/LaunchAgents/com.garychen.taiwan-credit-card-promotions.plist`。
+08:00 的同一個工作會更新網站及分批覆核，不再執行 09:00 的舊工作。排程沿用本機 `~/Documents/codex/scheduled-runtime/card-audit/` 中的 `queue.sqlite`、`capped-batch.json` 與 `issuer-evidence/`。安裝前請確認原佇列可讀寫，避免另建空白資料庫。舊批次目錄保留供查閱，首次接手會優先覆核未完成項目。之後以 SQLite 的 `daily_reviews` 為準，`prior_reviews` 保存被更新的舊紀錄。
+
+每次從 main 建立臨時副本，抓取一次銀行資料，依共同來源選取最多 8 筆到期活動。若覆核改變欄位證據，只使用同批擷取檔離線重建。一次提交公開資料、行事曆、快取及必要的 `config/issuer_field_audit.json` 變更。當日已發布時直接覆核既有版本，需重建的變更留待下次。確認 Actions、Pages、ICS、版本清單與本批相關檔案後，才以單一交易更新佇列。證據不足的項目依結果於 3 或 30 日後再查，已確認項目在內容變動時重查。當日完成後重載不會重做。若推送結果不明，保留 `pending.json` 和工作副本供下次核對遠端版本，請勿刪除。
+
+失敗後隔 1、5、15 分鐘各重試一次。推送成功後只重試查驗 Actions、線上版本、索引與 ICS。日誌在 `~/Library/Logs/com.garychen.taiwan-credit-card-promotions/`。更新排程程式後重跑安裝指令。卸載時執行 `launchctl bootout gui/$(id -u)/com.garychen.taiwan-credit-card-promotions` 並移走 `~/Library/LaunchAgents/com.garychen.taiwan-credit-card-promotions.plist`。
 
 Slack 停更監控由獨立雲端任務檢查公開資料，超過 36 小時或反覆無法讀取時通知 #gary-test。安裝程式不含 Slack 金鑰，也不會建立第二份監控。
 

@@ -12,13 +12,22 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from contextlib import closing
 import time
 import traceback
 import urllib.request
 
+if __package__:
+    from . import review
+else:
+    if Path(__file__).parent.name == "ops":
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from ops import review
+
 LABEL = "com.garychen.taiwan-credit-card-promotions"
 HOME = Path.home()
 APP = HOME / "Library/Application Support" / LABEL
+AUDIT = HOME / "Documents/codex/scheduled-runtime/card-audit"
 LOG = HOME / "Library/Logs" / LABEL
 PLIST = HOME / "Library/LaunchAgents" / (LABEL + ".plist")
 REPO = "garychen-soc/taiwan-credit-card-promotions"
@@ -46,6 +55,8 @@ def agent():
 def install():
     if sys.platform != "darwin" or sys.version_info < (3, 11):
         raise SystemExit("Requires macOS with Python 3.11+")
+    with closing(review.connect(AUDIT)) as db:
+        review.previous(db, AUDIT)
     remote = run("git", "remote", "get-url", "origin", capture=True)
     if remote.removesuffix(".git") not in ("https://github.com/" + REPO, "git@github.com:" + REPO):
         raise SystemExit("Expected the official GitHub HTTPS or SSH origin without embedded credentials")
@@ -57,6 +68,9 @@ def install():
     if subprocess.run(["launchctl", "print", domain + "/" + LABEL], stdout=subprocess.DEVNULL,
                       stderr=subprocess.DEVNULL).returncode == 0:
         run("launchctl", "bootout", domain + "/" + LABEL)
+    (APP / "ops").mkdir(exist_ok=True)
+    for name in ("review.py", "review_queue.py", "review_rules.py"):
+        shutil.copyfile(Path(__file__).with_name(name), APP / "ops" / name)
     shutil.copyfile(__file__, APP / "daily.py")
     (APP / "origin").write_text(remote)
     PLIST.write_bytes(plistlib.dumps(agent()))
@@ -131,21 +145,117 @@ def save_documents():
             path.unlink()
 
 
+DATA = Path("docs/data")
+AUDIT_FILE = Path("config/issuer_field_audit.json")
+
+
+def build(previous):
+    """Only the first pass contacts banks. Replay changed evidence offline."""
+    stage = Path("reports/candidate")
+    output = stage / "data/promotions.json"
+    cache = stage / "cache.json"
+    stage.mkdir(parents=True)
+    shutil.copyfile("data/activity_cache.json", cache)
+    args = (sys.executable, "scripts/update_data.py", "--output", output,
+            "--previous-data", FILES[1], "--previous-feed", FILES[2], "--cache", cache)
+    run(*args, timeout=7200, allowed=(0, 2))
+    if review.read(Path("reports/latest.json"))["publish_guard"]["blocked"]:
+        raise ValueError("Blocked before review")
+    plan = review.prepare(AUDIT, output.parent, AUDIT_FILE)
+    if plan["changed"]:
+        run(sys.executable, "scripts/update_data.py", "--from-checkpoints",
+            timeout=7200, allowed=(0, 2))
+        run("git", "add", "--", AUDIT_FILE)
+    else:
+        # Promote the exact candidate, retaining older versioned releases.
+        for name in ("banks", "activities"):
+            (DATA / name).rename(stage / ("old-" + name))
+        release = review.read(output.parent / "release.json")["release_id"]
+        (output.parent / "releases" / release).rename(DATA / "releases" / release)
+        for name in ("banks", "activities", "promotions.json", "release.json"):
+            (output.parent / name).replace(DATA / name)
+        (stage / "calendars/registration.ics").replace(FILES[2])
+        cache.replace("data/activity_cache.json")
+    stamp = validate(previous)
+    review.bind(plan, DATA)
+    save_documents()
+    run("git", "commit", "-m", "Refresh and review credit card promotions " + stamp)
+    return plan
+
+
+def prepare_run(day):
+    folder = Path(tempfile.mkdtemp(dir=APP, prefix="candidate-"))
+    try:
+        with contextlib.chdir(folder):
+            run("git", "clone", "--depth=1", "--branch=main", (APP / "origin").read_text(), ".")
+            run("git", "config", "--local", "user.name", "garychen-soc")
+            run("git", "config", "--local", "user.email", "64972768+garychen-soc@users.noreply.github.com")
+            base = run("git", "rev-parse", "HEAD", capture=True)
+            previous = review.read(Path(FILES[1]))["generated_at"]
+            prepare_documents()
+            if previous[:10] == day:
+                # Installing after today's publication must not trigger another refresh.
+                plan = review.prepare(AUDIT, DATA, AUDIT_FILE)
+                if plan["changed"]:
+                    # No captures to replay on adoption. Keep these items due.
+                    plan["carry_forward"].extend(plan["changed"])
+                    plan["decisions"] = [d for d in plan["decisions"] if d["id"] not in plan["changed"]]
+                    plan["changed"] = []
+                review.bind(plan, DATA)
+            else:
+                plan = build(previous)
+            sha = run("git", "rev-parse", "HEAD", capture=True)
+            state = dict(folder=folder.name, day=day, base=base, sha=sha, plan=plan)
+            review.save(APP / "pending.json", state)
+            return state
+    except BaseException:
+        shutil.rmtree(folder)
+        raise
+
+
 def publish():
-    with tempfile.TemporaryDirectory(dir=APP) as folder, contextlib.chdir(folder):
-        run("git", "clone", "--depth=1", "--branch=main", (APP / "origin").read_text(), ".")
-        run("git", "config", "--local", "user.name", "garychen-soc")
-        run("git", "config", "--local", "user.email", "64972768+garychen-soc@users.noreply.github.com")
-        previous = json.loads(Path(FILES[1]).read_bytes())["generated_at"]
-        prepare_documents()
-        run(sys.executable, "scripts/update_data.py", timeout=7200, allowed=(0, 2))
-        stamp = validate(previous)
-        save_documents()
-        run("git", "commit", "-m", "Refresh credit card promotions " + stamp)
-        sha = run("git", "rev-parse", "HEAD", capture=True)
-        expected = {path: Path(path).read_bytes() for path in FILES}
-        run("git", "push", "origin", "HEAD:main")
-        return sha, expected
+    pending = APP / "pending.json"
+    state = review.read(pending) if pending.exists() else prepare_run(dt.date.today().isoformat())
+    with contextlib.chdir(APP / state["folder"]):
+        sha = state["sha"]
+        head = run("git", "ls-remote", "origin", "refs/heads/main", capture=True).split()[0]
+        if head != sha:
+            if head != state["base"] or state["day"] != dt.date.today().isoformat():
+                # A stale candidate must never overwrite a later main or be acknowledged.
+                pending.replace(APP / ("superseded-" + sha + ".json"))
+                raise RuntimeError("Candidate superseded, review will use latest main")
+            if run("git", "rev-parse", "HEAD", capture=True) != sha:
+                raise RuntimeError("Pending checkout changed")
+            run("git", "push", "origin", "HEAD:main")
+        return sha, {path: Path(path).read_bytes() for path in FILES}
+
+
+def acknowledge(sha):
+    pending = APP / "pending.json"
+    state = review.read(pending)
+    if state["sha"] != sha:
+        raise RuntimeError("Pending commit changed")
+    folder = APP / state["folder"]
+    plan = state["plan"]
+    for ref, digest in plan["expected"].items():
+        if hashlib.sha256(get(SITE + "data/" + ref + "?v=" + sha)).hexdigest() != digest:
+            raise RuntimeError("Published evidence differs: " + ref)
+    with contextlib.chdir(folder):
+        if run("git", "ls-remote", "origin", "refs/heads/main", capture=True).split()[0] != sha:
+            raise RuntimeError("Remote changed before acknowledgement")
+        review.finish(AUDIT, DATA, plan, state["day"], sha)
+    print("Review complete", state["day"], len(plan["decisions"]), sha)
+    pending.unlink()
+    shutil.rmtree(folder, ignore_errors=True)
+    return state["day"]
+
+
+def completed_today():
+    with closing(review.connect(AUDIT)) as db:
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE name='daily_reviews'").fetchone():
+            return False
+        return bool(db.execute("SELECT 1 FROM daily_reviews WHERE day=?",
+                               (dt.date.today().isoformat(),)).fetchone())
 
 
 def get(url):
@@ -157,7 +267,7 @@ def verify(sha, expected):
     url = f"https://api.github.com/repos/{REPO}/actions/workflows/pages.yml/runs?head_sha={sha}"
     for _ in range(20):
         try:
-            runs = json.loads(get(url))["workflow_runs"]
+            runs = json.loads(get(url + "&t=" + str(int(time.time()))))["workflow_runs"]
             if any(r["conclusion"] == "success" and r["head_sha"] == sha for r in runs):
                 if all(get(SITE + path[5:] + "?v=" + sha) == data for path, data in expected.items()):
                     print("Pages, index and ICS verified", sha)
@@ -174,14 +284,20 @@ def daily():
         try:
             print(dt.datetime.now(), "attempt", attempt + 1)
             if pushed is None:
+                if not (APP / "pending.json").exists() and completed_today():
+                    print("Already reviewed today")
+                    return
                 pushed = publish()
             verify(*pushed)
-            return
+            finished = acknowledge(pushed[0])
+            break
         except Exception:
             traceback.print_exc()
             if attempt == len(DELAYS):
                 raise
             time.sleep(DELAYS[attempt])
+    if finished != dt.date.today().isoformat() and dt.datetime.now().hour >= 8:
+        daily()
 
 
 if __name__ == "__main__":
