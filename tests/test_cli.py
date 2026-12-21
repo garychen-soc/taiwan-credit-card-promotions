@@ -480,3 +480,29 @@ class PublishGuardTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RetainedListingTests(unittest.TestCase):
+    def test_only_exact_non_actionable_fallback_can_survive_one_outage(self):
+        old = candidate_payload(failed=0, active=17)
+        row = dict(bank_id="bank-0", id="offer", title="Offer",
+                   source_url="https://example.org/", terms_raw="Terms")
+        old["activities"] = [row]
+        new = candidate_payload(failed=1, active=17)
+        new["source_health"][0]["retained_activity_count"] = 1
+        new["cache"] = {"source_fallback_activities": 1}
+        safe = dict(row, verification={"title": "listing_only"})
+        new["activities"] = [safe]
+        guard = assess_publish_guard(new, old)
+        self.assertFalse(guard["blocked"])
+        self.assertEqual(guard["source_failed"], 1)
+        self.assertEqual(guard["candidate_active_or_upcoming"], 16)
+        for change in (dict(id="other"), dict(terms_raw="changed"), dict(source_url="other"),
+                       dict(registration_required=True), dict(registration_windows=[{"start":"later"}])):
+            new["activities"] = [dict(safe, **change)]
+            self.assertIn("source_activity_regression", assess_publish_guard(new, old)["reason_codes"])
+        new["activities"] = []
+        self.assertTrue(assess_publish_guard(new, old)["blocked"])
+        new["activities"] = [safe]
+        new["source_health"][1]["status"] = "failed"
+        self.assertTrue(assess_publish_guard(new, old)["blocked"])

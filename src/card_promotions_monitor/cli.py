@@ -239,9 +239,30 @@ def assess_publish_guard(payload: dict, previous_payload: dict | None) -> dict:
             source_id: current_counts.get(source_id, 0)
             for source_id in previous_source_counts
         }
+    def intact_fallback(source: dict, expected: int) -> bool:
+        # Only a single unavailable bank can use a complete, non-actionable
+        # listing. Never treat retained rows as fresh in health or global counts.
+        if (source_failed != 1 or dns_failures or source.get("status") != "failed"
+                or source.get("activity_count") != 0 or guard_today is None
+                or source.get("retained_activity_count") != expected or candidate_fallback != expected):
+            return False
+        old = [a for a in previous_activities if a.get("bank_id") == source["id"]
+               and _is_current_activity(a, guard_today)]
+        new = [a for a in payload.get("activities", []) if a.get("bank_id") == source["id"]]
+        if len(old) != expected or len(new) != expected or len({a["id"] for a in old}) != expected:
+            return False
+        if any(a.get("registration_required") or a.get("registration_windows")
+               or a.get("verification", {}).get("title") != "listing_only" for a in new):
+            return False
+        def identity(row):
+            return tuple(row.get(k) for k in ("id", "source_url", "title", "terms_raw"))
+        return all(a.get("source_url") and a.get("title") for a in old) and (
+            {identity(a) for a in old} == {identity(a) for a in new})
+
     has_source_activity_regression = any(
         previous_count > 0
         and (1 - (int(item.get("activity_count") or 0) / previous_count)) > 0.4
+        and not intact_fallback(item, previous_count)
         for item in health
         if (previous_count := previous_source_counts.get(str(item.get("id"))))
         is not None
