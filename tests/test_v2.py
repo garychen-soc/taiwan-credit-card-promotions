@@ -343,3 +343,21 @@ class BankMigrationRegressions(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FailedSourceTests(unittest.TestCase):
+    def test_missing_prior_document_stays_listing_only(self):
+        from card_promotions_monitor import documents
+        from card_promotions_monitor.v2 import compile_public_catalog
+        row = offer()
+        row["source_document"] = dict(content_hash="a" * 64, url=row["source_url"], status_code=200)
+        with tempfile.TemporaryDirectory() as folder:
+            documents.configure_capture(Path(folder))
+            try:
+                result, = compile_public_catalog([row], [{"id": "esun", "status": "failed"}])
+            finally:
+                documents.configure_capture(None)
+        self.assertEqual(result["verification"]["title"], "listing_only")
+        self.assertFalse(result["registration_required"])
+        self.assertEqual(result["registration_windows"], [])
+        validate_offer(result)

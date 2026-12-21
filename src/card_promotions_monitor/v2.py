@@ -1090,6 +1090,11 @@ def compile_public_catalog(activities, health):
             if revision is not None:
                 item = result[index] = revision
         apply_public_evidence(item, field_checks.get(item["id"]))
+        # Failed banks have listing-only fallback rows. Their old document bodies
+        # are not shipped with a fresh checkout and cannot certify new claims.
+        if statuses[item["bank_id"]] == "failed":
+            validate_offer(item)
+            continue
         match_source_title(item)
         reviewed = audit.get(item["id"])
         if reviewed and reviewed["url"] == item["source_url"] and reviewed["raw_sha256"] == digest(item["terms_raw"]):
