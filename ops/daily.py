@@ -48,7 +48,6 @@ def install():
     if remote.removesuffix(".git") not in ("https://github.com/" + REPO, "git@github.com:" + REPO):
         raise SystemExit("Expected the official GitHub HTTPS or SSH origin without embedded credentials")
     run("node", "--test", "--help", capture=True)
-    run("git", "var", "GIT_AUTHOR_IDENT", capture=True, timeout=30)
     run("git", "push", "--dry-run", "origin", "HEAD:main")
     for folder in (APP, LOG, PLIST.parent):
         folder.mkdir(parents=True, exist_ok=True)
@@ -89,6 +88,8 @@ def validate(previous):
 def publish():
     with tempfile.TemporaryDirectory(dir=APP) as folder, contextlib.chdir(folder):
         run("git", "clone", "--depth=1", "--branch=main", (APP / "origin").read_text(), ".")
+        run("git", "config", "--local", "user.name", "garychen-soc")
+        run("git", "config", "--local", "user.email", "64972768+garychen-soc@users.noreply.github.com")
         previous = json.loads(Path(FILES[1]).read_bytes())["generated_at"]
         run(sys.executable, "scripts/update_data.py", timeout=7200, allowed=(0, 2))
         stamp = validate(previous)
