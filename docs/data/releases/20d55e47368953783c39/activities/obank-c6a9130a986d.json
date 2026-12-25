@@ -1,0 +1,121 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-25T08:12:16+08:00",
+  "activity_id": "obank-c6a9130a986d",
+  "bank_id": "obank",
+  "title": "王道台中分行開幕慶，限時加碼2%現金回饋",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227",
+  "registration_text": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人 活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元。本活動須完成登錄始享有加碼，限量3,000名，額滿將於活動登錄頁顯示。 活動登錄>> 活動詳情>>",
+  "registration_windows": [],
+  "terms_raw": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人 活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元。本活動須完成登錄始享有加碼，限量3,000名，額滿將於活動登錄頁顯示。 活動登錄>> 活動詳情>>",
+  "terms_sections": {
+    "period": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人",
+    "offer": "活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元。本活動須完成登錄始享有加碼，限量3,000名，額滿將於活動登錄頁顯示。 活動登錄>> 活動詳情>>"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-c6a9130a986d",
+    "campaign_id": "obank-c6a9130a986d",
+    "bank_id": "obank",
+    "title": "王道台中分行開幕慶，限時加碼2%現金回饋",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227",
+      "text_hash": "42e5dc5c9ead12fce69a55b4582c29703528ca1018ffa6d013047d825b541769",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-25T08:12:16+08:00"
+    },
+    "spend_period": {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "verification": "supported",
+      "evidence_id": "b14ac23157f9875aed4741a1"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 2.0,
+        "conditions": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人 活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元",
+        "unit": "percent",
+        "evidence_id": "7d0fdb645a0ae4009458fa5e"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人 活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元。本活動須完成登錄始享有加碼，限量3,000名，額滿將於活動登錄頁顯示。 活動登錄>> 活動詳情>>",
+        "evidence_id": "9d94c6d95e2e17a6d05a8679"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "b14ac23157f9875aed4741a1",
+        "field": "spend_period",
+        "document_hash": "42e5dc5c9ead12fce69a55b4582c29703528ca1018ffa6d013047d825b541769",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227",
+        "start": 0,
+        "end": 26,
+        "quote": "活動期間：2026/12/21-2026/12/27"
+      },
+      {
+        "id": "9d94c6d95e2e17a6d05a8679",
+        "field": "eligibility",
+        "document_hash": "42e5dc5c9ead12fce69a55b4582c29703528ca1018ffa6d013047d825b541769",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227",
+        "start": 0,
+        "end": 149,
+        "quote": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人 活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元。本活動須完成登錄始享有加碼，限量3,000名，額滿將於活動登錄頁顯示。 活動登錄>> 活動詳情>>"
+      },
+      {
+        "id": "00ad95eebd7f1bcf82344056",
+        "field": "reward_condition",
+        "document_hash": "42e5dc5c9ead12fce69a55b4582c29703528ca1018ffa6d013047d825b541769",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227",
+        "start": 0,
+        "end": 99,
+        "quote": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人 活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元"
+      },
+      {
+        "id": "7d0fdb645a0ae4009458fa5e",
+        "field": "offer_condition",
+        "document_hash": "42e5dc5c9ead12fce69a55b4582c29703528ca1018ffa6d013047d825b541769",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227",
+        "start": 0,
+        "end": 99,
+        "quote": "活動期間：2026/12/21-2026/12/27 活動對象：本行簽帳金融卡持卡人 活動內容：活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed",
+      "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "7d0fdb645a0ae4009458fa5e"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

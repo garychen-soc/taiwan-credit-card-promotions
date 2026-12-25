@@ -1,0 +1,143 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-25T08:12:16+08:00",
+  "activity_id": "obank-a0d7451b6049",
+  "bank_id": "obank",
+  "title": "王道卡綁Apple Pay 搭乘北捷最高享乘車金6%現金回饋",
+  "source_url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人 活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元。依刷卡消費成功優先順序計算，每月限量2,000名，額滿將提前於官網公告。 活動詳情>>",
+  "terms_sections": {
+    "period": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人",
+    "offer": "活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元。依刷卡消費成功優先順序計算，每月限量2,000名，額滿將提前於官網公告。 活動詳情>>"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "obank-a0d7451b6049",
+    "campaign_id": "obank-a0d7451b6049",
+    "bank_id": "obank",
+    "title": "王道卡綁Apple Pay 搭乘北捷最高享乘車金6%現金回饋",
+    "product_kind": "debit_card",
+    "source": {
+      "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+      "text_hash": "e08f4d7af6aeccd45c04878a3b31080fe7ca868697c788f37e26c934102defa4",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-25T08:12:16+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-06-30",
+      "verification": "supported",
+      "evidence_id": "44cfee3c73139ff5051f0c2a"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 5.0,
+        "conditions": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人 活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元",
+        "unit": "percent",
+        "evidence_id": "890db8b6b264393426486a54"
+      },
+      {
+        "kind": "amount",
+        "value": 100,
+        "conditions": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人 活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元",
+        "unit": "TWD",
+        "evidence_id": "890db8b6b264393426486a54"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-06-30",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人 活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元。依刷卡消費成功優先順序計算，每月限量2,000名，額滿將提前於官網公告。 活動詳情>>",
+        "evidence_id": "4a0bde1c2b0604bff164ab71"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "44cfee3c73139ff5051f0c2a",
+        "field": "spend_period",
+        "document_hash": "e08f4d7af6aeccd45c04878a3b31080fe7ca868697c788f37e26c934102defa4",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+        "start": 0,
+        "end": 26,
+        "quote": "活動期間：2027/01/01~2027/06/30"
+      },
+      {
+        "id": "4a0bde1c2b0604bff164ab71",
+        "field": "eligibility",
+        "document_hash": "e08f4d7af6aeccd45c04878a3b31080fe7ca868697c788f37e26c934102defa4",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+        "start": 0,
+        "end": 165,
+        "quote": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人 活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元。依刷卡消費成功優先順序計算，每月限量2,000名，額滿將提前於官網公告。 活動詳情>>"
+      },
+      {
+        "id": "9ed22b6f79fe36e6778076c7",
+        "field": "reward_condition",
+        "document_hash": "e08f4d7af6aeccd45c04878a3b31080fe7ca868697c788f37e26c934102defa4",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+        "start": 0,
+        "end": 121,
+        "quote": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人 活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元"
+      },
+      {
+        "id": "890db8b6b264393426486a54",
+        "field": "offer_condition",
+        "document_hash": "e08f4d7af6aeccd45c04878a3b31080fe7ca868697c788f37e26c934102defa4",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+        "start": 0,
+        "end": 121,
+        "quote": "活動期間：2027/01/01~2027/06/30 活動對象：本行簽帳金融卡持卡人 活動內容：於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元"
+      },
+      {
+        "id": "ffa340758f36a8d9192ce8ea",
+        "field": "offer_condition",
+        "document_hash": "e08f4d7af6aeccd45c04878a3b31080fe7ca868697c788f37e26c934102defa4",
+        "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+        "start": 122,
+        "end": 157,
+        "quote": "依刷卡消費成功優先順序計算，每月限量2,000名，額滿將提前於官網公告"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card",
+          "channel",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "890db8b6b264393426486a54"
+      },
+      {
+        "fields": [
+          "channel"
+        ],
+        "evidence_id": "ffa340758f36a8d9192ce8ea"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}
