@@ -1,0 +1,170 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-30T09:28:28+08:00",
+  "activity_id": "first-a1021aab7aba",
+  "bank_id": "first",
+  "title": "蔬慕",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "蔬慕\n活動期間：2027.1.1～2027.12.31\n滿額現折100元\n於蔬慕單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+  "terms_sections": {
+    "period": "活動期間：2027.1.1～2027.12.31\n滿額現折100元\n於蔬慕單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+    "overview": "蔬慕"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-a1021aab7aba",
+    "campaign_id": "first-a1021aab7aba",
+    "bank_id": "first",
+    "title": "蔬慕",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+      "text_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-30T09:28:28+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported",
+      "evidence_id": "bcfecd8fa0fbc357265b75bf"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "fb858fac1ad55aaca9335ea5"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。",
+        "evidence_id": "5cd13dfd1a62712be3e92ed7"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "bcfecd8fa0fbc357265b75bf",
+        "field": "spend_period",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 3,
+        "end": 27,
+        "quote": "活動期間：2027.1.1～2027.12.31"
+      },
+      {
+        "id": "fb858fac1ad55aaca9335ea5",
+        "field": "eligibility",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 184,
+        "end": 212,
+        "quote": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "5cd13dfd1a62712be3e92ed7",
+        "field": "eligibility",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 213,
+        "end": 312,
+        "quote": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。"
+      },
+      {
+        "id": "d2123b697e1121a8f238514c",
+        "field": "reward_condition",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 37,
+        "end": 85,
+        "quote": "於蔬慕單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)"
+      },
+      {
+        "id": "332d744f0b5cada65e8ffb37",
+        "field": "offer_condition",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 37,
+        "end": 85,
+        "quote": "於蔬慕單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)"
+      },
+      {
+        "id": "07665c5f0a7d464ad251474b",
+        "field": "offer_condition",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 87,
+        "end": 124,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "3ea02a494cd40f77af86c066",
+        "field": "offer_condition",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 253,
+        "end": 311,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "00e29bc7fa79e29586a06c56",
+        "field": "offer_condition",
+        "document_hash": "fea64680bfa1b52c658416733afa14691ca3d5a4261e98b3034a2f6bbbe35c36",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657940",
+        "start": 28,
+        "end": 36,
+        "quote": "滿額現折100元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "332d744f0b5cada65e8ffb37"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "07665c5f0a7d464ad251474b"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3ea02a494cd40f77af86c066"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "00e29bc7fa79e29586a06c56"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

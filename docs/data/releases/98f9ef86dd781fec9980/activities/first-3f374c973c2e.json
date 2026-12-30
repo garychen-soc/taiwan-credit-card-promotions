@@ -1,0 +1,170 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-30T09:28:28+08:00",
+  "activity_id": "first-3f374c973c2e",
+  "bank_id": "first",
+  "title": "涮乃葉",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "涮乃葉\n活動期間：2027.1.1～2027.12.31\n滿額現折100元\n於涮乃葉單筆消費以下為重要資訊滿1,300元，享以下為重要資訊現折100元(每筆最高折抵100元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每次限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+  "terms_sections": {
+    "period": "活動期間：2027.1.1～2027.12.31\n滿額現折100元\n於涮乃葉單筆消費以下為重要資訊滿1,300元，享以下為重要資訊現折100元(每筆最高折抵100元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每次限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+    "overview": "涮乃葉"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-3f374c973c2e",
+    "campaign_id": "first-3f374c973c2e",
+    "bank_id": "first",
+    "title": "涮乃葉",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+      "text_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-30T09:28:28+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported",
+      "evidence_id": "cac046ae1f32beff22cdf73b"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "ea50d9c5414b88da08fa1221"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。",
+        "evidence_id": "dbbfa91f5cbf0e4590e60af2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "cac046ae1f32beff22cdf73b",
+        "field": "spend_period",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 4,
+        "end": 28,
+        "quote": "活動期間：2027.1.1～2027.12.31"
+      },
+      {
+        "id": "ea50d9c5414b88da08fa1221",
+        "field": "eligibility",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 186,
+        "end": 214,
+        "quote": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "dbbfa91f5cbf0e4590e60af2",
+        "field": "eligibility",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 215,
+        "end": 314,
+        "quote": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。"
+      },
+      {
+        "id": "69f3202c4f4afdbb34dbd937",
+        "field": "reward_condition",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 38,
+        "end": 87,
+        "quote": "於涮乃葉單筆消費以下為重要資訊滿1,300元，享以下為重要資訊現折100元(每筆最高折抵100元)"
+      },
+      {
+        "id": "3c511bbfa102da4a50c23168",
+        "field": "offer_condition",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 38,
+        "end": 87,
+        "quote": "於涮乃葉單筆消費以下為重要資訊滿1,300元，享以下為重要資訊現折100元(每筆最高折抵100元)"
+      },
+      {
+        "id": "712133830f1056e71202a44e",
+        "field": "offer_condition",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 89,
+        "end": 126,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "3c3dcdbce9d8b80481bac2ab",
+        "field": "offer_condition",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 255,
+        "end": 313,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "4e1f9848c7fdf898cd0795c5",
+        "field": "offer_condition",
+        "document_hash": "5e26b86f7baf56d19b526cad243e607cb9b5c903ab5e3344ad46f20a8eda0bee",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714656738",
+        "start": 29,
+        "end": 37,
+        "quote": "滿額現折100元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "3c511bbfa102da4a50c23168"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "712133830f1056e71202a44e"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3c3dcdbce9d8b80481bac2ab"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4e1f9848c7fdf898cd0795c5"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}
