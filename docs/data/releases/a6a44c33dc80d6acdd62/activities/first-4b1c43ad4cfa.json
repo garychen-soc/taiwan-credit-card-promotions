@@ -1,0 +1,170 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-31T08:03:37+08:00",
+  "activity_id": "first-4b1c43ad4cfa",
+  "bank_id": "first",
+  "title": "上善豆家",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "上善豆家\n活動期間：2027.1.1～2027.12.31\n滿額現折100元\n於上善豆家單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+  "terms_sections": {
+    "period": "活動期間：2027.1.1～2027.12.31\n滿額現折100元\n於上善豆家單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+    "overview": "上善豆家"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-4b1c43ad4cfa",
+    "campaign_id": "first-4b1c43ad4cfa",
+    "bank_id": "first",
+    "title": "上善豆家",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+      "text_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-31T08:03:37+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported",
+      "evidence_id": "c2441d90f175e9a1040ac17d"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "6e2e4d208871279396a57e3d"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。",
+        "evidence_id": "f9c6abde45fdbbb18a06d360"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "c2441d90f175e9a1040ac17d",
+        "field": "spend_period",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 5,
+        "end": 29,
+        "quote": "活動期間：2027.1.1～2027.12.31"
+      },
+      {
+        "id": "6e2e4d208871279396a57e3d",
+        "field": "eligibility",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 188,
+        "end": 216,
+        "quote": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "f9c6abde45fdbbb18a06d360",
+        "field": "eligibility",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 217,
+        "end": 316,
+        "quote": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。"
+      },
+      {
+        "id": "5f635b108cf36530bd6c8331",
+        "field": "reward_condition",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 39,
+        "end": 89,
+        "quote": "於上善豆家單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)"
+      },
+      {
+        "id": "4ac976b4bc08b8829ec90510",
+        "field": "offer_condition",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 39,
+        "end": 89,
+        "quote": "於上善豆家單筆消費以下為重要資訊滿1,200元，享以下為重要資訊現折100元(每筆最高折抵100元)"
+      },
+      {
+        "id": "8729362cca7eedc50983e875",
+        "field": "offer_condition",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 91,
+        "end": 128,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "2f146423d2ff6eb733915ea8",
+        "field": "offer_condition",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 257,
+        "end": 315,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "7c9e3d92739b6f3da9c511e7",
+        "field": "offer_condition",
+        "document_hash": "04cb50c0d37a19190d667c320376c2a8bbed044a5bb7db5b3d53c6f3e4620efb",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714657119",
+        "start": 30,
+        "end": 38,
+        "quote": "滿額現折100元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "4ac976b4bc08b8829ec90510"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "8729362cca7eedc50983e875"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "2f146423d2ff6eb733915ea8"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "7c9e3d92739b6f3da9c511e7"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

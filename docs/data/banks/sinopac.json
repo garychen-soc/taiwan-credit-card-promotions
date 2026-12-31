@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-30T09:28:28+08:00",
+  "generated_at": "2026-12-31T08:03:37+08:00",
   "bank_id": "sinopac",
   "bank_name": "永豐銀行",
-  "activity_count": 76,
+  "activity_count": 78,
   "activities": [
     {
       "id": "sinopac-0636c3b16795",
@@ -66,7 +66,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -78,6 +78,263 @@
         }
       },
       "detail_ref": "activities/sinopac-0636c3b16795.json"
+    },
+    {
+      "id": "sinopac-d4e18f09ea1b",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "學、稅費",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "加油交通",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-06-30",
+      "summary": "官方條款摘錄：(2)每戶正附卡合併計算，當月繳納學費每滿3萬元並完成活動登錄，享50元刷卡金回饋，每月回饋上限300元刷卡金",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-06-30",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [
+        {
+          "start": "2027-01-20",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 300,
+      "reward_label": "當月累積每滿3萬元，並登錄活動，享50元刷卡金",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "加油交通",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "cashback",
+          "installment"
+        ],
+        "review_notes": {
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/sinopac-d4e18f09ea1b.json"
+    },
+    {
+      "id": "sinopac-a87d7bdfd2c6",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "繳費雙搭配",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "加油交通",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-06-30",
+      "summary": "官方條款摘錄：(每戶上限最多回饋50元，不累贈)",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-06-30",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [
+        {
+          "start": "2027-01-20",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 50,
+      "reward_label": "二、活動內容：活動期間內，持永豐信用卡於當月完成繳納學費、指定稅費、公共事業費，並符合下方任一「指定任務內容」，享50元刷卡金",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "加油交通",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [
+          "cashback"
+        ],
+        "review_notes": {
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/sinopac-a87d7bdfd2c6.json"
+    },
+    {
+      "id": "sinopac-4064396bbb3f",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "首繳享回饋",
+      "merchant": "費用代繳輕鬆享回饋",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "加油交通",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-06-30",
+      "summary": "官方條款摘錄：活動需登錄，統一於2027/1/20開放登錄，自登錄當月起享活動資格，不得溯及既往，登錄一次即可，限量20,000名，每戶最高回饋上限150元刷卡金",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html",
+      "registration_required": true,
+      "parent_activity_id": "sinopac-effa8fb207fc",
+      "activity_periods": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-06-30",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "https://bank.sinopac.com/sinopacBT/rwd.html?w=https://mma.sinopac.com/SinoCard/Activity/RegisteredInquiry&m=https://m.sinopac.com/m/SinoCard/Activity/RegisteredInquiry",
+      "registration_url_kind": "bank_portal",
+      "registration_windows": [
+        {
+          "start": "2027-01-20",
+          "end": null,
+          "label": "登錄日期（時間未確認）",
+          "precision": "date",
+          "kind": "open",
+          "verification": "supported"
+        }
+      ],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": 150,
+      "reward_label": "二、活動內容：活動期間內，永豐信用卡戶持永豐信用卡，透過下列指定繳費方式首次成功繳納學費、指定稅費及公共事業費，享50元刷卡金（每戶每一項目限回饋一次，最高享回饋150元刷卡金)",
+      "featured": false,
+      "tags": [
+        "費用代繳輕鬆享回饋",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "加油交通",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "required",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "supported",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "supported",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "reward_condition_excerpt": true,
+        "benefit_types": [],
+        "review_notes": {
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/sinopac-4064396bbb3f.json"
     },
     {
       "id": "sinopac-2d56800e496c",
@@ -166,7 +423,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -266,7 +523,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -289,6 +546,7 @@
       "categories": [
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -329,6 +587,7 @@
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -351,7 +610,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -430,7 +689,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -506,7 +765,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -529,6 +788,7 @@
       "categories": [
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -560,6 +820,7 @@
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -583,7 +844,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -684,7 +945,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -767,7 +1028,7 @@
           "offer_conditions_unconfirmed",
           "registration_without_local_evidence"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -789,6 +1050,7 @@
       "categories": [
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -820,6 +1082,7 @@
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -843,7 +1106,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -921,7 +1184,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1023,7 +1286,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1097,7 +1360,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1196,7 +1459,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1270,7 +1533,7 @@
           "offer_conditions_unconfirmed",
           "registration_without_local_evidence"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1291,6 +1554,7 @@
       "categories": [
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -1322,6 +1586,7 @@
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -1345,7 +1610,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -1427,7 +1692,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -1502,7 +1767,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -1576,7 +1841,7 @@
           "offer_conditions_unconfirmed",
           "registration_time_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -1649,7 +1914,7 @@
           "registration_time_unknown",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -1721,7 +1986,7 @@
           "registration_time_unknown",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -1778,7 +2043,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -1869,7 +2134,7 @@
           "registration_time_unknown",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -1922,7 +2187,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -1962,6 +2227,7 @@
       "categories": [
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -1987,6 +2253,7 @@
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -2011,7 +2278,7 @@
           "registration_time_unknown",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -2086,7 +2353,7 @@
           "registration_time_unknown",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -2142,7 +2409,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "needs_review",
@@ -2217,7 +2484,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。 活動截止日尚未確認；官方註明需登錄，但尚未取得可確認的登錄時點。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 需要活動登錄，但開放／截止時間未確認；不提供定時提醒。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -2311,7 +2578,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2385,7 +2652,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -2461,7 +2728,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -2472,6 +2739,82 @@
         }
       },
       "detail_ref": "activities/sinopac-36501927a7bb.json"
+    },
+    {
+      "id": "sinopac-304c73bd9517",
+      "bank_id": "sinopac",
+      "bank_name": "永豐銀行",
+      "title": "代繳保費回饋",
+      "merchant": "壽/產險代繳享優惠",
+      "categories": [
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-06-30",
+      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/931137313.html",
+      "registration_required": false,
+      "parent_activity_id": "sinopac-25efb0c26a98",
+      "activity_periods": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-06-30",
+          "label": "消費期間"
+        }
+      ],
+      "reward_tiers": [],
+      "registration_url": "",
+      "registration_url_kind": "unknown",
+      "registration_windows": [],
+      "registration_timing_contracts": [],
+      "max_reward_percent": null,
+      "max_reward_amount_twd": null,
+      "reward_label": "",
+      "featured": false,
+      "tags": [
+        "壽/產險代繳享優惠",
+        "永豐銀行",
+        "行動支付",
+        "生活消費",
+        "海外消費",
+        "繳費稅款",
+        "分期"
+      ],
+      "official_status": "published",
+      "review_required": true,
+      "needs_review": true,
+      "review_message": "",
+      "verification": {
+        "version": 2,
+        "scope": "supported",
+        "registration_requirement": "unknown",
+        "spend_period": "supported",
+        "period_kind": "spending",
+        "benefit_kind": null,
+        "reward": "unknown",
+        "reward_rate_unit": "cash_equivalent",
+        "point_value_confirmed": false,
+        "registration": "unknown",
+        "issues": [
+          "offer_conditions_unconfirmed"
+        ],
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
+        "detail_text_coverage": "unknown",
+        "title": "supported",
+        "benefit_types": [
+          "cashback"
+        ],
+        "review_notes": {
+          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
+          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
+          "conditions": "目前取得的本方案條款未能確認此欄。"
+        }
+      },
+      "detail_ref": "activities/sinopac-304c73bd9517.json"
     },
     {
       "id": "sinopac-b12647e187e1",
@@ -2533,7 +2876,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -2607,7 +2950,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2684,7 +3027,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -2756,7 +3099,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -2828,7 +3171,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2901,7 +3244,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -2979,7 +3322,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3055,7 +3398,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3131,7 +3474,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -3205,7 +3548,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3281,7 +3624,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3357,7 +3700,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3437,7 +3780,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3450,82 +3793,6 @@
         }
       },
       "detail_ref": "activities/sinopac-fdaa0c9bb809.json"
-    },
-    {
-      "id": "sinopac-84c63a3f5e2a",
-      "bank_id": "sinopac",
-      "bank_name": "永豐銀行",
-      "title": "五福旅遊 指定越南團體行程現折1,000元",
-      "merchant": "旅遊優惠輕鬆享",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "海外消費",
-        "分期"
-      ],
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html",
-      "registration_required": false,
-      "parent_activity_id": "sinopac-381b3b144d41",
-      "activity_periods": [
-        {
-          "start": "2026-01-01",
-          "end": "2026-12-31",
-          "label": "消費期間"
-        }
-      ],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "旅遊優惠輕鬆享",
-        "永豐銀行",
-        "行動支付",
-        "生活消費",
-        "旅遊交通",
-        "海外消費",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "",
-      "verification": {
-        "version": 2,
-        "scope": "supported",
-        "registration_requirement": "unknown",
-        "spend_period": "supported",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "offer_conditions_unconfirmed"
-        ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
-        "detail_text_coverage": "unknown",
-        "title": "supported",
-        "benefit_types": [
-          "discount"
-        ],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "reward": "已列出可確認的優惠形式；現金或點數回饋數值尚無單獨依據。",
-          "conditions": "目前取得的本方案條款未能確認此欄。"
-        }
-      },
-      "detail_ref": "activities/sinopac-84c63a3f5e2a.json"
     },
     {
       "id": "sinopac-217092839d04",
@@ -3591,7 +3858,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -3667,7 +3934,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -3739,7 +4006,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3813,7 +4080,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -3887,7 +4154,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -3964,7 +4231,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -4041,7 +4308,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -4115,7 +4382,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -4191,7 +4458,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -4267,7 +4534,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -4341,7 +4608,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4418,7 +4685,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4493,7 +4760,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "reward_condition_excerpt": true,
@@ -4566,7 +4833,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -4637,7 +4904,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -4711,7 +4978,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -4787,7 +5054,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -4861,7 +5128,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -4935,7 +5202,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -5015,7 +5282,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -5091,7 +5358,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -5166,7 +5433,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [
@@ -5246,7 +5513,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "benefit_types": [],
@@ -5314,7 +5581,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
@@ -5385,7 +5652,7 @@
         "issues": [
           "offer_conditions_unconfirmed"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "title": "supported",
         "spend_period_reason": "no_bound_spending_period",
@@ -5401,79 +5668,6 @@
         }
       },
       "detail_ref": "activities/sinopac-356791225cdc.json"
-    },
-    {
-      "id": "sinopac-304c73bd9517",
-      "bank_id": "sinopac",
-      "bank_name": "永豐銀行",
-      "title": "代繳保費回饋",
-      "merchant": "壽/產險代繳享優惠",
-      "categories": [
-        "行動支付",
-        "生活消費",
-        "海外消費",
-        "繳費稅款",
-        "分期"
-      ],
-      "start_date": "",
-      "end_date": null,
-      "summary": "回饋資格、門檻及上限待核對，可展開來源條款。",
-      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/931137313.html",
-      "registration_required": false,
-      "parent_activity_id": "sinopac-25efb0c26a98",
-      "activity_periods": [],
-      "reward_tiers": [],
-      "registration_url": "",
-      "registration_url_kind": "unknown",
-      "registration_windows": [],
-      "registration_timing_contracts": [],
-      "max_reward_percent": null,
-      "max_reward_amount_twd": null,
-      "reward_label": "",
-      "featured": false,
-      "tags": [
-        "壽/產險代繳享優惠",
-        "永豐銀行",
-        "行動支付",
-        "生活消費",
-        "海外消費",
-        "繳費稅款",
-        "分期"
-      ],
-      "official_status": "published",
-      "review_required": true,
-      "needs_review": true,
-      "review_message": "本頁含多個方案，已隔離無法對應的回饋與定時提醒。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
-      "verification": {
-        "version": 2,
-        "scope": "needs_review",
-        "registration_requirement": "unknown",
-        "spend_period": "unknown",
-        "period_kind": "spending",
-        "benefit_kind": null,
-        "reward": "unknown",
-        "reward_rate_unit": "cash_equivalent",
-        "point_value_confirmed": false,
-        "registration": "unknown",
-        "issues": [
-          "ambiguous_offer_scope",
-          "offer_conditions_unconfirmed",
-          "spend_period_unknown"
-        ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
-        "detail_text_coverage": "unknown",
-        "spend_period_reason": "no_bound_spending_period",
-        "period_note": "消費期間尚未確認，請核對官方方案。",
-        "title": "supported",
-        "benefit_types": [],
-        "review_notes": {
-          "registration": "尚未找到對應本項優惠的開放日期與時刻。",
-          "spend_period": "原文含檔期或日期限制，尚未確認單一消費起訖。",
-          "reward": "同頁有多個方案，須依各方案分別認定。",
-          "conditions": "同頁有多個方案，須依各方案分別認定。"
-        }
-      },
-      "detail_ref": "activities/sinopac-304c73bd9517.json"
     },
     {
       "id": "sinopac-79904378a758",
@@ -5530,7 +5724,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -5586,7 +5780,7 @@
       "official_status": "published",
       "review_required": true,
       "needs_review": true,
-      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
+      "review_message": "無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。 活動截止日尚未確認。 無法確認本方案的消費期間；清單日期或擷取日不作為消費日期。",
       "verification": {
         "version": 2,
         "scope": "supported",
@@ -5674,7 +5868,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -5700,6 +5894,7 @@
       "categories": [
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -5725,6 +5920,7 @@
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -5748,7 +5944,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",
@@ -5773,6 +5969,7 @@
       "categories": [
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -5798,6 +5995,7 @@
         "永豐銀行",
         "行動支付",
         "生活消費",
+        "加油交通",
         "海外消費",
         "繳費稅款",
         "分期"
@@ -5821,7 +6019,7 @@
           "offer_conditions_unconfirmed",
           "spend_period_unknown"
         ],
-        "detail_checked_at": "2026-12-30T09:28:28+08:00",
+        "detail_checked_at": "2026-12-31T08:03:37+08:00",
         "detail_text_coverage": "unknown",
         "spend_period_reason": "no_bound_spending_period",
         "period_note": "消費期間尚未確認，請核對官方方案。",

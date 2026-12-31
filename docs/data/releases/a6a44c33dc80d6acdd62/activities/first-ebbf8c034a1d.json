@@ -1,0 +1,155 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-31T08:03:37+08:00",
+  "activity_id": "first-ebbf8c034a1d",
+  "bank_id": "first",
+  "title": "YAYOI彌生軒",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "YAYOI彌生軒\n活動期間：2026.7.1～2027.6.30\n滿額現折100元\n於YAYOI彌生軒單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+  "terms_sections": {
+    "period": "活動期間：2026.7.1～2027.6.30\n滿額現折100元\n於YAYOI彌生軒單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+    "overview": "YAYOI彌生軒"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-ebbf8c034a1d",
+    "campaign_id": "first-ebbf8c034a1d",
+    "bank_id": "first",
+    "title": "YAYOI彌生軒",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+      "text_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-31T08:03:37+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2027-06-30",
+      "verification": "supported",
+      "evidence_id": "59720e005e0951eab477020b"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2027-06-30",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "6d42c8d01a0ee24a23ff97db"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。",
+        "evidence_id": "baa25b5a12807afea391ed71"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "59720e005e0951eab477020b",
+        "field": "spend_period",
+        "document_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 9,
+        "end": 32,
+        "quote": "活動期間：2026.7.1～2027.6.30"
+      },
+      {
+        "id": "6d42c8d01a0ee24a23ff97db",
+        "field": "eligibility",
+        "document_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 169,
+        "end": 194,
+        "quote": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "baa25b5a12807afea391ed71",
+        "field": "eligibility",
+        "document_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 195,
+        "end": 244,
+        "quote": "本活動僅適用實體卡付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。"
+      },
+      {
+        "id": "dc8d3f0cf6db944d1fffe078",
+        "field": "reward_condition",
+        "document_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 42,
+        "end": 71,
+        "quote": "於YAYOI彌生軒單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "13375124377da5db516dbff6",
+        "field": "offer_condition",
+        "document_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 42,
+        "end": 71,
+        "quote": "於YAYOI彌生軒單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "9794d484e465ca1704e83bc3",
+        "field": "offer_condition",
+        "document_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 72,
+        "end": 109,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "0de138ce54a48fcfcd9e2df4",
+        "field": "offer_condition",
+        "document_hash": "97119e5cceaad767ba0efbfa04cf3ec51dab3cf1f4deae7b204c6b11c2baca68",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705036438",
+        "start": 33,
+        "end": 41,
+        "quote": "滿額現折100元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "13375124377da5db516dbff6"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "9794d484e465ca1704e83bc3"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "0de138ce54a48fcfcd9e2df4"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

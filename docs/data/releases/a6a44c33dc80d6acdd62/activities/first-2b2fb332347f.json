@@ -1,0 +1,155 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-31T08:03:37+08:00",
+  "activity_id": "first-2b2fb332347f",
+  "bank_id": "first",
+  "title": "築間幸福鍋物",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "築間幸福鍋物\n活動期間：2026.7.1～2027.6.30\n滿額現折100元\n於築間幸福鍋物單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡、Apple Pay、Google Pay、Samsung Pay始可享有折抵優惠付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+  "terms_sections": {
+    "period": "活動期間：2026.7.1～2027.6.30\n滿額現折100元\n於築間幸福鍋物單筆消費滿1,300元，享現折100元！\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵100元，單筆金額恕無法拆刷。\n本優惠不適用外送、購買餐券，且不得與其他優惠併用。\n本活動僅適用實體卡、Apple Pay、Google Pay、Samsung Pay始可享有折抵優惠付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利",
+    "overview": "築間幸福鍋物"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-2b2fb332347f",
+    "campaign_id": "first-2b2fb332347f",
+    "bank_id": "first",
+    "title": "築間幸福鍋物",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+      "text_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-31T08:03:37+08:00"
+    },
+    "spend_period": {
+      "start": "2026-07-01",
+      "end": "2027-06-30",
+      "verification": "supported",
+      "evidence_id": "50a36e2431cb3fc7b76a1f99"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2026-07-01",
+      "end": "2027-06-30",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "52c5c8479bfa32082b56f085"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動僅適用實體卡、Apple Pay、Google Pay、Samsung Pay始可享有折抵優惠付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。",
+        "evidence_id": "f981723c5f71af65ff488e26"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "50a36e2431cb3fc7b76a1f99",
+        "field": "spend_period",
+        "document_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+        "start": 7,
+        "end": 30,
+        "quote": "活動期間：2026.7.1～2027.6.30"
+      },
+      {
+        "id": "52c5c8479bfa32082b56f085",
+        "field": "eligibility",
+        "document_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+        "start": 165,
+        "end": 190,
+        "quote": "本優惠不適用外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "f981723c5f71af65ff488e26",
+        "field": "eligibility",
+        "document_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+        "start": 191,
+        "end": 281,
+        "quote": "本活動僅適用實體卡、Apple Pay、Google Pay、Samsung Pay始可享有折抵優惠付款，不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。"
+      },
+      {
+        "id": "50e33211e18ecdf47e0c86ad",
+        "field": "reward_condition",
+        "document_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+        "start": 40,
+        "end": 67,
+        "quote": "於築間幸福鍋物單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "89ace9884802b7ddbc9e5a82",
+        "field": "offer_condition",
+        "document_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+        "start": 40,
+        "end": 67,
+        "quote": "於築間幸福鍋物單筆消費滿1,300元，享現折100元！"
+      },
+      {
+        "id": "e649e9cf4c3f0586278a2a0f",
+        "field": "offer_condition",
+        "document_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+        "start": 68,
+        "end": 105,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "4971c8247ea954f1f0124f54",
+        "field": "offer_condition",
+        "document_hash": "389515b68587658d957f860922782c5296b19ae647f5b2bc294c53d4598cc414",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712215770",
+        "start": 31,
+        "end": 39,
+        "quote": "滿額現折100元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "89ace9884802b7ddbc9e5a82"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "e649e9cf4c3f0586278a2a0f"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4971c8247ea954f1f0124f54"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

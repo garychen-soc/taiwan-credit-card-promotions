@@ -1,0 +1,170 @@
+{
+  "schema_version": 10,
+  "generated_at": "2026-12-31T08:03:37+08:00",
+  "activity_id": "first-9f1531ef3a8b",
+  "bank_id": "first",
+  "title": "善菓堂",
+  "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "善菓堂\n活動期間：2027.1.1～2027.12.31\n滿額現折300元\n於善菓堂單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵300元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+  "terms_sections": {
+    "period": "活動期間：2027.1.1～2027.12.31\n滿額現折300元\n於善菓堂單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)。\n結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。\n消費滿額金額為加計10%服務費後之金額。\n每卡每日限使用本優惠乙次，單筆消費最高折抵300元，單筆金額恕無法拆刷。\n本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。\n本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。\n第一銀行與合作餐廳保留修改、解釋、終止活動內容之權利。",
+    "overview": "善菓堂"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "first-9f1531ef3a8b",
+    "campaign_id": "first-9f1531ef3a8b",
+    "bank_id": "first",
+    "title": "善菓堂",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+      "text_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+      "listing_aliases": [],
+      "document": {},
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2026-12-31T08:03:37+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported",
+      "evidence_id": "d969570abe53b0e0921ea4bd"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "excluded",
+        "text": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。",
+        "evidence_id": "ece1d626b3a6d864cedcc33a"
+      },
+      {
+        "kind": "excluded",
+        "text": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。",
+        "evidence_id": "3b5e884b9020466f12c1a0a1"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "d969570abe53b0e0921ea4bd",
+        "field": "spend_period",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 4,
+        "end": 28,
+        "quote": "活動期間：2027.1.1～2027.12.31"
+      },
+      {
+        "id": "ece1d626b3a6d864cedcc33a",
+        "field": "eligibility",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 186,
+        "end": 214,
+        "quote": "本優惠不適用外帶、外送、購買餐券，且不得與其他優惠併用。"
+      },
+      {
+        "id": "3b5e884b9020466f12c1a0a1",
+        "field": "eligibility",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 215,
+        "end": 314,
+        "quote": "本活動不適用第三方支付(如台灣PAY、LINE Pay、街口支付等)之付款方式。若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付。"
+      },
+      {
+        "id": "e925e0a0faa53835f6f427af",
+        "field": "reward_condition",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 38,
+        "end": 87,
+        "quote": "於善菓堂單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)"
+      },
+      {
+        "id": "e7d7eaca0303112edaf88f62",
+        "field": "offer_condition",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 38,
+        "end": 87,
+        "quote": "於善菓堂單筆消費以下為重要資訊滿3,000元，享以下為重要資訊現折300元(每筆最高折抵300元)"
+      },
+      {
+        "id": "13b98aa635f7d72e49b0c011",
+        "field": "offer_condition",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 89,
+        "end": 126,
+        "quote": "結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈"
+      },
+      {
+        "id": "3fa4da632c6993fac0cea409",
+        "field": "offer_condition",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 255,
+        "end": 313,
+        "quote": "若以Apple Pay、Google Pay方式付款，結帳時須另行出示手機畫面供服務人員確認為使用第一銀行信用卡支付"
+      },
+      {
+        "id": "4256e950d12286f78bb63cb2",
+        "field": "offer_condition",
+        "document_hash": "21222d5e21bf4739f4e6d9ca7bdd0c032744d64af5c65eebe2bf7b2b641f9912",
+        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714659674",
+        "start": 29,
+        "end": 37,
+        "quote": "滿額現折300元"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "threshold",
+          "discount"
+        ],
+        "evidence_id": "e7d7eaca0303112edaf88f62"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "13b98aa635f7d72e49b0c011"
+      },
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "3fa4da632c6993fac0cea409"
+      },
+      {
+        "fields": [
+          "discount"
+        ],
+        "evidence_id": "4256e950d12286f78bb63cb2"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {},
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

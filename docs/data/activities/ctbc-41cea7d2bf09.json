@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "generated_at": "2026-12-30T09:28:28+08:00",
+  "generated_at": "2026-12-31T08:03:37+08:00",
   "activity_id": "ctbc-41cea7d2bf09",
   "bank_id": "ctbc",
   "title": "Agoda",
@@ -33,120 +33,37 @@
       },
       "listing": {},
       "extraction": {
-        "method": "issuer_card",
-        "document": {
-          "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-          "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-          "status_code": 200,
-          "content_type": "text/html",
-          "content_hash": "ca7c0c02ece5d945a31796e2b049b8320751077cab2785b1423ea2dcac0ee1de",
-          "fetched_at": "2026-12-30T01:28:39.384980+00:00"
-        },
-        "text": "Agoda\n2026/10/1~2026/12/31\n最高LINE POINTS 12%\n每週一單筆不限金額享回饋",
-        "card_title": "Agoda",
-        "period": "2026/10/1~2026/12/31",
-        "headline": "最高LINE POINTS 12%",
-        "dialog": "",
+        "method": "unresolved_scope",
         "review": {
+          "scope": "multiple",
           "no_expand": true,
-          "period_excerpt": "2026/10/1~2026/12/31",
-          "reward_excerpts": [
-            "最高LINE POINTS 12%"
-          ]
+          "summary": "來源本次讀取失敗，保留上次清單供查詢。"
         }
       },
-      "detail_fetched_at": "2026-12-30T09:28:28+08:00"
+      "detail_fetched_at": null
     },
     "spend_period": {
-      "start": "2026-10-01",
-      "end": "2026-12-31",
-      "verification": "supported",
-      "evidence_id": "b9914b52ba9f40182c4d9286"
+      "start": null,
+      "end": null,
+      "verification": "unknown",
+      "evidence_id": null
     },
     "registration_actions": [],
-    "reward_rules": [
-      {
-        "kind": "percent",
-        "value": 12.0,
-        "conditions": "最高LINE POINTS 12%",
-        "evidence_id": "b392f1ea5de04726dfe7b1d4",
-        "unit": "percent"
-      }
-    ],
+    "reward_rules": [],
     "offer_period": {
       "kind": "spending",
-      "start": "2026-10-01",
-      "end": "2026-12-31",
-      "verification": "supported"
+      "start": null,
+      "end": null,
+      "verification": "unknown"
     },
     "eligibility": [],
-    "evidence": [
-      {
-        "id": "b9914b52ba9f40182c4d9286",
-        "field": "spend_period",
-        "document_hash": "4dba202ebc6f5c117fdfa05d53f6d258958f00ac7df12a16bc652790fdb11642",
-        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-        "start": 6,
-        "end": 26,
-        "quote": "2026/10/1~2026/12/31"
-      },
-      {
-        "id": "b392f1ea5de04726dfe7b1d4",
-        "field": "reward",
-        "document_hash": "4dba202ebc6f5c117fdfa05d53f6d258958f00ac7df12a16bc652790fdb11642",
-        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-        "start": 27,
-        "end": 44,
-        "quote": "最高LINE POINTS 12%"
-      },
-      {
-        "id": "0d00ecf2548cc55d132d0038",
-        "field": "offer_condition",
-        "document_hash": "4dba202ebc6f5c117fdfa05d53f6d258958f00ac7df12a16bc652790fdb11642",
-        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-        "start": 0,
-        "end": 5,
-        "quote": "Agoda"
-      },
-      {
-        "id": "b9970b58dbcc899b4ac16b39",
-        "field": "offer_condition",
-        "document_hash": "4dba202ebc6f5c117fdfa05d53f6d258958f00ac7df12a16bc652790fdb11642",
-        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-        "start": 27,
-        "end": 44,
-        "quote": "最高LINE POINTS 12%"
-      },
-      {
-        "id": "1e37ff7c71d800c40199a786",
-        "field": "offer_condition",
-        "document_hash": "4dba202ebc6f5c117fdfa05d53f6d258958f00ac7df12a16bc652790fdb11642",
-        "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-        "start": 45,
-        "end": 57,
-        "quote": "每週一單筆不限金額享回饋"
-      }
-    ],
-    "issues": [],
-    "condition_clauses": [
-      {
-        "fields": [
-          "channel"
-        ],
-        "evidence_id": "0d00ecf2548cc55d132d0038"
-      },
-      {
-        "fields": [
-          "reward"
-        ],
-        "evidence_id": "b9970b58dbcc899b4ac16b39"
-      },
-      {
-        "fields": [
-          "threshold"
-        ],
-        "evidence_id": "1e37ff7c71d800c40199a786"
-      }
+    "evidence": [],
+    "issues": [
+      "ambiguous_offer_scope",
+      "incomplete_terms_text",
+      "offer_conditions_unconfirmed",
+      "source_incomplete",
+      "spend_period_unknown"
     ]
   },
   "source_links": [
@@ -218,26 +135,11 @@
   },
   "source_listing": {},
   "source_extraction": {
-    "method": "issuer_card",
-    "document": {
-      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-      "requested_url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-      "status_code": 200,
-      "content_type": "text/html",
-      "content_hash": "ca7c0c02ece5d945a31796e2b049b8320751077cab2785b1423ea2dcac0ee1de",
-      "fetched_at": "2026-12-30T01:28:39.384980+00:00"
-    },
-    "text": "Agoda\n2026/10/1~2026/12/31\n最高LINE POINTS 12%\n每週一單筆不限金額享回饋",
-    "card_title": "Agoda",
-    "period": "2026/10/1~2026/12/31",
-    "headline": "最高LINE POINTS 12%",
-    "dialog": "",
+    "method": "unresolved_scope",
     "review": {
+      "scope": "multiple",
       "no_expand": true,
-      "period_excerpt": "2026/10/1~2026/12/31",
-      "reward_excerpts": [
-        "最高LINE POINTS 12%"
-      ]
+      "summary": "來源本次讀取失敗，保留上次清單供查詢。"
     }
   },
   "source_aliases": [],
