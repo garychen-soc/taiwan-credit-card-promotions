@@ -1,0 +1,118 @@
+{
+  "schema_version": 10,
+  "generated_at": "2027-01-02T08:01:06+08:00",
+  "activity_id": "ubot-f13545789b08",
+  "bank_id": "ubot",
+  "title": "網購1月購物節",
+  "source_url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+  "registration_text": "活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者 活動名額限量，需於指定登錄開放期間(詳各活動網頁)完成登錄始符合活動參與資格，如額滿系統將提前關閉並於登錄頁面公告。活動回饋名額取符合活動門檻且以登錄成功時間依序回饋，登錄時間以本行信用卡管理系統為準。",
+  "registration_windows": [],
+  "terms_raw": "聯邦銀行｜116年網購1月購物節\n活動期間：116/1/1-1/31\n活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者\n註1：\n活動名額限量，需於指定登錄開放期間(詳各活動網頁)完成登錄始符合活動參與資格，如額滿系統將提前關閉並於登錄頁面公告。活動回饋名額取符合活動門檻且以登錄成功時間依序回饋，登錄時間以本行信用卡管理系統為準。\n註2：\n正附卡合併計算，每戶當月於各平台回饋各乙次。\n註3：\n活動詳情請見各活動網頁。\n註4：\n聯邦銀行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商家提供之商品或服務內容有任何爭議，請逕與商家尋求協助。\n智能好邦手",
+  "terms_sections": {
+    "period": "活動期間：116/1/1-1/31\n活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者\n註1：\n活動名額限量，需於指定登錄開放期間(詳各活動網頁)完成登錄始符合活動參與資格，如額滿系統將提前關閉並於登錄頁面公告。活動回饋名額取符合活動門檻且以登錄成功時間依序回饋，登錄時間以本行信用卡管理系統為準。\n註2：\n正附卡合併計算，每戶當月於各平台回饋各乙次。\n註3：\n活動詳情請見各活動網頁。\n註4：\n聯邦銀行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商家提供之商品或服務內容有任何爭議，請逕與商家尋求協助。\n智能好邦手",
+    "overview": "聯邦銀行｜116年網購1月購物節"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "ubot-f13545789b08",
+    "campaign_id": "ubot-f13545789b08",
+    "bank_id": "ubot",
+    "title": "網購1月購物節",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+      "text_hash": "1403bd1060c3c808936301f9e7c511c82dc75a0a8b7385ab523c420f62344a36",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+        "requested_url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "0ca4941b54d33a655d07449cfeefdf68829da3177698e908d721a819a9280760",
+        "fetched_at": "2027-01-02T00:04:17.125859+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2027-01-02T08:01:06+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "verification": "supported",
+      "evidence_id": "0466cdfa5110db9845404695"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "verification": "supported"
+    },
+    "eligibility": [
+      {
+        "kind": "condition",
+        "text": "活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者",
+        "evidence_id": "d80b148fb97c5a460059a3f5"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "0466cdfa5110db9845404695",
+        "field": "spend_period",
+        "document_hash": "1403bd1060c3c808936301f9e7c511c82dc75a0a8b7385ab523c420f62344a36",
+        "url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+        "start": 17,
+        "end": 34,
+        "quote": "活動期間：116/1/1-1/31"
+      },
+      {
+        "id": "d80b148fb97c5a460059a3f5",
+        "field": "eligibility",
+        "document_hash": "1403bd1060c3c808936301f9e7c511c82dc75a0a8b7385ab523c420f62344a36",
+        "url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+        "start": 35,
+        "end": 67,
+        "quote": "活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者"
+      },
+      {
+        "id": "97b0a33aa38172d70820b6ad",
+        "field": "offer_condition",
+        "document_hash": "1403bd1060c3c808936301f9e7c511c82dc75a0a8b7385ab523c420f62344a36",
+        "url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+        "start": 35,
+        "end": 67,
+        "quote": "活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed",
+      "registration_time_unknown"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "card"
+        ],
+        "evidence_id": "97b0a33aa38172d70820b6ad"
+      }
+    ]
+  },
+  "source_links": [],
+  "source_headings": [
+    "活動期間：116/1/1-1/31 活動對象：聯邦信用卡持卡人且於指定期間(詳各活動網頁)完成登錄者"
+  ],
+  "source_document": {
+    "url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+    "requested_url": "https://activity.ubot.com.tw/aws_act/2027/20270101ec/index.htm",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "0ca4941b54d33a655d07449cfeefdf68829da3177698e908d721a819a9280760",
+    "fetched_at": "2027-01-02T00:04:17.125859+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

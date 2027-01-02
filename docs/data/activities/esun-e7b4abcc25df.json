@@ -1,0 +1,175 @@
+{
+  "schema_version": 10,
+  "generated_at": "2027-01-02T08:01:06+08:00",
+  "activity_id": "esun-e7b4abcc25df",
+  "bank_id": "esun",
+  "title": "Yahoo購物中心1月網購活動｜活動三 玉山U Bear信用卡｜Yahoo 10%回饋",
+  "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "【活動三】玉山U Bear信用卡｜Yahoo 10%回饋\n活動期間：2027/1/1~2027/1/31\n活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)。\n※ 限透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，若透過其他管道申辦，恕不符合回饋資格。\n※ Yahoo用戶專屬，不分新舊戶皆適用加碼回饋，點擊立即申辦。\n※ 查看更多玉山U Bear信用卡相關權益，點擊了解更多。",
+  "terms_sections": {
+    "period": "活動期間：2027/1/1~2027/1/31\n活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)。\n※ 限透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，若透過其他管道申辦，恕不符合回饋資格。\n※ Yahoo用戶專屬，不分新舊戶皆適用加碼回饋，點擊立即申辦。\n※ 查看更多玉山U Bear信用卡相關權益，點擊了解更多。",
+    "overview": "【活動三】玉山U Bear信用卡｜Yahoo 10%回饋"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "esun-e7b4abcc25df",
+    "campaign_id": "esun-74958e3340f5",
+    "bank_id": "esun",
+    "title": "Yahoo購物中心1月網購活動｜活動三 玉山U Bear信用卡｜Yahoo 10%回饋",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+      "text_hash": "95adb2eaadfbd1f25c6a817d8edc94f1945e1ae4e83746a872cb617d34d61470",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+        "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "f12b2a5bca86f1241f7702bb60637f7a5c765427e2383733a740dc5013edb94c",
+        "fetched_at": "2027-01-02T00:01:51.496771+00:00"
+      },
+      "listing": {},
+      "extraction": {},
+      "detail_fetched_at": "2027-01-02T08:01:06+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "verification": "supported",
+      "evidence_id": "61c7cb82d23aa13305673639"
+    },
+    "registration_actions": [],
+    "reward_rules": [
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "【活動三】玉山U Bear信用卡｜Yahoo 10%回饋",
+        "unit": "percent",
+        "evidence_id": "043344d29c51cc640dc6a6ae"
+      },
+      {
+        "kind": "percent",
+        "value": 10.0,
+        "conditions": "活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)",
+        "unit": "percent",
+        "evidence_id": "3104c1cda41943b7eede39fc"
+      },
+      {
+        "kind": "amount",
+        "value": 200,
+        "conditions": "活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)",
+        "unit": "TWD",
+        "evidence_id": "3104c1cda41943b7eede39fc"
+      }
+    ],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "61c7cb82d23aa13305673639",
+        "field": "spend_period",
+        "document_hash": "95adb2eaadfbd1f25c6a817d8edc94f1945e1ae4e83746a872cb617d34d61470",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+        "start": 34,
+        "end": 52,
+        "quote": "2027/1/1~2027/1/31"
+      },
+      {
+        "id": "842774d9c11460e5cebcaa75",
+        "field": "reward_condition",
+        "document_hash": "95adb2eaadfbd1f25c6a817d8edc94f1945e1ae4e83746a872cb617d34d61470",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+        "start": 53,
+        "end": 139,
+        "quote": "活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)"
+      },
+      {
+        "id": "043344d29c51cc640dc6a6ae",
+        "field": "offer_condition",
+        "document_hash": "95adb2eaadfbd1f25c6a817d8edc94f1945e1ae4e83746a872cb617d34d61470",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+        "start": 0,
+        "end": 28,
+        "quote": "【活動三】玉山U Bear信用卡｜Yahoo 10%回饋"
+      },
+      {
+        "id": "3104c1cda41943b7eede39fc",
+        "field": "offer_condition",
+        "document_hash": "95adb2eaadfbd1f25c6a817d8edc94f1945e1ae4e83746a872cb617d34d61470",
+        "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+        "start": 53,
+        "end": 139,
+        "quote": "活動期間內透過Yahoo專屬連結首次申辦玉山U Bear信用卡正卡，不分新舊戶，核卡後30天內持卡於Yahoo通路消費不限金額享最高10%回饋 (每歸戶上限200元刷卡金)"
+      }
+    ],
+    "issues": [
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": [
+      {
+        "fields": [
+          "reward"
+        ],
+        "evidence_id": "043344d29c51cc640dc6a6ae"
+      },
+      {
+        "fields": [
+          "channel",
+          "threshold",
+          "cap",
+          "reward"
+        ],
+        "evidence_id": "3104c1cda41943b7eede39fc"
+      }
+    ]
+  },
+  "source_links": [
+    {
+      "url": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/identify?PRJCD=ALLACTIV#b",
+      "text": "活動登錄"
+    },
+    {
+      "url": "https://esun.co/fIOgA",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://esun.co/6ZW6v",
+      "text": "立即登錄"
+    },
+    {
+      "url": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/identify?PRJCD=ALLACTIV#b",
+      "text": "活動登錄"
+    }
+  ],
+  "source_headings": [
+    "Yahoo購物中心1月網購活動",
+    "活動優惠",
+    "注意事項",
+    "優惠總覽與更多服務",
+    "刷卡優惠專區",
+    "相關熱門服務",
+    "常見問題",
+    "聯繫客服"
+  ],
+  "source_document": {
+    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+    "requested_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2001_01",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "f12b2a5bca86f1241f7702bb60637f7a5c765427e2383733a740dc5013edb94c",
+    "fetched_at": "2027-01-02T00:01:51.496771+00:00"
+  },
+  "source_listing": {},
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}

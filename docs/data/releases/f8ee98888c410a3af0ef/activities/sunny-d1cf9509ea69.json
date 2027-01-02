@@ -1,0 +1,114 @@
+{
+  "schema_version": 10,
+  "generated_at": "2027-01-02T08:01:06+08:00",
+  "activity_id": "sunny-d1cf9509ea69",
+  "bank_id": "sunny",
+  "title": "陽信一卡通聯名卡 加油、交通、百貨、餐飲最高5%",
+  "source_url": "https://www.sunnybank.com.tw/activityevent/2027Card01/web.html",
+  "registration_text": "",
+  "registration_windows": [],
+  "terms_raw": "陽信一卡通聯名卡 加油、交通、百貨、餐飲最高5%\n活動期間:116/1/1-116/6/30\n陽信信用卡專案\n您的瀏覽器不支援內置框架！",
+  "terms_sections": {
+    "period": "活動期間:116/1/1-116/6/30\n陽信信用卡專案\n您的瀏覽器不支援內置框架！",
+    "overview": "陽信一卡通聯名卡 加油、交通、百貨、餐飲最高5%"
+  },
+  "offer_v2": {
+    "schema_version": 2,
+    "parser_version": "2.0.0",
+    "id": "sunny-d1cf9509ea69",
+    "campaign_id": "sunny-d1cf9509ea69",
+    "bank_id": "sunny",
+    "title": "陽信一卡通聯名卡 加油、交通、百貨、餐飲最高5%",
+    "product_kind": "credit_card",
+    "source": {
+      "url": "https://www.sunnybank.com.tw/activityevent/2027Card01/web.html",
+      "text_hash": "9c16ddf1e4e4eb80ae25b9da6ad34fd762a75efef5a6418b7575c1dcc5bda02f",
+      "listing_aliases": [],
+      "document": {
+        "url": "https://www.sunnybank.com.tw/activityevent/2027Card01/web.html",
+        "requested_url": "https://www.sunnybank.com.tw/activityevent/2027Card01/web.html",
+        "status_code": 200,
+        "content_type": "text/html",
+        "content_hash": "82ad405ee0c173a050a43bfa2530e7981f66b40a0da21798c32a346b9c753f5f",
+        "fetched_at": "2027-01-02T00:02:04.617684+00:00",
+        "text_coverage": "image_only"
+      },
+      "listing": {
+        "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+        "text": "陽信一卡通聯名卡 加油、交通、百貨、餐飲最高5%\n活動期間:116/1/1-116/6/30",
+        "document": {
+          "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+          "status_code": 200,
+          "content_type": "text/html",
+          "content_hash": "44cef69f2a3db09b66f7378f09ff490d44234eafc2a7e67dfbfa3e3e62500bf7",
+          "fetched_at": "2027-01-02T00:02:04.190088+00:00"
+        },
+        "grid_cards": 29,
+        "campaign_cards": 18
+      },
+      "extraction": {},
+      "detail_fetched_at": "2027-01-02T08:01:06+08:00"
+    },
+    "spend_period": {
+      "start": "2027-01-01",
+      "end": "2027-06-30",
+      "verification": "supported",
+      "evidence_id": "de3dbb27eb98a62d3aab6e16"
+    },
+    "registration_actions": [],
+    "reward_rules": [],
+    "offer_period": {
+      "kind": "spending",
+      "start": "2027-01-01",
+      "end": "2027-06-30",
+      "verification": "supported"
+    },
+    "eligibility": [],
+    "evidence": [
+      {
+        "id": "de3dbb27eb98a62d3aab6e16",
+        "field": "spend_period",
+        "document_hash": "9c16ddf1e4e4eb80ae25b9da6ad34fd762a75efef5a6418b7575c1dcc5bda02f",
+        "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+        "start": 25,
+        "end": 46,
+        "quote": "活動期間:116/1/1-116/6/30",
+        "source_document_hash": "44cef69f2a3db09b66f7378f09ff490d44234eafc2a7e67dfbfa3e3e62500bf7"
+      }
+    ],
+    "issues": [
+      "incomplete_terms_text",
+      "offer_conditions_unconfirmed"
+    ],
+    "condition_clauses": []
+  },
+  "source_links": [],
+  "source_headings": [],
+  "source_document": {
+    "url": "https://www.sunnybank.com.tw/activityevent/2027Card01/web.html",
+    "requested_url": "https://www.sunnybank.com.tw/activityevent/2027Card01/web.html",
+    "status_code": 200,
+    "content_type": "text/html",
+    "content_hash": "82ad405ee0c173a050a43bfa2530e7981f66b40a0da21798c32a346b9c753f5f",
+    "fetched_at": "2027-01-02T00:02:04.617684+00:00",
+    "text_coverage": "image_only"
+  },
+  "source_listing": {
+    "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+    "text": "陽信一卡通聯名卡 加油、交通、百貨、餐飲最高5%\n活動期間:116/1/1-116/6/30",
+    "document": {
+      "url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+      "requested_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_hash": "44cef69f2a3db09b66f7378f09ff490d44234eafc2a7e67dfbfa3e3e62500bf7",
+      "fetched_at": "2027-01-02T00:02:04.190088+00:00"
+    },
+    "grid_cards": 29,
+    "campaign_cards": 18
+  },
+  "source_extraction": {},
+  "source_aliases": [],
+  "source_alternate_evidence": []
+}
